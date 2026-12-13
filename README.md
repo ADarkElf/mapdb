@@ -81,3 +81,7 @@ review.
 [release-please](https://github.com/googleapis/release-please) opens a release PR from conventional
 commits on `main`. When it merges, the release assets above are built with cartographer and
 attached.
+
+## License
+
+BSD 3-Clause, the same as lich-5 and cartographer. See [LICENSE](LICENSE).
