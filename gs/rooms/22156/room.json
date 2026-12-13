@@ -1,42 +1,39 @@
 {
-  "checksum": "f1b0c851794e832d443e05a440605a9d",
-  "room": {
-    "id": 22156,
-    "title": [
-      "[Cairnfang Manor, Locker Annex]"
-    ],
-    "description": [
-      "Cleaner than the rest of the attic, the room looks to have been recently swept.  A plain wooden bench sits next to an archway curtained with a faded drape of linen.  Stacked next to an iron-banded door, a partially opened crate reveals several small pieces of artwork."
-    ],
-    "paths": [
-      "Obvious exits: east, west"
-    ],
-    "location": "the free port of Solhaven",
-    "wayto": {
-      "22155": "go iron-banded door",
-      "22159": "west",
-      "22160": "east",
-      "36073": "go archway"
-    },
-    "timeto": {
-      "22155": 0.2,
-      "22159": 0.2,
-      "22160": 0.2,
-      "36073": 0.2
-    },
-    "tags": [
-      "meta:che:Cairnfang Manor",
-      "meta:che:cairnfang_manor:entrance_locker"
-    ],
-    "uid": [
-      106306
-    ],
-    "image": "vo-cairnfang_manor-1657584717.png",
-    "image_coords": [
-      849,
-      420,
-      861,
-      431
-    ]
-  }
+  "id": 22156,
+  "title": [
+    "[Cairnfang Manor, Locker Annex]"
+  ],
+  "description": [
+    "Cleaner than the rest of the attic, the room looks to have been recently swept.  A plain wooden bench sits next to an archway curtained with a faded drape of linen.  Stacked next to an iron-banded door, a partially opened crate reveals several small pieces of artwork."
+  ],
+  "paths": [
+    "Obvious exits: east, west"
+  ],
+  "location": "the free port of Solhaven",
+  "wayto": {
+    "22155": "go iron-banded door",
+    "22159": "west",
+    "22160": "east",
+    "36073": "go archway"
+  },
+  "timeto": {
+    "22155": 0.2,
+    "22159": 0.2,
+    "22160": 0.2,
+    "36073": 0.2
+  },
+  "image": "vo-cairnfang_manor-1657584717.png",
+  "image_coords": [
+    849,
+    420,
+    861,
+    431
+  ],
+  "tags": [
+    "meta:che:Cairnfang Manor",
+    "meta:che:cairnfang_manor:entrance_locker"
+  ],
+  "uid": [
+    106306
+  ]
 }

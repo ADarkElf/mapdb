@@ -1,46 +1,43 @@
 {
-  "checksum": "3748677de17accd5a679d240b9288afa",
-  "room": {
-    "id": 5420,
-    "title": [
-      "[Bonespear Tower, Stairwell]"
-    ],
-    "description": [
-      "The stairs continue both upward and downward from this vantage, but a flickering light down one passage invites those with courage to step out of the narrow stairwell.  The air is very stale, but while the scent is unpleasant, it is still breathable."
-    ],
-    "paths": [
-      "Obvious exits: east, south, up, down"
-    ],
-    "location": "Bonespear Tower",
-    "wayto": {
-      "5419": "down",
-      "5421": "south",
-      "5422": "up",
-      "5423": "east"
-    },
-    "timeto": {
-      "5419": 0.2,
-      "5421": 0.2,
-      "5422": 0.2,
-      "5423": 0.2
-    },
-    "tags": [
-      "waern",
-      "dybbuk",
-      "eidolon",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      319109
-    ],
-    "image": "vo-foggy_valley-1264234799.png",
-    "image_coords": [
-      996,
-      965,
-      1004,
-      973
-    ]
-  }
+  "id": 5420,
+  "title": [
+    "[Bonespear Tower, Stairwell]"
+  ],
+  "description": [
+    "The stairs continue both upward and downward from this vantage, but a flickering light down one passage invites those with courage to step out of the narrow stairwell.  The air is very stale, but while the scent is unpleasant, it is still breathable."
+  ],
+  "paths": [
+    "Obvious exits: east, south, up, down"
+  ],
+  "location": "Bonespear Tower",
+  "wayto": {
+    "5419": "down",
+    "5421": "south",
+    "5422": "up",
+    "5423": "east"
+  },
+  "timeto": {
+    "5419": 0.2,
+    "5421": 0.2,
+    "5422": 0.2,
+    "5423": 0.2
+  },
+  "image": "vo-foggy_valley-1264234799.png",
+  "image_coords": [
+    996,
+    965,
+    1004,
+    973
+  ],
+  "tags": [
+    "dybbuk",
+    "eidolon",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables",
+    "waern"
+  ],
+  "uid": [
+    319109
+  ]
 }

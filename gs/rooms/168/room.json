@@ -1,41 +1,38 @@
 {
-  "checksum": "e0b074b4cbf92e2780c269865570620f",
-  "room": {
-    "id": 168,
-    "title": [
-      "[Ta'Illistim, Kaerinar Wey]"
-    ],
-    "description": [
-      "The rear wall surrounding a nearby cottage lines the wey, the stonework tightly fitted and smoothed by the wear of the elements.  A small niche is recessed deeply in the wall."
-    ],
-    "paths": [
-      "Obvious paths: north, south"
-    ],
-    "location": "Ta'Illistim",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "167": "south",
-      "169": "north"
-    },
-    "timeto": {
-      "167": 0.2,
-      "169": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      13100099
-    ],
-    "image": "en-ta_illistim-new.jpg",
-    "image_coords": [
-      373,
-      725,
-      396,
-      746
-    ]
-  }
+  "id": 168,
+  "title": [
+    "[Ta'Illistim, Kaerinar Wey]"
+  ],
+  "description": [
+    "The rear wall surrounding a nearby cottage lines the wey, the stonework tightly fitted and smoothed by the wear of the elements.  A small niche is recessed deeply in the wall."
+  ],
+  "paths": [
+    "Obvious paths: north, south"
+  ],
+  "location": "Ta'Illistim",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "167": "south",
+    "169": "north"
+  },
+  "timeto": {
+    "167": 0.2,
+    "169": 0.2
+  },
+  "image": "en-ta_illistim-new.jpg",
+  "image_coords": [
+    373,
+    725,
+    396,
+    746
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    13100099
+  ]
 }

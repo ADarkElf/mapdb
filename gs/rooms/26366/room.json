@@ -1,34 +1,31 @@
 {
-  "checksum": "31b69b20c2dff5370f56637631706bf7",
-  "room": {
-    "id": 26366,
-    "title": [
-      "[The Gentlemen's Leaf, Smokeshop]"
-    ],
-    "description": [
-      "Antique tapestries, edged with amber tassels, are carefully hung on the grey stone walls, their woven design displayed on polished brass rods.  The rich, pungent smell of tobacco permeates the air of the tiny shop.  A clear glass case stands center in the room, its interior filled with a variety of items.  Set into the back wall is a large archway curtained with thick velvet."
-    ],
-    "paths": [
-      "Obvious exits: out"
-    ],
-    "location": "Ta'Illistim",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "171": "out",
-      "26367": "go archway"
-    },
-    "timeto": {
-      "171": 0.2,
-      "26367": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      13104151
-    ]
-  }
+  "id": 26366,
+  "title": [
+    "[The Gentlemen's Leaf, Smokeshop]"
+  ],
+  "description": [
+    "Antique tapestries, edged with amber tassels, are carefully hung on the grey stone walls, their woven design displayed on polished brass rods.  The rich, pungent smell of tobacco permeates the air of the tiny shop.  A clear glass case stands center in the room, its interior filled with a variety of items.  Set into the back wall is a large archway curtained with thick velvet."
+  ],
+  "paths": [
+    "Obvious exits: out"
+  ],
+  "location": "Ta'Illistim",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "171": "out",
+    "26367": "go archway"
+  },
+  "timeto": {
+    "171": 0.2,
+    "26367": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    13104151
+  ]
 }

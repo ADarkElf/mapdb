@@ -1,31 +1,28 @@
 {
-  "checksum": "84f20ba1ce8b83af7468c11723be8c9c",
-  "room": {
-    "id": 33023,
-    "title": [
-      "[Emerald Lounge, Cubbyhole]"
-    ],
-    "description": [
-      "This narrow, cramped space ends abruptly at a curtain."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "the town of Kharam-Dzu",
-    "wayto": {
-      "33022": "pull small lever",
-      "33024": "go curtain"
-    },
-    "timeto": {
-      "33022": 0.2,
-      "33024": 0.2
-    },
-    "tags": [
-      "meta:locker annex:House Sylvanfair",
-      "meta:che:sylvanfair:entrance_locker"
-    ],
-    "uid": [
-      3003115
-    ]
-  }
+  "id": 33023,
+  "title": [
+    "[Emerald Lounge, Cubbyhole]"
+  ],
+  "description": [
+    "This narrow, cramped space ends abruptly at a curtain."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "the town of Kharam-Dzu",
+  "wayto": {
+    "33022": "pull small lever",
+    "33024": "go curtain"
+  },
+  "timeto": {
+    "33022": 0.2,
+    "33024": 0.2
+  },
+  "tags": [
+    "meta:che:sylvanfair:entrance_locker",
+    "meta:locker annex:House Sylvanfair"
+  ],
+  "uid": [
+    3003115
+  ]
 }

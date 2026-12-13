@@ -1,60 +1,57 @@
 {
-  "checksum": "22dd160b03c5e8c5110c77f09feacfd9",
-  "room": {
-    "id": 11357,
-    "title": [
-      "[Ravine Bottom]"
-    ],
-    "description": [
-      "You are at the very bottom of a ravine.  Above you looms an odd structure with ropes and pulleys and lots of things that do complex stuff.  It looks as if the only way out of here is up the southern wall."
-    ],
-    "paths": [
-      "Obvious paths: none"
-    ],
-    "location": "the Citadel",
-    "climate": "arid",
-    "terrain": "rough",
-    "wayto": {
-      "11355": "/rooms/11357/wayto/stringproc-11355.rb",
-      "11358": "/rooms/11357/wayto/stringproc-11358.rb"
-    },
-    "timeto": {
-      "11355": 0.2,
-      "11358": 3
-    },
-    "tags": [
-      "yellow primrose",
-      "broken twig",
-      "cactus flower",
-      "stalk of chicory",
-      "white poppy",
-      "moonlight cactus-bloom",
-      "pink poppy",
-      "heath aster",
-      "purple poppy",
-      "blue poppy",
-      "red poppy",
-      "yellow poppy",
-      "golden poppy",
-      "small wild rose",
-      "meta:forage-sensed",
-      "pepperthorn root",
-      "banana leaf",
-      "horseradish root",
-      "ghost pepper",
-      "hot pepper",
-      "meta:forage-sensed:night:2026-01",
-      "meta:forage-sensed:day:2026-01"
-    ],
-    "uid": [
-      377017
-    ],
-    "image": "rr-citadel-1717856937.png",
-    "image_coords": [
-      236,
-      1338,
-      248,
-      1350
-    ]
-  }
+  "id": 11357,
+  "title": [
+    "[Ravine Bottom]"
+  ],
+  "description": [
+    "You are at the very bottom of a ravine.  Above you looms an odd structure with ropes and pulleys and lots of things that do complex stuff.  It looks as if the only way out of here is up the southern wall."
+  ],
+  "paths": [
+    "Obvious paths: none"
+  ],
+  "location": "the Citadel",
+  "climate": "arid",
+  "terrain": "rough",
+  "wayto": {
+    "11355": "/rooms/11357/wayto/stringproc-11355.rb",
+    "11358": "/rooms/11357/wayto/stringproc-11358.rb"
+  },
+  "timeto": {
+    "11355": 0.2,
+    "11358": 3
+  },
+  "image": "rr-citadel-1717856937.png",
+  "image_coords": [
+    236,
+    1338,
+    248,
+    1350
+  ],
+  "tags": [
+    "banana leaf",
+    "blue poppy",
+    "broken twig",
+    "cactus flower",
+    "ghost pepper",
+    "golden poppy",
+    "heath aster",
+    "horseradish root",
+    "hot pepper",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2026-01",
+    "meta:forage-sensed:night:2026-01",
+    "moonlight cactus-bloom",
+    "pepperthorn root",
+    "pink poppy",
+    "purple poppy",
+    "red poppy",
+    "small wild rose",
+    "stalk of chicory",
+    "white poppy",
+    "yellow poppy",
+    "yellow primrose"
+  ],
+  "uid": [
+    377017
+  ]
 }

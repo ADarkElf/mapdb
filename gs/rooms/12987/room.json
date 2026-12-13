@@ -1,42 +1,39 @@
 {
-  "checksum": "0d200a21a4084cb4835a307bc38a6539",
-  "room": {
-    "id": 12987,
-    "title": [
-      "[Teras Isle, Underwater]"
-    ],
-    "description": [
-      "The water twists and turns with renewed intensity, tearing impetuously at anything caught in its path.",
-      "The water flows violently in several directions, pushing and pulling anything caught in the current back toward the beach.  Sunlight sparkles on the surface above, but is of little use in the swirling vortex."
-    ],
-    "paths": [
-      "Obvious paths: north, west",
-      ""
-    ],
-    "location": "the Ruined Temple",
-    "wayto": {
-      "12662": "/rooms/12987/wayto/stringproc-12662.rb",
-      "12677": "/rooms/12987/wayto/stringproc-12677.rb",
-      "20786": "/rooms/12987/wayto/stringproc-20786.rb"
-    },
-    "timeto": {
-      "12662": 45,
-      "12677": 45,
-      "20786": 45
-    },
-    "tags": [
-      "meta:map:ignore-blanks",
-      "meta:underwater"
-    ],
-    "uid": [
-      3031015
-    ],
-    "image": "ti-nelemar-1262373036.png",
-    "image_coords": [
-      1046,
-      766,
-      1066,
-      786
-    ]
-  }
+  "id": 12987,
+  "title": [
+    "[Teras Isle, Underwater]"
+  ],
+  "description": [
+    "The water twists and turns with renewed intensity, tearing impetuously at anything caught in its path.",
+    "The water flows violently in several directions, pushing and pulling anything caught in the current back toward the beach.  Sunlight sparkles on the surface above, but is of little use in the swirling vortex."
+  ],
+  "paths": [
+    "Obvious paths: north, west",
+    ""
+  ],
+  "location": "the Ruined Temple",
+  "wayto": {
+    "12662": "/rooms/12987/wayto/stringproc-12662.rb",
+    "12677": "/rooms/12987/wayto/stringproc-12677.rb",
+    "20786": "/rooms/12987/wayto/stringproc-20786.rb"
+  },
+  "timeto": {
+    "12662": 45,
+    "12677": 45,
+    "20786": 45
+  },
+  "image": "ti-nelemar-1262373036.png",
+  "image_coords": [
+    1046,
+    766,
+    1066,
+    786
+  ],
+  "tags": [
+    "meta:map:ignore-blanks",
+    "meta:underwater"
+  ],
+  "uid": [
+    3031015
+  ]
 }

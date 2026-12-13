@@ -1,43 +1,40 @@
 {
-  "checksum": "7a5c5cba2252cae9187b41c249468071",
-  "room": {
-    "id": 5547,
-    "title": [
-      "[Manor House, Kitchen]"
-    ],
-    "description": [
-      "As dirty and damp as this room is, with patches of yellow mold and cobwebs in the corners, the steel spit spanning the large fireplace and the butcher block counter make the original purpose of the room quite plain.  A rusted basin rests on a table between a boarded up window and a stairway set against the east wall that climbs to the second floor.  Beneath the stairway, stone steps descend to the manor's cellar.  A haon door stands just south of the fireplace in the kitchen's west wall."
-    ],
-    "paths": [
-      "Obvious exits: north"
-    ],
-    "location": "the Outlands",
-    "wayto": {
-      "5535": "north",
-      "5551": "go door",
-      "5556": "go steps",
-      "14604": "go stairway"
-    },
-    "timeto": {
-      "5535": 0.2,
-      "5551": 0.2,
-      "5556": 0.2,
-      "14604": 0.2
-    },
-    "tags": [
-      "dobrem",
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4215145
-    ],
-    "image": "vo-outlands-1264234799.png",
-    "image_coords": [
-      1180,
-      654,
-      1192,
-      666
-    ]
-  }
+  "id": 5547,
+  "title": [
+    "[Manor House, Kitchen]"
+  ],
+  "description": [
+    "As dirty and damp as this room is, with patches of yellow mold and cobwebs in the corners, the steel spit spanning the large fireplace and the butcher block counter make the original purpose of the room quite plain.  A rusted basin rests on a table between a boarded up window and a stairway set against the east wall that climbs to the second floor.  Beneath the stairway, stone steps descend to the manor's cellar.  A haon door stands just south of the fireplace in the kitchen's west wall."
+  ],
+  "paths": [
+    "Obvious exits: north"
+  ],
+  "location": "the Outlands",
+  "wayto": {
+    "5535": "north",
+    "5551": "go door",
+    "5556": "go steps",
+    "14604": "go stairway"
+  },
+  "timeto": {
+    "5535": 0.2,
+    "5551": 0.2,
+    "5556": 0.2,
+    "14604": 0.2
+  },
+  "image": "vo-outlands-1264234799.png",
+  "image_coords": [
+    1180,
+    654,
+    1192,
+    666
+  ],
+  "tags": [
+    "dobrem",
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    4215145
+  ]
 }

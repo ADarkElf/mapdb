@@ -1,39 +1,36 @@
 {
-  "checksum": "1697986e3b4a5670a73b97098efe0fb3",
-  "room": {
-    "id": 8817,
-    "title": [
-      "[Beldrin's Game Hall, Reception]"
-    ],
-    "description": [
-      "From the southwest, the clatter of dice, the clicking of ivory, and the shuffling of cards is heard.  Looking around the reception area, you see a faded sofa upon which sits a young couple, passing the time in pleasant self-involvement.  To the north is a black door guarded by a shifty-looking dwarf."
-    ],
-    "paths": [
-      "Obvious exits: southwest, out"
-    ],
-    "location": "Wehnimer's Landing",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "242": "out",
-      "8818": "southwest",
-      "8820": "go black door",
-      "30708": "/rooms/8817/wayto/stringproc-30708.rb"
-    },
-    "timeto": {
-      "242": 0.2,
-      "8818": 0.2,
-      "8820": 0.2,
-      "30708": "/rooms/8817/timeto/stringproc-30708.rb"
-    },
-    "tags": [
-      "urchin-access",
-      "urchin guide beldrins",
-      "beldrins",
-      "no forageables"
-    ],
-    "uid": [
-      5058
-    ]
-  }
+  "id": 8817,
+  "title": [
+    "[Beldrin's Game Hall, Reception]"
+  ],
+  "description": [
+    "From the southwest, the clatter of dice, the clicking of ivory, and the shuffling of cards is heard.  Looking around the reception area, you see a faded sofa upon which sits a young couple, passing the time in pleasant self-involvement.  To the north is a black door guarded by a shifty-looking dwarf."
+  ],
+  "paths": [
+    "Obvious exits: southwest, out"
+  ],
+  "location": "Wehnimer's Landing",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "242": "out",
+    "8818": "southwest",
+    "8820": "go black door",
+    "30708": "/rooms/8817/wayto/stringproc-30708.rb"
+  },
+  "timeto": {
+    "242": 0.2,
+    "8818": 0.2,
+    "8820": 0.2,
+    "30708": "/rooms/8817/timeto/stringproc-30708.rb"
+  },
+  "tags": [
+    "beldrins",
+    "no forageables",
+    "urchin guide beldrins",
+    "urchin-access"
+  ],
+  "uid": [
+    5058
+  ]
 }

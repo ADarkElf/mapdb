@@ -1,42 +1,39 @@
 {
-  "checksum": "0ba063a0a536cd9f73a97e189f41b20a",
-  "room": {
-    "id": 10331,
-    "title": [
-      "[Adventurers' Guild, Foyer]"
-    ],
-    "description": [
-      "Heavy oak posts define this large, octagonal room.  Dominating the center of the space is a massive fireplace, its dressed basalt blocks rising into the dimness of the vaults overhead.  An odd assortment of people is seated on benches scattered around the room, some sitting singly, others in small groups huddled in private conversation.  A staircase winds behind the chimney, leading to the upper story."
-    ],
-    "paths": [
-      "Obvious exits: north, east"
-    ],
-    "location": "Ta'Vaalor",
-    "wayto": {
-      "3491": "go ironwood door",
-      "10332": "east",
-      "10333": "north",
-      "10334": "go staircase"
-    },
-    "timeto": {
-      "3491": 0.2,
-      "10332": 0.2,
-      "10333": 0.2,
-      "10334": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-09"
-    ],
-    "uid": [
-      14103500
-    ],
-    "image": "adventurers_guild-1485358936.png",
-    "image_coords": [
-      924,
-      2453,
-      992,
-      2521
-    ]
-  }
+  "id": 10331,
+  "title": [
+    "[Adventurers' Guild, Foyer]"
+  ],
+  "description": [
+    "Heavy oak posts define this large, octagonal room.  Dominating the center of the space is a massive fireplace, its dressed basalt blocks rising into the dimness of the vaults overhead.  An odd assortment of people is seated on benches scattered around the room, some sitting singly, others in small groups huddled in private conversation.  A staircase winds behind the chimney, leading to the upper story."
+  ],
+  "paths": [
+    "Obvious exits: north, east"
+  ],
+  "location": "Ta'Vaalor",
+  "wayto": {
+    "3491": "go ironwood door",
+    "10332": "east",
+    "10333": "north",
+    "10334": "go staircase"
+  },
+  "timeto": {
+    "3491": 0.2,
+    "10332": 0.2,
+    "10333": 0.2,
+    "10334": 0.2
+  },
+  "image": "adventurers_guild-1485358936.png",
+  "image_coords": [
+    924,
+    2453,
+    992,
+    2521
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-09"
+  ],
+  "uid": [
+    14103500
+  ]
 }

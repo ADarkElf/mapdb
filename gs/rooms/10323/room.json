@@ -1,40 +1,37 @@
 {
-  "checksum": "a86c5a1eea9cd70b801d29864ba7d2cd",
-  "room": {
-    "id": 10323,
-    "title": [
-      "[Wyvern Keep, Hallway]"
-    ],
-    "description": [
-      "A runner of thick, red woolen carpet follows the hallway to the north.  The runner covers the center of the red marble floor, providing a stable, soft, quiet area on which to walk.  Along the hallway, heavy golden velvet curtains allow entrance to private booths where one can access a personal locker.  Candles burn steadily in brass candleholders spaced evenly along the hallway's walnut walls, casting a dim but consistent illumination throughout the corridor."
-    ],
-    "paths": [
-      "Obvious exits: north"
-    ],
-    "location": "Ta'Vaalor",
-    "wayto": {
-      "28255": "go curtain",
-      "30719": "north"
-    },
-    "timeto": {
-      "28255": 240,
-      "30719": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-09",
-      "publiclockers",
-      "public locker"
-    ],
-    "uid": [
-      14104014
-    ],
-    "image": "en-ta_vaalor-wyverns_keep-1488759285.png",
-    "image_coords": [
-      836,
-      1292,
-      978,
-      1347
-    ]
-  }
+  "id": 10323,
+  "title": [
+    "[Wyvern Keep, Hallway]"
+  ],
+  "description": [
+    "A runner of thick, red woolen carpet follows the hallway to the north.  The runner covers the center of the red marble floor, providing a stable, soft, quiet area on which to walk.  Along the hallway, heavy golden velvet curtains allow entrance to private booths where one can access a personal locker.  Candles burn steadily in brass candleholders spaced evenly along the hallway's walnut walls, casting a dim but consistent illumination throughout the corridor."
+  ],
+  "paths": [
+    "Obvious exits: north"
+  ],
+  "location": "Ta'Vaalor",
+  "wayto": {
+    "28255": "go curtain",
+    "30719": "north"
+  },
+  "timeto": {
+    "28255": 240,
+    "30719": 0.2
+  },
+  "image": "en-ta_vaalor-wyverns_keep-1488759285.png",
+  "image_coords": [
+    836,
+    1292,
+    978,
+    1347
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-09",
+    "public locker",
+    "publiclockers"
+  ],
+  "uid": [
+    14104014
+  ]
 }

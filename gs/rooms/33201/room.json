@@ -1,34 +1,31 @@
 {
-  "checksum": "0e35c10537c601e05925368515439b75",
-  "room": {
-    "id": 33201,
-    "title": [
-      "[Lockers, Antechamber]"
-    ],
-    "description": [
-      "A simple wooden chair and a short square table are the only furnishings in this bare room.  The open ceiling shows the warehouse roof high above.  The sounds of workers moving crates in the warehouse below can be easily heard through the thin floors."
-    ],
-    "paths": [
-      "Obvious exits: north"
-    ],
-    "location": "Solhaven",
-    "wayto": {
-      "30753": "go pine door",
-      "33202": "north",
-      "36084": "go curtained opening"
-    },
-    "timeto": {
-      "30753": 0.2,
-      "33202": 0.2,
-      "36084": 0.2
-    },
-    "tags": [
-      "meta:locker annex:Rone Academy",
-      "meta:che:rone_academy:entrance_annex",
-      "meta:che:rone_academy:entrance_locker"
-    ],
-    "uid": [
-      4219462
-    ]
-  }
+  "id": 33201,
+  "title": [
+    "[Lockers, Antechamber]"
+  ],
+  "description": [
+    "A simple wooden chair and a short square table are the only furnishings in this bare room.  The open ceiling shows the warehouse roof high above.  The sounds of workers moving crates in the warehouse below can be easily heard through the thin floors."
+  ],
+  "paths": [
+    "Obvious exits: north"
+  ],
+  "location": "Solhaven",
+  "wayto": {
+    "30753": "go pine door",
+    "33202": "north",
+    "36084": "go curtained opening"
+  },
+  "timeto": {
+    "30753": 0.2,
+    "33202": 0.2,
+    "36084": 0.2
+  },
+  "tags": [
+    "meta:che:rone_academy:entrance_annex",
+    "meta:che:rone_academy:entrance_locker",
+    "meta:locker annex:Rone Academy"
+  ],
+  "uid": [
+    4219462
+  ]
 }

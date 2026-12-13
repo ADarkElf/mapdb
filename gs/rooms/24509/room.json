@@ -1,42 +1,39 @@
 {
-  "checksum": "585b7c5e2334556e60a0afedc3478aeb",
-  "room": {
-    "id": 24509,
-    "title": [
-      "[Twilight Lodge, Great Chamber]"
-    ],
-    "description": [
-      "The great room of the lodge is illuminated by many cheerful sconces set in the riverstone walls.  The floor is a checkerboard of blue and white opalescent tiles that contrast with the exposed beams in the ceiling.  Covering the wall opposite the entrance is a mosaic of a scarlet owl flying through the night.  A short iron potbelly stove and plush couches are arranged before the mosaic, while a solid oak banquet table with glowbark trim is set conveniently near a kitchen door.",
-      "The great room of the lodge is illuminated by two skylights on the vaulted ceiling.  The floor is a checkerboard of blue and white opalescent tiles that contrast with the exposed beams in the ceiling.  Covering the wall opposite the entrance is a mosaic of a scarlet owl flying through the night.  A short iron potbelly stove and plush couches are arranged before the mosaic, while a solid oak banquet table with glowbark trim is set conveniently near a kitchen door."
-    ],
-    "paths": [
-      "Obvious exits: out",
-      "Obvious exits: none"
-    ],
-    "location": "the Lost Home",
-    "wayto": {
-      "24507": "out",
-      "24510": "go arch",
-      "28714": "go curtained opening"
-    },
-    "timeto": {
-      "24507": 0.2,
-      "24510": 0.2,
-      "28714": 0.2
-    },
-    "tags": [
-      "meta:locker annex:Twilight Hall",
-      "meta:che:twilight_hall:entrance_locker"
-    ],
-    "uid": [
-      13112522
-    ],
-    "image": "en-TwilightHallAnnex.png",
-    "image_coords": [
-      303,
-      148,
-      441,
-      238
-    ]
-  }
+  "id": 24509,
+  "title": [
+    "[Twilight Lodge, Great Chamber]"
+  ],
+  "description": [
+    "The great room of the lodge is illuminated by many cheerful sconces set in the riverstone walls.  The floor is a checkerboard of blue and white opalescent tiles that contrast with the exposed beams in the ceiling.  Covering the wall opposite the entrance is a mosaic of a scarlet owl flying through the night.  A short iron potbelly stove and plush couches are arranged before the mosaic, while a solid oak banquet table with glowbark trim is set conveniently near a kitchen door.",
+    "The great room of the lodge is illuminated by two skylights on the vaulted ceiling.  The floor is a checkerboard of blue and white opalescent tiles that contrast with the exposed beams in the ceiling.  Covering the wall opposite the entrance is a mosaic of a scarlet owl flying through the night.  A short iron potbelly stove and plush couches are arranged before the mosaic, while a solid oak banquet table with glowbark trim is set conveniently near a kitchen door."
+  ],
+  "paths": [
+    "Obvious exits: out",
+    "Obvious exits: none"
+  ],
+  "location": "the Lost Home",
+  "wayto": {
+    "24507": "out",
+    "24510": "go arch",
+    "28714": "go curtained opening"
+  },
+  "timeto": {
+    "24507": 0.2,
+    "24510": 0.2,
+    "28714": 0.2
+  },
+  "image": "en-TwilightHallAnnex.png",
+  "image_coords": [
+    303,
+    148,
+    441,
+    238
+  ],
+  "tags": [
+    "meta:che:twilight_hall:entrance_locker",
+    "meta:locker annex:Twilight Hall"
+  ],
+  "uid": [
+    13112522
+  ]
 }

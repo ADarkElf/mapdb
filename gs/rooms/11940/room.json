@@ -1,41 +1,38 @@
 {
-  "checksum": "df3a63c19e7118ba8dc5536f7c904b59",
-  "room": {
-    "id": 11940,
-    "title": [
-      "[Old Ta'Faendryl, Colossus Leg]"
-    ],
-    "description": [
-      "Higher ripples of the river wash across the calf and thigh of the colossus, making passage across the statue a precarious undertaking.  The stone leg ends in a booted foot that rests on the western bank of the river."
-    ],
-    "paths": [
-      "Obvious paths: east"
-    ],
-    "location": "Old Ta'Faendryl",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "11939": "east",
-      "11941": "go foot"
-    },
-    "timeto": {
-      "11939": 0.2,
-      "11941": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      17004140
-    ],
-    "image": "en-old_ta_faendryl-1716923763.png",
-    "image_coords": [
-      473,
-      598,
-      483,
-      608
-    ]
-  }
+  "id": 11940,
+  "title": [
+    "[Old Ta'Faendryl, Colossus Leg]"
+  ],
+  "description": [
+    "Higher ripples of the river wash across the calf and thigh of the colossus, making passage across the statue a precarious undertaking.  The stone leg ends in a booted foot that rests on the western bank of the river."
+  ],
+  "paths": [
+    "Obvious paths: east"
+  ],
+  "location": "Old Ta'Faendryl",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "11939": "east",
+    "11941": "go foot"
+  },
+  "timeto": {
+    "11939": 0.2,
+    "11941": 0.2
+  },
+  "image": "en-old_ta_faendryl-1716923763.png",
+  "image_coords": [
+    473,
+    598,
+    483,
+    608
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    17004140
+  ]
 }

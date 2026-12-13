@@ -1,55 +1,52 @@
 {
-  "checksum": "49253132ca8a757fbdd0ca2fd9b23b74",
-  "room": {
-    "id": 3523,
-    "title": [
-      "[Ta'Vaalor, Annatto Wey]"
-    ],
-    "description": [
-      "The sparkling glaesine windows of the city's finest jewelry shop catch the eye of many passing through the Annatto Gate.  Although the shop is clad in pristine white limestone, its loveliness is dwarfed by the grandeur of the elaborately carved city gate.  Several city guardsmen carefully inspect travellers passing through the gates.",
-      "A smoking pile of limestone rubble lies in the shadow of the elaborately carved Annatto Gate.  Sparkling shards of glass litter the area, though several laborers sweep and work diligently to clean up the debris.  Several city guardsmen carefully inspect travelers passing through the gates.",
-      "A smoking pile of limestone rubble lies in the shadow of the elaborately carved Annatto Gate.  Sparkling shards of glass litter the area, and a small mithglin sign lies discarded on the side of the wey.  Several city guardsmen carefully inspect travelers passing through the gates.",
-      "A large stone building, with a small mithglin sign posted above its open doorway, stands near the elaborately carved Annatto Gate.  The building's pristine limestone facade is adorned with several crimson and gold pennants.  A young elven legionnaire stands at attention, guarding the entry and nodding respectfully to the few officers moving in and out of the building at the late hour.  Several city guardsmen carefully inspect travelers passing through the gates.",
-      "A large stone building, with a small mithglin sign posted above its open doorway, stands near the elaborately carved Annatto Gate.  The building's pristine limestone facade is adorned with several crimson and gold pennants.  A young elven legionnaire stands at attention, guarding the entry and nodding respectfully to the officers moving in and out of the building.  Several city guardsmen carefully inspect travelers passing through the gates."
-    ],
-    "paths": [
-      "Obvious paths: north, west"
-    ],
-    "location": "the city of Ta'Vaalor",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "3522": "west",
-      "3524": "north",
-      "5906": "go gate",
-      "25626": "/rooms/3523/wayto/stringproc-25626.rb",
-      "30713": "/rooms/3523/wayto/stringproc-30713.rb"
-    },
-    "timeto": {
-      "3522": 0.2,
-      "3524": 0.2,
-      "5906": 0.2,
-      "25626": 0.2,
-      "30713": "/rooms/3523/timeto/stringproc-30713.rb"
-    },
-    "tags": [
-      "trash",
-      "urchin guide annattogate",
-      "urchin-access",
-      "annattogate",
-      "meta:forage-sensed",
-      "no forageables",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      14100038
-    ],
-    "image": "en-tavaalor-1565907614.png",
-    "image_coords": [
-      1147,
-      853,
-      1184,
-      885
-    ]
-  }
+  "id": 3523,
+  "title": [
+    "[Ta'Vaalor, Annatto Wey]"
+  ],
+  "description": [
+    "The sparkling glaesine windows of the city's finest jewelry shop catch the eye of many passing through the Annatto Gate.  Although the shop is clad in pristine white limestone, its loveliness is dwarfed by the grandeur of the elaborately carved city gate.  Several city guardsmen carefully inspect travellers passing through the gates.",
+    "A smoking pile of limestone rubble lies in the shadow of the elaborately carved Annatto Gate.  Sparkling shards of glass litter the area, though several laborers sweep and work diligently to clean up the debris.  Several city guardsmen carefully inspect travelers passing through the gates.",
+    "A smoking pile of limestone rubble lies in the shadow of the elaborately carved Annatto Gate.  Sparkling shards of glass litter the area, and a small mithglin sign lies discarded on the side of the wey.  Several city guardsmen carefully inspect travelers passing through the gates.",
+    "A large stone building, with a small mithglin sign posted above its open doorway, stands near the elaborately carved Annatto Gate.  The building's pristine limestone facade is adorned with several crimson and gold pennants.  A young elven legionnaire stands at attention, guarding the entry and nodding respectfully to the few officers moving in and out of the building at the late hour.  Several city guardsmen carefully inspect travelers passing through the gates.",
+    "A large stone building, with a small mithglin sign posted above its open doorway, stands near the elaborately carved Annatto Gate.  The building's pristine limestone facade is adorned with several crimson and gold pennants.  A young elven legionnaire stands at attention, guarding the entry and nodding respectfully to the officers moving in and out of the building.  Several city guardsmen carefully inspect travelers passing through the gates."
+  ],
+  "paths": [
+    "Obvious paths: north, west"
+  ],
+  "location": "the city of Ta'Vaalor",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "3522": "west",
+    "3524": "north",
+    "5906": "go gate",
+    "25626": "/rooms/3523/wayto/stringproc-25626.rb",
+    "30713": "/rooms/3523/wayto/stringproc-30713.rb"
+  },
+  "timeto": {
+    "3522": 0.2,
+    "3524": 0.2,
+    "5906": 0.2,
+    "25626": 0.2,
+    "30713": "/rooms/3523/timeto/stringproc-30713.rb"
+  },
+  "image": "en-tavaalor-1565907614.png",
+  "image_coords": [
+    1147,
+    853,
+    1184,
+    885
+  ],
+  "tags": [
+    "annattogate",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables",
+    "trash",
+    "urchin guide annattogate",
+    "urchin-access"
+  ],
+  "uid": [
+    14100038
+  ]
 }

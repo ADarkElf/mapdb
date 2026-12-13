@@ -1,42 +1,39 @@
 {
-  "checksum": "40ab798a9d1d0afd90e317be264df375",
-  "room": {
-    "id": 1605,
-    "title": [
-      "[Solhaven, North Market Pier]"
-    ],
-    "description": [
-      "The aroma of cooking seafood mingles with the raw odors of the sea carried by the onshore breeze.  To the west the pier widens to support a low, net-shrouded building.  Little more than a stone's throw to the northeast, the tarred timbers of the Market Bridge parallel the pier's stretch to Bayside Road.  Tight against the southern edge of the pier, an old shed appears to have been refurbished, and a wooden sign bearing a sea chest picture hangs above the door."
-    ],
-    "paths": [
-      "Obvious paths: southeast, west"
-    ],
-    "location": "the free port of Solhaven",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "1604": "southeast",
-      "1606": "west",
-      "4614": "go shed"
-    },
-    "timeto": {
-      "1604": 0.2,
-      "1606": 0.2,
-      "4614": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "no forageables"
-    ],
-    "uid": [
-      4209091
-    ],
-    "image": "vo-solhaven-1675635404.png",
-    "image_coords": [
-      759,
-      451,
-      781,
-      473
-    ]
-  }
+  "id": 1605,
+  "title": [
+    "[Solhaven, North Market Pier]"
+  ],
+  "description": [
+    "The aroma of cooking seafood mingles with the raw odors of the sea carried by the onshore breeze.  To the west the pier widens to support a low, net-shrouded building.  Little more than a stone's throw to the northeast, the tarred timbers of the Market Bridge parallel the pier's stretch to Bayside Road.  Tight against the southern edge of the pier, an old shed appears to have been refurbished, and a wooden sign bearing a sea chest picture hangs above the door."
+  ],
+  "paths": [
+    "Obvious paths: southeast, west"
+  ],
+  "location": "the free port of Solhaven",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "1604": "southeast",
+    "1606": "west",
+    "4614": "go shed"
+  },
+  "timeto": {
+    "1604": 0.2,
+    "1606": 0.2,
+    "4614": 0.2
+  },
+  "image": "vo-solhaven-1675635404.png",
+  "image_coords": [
+    759,
+    451,
+    781,
+    473
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    4209091
+  ]
 }

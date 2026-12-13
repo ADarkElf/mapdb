@@ -1,43 +1,40 @@
 {
-  "checksum": "838e87843111e852df19c807420e11b7",
-  "room": {
-    "id": 16185,
-    "title": [
-      "[Beacon Hall, Display Room]"
-    ],
-    "description": [
-      "A long gallery of white marble shot with reddish veins extends along nearly the entire length of Beacon Hall.  Several arches on the west wall provide a splendid view across Maelstrom Bay.  A soft breeze filters through open windows, carrying a hint of sea salt and meadow flowers and causing three crystal chandeliers overhead to tinkle musically.  On the east wall, imposing glass display cases contain replicas and artifacts of historical significance."
-    ],
-    "paths": [
-      "Obvious exits: north, east"
-    ],
-    "location": "Maelstrom Bay",
-    "wayto": {
-      "16183": "east",
-      "16186": "go arch",
-      "16196": "north"
-    },
-    "timeto": {
-      "16183": 0.2,
-      "16186": 0.2,
-      "16196": 0.2
-    },
-    "tags": [
-      "meta:che:Beacon Hall Archive",
-      "fire lily",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2026-01",
-      "no forageables"
-    ],
-    "uid": [
-      216006
-    ],
-    "image": "rr-beacon_hall-1405076623.png",
-    "image_coords": [
-      407,
-      568,
-      452,
-      613
-    ]
-  }
+  "id": 16185,
+  "title": [
+    "[Beacon Hall, Display Room]"
+  ],
+  "description": [
+    "A long gallery of white marble shot with reddish veins extends along nearly the entire length of Beacon Hall.  Several arches on the west wall provide a splendid view across Maelstrom Bay.  A soft breeze filters through open windows, carrying a hint of sea salt and meadow flowers and causing three crystal chandeliers overhead to tinkle musically.  On the east wall, imposing glass display cases contain replicas and artifacts of historical significance."
+  ],
+  "paths": [
+    "Obvious exits: north, east"
+  ],
+  "location": "Maelstrom Bay",
+  "wayto": {
+    "16183": "east",
+    "16186": "go arch",
+    "16196": "north"
+  },
+  "timeto": {
+    "16183": 0.2,
+    "16186": 0.2,
+    "16196": 0.2
+  },
+  "image": "rr-beacon_hall-1405076623.png",
+  "image_coords": [
+    407,
+    568,
+    452,
+    613
+  ],
+  "tags": [
+    "fire lily",
+    "meta:che:Beacon Hall Archive",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2026-01",
+    "no forageables"
+  ],
+  "uid": [
+    216006
+  ]
 }

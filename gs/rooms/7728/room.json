@@ -1,54 +1,51 @@
 {
-  "checksum": "db2de90bcdfcfad272dff48e10c6ea27",
-  "room": {
-    "id": 7728,
-    "title": [
-      "[Caverns, Chamber]"
-    ],
-    "description": [
-      "A low, darkened tunnel branches off the main cavern to the west, its jagged opening almost resembling a gaping maw.  A few fragile stalactites have broken away from their brethren, lying broken in a damp puddle that collects at the tunnel's opening."
-    ],
-    "paths": [
-      "Obvious exits: southeast, south, southwest"
-    ],
-    "location": "the Coastal Cliffs",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "7725": "southeast",
-      "7727": "south",
-      "7729": "southwest",
-      "7730": "go tunnel"
-    },
-    "timeto": {
-      "7725": 0.2,
-      "7727": 0.2,
-      "7729": 0.2,
-      "7730": 0.2
-    },
-    "tags": [
-      "soft white mushroom",
-      "withered black mushroom",
-      "daggerstalk mushroom",
-      "flathead mushroom",
-      "genkew mushroom",
-      "blue trafel mushroom",
-      "cave moss",
-      "murdroot",
-      "bolmara lichen",
-      "meta:forage-sensed",
-      "wingstem root",
-      "meta:forage-sensed:day:2025-02"
-    ],
-    "uid": [
-      2163626
-    ],
-    "image": "wl-coastal_cliffs-1264234799.png",
-    "image_coords": [
-      272,
-      1281,
-      282,
-      1291
-    ]
-  }
+  "id": 7728,
+  "title": [
+    "[Caverns, Chamber]"
+  ],
+  "description": [
+    "A low, darkened tunnel branches off the main cavern to the west, its jagged opening almost resembling a gaping maw.  A few fragile stalactites have broken away from their brethren, lying broken in a damp puddle that collects at the tunnel's opening."
+  ],
+  "paths": [
+    "Obvious exits: southeast, south, southwest"
+  ],
+  "location": "the Coastal Cliffs",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "7725": "southeast",
+    "7727": "south",
+    "7729": "southwest",
+    "7730": "go tunnel"
+  },
+  "timeto": {
+    "7725": 0.2,
+    "7727": 0.2,
+    "7729": 0.2,
+    "7730": 0.2
+  },
+  "image": "wl-coastal_cliffs-1264234799.png",
+  "image_coords": [
+    272,
+    1281,
+    282,
+    1291
+  ],
+  "tags": [
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "cave moss",
+    "daggerstalk mushroom",
+    "flathead mushroom",
+    "genkew mushroom",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "murdroot",
+    "soft white mushroom",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    2163626
+  ]
 }

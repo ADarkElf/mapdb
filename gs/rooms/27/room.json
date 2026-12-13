@@ -1,48 +1,45 @@
 {
-  "checksum": "cb41b87a7ecc3f0fedfb6c076a517549",
-  "room": {
-    "id": 27,
-    "title": [
-      "[Ta'Illistim, Shimmarglin Court]"
-    ],
-    "description": [
-      "The Shimmarglin Court, surrounded by shops, provides a home for the city's famed floating garden.  Throngs of townspeople and travellers move through the court, shopping at the various merchants and socializing in small groups.  Torches placed at regular intervals illuminate the walkways threading through the area.",
-      "The Shimmarglin Court, surrounded by shops, provides a home for the city's famed floating garden.  Throngs of townspeople and travellers move through the court, shopping at the various merchants and socializing in small groups.",
-      "In the darkness cast by the floating dais overhead, a few tables and shop stalls remain open through the night, lit by unflickering blue lanterns.  The detritus of a day's commerce still litters the cobblestones.  Around the edges of the courtyard, the porticos of the more permanent buildings have already been swept clean.",
-      "In the lee of the floating dais overhead, small shops and temporary stalls are set out to catch potential customers passing by on their way to the gardens.  The cobblestones are nearly obscured under the mass of commerce waiting to happen.  Around the edges of the courtyard, more permanent buildings fight for the space around their own arched doorways and porticos."
-    ],
-    "paths": [
-      "Obvious paths: northeast, southwest, northwest"
-    ],
-    "location": "Ta'Illistim",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "26": "southwest",
-      "28": "northeast",
-      "184": "northwest",
-      "188": "go dais"
-    },
-    "timeto": {
-      "26": 0.2,
-      "28": 0.2,
-      "184": 0.2,
-      "188": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      13100030
-    ],
-    "image": "en-ta_illistim-new.jpg",
-    "image_coords": [
-      1199,
-      726,
-      1222,
-      746
-    ]
-  }
+  "id": 27,
+  "title": [
+    "[Ta'Illistim, Shimmarglin Court]"
+  ],
+  "description": [
+    "The Shimmarglin Court, surrounded by shops, provides a home for the city's famed floating garden.  Throngs of townspeople and travellers move through the court, shopping at the various merchants and socializing in small groups.  Torches placed at regular intervals illuminate the walkways threading through the area.",
+    "The Shimmarglin Court, surrounded by shops, provides a home for the city's famed floating garden.  Throngs of townspeople and travellers move through the court, shopping at the various merchants and socializing in small groups.",
+    "In the darkness cast by the floating dais overhead, a few tables and shop stalls remain open through the night, lit by unflickering blue lanterns.  The detritus of a day's commerce still litters the cobblestones.  Around the edges of the courtyard, the porticos of the more permanent buildings have already been swept clean.",
+    "In the lee of the floating dais overhead, small shops and temporary stalls are set out to catch potential customers passing by on their way to the gardens.  The cobblestones are nearly obscured under the mass of commerce waiting to happen.  Around the edges of the courtyard, more permanent buildings fight for the space around their own arched doorways and porticos."
+  ],
+  "paths": [
+    "Obvious paths: northeast, southwest, northwest"
+  ],
+  "location": "Ta'Illistim",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "26": "southwest",
+    "28": "northeast",
+    "184": "northwest",
+    "188": "go dais"
+  },
+  "timeto": {
+    "26": 0.2,
+    "28": 0.2,
+    "184": 0.2,
+    "188": 0.2
+  },
+  "image": "en-ta_illistim-new.jpg",
+  "image_coords": [
+    1199,
+    726,
+    1222,
+    746
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    13100030
+  ]
 }

@@ -1,48 +1,45 @@
 {
-  "checksum": "02f56c063e9bb57d4863fd7d1c2b9d6f",
-  "room": {
-    "id": 11529,
-    "title": [
-      "[Reef, Submerged Passageway]"
-    ],
-    "description": [
-      "Several inches of water cover the floor of this tall, narrow grotto formed in the coral reef.  The moon filters through cracks overhead and reflects off the water, casting strange shadows that dance on the water as it ebbs and flows.  Small fish flash among the pink and orange coral like living darts.  The grotto extends north.",
-      "Several inches of water cover the floor of this tall, narrow grotto formed in the coral reef.  The sun filters through cracks overhead and reflects off the water, casting strange shadows that dance on the water as it ebbs and flows.  Small fish flash among the pink and orange coral like living darts.  The grotto extends north."
-    ],
-    "paths": [
-      "Obvious exits: north"
-    ],
-    "location": "the Ruined Tower",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "11477": "/rooms/11529/wayto/stringproc-11477.rb",
-      "11528": "north"
-    },
-    "timeto": {
-      "11477": 0.2,
-      "11528": 0.2
-    },
-    "tags": [
-      "murdroot",
-      "meta:forage-sensed",
-      "strand of seaweed",
-      "wavepetal blossom",
-      "bolmara lichen",
-      "broken twig",
-      "orange heliconia",
-      "meta:forage-sensed:night:2026-01",
-      "meta:forage-sensed:day:2026-01"
-    ],
-    "uid": [
-      305001
-    ],
-    "image": "rr-maelstrom-1619824696.png",
-    "image_coords": [
-      900,
-      1090,
-      910,
-      1100
-    ]
-  }
+  "id": 11529,
+  "title": [
+    "[Reef, Submerged Passageway]"
+  ],
+  "description": [
+    "Several inches of water cover the floor of this tall, narrow grotto formed in the coral reef.  The moon filters through cracks overhead and reflects off the water, casting strange shadows that dance on the water as it ebbs and flows.  Small fish flash among the pink and orange coral like living darts.  The grotto extends north.",
+    "Several inches of water cover the floor of this tall, narrow grotto formed in the coral reef.  The sun filters through cracks overhead and reflects off the water, casting strange shadows that dance on the water as it ebbs and flows.  Small fish flash among the pink and orange coral like living darts.  The grotto extends north."
+  ],
+  "paths": [
+    "Obvious exits: north"
+  ],
+  "location": "the Ruined Tower",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "11477": "/rooms/11529/wayto/stringproc-11477.rb",
+    "11528": "north"
+  },
+  "timeto": {
+    "11477": 0.2,
+    "11528": 0.2
+  },
+  "image": "rr-maelstrom-1619824696.png",
+  "image_coords": [
+    900,
+    1090,
+    910,
+    1100
+  ],
+  "tags": [
+    "bolmara lichen",
+    "broken twig",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2026-01",
+    "meta:forage-sensed:night:2026-01",
+    "murdroot",
+    "orange heliconia",
+    "strand of seaweed",
+    "wavepetal blossom"
+  ],
+  "uid": [
+    305001
+  ]
 }

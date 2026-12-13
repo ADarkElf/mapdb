@@ -1,43 +1,40 @@
 {
-  "checksum": "96acb94ce4684b2ebef0d809f9b8a909",
-  "room": {
-    "id": 7303,
-    "title": [
-      "[Graveyard, Under Crypt]"
-    ],
-    "description": [
-      "A bewildering series of tunnels through the rock greets you.  While not shaped by clever craftsmen, the channels do not appear natural.  Trails of slime coat the ground and lead off in several directions."
-    ],
-    "paths": [
-      "Obvious exits: north, northeast, east, west, up"
-    ],
-    "location": "the Graveyard",
-    "wayto": {
-      "7301": "up",
-      "7302": "north",
-      "16792": "northeast",
-      "16793": "west"
-    },
-    "timeto": {
-      "7301": 0.2,
-      "7302": 0.2,
-      "16792": 0.2,
-      "16793": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      18058
-    ],
-    "image": "wl-graveyard-1264234799.png",
-    "image_coords": [
-      565,
-      558,
-      575,
-      568
-    ]
-  }
+  "id": 7303,
+  "title": [
+    "[Graveyard, Under Crypt]"
+  ],
+  "description": [
+    "A bewildering series of tunnels through the rock greets you.  While not shaped by clever craftsmen, the channels do not appear natural.  Trails of slime coat the ground and lead off in several directions."
+  ],
+  "paths": [
+    "Obvious exits: north, northeast, east, west, up"
+  ],
+  "location": "the Graveyard",
+  "wayto": {
+    "7301": "up",
+    "7302": "north",
+    "16792": "northeast",
+    "16793": "west"
+  },
+  "timeto": {
+    "7301": 0.2,
+    "7302": 0.2,
+    "16792": 0.2,
+    "16793": 0.2
+  },
+  "image": "wl-graveyard-1264234799.png",
+  "image_coords": [
+    565,
+    558,
+    575,
+    568
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    18058
+  ]
 }

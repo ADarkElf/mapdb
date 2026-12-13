@@ -1,37 +1,34 @@
 {
-  "checksum": "71094e851155d5e16c7ed4d517fc4ff3",
-  "room": {
-    "id": 11113,
-    "title": [
-      "[Krol Ship, Armory]"
-    ],
-    "description": [
-      "This room contains half a dozen various racks for swords, axes, and other weapons, but not a dagger remains.  All the racks have been splintered, their locks destroyed, and the contents pilfered."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "the Sea Caves",
-    "wayto": {
-      "11111": "go door"
-    },
-    "timeto": {
-      "11111": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      26025
-    ],
-    "image": "rr-rivers_rest-1618766733.png",
-    "image_coords": [
-      3880,
-      1525,
-      3902,
-      1548
-    ]
-  }
+  "id": 11113,
+  "title": [
+    "[Krol Ship, Armory]"
+  ],
+  "description": [
+    "This room contains half a dozen various racks for swords, axes, and other weapons, but not a dagger remains.  All the racks have been splintered, their locks destroyed, and the contents pilfered."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "the Sea Caves",
+  "wayto": {
+    "11111": "go door"
+  },
+  "timeto": {
+    "11111": 0.2
+  },
+  "image": "rr-rivers_rest-1618766733.png",
+  "image_coords": [
+    3880,
+    1525,
+    3902,
+    1548
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    26025
+  ]
 }

@@ -1,34 +1,31 @@
 {
-  "checksum": "b837a11af35f08f1cba6e25af2aad852",
-  "room": {
-    "id": 31750,
-    "title": [
-      "[Evermore Hotel, Sitting Room]"
-    ],
-    "description": [
-      "Beneath a pair of heavily gilded chandeliers, two fel-framed divans covered in rich citrine suede face each other across a low table of crimson-stained fel.  A thick bearskin rug has been stretched out in front of a tall, black stone fireplace in one corner of the room, a brass-framed oil painting hanging above a crowned hardwood mantle.  Panels of crimson velvet have been drawn over an expansive window, a writing desk at its centerpoint."
-    ],
-    "paths": [
-      "Obvious exits: northeast, southwest"
-    ],
-    "location": "Naidem",
-    "wayto": {
-      "31747": "southwest",
-      "31748": "northeast",
-      "31751": "go door"
-    },
-    "timeto": {
-      "31747": 0.2,
-      "31748": 0.2,
-      "31751": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-10"
-    ],
-    "uid": [
-      8087124
-    ]
-  }
+  "id": 31750,
+  "title": [
+    "[Evermore Hotel, Sitting Room]"
+  ],
+  "description": [
+    "Beneath a pair of heavily gilded chandeliers, two fel-framed divans covered in rich citrine suede face each other across a low table of crimson-stained fel.  A thick bearskin rug has been stretched out in front of a tall, black stone fireplace in one corner of the room, a brass-framed oil painting hanging above a crowned hardwood mantle.  Panels of crimson velvet have been drawn over an expansive window, a writing desk at its centerpoint."
+  ],
+  "paths": [
+    "Obvious exits: northeast, southwest"
+  ],
+  "location": "Naidem",
+  "wayto": {
+    "31747": "southwest",
+    "31748": "northeast",
+    "31751": "go door"
+  },
+  "timeto": {
+    "31747": 0.2,
+    "31748": 0.2,
+    "31751": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-10",
+    "no forageables"
+  ],
+  "uid": [
+    8087124
+  ]
 }

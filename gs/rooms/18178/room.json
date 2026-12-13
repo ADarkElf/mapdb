@@ -1,46 +1,43 @@
 {
-  "checksum": "b0a6aa7d5abaed370bb0d26115ca7295",
-  "room": {
-    "id": 18178,
-    "title": [
-      "[Melgorehn's Reach, Staircase]"
-    ],
-    "description": [
-      "The trail up the mountain ends here at the base of a sheer, 50-foot cliff face.  In front of this is a series of four stone pillars that seems to be some sort of unusual staircase.  There are also some strange markings on the mountain wall."
-    ],
-    "paths": [
-      "Obvious paths: east"
-    ],
-    "location": "Melgorehn's Reach",
-    "climate": "cold, damp",
-    "terrain": "mountainous",
-    "wayto": {
-      "18177": "east",
-      "18179": "/rooms/18178/wayto/stringproc-18179.rb"
-    },
-    "timeto": {
-      "18177": 0.2,
-      "18179": 11
-    },
-    "tags": [
-      "marallis berry",
-      "cuctucae berry",
-      "sassafras leaf",
-      "sweetfern stalk",
-      "angelica root",
-      "valerian root",
-      "pennyroyal stem",
-      "stalk of bluebells",
-      "wild pink geranium",
-      "sprig of larkspur",
-      "golden aster",
-      "ironfern root",
-      "bolmara lichen",
-      "wingstem root",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      52010
-    ]
-  }
+  "id": 18178,
+  "title": [
+    "[Melgorehn's Reach, Staircase]"
+  ],
+  "description": [
+    "The trail up the mountain ends here at the base of a sheer, 50-foot cliff face.  In front of this is a series of four stone pillars that seems to be some sort of unusual staircase.  There are also some strange markings on the mountain wall."
+  ],
+  "paths": [
+    "Obvious paths: east"
+  ],
+  "location": "Melgorehn's Reach",
+  "climate": "cold, damp",
+  "terrain": "mountainous",
+  "wayto": {
+    "18177": "east",
+    "18179": "/rooms/18178/wayto/stringproc-18179.rb"
+  },
+  "timeto": {
+    "18177": 0.2,
+    "18179": 11
+  },
+  "tags": [
+    "angelica root",
+    "bolmara lichen",
+    "cuctucae berry",
+    "golden aster",
+    "ironfern root",
+    "marallis berry",
+    "meta:forage-sensed",
+    "pennyroyal stem",
+    "sassafras leaf",
+    "sprig of larkspur",
+    "stalk of bluebells",
+    "sweetfern stalk",
+    "valerian root",
+    "wild pink geranium",
+    "wingstem root"
+  ],
+  "uid": [
+    52010
+  ]
 }

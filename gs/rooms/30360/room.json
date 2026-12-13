@@ -1,36 +1,33 @@
 {
-  "checksum": "515e9958343cda51ddb8f3d25ac44635",
-  "room": {
-    "id": 30360,
-    "title": [
-      "[Scrivener's, Mail Room]"
-    ],
-    "description": [
-      "The entire back wall of this utilitarian room is covered with wooden shelving to form a latticework of pigeonholes for mail.  Each of the side walls holds a similar set of shelves, though the openings are larger, some almost ample enough to accommodate an average-sized dwarf.  Separating the sparsely furnished reception area from the bustling activity of the mail center is a tall slate-topped counter.  Smaller display cases topped with thick glass bracket the entryway."
-    ],
-    "paths": [
-      "Obvious exits: north"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "20588": "north",
-      "30708": "/rooms/30360/wayto/stringproc-30708.rb"
-    },
-    "timeto": {
-      "20588": 0.2,
-      "30708": "/rooms/30360/timeto/stringproc-30708.rb"
-    },
-    "tags": [
-      "postoffice",
-      "mail",
-      "urchin-access",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11",
-      "urchin guide postoffice"
-    ],
-    "uid": [
-      3015
-    ]
-  }
+  "id": 30360,
+  "title": [
+    "[Scrivener's, Mail Room]"
+  ],
+  "description": [
+    "The entire back wall of this utilitarian room is covered with wooden shelving to form a latticework of pigeonholes for mail.  Each of the side walls holds a similar set of shelves, though the openings are larger, some almost ample enough to accommodate an average-sized dwarf.  Separating the sparsely furnished reception area from the bustling activity of the mail center is a tall slate-topped counter.  Smaller display cases topped with thick glass bracket the entryway."
+  ],
+  "paths": [
+    "Obvious exits: north"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "20588": "north",
+    "30708": "/rooms/30360/wayto/stringproc-30708.rb"
+  },
+  "timeto": {
+    "20588": 0.2,
+    "30708": "/rooms/30360/timeto/stringproc-30708.rb"
+  },
+  "tags": [
+    "mail",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables",
+    "postoffice",
+    "urchin guide postoffice",
+    "urchin-access"
+  ],
+  "uid": [
+    3015
+  ]
 }

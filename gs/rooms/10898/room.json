@@ -1,40 +1,37 @@
 {
-  "checksum": "ee98f2150c4a811983373408aac19e9b",
-  "room": {
-    "id": 10898,
-    "title": [
-      "[Finiegan's Flooring]"
-    ],
-    "description": [
-      "The walls and floors of this shop are covered with a dazzling array of wood flooring samples.  The scents of fresh cut bark and tree sap intermingle with those of stain and varnish."
-    ],
-    "paths": [
-      "Obvious exits: out"
-    ],
-    "location": "River's Rest",
-    "wayto": {
-      "10850": "out",
-      "10899": "go maoral door",
-      "10906": "go steel door"
-    },
-    "timeto": {
-      "10850": 0.2,
-      "10899": 0.2,
-      "10906": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      2300001
-    ],
-    "image_coords": [
-      771,
-      680,
-      781,
-      690
-    ]
-  }
+  "id": 10898,
+  "title": [
+    "[Finiegan's Flooring]"
+  ],
+  "description": [
+    "The walls and floors of this shop are covered with a dazzling array of wood flooring samples.  The scents of fresh cut bark and tree sap intermingle with those of stain and varnish."
+  ],
+  "paths": [
+    "Obvious exits: out"
+  ],
+  "location": "River's Rest",
+  "wayto": {
+    "10850": "out",
+    "10899": "go maoral door",
+    "10906": "go steel door"
+  },
+  "timeto": {
+    "10850": 0.2,
+    "10899": 0.2,
+    "10906": 0.2
+  },
+  "image_coords": [
+    771,
+    680,
+    781,
+    690
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    2300001
+  ]
 }

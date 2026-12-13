@@ -1,35 +1,32 @@
 {
-  "checksum": "4d34252d902422860d06f48e8f924411",
-  "room": {
-    "id": 20111,
-    "title": [
-      "[Feywrot Mire, Black Waters]"
-    ],
-    "description": [
-      "Although an attempt at creating a solid walkway across the shore is apparent in the wooden slats haphazardly arranged in one of the muddier areas, the project was obviously abandoned where the limestone base appears to take over the sludge.  Devoid of a front wall and door, a small shack appears ready to fall at any moment, saved only by the massive bald cypress that the rear wall leans against."
-    ],
-    "paths": [
-      "Obvious paths: north, south"
-    ],
-    "location": "the Feywrot Mire",
-    "wayto": {
-      "20108": "north",
-      "20112": "go small shack",
-      "20117": "south",
-      "22573": "/rooms/20111/wayto/stringproc-22573.rb"
-    },
-    "timeto": {
-      "20108": 0.2,
-      "20112": 0.2,
-      "20117": 0.2,
-      "22573": 0.2
-    },
-    "image": "fest-ebon_gate-1445214445.png",
-    "image_coords": [
-      224,
-      622,
-      238,
-      636
-    ]
-  }
+  "id": 20111,
+  "title": [
+    "[Feywrot Mire, Black Waters]"
+  ],
+  "description": [
+    "Although an attempt at creating a solid walkway across the shore is apparent in the wooden slats haphazardly arranged in one of the muddier areas, the project was obviously abandoned where the limestone base appears to take over the sludge.  Devoid of a front wall and door, a small shack appears ready to fall at any moment, saved only by the massive bald cypress that the rear wall leans against."
+  ],
+  "paths": [
+    "Obvious paths: north, south"
+  ],
+  "location": "the Feywrot Mire",
+  "wayto": {
+    "20108": "north",
+    "20112": "go small shack",
+    "20117": "south",
+    "22573": "/rooms/20111/wayto/stringproc-22573.rb"
+  },
+  "timeto": {
+    "20108": 0.2,
+    "20112": 0.2,
+    "20117": 0.2,
+    "22573": 0.2
+  },
+  "image": "fest-ebon_gate-1445214445.png",
+  "image_coords": [
+    224,
+    622,
+    238,
+    636
+  ]
 }

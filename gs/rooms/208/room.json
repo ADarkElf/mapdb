@@ -1,60 +1,57 @@
 {
-  "checksum": "1301cb2624a52386efdcd7a6c4a9f89c",
-  "room": {
-    "id": 208,
-    "title": [
-      "[Ta'Illistim, BriarStone Court]"
-    ],
-    "description": [
-      "Ringed by stone buildings, the view afforded is one of the bustling heart of Ta'Illistim.  The center of the court is a bustle of activity, as throngs of citizenry and travellers pass through the western center of the city on their way to various destinations.",
-      "Ringed by stone and marble buildings, the view afforded is one of the bustling heart of Ta'Illistim.  The center of the court is marked by a towering obelisk, its base white stone and its high square-sided pyramid sheathed in coraesine and illuminated with blue light.  Around the monument is a small circle of grass, which is itself bounded by curved benches.  The concentric effect of rings within rings carries throughout the courtyard, as even the cobblestones are laid down to make circles on the ground.",
-      "Ringed by stone and marble buildings, the view afforded is one of the bustling heart of Ta'Illistim.  The center of the court is marked by a towering obelisk, its base white stone and its high square-sided pyramid sheathed in coraesine.  Around the monument is a small circle of grass, which is itself bounded by curved benches.  The concentric effect of rings within rings carries throughout the courtyard, as even the cobblestones are laid down to make circles on the ground."
-    ],
-    "paths": [
-      "Obvious paths: north, northeast, east, southeast, south, southwest, west, northwest"
-    ],
-    "location": "Ta'Illistim",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "7": "southeast",
-      "8": "east",
-      "10": "north",
-      "155": "northeast",
-      "156": "northwest",
-      "157": "southwest",
-      "196": "south",
-      "638": "west",
-      "30714": "/rooms/208/wayto/stringproc-30714.rb"
-    },
-    "timeto": {
-      "7": 3,
-      "8": 3,
-      "10": 3,
-      "155": 3,
-      "156": 3,
-      "157": 3,
-      "196": 3,
-      "638": 3,
-      "30714": "/rooms/208/timeto/stringproc-30714.rb"
-    },
-    "tags": [
-      "trash",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11",
-      "urchin-access",
-      "urchin guide messageboard"
-    ],
-    "uid": [
-      13101016
-    ],
-    "image": "en-ta_illistim-new.jpg",
-    "image_coords": [
-      470,
-      392,
-      517,
-      438
-    ]
-  }
+  "id": 208,
+  "title": [
+    "[Ta'Illistim, BriarStone Court]"
+  ],
+  "description": [
+    "Ringed by stone buildings, the view afforded is one of the bustling heart of Ta'Illistim.  The center of the court is a bustle of activity, as throngs of citizenry and travellers pass through the western center of the city on their way to various destinations.",
+    "Ringed by stone and marble buildings, the view afforded is one of the bustling heart of Ta'Illistim.  The center of the court is marked by a towering obelisk, its base white stone and its high square-sided pyramid sheathed in coraesine and illuminated with blue light.  Around the monument is a small circle of grass, which is itself bounded by curved benches.  The concentric effect of rings within rings carries throughout the courtyard, as even the cobblestones are laid down to make circles on the ground.",
+    "Ringed by stone and marble buildings, the view afforded is one of the bustling heart of Ta'Illistim.  The center of the court is marked by a towering obelisk, its base white stone and its high square-sided pyramid sheathed in coraesine.  Around the monument is a small circle of grass, which is itself bounded by curved benches.  The concentric effect of rings within rings carries throughout the courtyard, as even the cobblestones are laid down to make circles on the ground."
+  ],
+  "paths": [
+    "Obvious paths: north, northeast, east, southeast, south, southwest, west, northwest"
+  ],
+  "location": "Ta'Illistim",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "7": "southeast",
+    "8": "east",
+    "10": "north",
+    "155": "northeast",
+    "156": "northwest",
+    "157": "southwest",
+    "196": "south",
+    "638": "west",
+    "30714": "/rooms/208/wayto/stringproc-30714.rb"
+  },
+  "timeto": {
+    "7": 3,
+    "8": 3,
+    "10": 3,
+    "155": 3,
+    "156": 3,
+    "157": 3,
+    "196": 3,
+    "638": 3,
+    "30714": "/rooms/208/timeto/stringproc-30714.rb"
+  },
+  "image": "en-ta_illistim-new.jpg",
+  "image_coords": [
+    470,
+    392,
+    517,
+    438
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables",
+    "trash",
+    "urchin guide messageboard",
+    "urchin-access"
+  ],
+  "uid": [
+    13101016
+  ]
 }

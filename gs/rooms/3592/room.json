@@ -1,39 +1,36 @@
 {
-  "checksum": "f786d2002b03add04a492936e67aaf19",
-  "room": {
-    "id": 3592,
-    "title": [
-      "[Stronghold, Barracks]"
-    ],
-    "description": [
-      "The barracks looks more like a mausoleum than a billet, with its double row of huge stone slabs marching down the cavernous chamber.  Above, the ceiling arches into multiple peaks, each sending ribs of stone down the walls that take on a skeletal quality in the half-light.  A deep layer of dust rises on each side of the center path through the rows of bier-like bunks."
-    ],
-    "paths": [
-      "Obvious exits: east"
-    ],
-    "location": "Stone Valley",
-    "wayto": {
-      "3590": "/rooms/3592/wayto/stringproc-3590.rb",
-      "3593": "east"
-    },
-    "timeto": {
-      "3590": 0.2,
-      "3593": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      4292012
-    ],
-    "image": "wl-stronghold-1264234799.png",
-    "image_coords": [
-      544,
-      577,
-      554,
-      587
-    ]
-  }
+  "id": 3592,
+  "title": [
+    "[Stronghold, Barracks]"
+  ],
+  "description": [
+    "The barracks looks more like a mausoleum than a billet, with its double row of huge stone slabs marching down the cavernous chamber.  Above, the ceiling arches into multiple peaks, each sending ribs of stone down the walls that take on a skeletal quality in the half-light.  A deep layer of dust rises on each side of the center path through the rows of bier-like bunks."
+  ],
+  "paths": [
+    "Obvious exits: east"
+  ],
+  "location": "Stone Valley",
+  "wayto": {
+    "3590": "/rooms/3592/wayto/stringproc-3590.rb",
+    "3593": "east"
+  },
+  "timeto": {
+    "3590": 0.2,
+    "3593": 0.2
+  },
+  "image": "wl-stronghold-1264234799.png",
+  "image_coords": [
+    544,
+    577,
+    554,
+    587
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    4292012
+  ]
 }

@@ -1,49 +1,46 @@
 {
-  "checksum": "f19164e5049565ba31d565ce57dd837a",
-  "room": {
-    "id": 8007,
-    "title": [
-      "[Kobold Mines, Dormitory]"
-    ],
-    "description": [
-      "This was once a dormitory for the miners.  Evidently it is still being used this way to judge from the half-cured furs and roughly woven mats stuffed with fetid straw.  The stench of unwashed bodies fills your nostrils."
-    ],
-    "paths": [
-      "Obvious exits: west"
-    ],
-    "location": "the old Mine Road",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "8005": "west"
-    },
-    "timeto": {
-      "8005": 0.2
-    },
-    "tags": [
-      "soft white mushroom",
-      "withered black mushroom",
-      "black hook mushroom",
-      "white hook mushroom",
-      "blue trafel mushroom",
-      "cave moss",
-      "murdroot",
-      "ironfern root",
-      "bolmara lichen",
-      "meta:forage-sensed",
-      "wingstem root",
-      "red trafel mushroom",
-      "meta:forage-sensed:day:2023-02"
-    ],
-    "uid": [
-      401012
-    ],
-    "image": "wl-mineroad-1264234799.png",
-    "image_coords": [
-      150,
-      865,
-      160,
-      875
-    ]
-  }
+  "id": 8007,
+  "title": [
+    "[Kobold Mines, Dormitory]"
+  ],
+  "description": [
+    "This was once a dormitory for the miners.  Evidently it is still being used this way to judge from the half-cured furs and roughly woven mats stuffed with fetid straw.  The stench of unwashed bodies fills your nostrils."
+  ],
+  "paths": [
+    "Obvious exits: west"
+  ],
+  "location": "the old Mine Road",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "8005": "west"
+  },
+  "timeto": {
+    "8005": 0.2
+  },
+  "image": "wl-mineroad-1264234799.png",
+  "image_coords": [
+    150,
+    865,
+    160,
+    875
+  ],
+  "tags": [
+    "black hook mushroom",
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "cave moss",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "murdroot",
+    "red trafel mushroom",
+    "soft white mushroom",
+    "white hook mushroom",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    401012
+  ]
 }

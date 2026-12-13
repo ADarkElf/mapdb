@@ -1,41 +1,38 @@
 {
-  "checksum": "12f6b6f653d54b851f1506c6fac90890",
-  "room": {
-    "id": 24764,
-    "title": [
-      "[Helden Hall, Corridor]"
-    ],
-    "description": [
-      "You walk along this torchlit corridor, climbing a few steps at regular intervals.  At the end of the passageway you look back, and realize you must be in the northwest tower.  There are two doors in this corrider.  A plain wooden door is distinguished by fine workmanship and a beautiful finish enhancing the pattern of the grain.  Further down the corrider is a black glaes door, gleaming from regular polishing."
-    ],
-    "paths": [
-      "Obvious exits: east"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "15474": "east",
-      "24249": "go white door",
-      "24765": "go glaes door",
-      "24766": "go wooden door"
-    },
-    "timeto": {
-      "15474": 0.2,
-      "24249": 0.2,
-      "24765": 0.2,
-      "24766": 0.2
-    },
-    "tags": [
-      "meta:che:Helden Hall"
-    ],
-    "uid": [
-      212017
-    ],
-    "image": "wl-heldenhall-1502386358.png",
-    "image_coords": [
-      643,
-      732,
-      681,
-      765
-    ]
-  }
+  "id": 24764,
+  "title": [
+    "[Helden Hall, Corridor]"
+  ],
+  "description": [
+    "You walk along this torchlit corridor, climbing a few steps at regular intervals.  At the end of the passageway you look back, and realize you must be in the northwest tower.  There are two doors in this corrider.  A plain wooden door is distinguished by fine workmanship and a beautiful finish enhancing the pattern of the grain.  Further down the corrider is a black glaes door, gleaming from regular polishing."
+  ],
+  "paths": [
+    "Obvious exits: east"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "15474": "east",
+    "24249": "go white door",
+    "24765": "go glaes door",
+    "24766": "go wooden door"
+  },
+  "timeto": {
+    "15474": 0.2,
+    "24249": 0.2,
+    "24765": 0.2,
+    "24766": 0.2
+  },
+  "image": "wl-heldenhall-1502386358.png",
+  "image_coords": [
+    643,
+    732,
+    681,
+    765
+  ],
+  "tags": [
+    "meta:che:Helden Hall"
+  ],
+  "uid": [
+    212017
+  ]
 }

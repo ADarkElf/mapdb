@@ -1,37 +1,34 @@
 {
-  "checksum": "0db92df71fc9e5640db999d880072d76",
-  "room": {
-    "id": 12821,
-    "title": [
-      "[Solhaven, Debt Collector's]"
-    ],
-    "description": [
-      "This room seems hardly large enough to contain the activity within it.  Accountants and record clerks carrying towering sheaves of parchment scurry about as residents mill about asking questions.  A tall counter sits opposite the door, the town clerk perched imperiously upon his stool behind it."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "the free port of Solhaven",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "12819": "go door",
-      "30710": "/rooms/12821/wayto/stringproc-30710.rb"
-    },
-    "timeto": {
-      "12819": 0.2,
-      "30710": "/rooms/12821/timeto/stringproc-30710.rb"
-    },
-    "tags": [
-      "debt",
-      "urchin-access",
-      "urchin guide debts",
-      "debts",
-      "meta:forage-sensed",
-      "no forageables"
-    ],
-    "uid": [
-      4740122
-    ]
-  }
+  "id": 12821,
+  "title": [
+    "[Solhaven, Debt Collector's]"
+  ],
+  "description": [
+    "This room seems hardly large enough to contain the activity within it.  Accountants and record clerks carrying towering sheaves of parchment scurry about as residents mill about asking questions.  A tall counter sits opposite the door, the town clerk perched imperiously upon his stool behind it."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "the free port of Solhaven",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "12819": "go door",
+    "30710": "/rooms/12821/wayto/stringproc-30710.rb"
+  },
+  "timeto": {
+    "12819": 0.2,
+    "30710": "/rooms/12821/timeto/stringproc-30710.rb"
+  },
+  "tags": [
+    "debt",
+    "debts",
+    "meta:forage-sensed",
+    "no forageables",
+    "urchin guide debts",
+    "urchin-access"
+  ],
+  "uid": [
+    4740122
+  ]
 }

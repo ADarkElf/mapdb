@@ -1,50 +1,47 @@
 {
-  "checksum": "e1b1a46bab98d12a7a9064ac1d93345c",
-  "room": {
-    "id": 12185,
-    "title": [
-      "[The Rift]"
-    ],
-    "description": [
-      "A huge fountain of blood erupts from the ground here, gushing hundreds of feet into the air and raining back down hard.  At its apex, the thick fluid holds the pattern of a pair of eyes, watching your movements as you pass through.  The eyes hold your own a moment, and a wave of nausea passes over you. When it fades, they have wavered and fallen with their medium."
-    ],
-    "paths": [
-      "Obvious exits: north, south",
-      "Obvious paths: north, south"
-    ],
-    "location": "the Rift",
-    "wayto": {
-      "2635": "/rooms/12185/wayto/stringproc-2635.rb",
-      "12089": "/rooms/12185/wayto/stringproc-12089.rb",
-      "12152": "/rooms/12185/wayto/stringproc-12152.rb",
-      "12184": "north",
-      "12186": "south"
-    },
-    "timeto": {
-      "2635": 21.6,
-      "12089": 21.6,
-      "12152": 21.6,
-      "12184": 0.2,
-      "12186": 0.2
-    },
-    "tags": [
-      "twisted black mawflower",
-      "slime-covered grave blossom",
-      "withered deathblossom",
-      "discolored fleshbinder bud",
-      "mass of congealed slime",
-      "rotting bile green fleshbulb",
-      "oozing fleshsore bulb"
-    ],
-    "uid": [
-      4568013
-    ],
-    "image": "imt-rift-1554575848.png",
-    "image_coords": [
-      347,
-      1171,
-      357,
-      1181
-    ]
-  }
+  "id": 12185,
+  "title": [
+    "[The Rift]"
+  ],
+  "description": [
+    "A huge fountain of blood erupts from the ground here, gushing hundreds of feet into the air and raining back down hard.  At its apex, the thick fluid holds the pattern of a pair of eyes, watching your movements as you pass through.  The eyes hold your own a moment, and a wave of nausea passes over you. When it fades, they have wavered and fallen with their medium."
+  ],
+  "paths": [
+    "Obvious exits: north, south",
+    "Obvious paths: north, south"
+  ],
+  "location": "the Rift",
+  "wayto": {
+    "2635": "/rooms/12185/wayto/stringproc-2635.rb",
+    "12089": "/rooms/12185/wayto/stringproc-12089.rb",
+    "12152": "/rooms/12185/wayto/stringproc-12152.rb",
+    "12184": "north",
+    "12186": "south"
+  },
+  "timeto": {
+    "2635": 21.6,
+    "12089": 21.6,
+    "12152": 21.6,
+    "12184": 0.2,
+    "12186": 0.2
+  },
+  "image": "imt-rift-1554575848.png",
+  "image_coords": [
+    347,
+    1171,
+    357,
+    1181
+  ],
+  "tags": [
+    "discolored fleshbinder bud",
+    "mass of congealed slime",
+    "oozing fleshsore bulb",
+    "rotting bile green fleshbulb",
+    "slime-covered grave blossom",
+    "twisted black mawflower",
+    "withered deathblossom"
+  ],
+  "uid": [
+    4568013
+  ]
 }

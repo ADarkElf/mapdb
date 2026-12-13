@@ -1,36 +1,33 @@
 {
-  "checksum": "c0155d8d60285bb1725caf6de0e3522e",
-  "room": {
-    "id": 3301,
-    "title": [
-      "[Ice Plains, Master Quarters]"
-    ],
-    "description": [
-      "Passing through a blackened curtain, you enter a small bedroom.  Two large oak beds are set parallel to each other along the east wall with two dressers set on the opposite wall.  The fire in the common room keeps this room surprisingly warm.  The beds have seen some use recently but you can't tell if by man or beast."
-    ],
-    "paths": [
-      "Obvious exits: southwest"
-    ],
-    "location": "the Ice Plains",
-    "wayto": {
-      "3300": "southwest"
-    },
-    "timeto": {
-      "3300": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4127040
-    ],
-    "image": "imt-east_west_north_gates-1668398077.png",
-    "image_coords": [
-      629,
-      309,
-      639,
-      319
-    ]
-  }
+  "id": 3301,
+  "title": [
+    "[Ice Plains, Master Quarters]"
+  ],
+  "description": [
+    "Passing through a blackened curtain, you enter a small bedroom.  Two large oak beds are set parallel to each other along the east wall with two dressers set on the opposite wall.  The fire in the common room keeps this room surprisingly warm.  The beds have seen some use recently but you can't tell if by man or beast."
+  ],
+  "paths": [
+    "Obvious exits: southwest"
+  ],
+  "location": "the Ice Plains",
+  "wayto": {
+    "3300": "southwest"
+  },
+  "timeto": {
+    "3300": 0.2
+  },
+  "image": "imt-east_west_north_gates-1668398077.png",
+  "image_coords": [
+    629,
+    309,
+    639,
+    319
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    4127040
+  ]
 }

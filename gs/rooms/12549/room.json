@@ -1,43 +1,40 @@
 {
-  "checksum": "0a99dce616626efc93cff0f66cef60d0",
-  "room": {
-    "id": 12549,
-    "title": [
-      "[Canyon, Gecko Ledge]"
-    ],
-    "description": [
-      "A faint breeze blowing up from the river adds a hint of moisture to the air, but the craggy rocks and sparse trees on the ledge are dry.  Several small lizards cling to the rock wall of the canyon, their faded brown color almost blending into the reddish stone.  A steep trail winds up the canyon wall."
-    ],
-    "paths": [
-      "Obvious paths: north, south"
-    ],
-    "location": "the town of Kharam-Dzu",
-    "climate": "arid",
-    "terrain": "hard, flat",
-    "wayto": {
-      "12548": "south",
-      "12550": "north",
-      "14712": "climb trail"
-    },
-    "timeto": {
-      "12548": 0.2,
-      "12550": 0.2,
-      "14712": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2023-01"
-    ],
-    "uid": [
-      703253
-    ],
-    "image": "ti-rr-homes-1264234799.png",
-    "image_coords": [
-      874,
-      832,
-      892,
-      850
-    ]
-  }
+  "id": 12549,
+  "title": [
+    "[Canyon, Gecko Ledge]"
+  ],
+  "description": [
+    "A faint breeze blowing up from the river adds a hint of moisture to the air, but the craggy rocks and sparse trees on the ledge are dry.  Several small lizards cling to the rock wall of the canyon, their faded brown color almost blending into the reddish stone.  A steep trail winds up the canyon wall."
+  ],
+  "paths": [
+    "Obvious paths: north, south"
+  ],
+  "location": "the town of Kharam-Dzu",
+  "climate": "arid",
+  "terrain": "hard, flat",
+  "wayto": {
+    "12548": "south",
+    "12550": "north",
+    "14712": "climb trail"
+  },
+  "timeto": {
+    "12548": 0.2,
+    "12550": 0.2,
+    "14712": 0.2
+  },
+  "image": "ti-rr-homes-1264234799.png",
+  "image_coords": [
+    874,
+    832,
+    892,
+    850
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    703253
+  ]
 }

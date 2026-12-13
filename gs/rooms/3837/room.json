@@ -1,44 +1,41 @@
 {
-  "checksum": "cd1965d39945bba8e2d30dbc3501605d",
-  "room": {
-    "id": 3837,
-    "title": [
-      "[Thanatoph, Narrow Crevice]"
-    ],
-    "description": [
-      "Darkness huddles around, but provides no comfort as you find yourself at the bottom of a narrow crevice.  The crevice walls reach hundreds of feet above you, blotting out any light.  A massive landslide has blocked further passage through the crevice at this point."
-    ],
-    "paths": [
-      "Obvious exits: east"
-    ],
-    "location": "Stone Valley",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "3831": "/rooms/3837/wayto/stringproc-3831.rb",
-      "3836": "east"
-    },
-    "timeto": {
-      "3831": 0.4,
-      "3836": 0.2
-    },
-    "tags": [
-      "ironfern root",
-      "bolmara lichen",
-      "wingstem root",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2023-02",
-      "meta:trap"
-    ],
-    "uid": [
-      4291050
-    ],
-    "image": "wl-stronghold-1264234799.png",
-    "image_coords": [
-      288,
-      621,
-      298,
-      631
-    ]
-  }
+  "id": 3837,
+  "title": [
+    "[Thanatoph, Narrow Crevice]"
+  ],
+  "description": [
+    "Darkness huddles around, but provides no comfort as you find yourself at the bottom of a narrow crevice.  The crevice walls reach hundreds of feet above you, blotting out any light.  A massive landslide has blocked further passage through the crevice at this point."
+  ],
+  "paths": [
+    "Obvious exits: east"
+  ],
+  "location": "Stone Valley",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "3831": "/rooms/3837/wayto/stringproc-3831.rb",
+    "3836": "east"
+  },
+  "timeto": {
+    "3831": 0.4,
+    "3836": 0.2
+  },
+  "image": "wl-stronghold-1264234799.png",
+  "image_coords": [
+    288,
+    621,
+    298,
+    631
+  ],
+  "tags": [
+    "bolmara lichen",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-02",
+    "meta:trap",
+    "wingstem root"
+  ],
+  "uid": [
+    4291050
+  ]
 }

@@ -1,38 +1,35 @@
 {
-  "checksum": "9875ebe48ceb36da855d3c95fdbfb887",
-  "room": {
-    "id": 3295,
-    "title": [
-      "[Ice Plains, Master Quarters]"
-    ],
-    "description": [
-      "Several torches line the walls as the cavern heads deeper into the foothill.  There is stout-looking timber reinforcing this entire corridor.  Some of the timbers have recently been replaced, but by whom or what you don't know."
-    ],
-    "paths": [
-      "Obvious exits: north"
-    ],
-    "location": "the Ice Plains",
-    "wayto": {
-      "3294": "go open",
-      "3296": "north"
-    },
-    "timeto": {
-      "3294": 0.2,
-      "3296": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4127037
-    ],
-    "image": "imt-east_west_north_gates-1668398077.png",
-    "image_coords": [
-      682,
-      351,
-      692,
-      361
-    ]
-  }
+  "id": 3295,
+  "title": [
+    "[Ice Plains, Master Quarters]"
+  ],
+  "description": [
+    "Several torches line the walls as the cavern heads deeper into the foothill.  There is stout-looking timber reinforcing this entire corridor.  Some of the timbers have recently been replaced, but by whom or what you don't know."
+  ],
+  "paths": [
+    "Obvious exits: north"
+  ],
+  "location": "the Ice Plains",
+  "wayto": {
+    "3294": "go open",
+    "3296": "north"
+  },
+  "timeto": {
+    "3294": 0.2,
+    "3296": 0.2
+  },
+  "image": "imt-east_west_north_gates-1668398077.png",
+  "image_coords": [
+    682,
+    351,
+    692,
+    361
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    4127037
+  ]
 }

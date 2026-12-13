@@ -1,41 +1,38 @@
 {
-  "checksum": "a9ee6c327ac39e98e24928657e042107",
-  "room": {
-    "id": 32080,
-    "title": [
-      "[Gleyminn Anni River]"
-    ],
-    "description": [
-      "The murky waters of the river reflect no ambient light as they flow along smoothly, the exact depth unknown.  On the eastern bank, a wooden boat bobs forgotten, tethered by rotting ropes to a dead tree trunk.  On the opposite shore, a fairy ring of reddish brown mushrooms springs up from the verdant ground."
-    ],
-    "paths": [
-      "Obvious paths: south, northwest"
-    ],
-    "location": "Evermore Hollow",
-    "climate": "freshwater",
-    "terrain": "riparian",
-    "wayto": {
-      "32079": "/rooms/32080/wayto/stringproc-32079.rb",
-      "32081": "/rooms/32080/wayto/stringproc-32081.rb"
-    },
-    "timeto": {
-      "32079": 0.2,
-      "32081": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-10"
-    ],
-    "uid": [
-      8083387
-    ],
-    "image": "fest-naidem-part2-1730328833.png",
-    "image_coords": [
-      944,
-      489,
-      967,
-      511
-    ]
-  }
+  "id": 32080,
+  "title": [
+    "[Gleyminn Anni River]"
+  ],
+  "description": [
+    "The murky waters of the river reflect no ambient light as they flow along smoothly, the exact depth unknown.  On the eastern bank, a wooden boat bobs forgotten, tethered by rotting ropes to a dead tree trunk.  On the opposite shore, a fairy ring of reddish brown mushrooms springs up from the verdant ground."
+  ],
+  "paths": [
+    "Obvious paths: south, northwest"
+  ],
+  "location": "Evermore Hollow",
+  "climate": "freshwater",
+  "terrain": "riparian",
+  "wayto": {
+    "32079": "/rooms/32080/wayto/stringproc-32079.rb",
+    "32081": "/rooms/32080/wayto/stringproc-32081.rb"
+  },
+  "timeto": {
+    "32079": 0.2,
+    "32081": 0.2
+  },
+  "image": "fest-naidem-part2-1730328833.png",
+  "image_coords": [
+    944,
+    489,
+    967,
+    511
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-10",
+    "no forageables"
+  ],
+  "uid": [
+    8083387
+  ]
 }

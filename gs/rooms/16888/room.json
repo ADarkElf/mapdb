@@ -1,36 +1,33 @@
 {
-  "checksum": "02a75cb9a64b790f20ceb1376560f7dd",
-  "room": {
-    "id": 16888,
-    "title": [
-      "[Clunk's Weaponry]"
-    ],
-    "description": [
-      "Beneath a simple stone ceiling, a mounted silver mining pick hangs on one of the speckled granite walls.  Some mithril-braced shelves and a small invar-inlaid table sit in opposite corners while a large granite boulder rests on a speckled granite floor.",
-      "Beneath an uneven wooden ceiling, a tattered merchant permit hangs on one of the plain wooden walls.  A plain wooden table sits in one corner while a worn rug rests on the stone floor."
-    ],
-    "paths": [
-      "Obvious exits: north, east, out"
-    ],
-    "location": "Zul Logoth",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "9428": "out",
-      "16891": "east",
-      "16892": "north"
-    },
-    "timeto": {
-      "9428": 0.2,
-      "16891": 0.2,
-      "16892": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:playershop"
-    ],
-    "uid": [
-      642025
-    ]
-  }
+  "id": 16888,
+  "title": [
+    "[Clunk's Weaponry]"
+  ],
+  "description": [
+    "Beneath a simple stone ceiling, a mounted silver mining pick hangs on one of the speckled granite walls.  Some mithril-braced shelves and a small invar-inlaid table sit in opposite corners while a large granite boulder rests on a speckled granite floor.",
+    "Beneath an uneven wooden ceiling, a tattered merchant permit hangs on one of the plain wooden walls.  A plain wooden table sits in one corner while a worn rug rests on the stone floor."
+  ],
+  "paths": [
+    "Obvious exits: north, east, out"
+  ],
+  "location": "Zul Logoth",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "9428": "out",
+    "16891": "east",
+    "16892": "north"
+  },
+  "timeto": {
+    "9428": 0.2,
+    "16891": 0.2,
+    "16892": 0.2
+  },
+  "tags": [
+    "meta:playershop",
+    "no forageables"
+  ],
+  "uid": [
+    642025
+  ]
 }

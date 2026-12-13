@@ -1,34 +1,31 @@
 {
-  "checksum": "f9a05f7881fc724f64c725ba84c09964",
-  "room": {
-    "id": 29245,
-    "title": [
-      "[Museum Alerreth, Ticketing]"
-    ],
-    "description": [
-      "One wall of the building is entirely glass, each pane placed into a framework of oxidized copper.  The doorway set into the wall is wide and slightly arched, part of a triad of equally spaced openings hung beneath a giant verdigris medallion.  Beyond the half-moon shaped chamber, a flight of three steps leads into the open expanse of the museum."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Ta'Illistim",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "608": "go doorway",
-      "28963": "go step"
-    },
-    "timeto": {
-      "608": 0.2,
-      "28963": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      13122001
-    ]
-  }
+  "id": 29245,
+  "title": [
+    "[Museum Alerreth, Ticketing]"
+  ],
+  "description": [
+    "One wall of the building is entirely glass, each pane placed into a framework of oxidized copper.  The doorway set into the wall is wide and slightly arched, part of a triad of equally spaced openings hung beneath a giant verdigris medallion.  Beyond the half-moon shaped chamber, a flight of three steps leads into the open expanse of the museum."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Ta'Illistim",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "608": "go doorway",
+    "28963": "go step"
+  },
+  "timeto": {
+    "608": 0.2,
+    "28963": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    13122001
+  ]
 }

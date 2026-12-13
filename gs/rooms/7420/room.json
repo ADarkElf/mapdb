@@ -1,44 +1,41 @@
 {
-  "checksum": "a021a0a060e3f414bf353b5b3e6b943a",
-  "room": {
-    "id": 7420,
-    "title": [
-      "[Mine Tunnels]"
-    ],
-    "description": [
-      "Thick glowing green moss covers the walls of this mine.  The soft glow lends an eerie feel as the tunnel begins to ramp downward steeply towards the northwest."
-    ],
-    "paths": [
-      "Obvious exits: east, northwest"
-    ],
-    "location": "the Shadow Valley",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "7417": "east",
-      "7421": "northwest"
-    },
-    "timeto": {
-      "7417": 0.2,
-      "7421": 0.2
-    },
-    "tags": [
-      "cave moss",
-      "blackgrove root",
-      "shadowlace moss",
-      "meta:forage-sensed",
-      "blue moss",
-      "meta:forage-sensed:day:2023-02"
-    ],
-    "uid": [
-      2158035
-    ],
-    "image": "wl-graveyard-1264234799.png",
-    "image_coords": [
-      1071,
-      135,
-      1081,
-      145
-    ]
-  }
+  "id": 7420,
+  "title": [
+    "[Mine Tunnels]"
+  ],
+  "description": [
+    "Thick glowing green moss covers the walls of this mine.  The soft glow lends an eerie feel as the tunnel begins to ramp downward steeply towards the northwest."
+  ],
+  "paths": [
+    "Obvious exits: east, northwest"
+  ],
+  "location": "the Shadow Valley",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "7417": "east",
+    "7421": "northwest"
+  },
+  "timeto": {
+    "7417": 0.2,
+    "7421": 0.2
+  },
+  "image": "wl-graveyard-1264234799.png",
+  "image_coords": [
+    1071,
+    135,
+    1081,
+    145
+  ],
+  "tags": [
+    "blackgrove root",
+    "blue moss",
+    "cave moss",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "shadowlace moss"
+  ],
+  "uid": [
+    2158035
+  ]
 }

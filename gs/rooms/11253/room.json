@@ -1,36 +1,33 @@
 {
-  "checksum": "a3ff1d5d493594b481eb3caf297f5c88",
-  "room": {
-    "id": 11253,
-    "title": [
-      "[Infirmary, Metalworks]"
-    ],
-    "description": [
-      "There is barely enough room to move around between the sturdy steel-topped workbench and the tall oaken table.  The floor is strewn with metal shavings and sharp metal slivers.  Oil lamps hang low over the workbench and tables."
-    ],
-    "paths": [
-      "Obvious exits: west"
-    ],
-    "location": "the Citadel",
-    "wayto": {
-      "11252": "west"
-    },
-    "timeto": {
-      "11252": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      377223
-    ],
-    "image": "rr-citadel-1717856937.png",
-    "image_coords": [
-      63,
-      492,
-      73,
-      502
-    ]
-  }
+  "id": 11253,
+  "title": [
+    "[Infirmary, Metalworks]"
+  ],
+  "description": [
+    "There is barely enough room to move around between the sturdy steel-topped workbench and the tall oaken table.  The floor is strewn with metal shavings and sharp metal slivers.  Oil lamps hang low over the workbench and tables."
+  ],
+  "paths": [
+    "Obvious exits: west"
+  ],
+  "location": "the Citadel",
+  "wayto": {
+    "11252": "west"
+  },
+  "timeto": {
+    "11252": 0.2
+  },
+  "image": "rr-citadel-1717856937.png",
+  "image_coords": [
+    63,
+    492,
+    73,
+    502
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    377223
+  ]
 }

@@ -1,38 +1,35 @@
 {
-  "checksum": "42bf7ea52e52c0b3e413bc928d5a0218",
-  "room": {
-    "id": 19698,
-    "title": [
-      "[Cavernhold, Mine Shaft]"
-    ],
-    "description": [
-      "A thin vein of ore is visible here.  The miners may still be working this shaft, but there are no tools or wheelbarrows here."
-    ],
-    "paths": [
-      "Obvious exits: south"
-    ],
-    "location": "the foothills of Zeltoph",
-    "wayto": {
-      "19696": "south"
-    },
-    "timeto": {
-      "19696": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09",
-      "meta:trap"
-    ],
-    "uid": [
-      11037
-    ],
-    "image": "wl-cavernhold-1295073688.png",
-    "image_coords": [
-      969,
-      579,
-      980,
-      590
-    ]
-  }
+  "id": 19698,
+  "title": [
+    "[Cavernhold, Mine Shaft]"
+  ],
+  "description": [
+    "A thin vein of ore is visible here.  The miners may still be working this shaft, but there are no tools or wheelbarrows here."
+  ],
+  "paths": [
+    "Obvious exits: south"
+  ],
+  "location": "the foothills of Zeltoph",
+  "wayto": {
+    "19696": "south"
+  },
+  "timeto": {
+    "19696": 0.2
+  },
+  "image": "wl-cavernhold-1295073688.png",
+  "image_coords": [
+    969,
+    579,
+    980,
+    590
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "meta:trap",
+    "no forageables"
+  ],
+  "uid": [
+    11037
+  ]
 }

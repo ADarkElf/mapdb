@@ -1,42 +1,39 @@
 {
-  "checksum": "f1b42e1b5c361fd2285c84d018cc882f",
-  "room": {
-    "id": 3715,
-    "title": [
-      "[Darkstone, Dungeon]"
-    ],
-    "description": [
-      "A few, dim, flickering torches seem to cast more shadow than light along this musty passage.  The floor is rough and uneven.  Now and then your foot encounters something soft and squishy, something your mind would rather not deal with at the moment."
-    ],
-    "paths": [
-      "Obvious exits: north, east"
-    ],
-    "location": "Darkstone Castle",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "3714": "east",
-      "3716": "north"
-    },
-    "timeto": {
-      "3714": 0.2,
-      "3716": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09",
-      "no forageables",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      42002
-    ],
-    "image": "wl-darkstone-1717380773.png",
-    "image_coords": [
-      121,
-      1232,
-      131,
-      1242
-    ]
-  }
+  "id": 3715,
+  "title": [
+    "[Darkstone, Dungeon]"
+  ],
+  "description": [
+    "A few, dim, flickering torches seem to cast more shadow than light along this musty passage.  The floor is rough and uneven.  Now and then your foot encounters something soft and squishy, something your mind would rather not deal with at the moment."
+  ],
+  "paths": [
+    "Obvious exits: north, east"
+  ],
+  "location": "Darkstone Castle",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "3714": "east",
+    "3716": "north"
+  },
+  "timeto": {
+    "3714": 0.2,
+    "3716": 0.2
+  },
+  "image": "wl-darkstone-1717380773.png",
+  "image_coords": [
+    121,
+    1232,
+    131,
+    1242
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    42002
+  ]
 }

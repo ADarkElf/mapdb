@@ -1,41 +1,38 @@
 {
-  "checksum": "65920c4a2c8bc575b16c7e310e13a9cc",
-  "room": {
-    "id": 14898,
-    "title": [
-      "[Dome of Memories]"
-    ],
-    "description": [
-      "A grand winding staircase rises up from the forest and leads to an observatory.   Each step is made from crystal clear ice, yet they don't seem to be slippery.  There are no hand rails or walls, but the staircase is wide enough to be quite safe."
-    ],
-    "paths": [
-      "Obvious exits: up, down"
-    ],
-    "location": "Wehnimer's Landing",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "14897": "down",
-      "14899": "up"
-    },
-    "timeto": {
-      "14897": 0.2,
-      "14899": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-12"
-    ],
-    "uid": [
-      101063
-    ],
-    "image": "wl-halcyon_hills-1617459871.png",
-    "image_coords": [
-      927,
-      149,
-      951,
-      173
-    ]
-  }
+  "id": 14898,
+  "title": [
+    "[Dome of Memories]"
+  ],
+  "description": [
+    "A grand winding staircase rises up from the forest and leads to an observatory.   Each step is made from crystal clear ice, yet they don't seem to be slippery.  There are no hand rails or walls, but the staircase is wide enough to be quite safe."
+  ],
+  "paths": [
+    "Obvious exits: up, down"
+  ],
+  "location": "Wehnimer's Landing",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "14897": "down",
+    "14899": "up"
+  },
+  "timeto": {
+    "14897": 0.2,
+    "14899": 0.2
+  },
+  "image": "wl-halcyon_hills-1617459871.png",
+  "image_coords": [
+    927,
+    149,
+    951,
+    173
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-12",
+    "no forageables"
+  ],
+  "uid": [
+    101063
+  ]
 }

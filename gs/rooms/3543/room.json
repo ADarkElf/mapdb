@@ -1,43 +1,40 @@
 {
-  "checksum": "5a179da40ca18cd58204137d7de6a96c",
-  "room": {
-    "id": 3543,
-    "title": [
-      "[Ta'Vaalor, Victory Court]",
-      "[Ta'Vaalor, Tyrnian Court]",
-      "[Ta'Vaalor, King's Court]"
-    ],
-    "description": [
-      "The pale blue-grey cobblestones of the court have been worn smooth by the many years of traffic and weather, their rounded edges fitted so tightly together that the joints between them are barely visible.  A tall statue towers above the nearby rooftops just to the east, the figure holding aloft a sword that glints in the light with a silvery shimmer."
-    ],
-    "paths": [
-      "Obvious paths: east, northwest"
-    ],
-    "location": "the city of Ta'Vaalor",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "3517": "northwest",
-      "3542": "east"
-    },
-    "timeto": {
-      "3517": 0.2,
-      "3542": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "no forageables",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      14100048
-    ],
-    "image": "en-tavaalor-1565907614.png",
-    "image_coords": [
-      852,
-      927,
-      886,
-      967
-    ]
-  }
+  "id": 3543,
+  "title": [
+    "[Ta'Vaalor, Victory Court]",
+    "[Ta'Vaalor, Tyrnian Court]",
+    "[Ta'Vaalor, King's Court]"
+  ],
+  "description": [
+    "The pale blue-grey cobblestones of the court have been worn smooth by the many years of traffic and weather, their rounded edges fitted so tightly together that the joints between them are barely visible.  A tall statue towers above the nearby rooftops just to the east, the figure holding aloft a sword that glints in the light with a silvery shimmer."
+  ],
+  "paths": [
+    "Obvious paths: east, northwest"
+  ],
+  "location": "the city of Ta'Vaalor",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "3517": "northwest",
+    "3542": "east"
+  },
+  "timeto": {
+    "3517": 0.2,
+    "3542": 0.2
+  },
+  "image": "en-tavaalor-1565907614.png",
+  "image_coords": [
+    852,
+    927,
+    886,
+    967
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    14100048
+  ]
 }

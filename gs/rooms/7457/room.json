@@ -1,50 +1,47 @@
 {
-  "checksum": "3430a3181da7e6773207def97a0c659c",
-  "room": {
-    "id": 7457,
-    "title": [
-      "[The Broken Lands, Jagged Plain]"
-    ],
-    "description": [
-      "A huge sea of boiling mud stretches out to the south and east.  Steam rises off the churning mass, choking the air with a dense, malodorous fog."
-    ],
-    "paths": [
-      "Obvious paths: north, southwest, west, northwest"
-    ],
-    "location": "the Broken Lands",
-    "climate": "hot, damp",
-    "terrain": "barren scrub",
-    "wayto": {
-      "7448": "/rooms/7457/wayto/stringproc-7448.rb",
-      "7453": "/rooms/7457/wayto/stringproc-7453.rb",
-      "7455": "/rooms/7457/wayto/stringproc-7455.rb",
-      "7456": "/rooms/7457/wayto/stringproc-7456.rb"
-    },
-    "timeto": {
-      "7448": 3.2,
-      "7453": 3.2,
-      "7455": 3.2,
-      "7456": 3.2
-    },
-    "tags": [
-      "large black toadstool",
-      "hooded figure",
-      "giant fog beetle",
-      "some blackened moss",
-      "blackened moss",
-      "black toadstool",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      306048
-    ],
-    "image": "wl-broken-1264234799.png",
-    "image_coords": [
-      757,
-      897,
-      767,
-      907
-    ]
-  }
+  "id": 7457,
+  "title": [
+    "[The Broken Lands, Jagged Plain]"
+  ],
+  "description": [
+    "A huge sea of boiling mud stretches out to the south and east.  Steam rises off the churning mass, choking the air with a dense, malodorous fog."
+  ],
+  "paths": [
+    "Obvious paths: north, southwest, west, northwest"
+  ],
+  "location": "the Broken Lands",
+  "climate": "hot, damp",
+  "terrain": "barren scrub",
+  "wayto": {
+    "7448": "/rooms/7457/wayto/stringproc-7448.rb",
+    "7453": "/rooms/7457/wayto/stringproc-7453.rb",
+    "7455": "/rooms/7457/wayto/stringproc-7455.rb",
+    "7456": "/rooms/7457/wayto/stringproc-7456.rb"
+  },
+  "timeto": {
+    "7448": 3.2,
+    "7453": 3.2,
+    "7455": 3.2,
+    "7456": 3.2
+  },
+  "image": "wl-broken-1264234799.png",
+  "image_coords": [
+    757,
+    897,
+    767,
+    907
+  ],
+  "tags": [
+    "black toadstool",
+    "blackened moss",
+    "giant fog beetle",
+    "hooded figure",
+    "large black toadstool",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-01",
+    "some blackened moss"
+  ],
+  "uid": [
+    306048
+  ]
 }

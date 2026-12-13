@@ -1,100 +1,97 @@
 {
-  "checksum": "877a9b91f38bcf6e82f152966986450e",
-  "room": {
-    "id": 10873,
-    "title": [
-      "[River's Rest, Olive Grove]"
-    ],
-    "description": [
-      "Here the olive trees are younger and smaller than those in the rest of the grove.  Growing only about 20 feet in height, they appear to have been deliberately planted in roughly straight rows.  The moons illuminate a wooden sign set firmly into the ground by the nearest olive tree.  A few pastel-colored stucco buildings line the pathway.",
-      "Here the olive trees are younger and smaller than those in the rest of the grove.  Growing only about 20 feet in height, they appear to have been deliberately planted in roughly straight rows.  The trees have been carefully tended and pruned.  A wooden sign is firmly set into the ground by the nearest olive tree.  A few pastel-colored stucco buildings line the pathway."
-    ],
-    "paths": [
-      "Obvious paths: north, southeast, west, northwest"
-    ],
-    "location": "River's Rest",
-    "wayto": {
-      "10868": "southeast",
-      "10874": "northwest",
-      "10875": "north",
-      "10877": "west",
-      "16030": "go imflass-paneled pagoda",
-      "16031": "go shop",
-      "30711": "/rooms/10873/wayto/stringproc-30711.rb"
-    },
-    "timeto": {
-      "10868": 0.2,
-      "10874": 0.2,
-      "10875": 0.2,
-      "10877": 0.2,
-      "16030": 0.2,
-      "16031": 0.2,
-      "30711": "/rooms/10873/timeto/stringproc-30711.rb"
-    },
-    "tags": [
-      "urchin-access",
-      "acantha leaf",
-      "torban leaf",
-      "calamia fruit",
-      "sticks",
-      "wild gooseberry",
-      "broken twig",
-      "tree bark",
-      "white lily",
-      "pink rain lily",
-      "coppery rain lily",
-      "oxblood lily",
-      "kylan berry",
-      "luckbloom blossom",
-      "murdroot",
-      "wavepetal blossom",
-      "twisted twig",
-      "slender twig",
-      "ebony twig",
-      "talneo root",
-      "brostheras grass",
-      "bur-clover root",
-      "small lime",
-      "yellow lemon",
-      "small coconut",
-      "pecans",
-      "raw almonds",
-      "pink peppercorn",
-      "black peppercorn",
-      "cardamom",
-      "vanilla bean",
-      "nutmeg",
-      "cumin seeds",
-      "star anise",
-      "banana leaf",
-      "yellow papaya",
-      "orange-yellow starfruit",
-      "red-green mango",
-      "purple passion fruit",
-      "red lychee",
-      "green guava",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2023-01",
-      "thin hemp",
-      "horseradish root",
-      "ghost pepper",
-      "hot pepper",
-      "small green quenepas",
-      "vibrant green plantain",
-      "bright yellow plantain",
-      "cone-shaped pineapple",
-      "bright orange",
-      "meta:forage-sensed:day:2024-05"
-    ],
-    "uid": [
-      734004
-    ],
-    "image": "rr-rivers_rest-1618766733.png",
-    "image_coords": [
-      2544,
-      705,
-      2566,
-      729
-    ]
-  }
+  "id": 10873,
+  "title": [
+    "[River's Rest, Olive Grove]"
+  ],
+  "description": [
+    "Here the olive trees are younger and smaller than those in the rest of the grove.  Growing only about 20 feet in height, they appear to have been deliberately planted in roughly straight rows.  The moons illuminate a wooden sign set firmly into the ground by the nearest olive tree.  A few pastel-colored stucco buildings line the pathway.",
+    "Here the olive trees are younger and smaller than those in the rest of the grove.  Growing only about 20 feet in height, they appear to have been deliberately planted in roughly straight rows.  The trees have been carefully tended and pruned.  A wooden sign is firmly set into the ground by the nearest olive tree.  A few pastel-colored stucco buildings line the pathway."
+  ],
+  "paths": [
+    "Obvious paths: north, southeast, west, northwest"
+  ],
+  "location": "River's Rest",
+  "wayto": {
+    "10868": "southeast",
+    "10874": "northwest",
+    "10875": "north",
+    "10877": "west",
+    "16030": "go imflass-paneled pagoda",
+    "16031": "go shop",
+    "30711": "/rooms/10873/wayto/stringproc-30711.rb"
+  },
+  "timeto": {
+    "10868": 0.2,
+    "10874": 0.2,
+    "10875": 0.2,
+    "10877": 0.2,
+    "16030": 0.2,
+    "16031": 0.2,
+    "30711": "/rooms/10873/timeto/stringproc-30711.rb"
+  },
+  "image": "rr-rivers_rest-1618766733.png",
+  "image_coords": [
+    2544,
+    705,
+    2566,
+    729
+  ],
+  "tags": [
+    "acantha leaf",
+    "banana leaf",
+    "black peppercorn",
+    "bright orange",
+    "bright yellow plantain",
+    "broken twig",
+    "brostheras grass",
+    "bur-clover root",
+    "calamia fruit",
+    "cardamom",
+    "cone-shaped pineapple",
+    "coppery rain lily",
+    "cumin seeds",
+    "ebony twig",
+    "ghost pepper",
+    "green guava",
+    "horseradish root",
+    "hot pepper",
+    "kylan berry",
+    "luckbloom blossom",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2024-05",
+    "meta:forage-sensed:night:2023-01",
+    "murdroot",
+    "nutmeg",
+    "orange-yellow starfruit",
+    "oxblood lily",
+    "pecans",
+    "pink peppercorn",
+    "pink rain lily",
+    "purple passion fruit",
+    "raw almonds",
+    "red lychee",
+    "red-green mango",
+    "slender twig",
+    "small coconut",
+    "small green quenepas",
+    "small lime",
+    "star anise",
+    "sticks",
+    "talneo root",
+    "thin hemp",
+    "torban leaf",
+    "tree bark",
+    "twisted twig",
+    "urchin-access",
+    "vanilla bean",
+    "vibrant green plantain",
+    "wavepetal blossom",
+    "white lily",
+    "wild gooseberry",
+    "yellow lemon",
+    "yellow papaya"
+  ],
+  "uid": [
+    734004
+  ]
 }

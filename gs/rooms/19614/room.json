@@ -1,39 +1,36 @@
 {
-  "checksum": "8262048ef9e110ffd197c8cb2d365e07",
-  "room": {
-    "id": 19614,
-    "title": [
-      "[Albatross, Main Deck]"
-    ],
-    "description": [
-      "Sunlight glints off the polished rosewood and mahogany decks.  A heavy dark mahogany door banded with ornate gold filigree leads inside the riverboat, while the deck wraps about it all.  To the northwest, a large foredeck is visible, and to the aft, the large paddlewheel can be seen.  Carefully piled silk rope sits next to a gaily beribboned mahogany gangplank leading off the boat, an iron ring peeking through the layers."
-    ],
-    "paths": [
-      "Obvious paths: northwest"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "8889": "go gangplank",
-      "19618": "go door",
-      "19621": "northwest",
-      "19637": "/rooms/19614/wayto/stringproc-19637.rb"
-    },
-    "timeto": {
-      "8889": 0.2,
-      "19618": 0.2,
-      "19621": 0.2,
-      "19637": 0.4
-    },
-    "tags": [
-      "meta:mapname:fest-albatross",
-      "meta:mapcategory:Events and Festivals"
-    ],
-    "image": "fest-albatross-1310186668.png",
-    "image_coords": [
-      232,
-      546,
-      266,
-      580
-    ]
-  }
+  "id": 19614,
+  "title": [
+    "[Albatross, Main Deck]"
+  ],
+  "description": [
+    "Sunlight glints off the polished rosewood and mahogany decks.  A heavy dark mahogany door banded with ornate gold filigree leads inside the riverboat, while the deck wraps about it all.  To the northwest, a large foredeck is visible, and to the aft, the large paddlewheel can be seen.  Carefully piled silk rope sits next to a gaily beribboned mahogany gangplank leading off the boat, an iron ring peeking through the layers."
+  ],
+  "paths": [
+    "Obvious paths: northwest"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "8889": "go gangplank",
+    "19618": "go door",
+    "19621": "northwest",
+    "19637": "/rooms/19614/wayto/stringproc-19637.rb"
+  },
+  "timeto": {
+    "8889": 0.2,
+    "19618": 0.2,
+    "19621": 0.2,
+    "19637": 0.4
+  },
+  "image": "fest-albatross-1310186668.png",
+  "image_coords": [
+    232,
+    546,
+    266,
+    580
+  ],
+  "tags": [
+    "meta:mapcategory:Events and Festivals",
+    "meta:mapname:fest-albatross"
+  ]
 }

@@ -1,58 +1,55 @@
 {
-  "checksum": "56a392b457a33820aacf66b3409085b3",
-  "room": {
-    "id": 9550,
-    "title": [
-      "[Granite Building, Foyer]"
-    ],
-    "description": [
-      "Inlaid into the smooth stone floor is a giant ring rendered in intertwined gold and brass.  A lacquered rosewood desk sits before the back wall, along with a comfortable high-backed chair.  Heavy, grey velvet curtains have been draped across a pair of arches for a touch of privacy."
-    ],
-    "paths": [
-      "Obvious exits: out"
-    ],
-    "location": "Zul Logoth",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "997": "out",
-      "9551": "go white arch",
-      "9552": "go pink arch",
-      "30712": "/rooms/9550/wayto/stringproc-30712.rb"
-    },
-    "timeto": {
-      "997": 0.2,
-      "9551": 0.2,
-      "9552": 0.2,
-      "30712": "/rooms/9550/timeto/stringproc-30712.rb"
-    },
-    "tags": [
-      "chronomage",
-      "soft white mushroom",
-      "withered black mushroom",
-      "daggerstalk mushroom",
-      "flathead mushroom",
-      "genkew mushroom",
-      "blue trafel mushroom",
-      "pepperthorn root",
-      "murdroot",
-      "ironfern root",
-      "bolmara lichen",
-      "meta:forage-sensed",
-      "urchin-access",
-      "urchin guide chronomages",
-      "wingstem root",
-      "meta:forage-sensed:night:2023-02"
-    ],
-    "uid": [
-      13014051
-    ],
-    "image": "en-zul_logoth-1639816187.png",
-    "image_coords": [
-      1067,
-      629,
-      1077,
-      639
-    ]
-  }
+  "id": 9550,
+  "title": [
+    "[Granite Building, Foyer]"
+  ],
+  "description": [
+    "Inlaid into the smooth stone floor is a giant ring rendered in intertwined gold and brass.  A lacquered rosewood desk sits before the back wall, along with a comfortable high-backed chair.  Heavy, grey velvet curtains have been draped across a pair of arches for a touch of privacy."
+  ],
+  "paths": [
+    "Obvious exits: out"
+  ],
+  "location": "Zul Logoth",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "997": "out",
+    "9551": "go white arch",
+    "9552": "go pink arch",
+    "30712": "/rooms/9550/wayto/stringproc-30712.rb"
+  },
+  "timeto": {
+    "997": 0.2,
+    "9551": 0.2,
+    "9552": 0.2,
+    "30712": "/rooms/9550/timeto/stringproc-30712.rb"
+  },
+  "image": "en-zul_logoth-1639816187.png",
+  "image_coords": [
+    1067,
+    629,
+    1077,
+    639
+  ],
+  "tags": [
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "chronomage",
+    "daggerstalk mushroom",
+    "flathead mushroom",
+    "genkew mushroom",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-02",
+    "murdroot",
+    "pepperthorn root",
+    "soft white mushroom",
+    "urchin guide chronomages",
+    "urchin-access",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    13014051
+  ]
 }

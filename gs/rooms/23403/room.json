@@ -1,47 +1,44 @@
 {
-  "checksum": "c2c6034e0fc4b0796628397ad9ff710a",
-  "room": {
-    "id": 23403,
-    "title": [
-      "[A Dark Tunnel]"
-    ],
-    "description": [
-      "The ground levels out a bit as the temperature continues to drop.  Ice crunches underfoot."
-    ],
-    "paths": [
-      "Obvious exits: north, south"
-    ],
-    "location": "Zul Logoth",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "23402": "/rooms/23403/wayto/stringproc-23402.rb",
-      "23404": "/rooms/23403/wayto/stringproc-23404.rb"
-    },
-    "timeto": {
-      "23402": 0.2,
-      "23404": 0.2
-    },
-    "tags": [
-      "peer south =~ /Obvious exits: north, south/",
-      "white hook mushroom",
-      "glowing toadstool",
-      "ironfern root",
-      "bolmara lichen",
-      "wingstem root",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2023-02"
-    ],
-    "uid": [
-      13018021
-    ],
-    "image": "en-zul_logoth_liaerion-1703216519.png",
-    "image_coords": [
-      190,
-      520,
-      199,
-      530
-    ],
-    "check_location": true
-  }
+  "id": 23403,
+  "title": [
+    "[A Dark Tunnel]"
+  ],
+  "description": [
+    "The ground levels out a bit as the temperature continues to drop.  Ice crunches underfoot."
+  ],
+  "paths": [
+    "Obvious exits: north, south"
+  ],
+  "location": "Zul Logoth",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "23402": "/rooms/23403/wayto/stringproc-23402.rb",
+    "23404": "/rooms/23403/wayto/stringproc-23404.rb"
+  },
+  "timeto": {
+    "23402": 0.2,
+    "23404": 0.2
+  },
+  "image": "en-zul_logoth_liaerion-1703216519.png",
+  "image_coords": [
+    190,
+    520,
+    199,
+    530
+  ],
+  "tags": [
+    "bolmara lichen",
+    "glowing toadstool",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-02",
+    "peer south =~ /Obvious exits: north, south/",
+    "white hook mushroom",
+    "wingstem root"
+  ],
+  "check_location": true,
+  "uid": [
+    13018021
+  ]
 }

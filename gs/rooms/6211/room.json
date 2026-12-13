@@ -1,56 +1,53 @@
 {
-  "checksum": "200451c1380b10674a094fd773c5f196",
-  "room": {
-    "id": 6211,
-    "title": [
-      "[Labyrinth, The Unending Path]"
-    ],
-    "description": [
-      "The tunnel narrows as it continues forward, and the air becomes less stale.  The path transforms slowly from unending darkness and rough walls and flooring to a dimly lit, cobblestone trail.  The walls are crafted from sandstone blocks, and the remains of murals and tapestries hang from its height."
-    ],
-    "paths": [
-      "Obvious exits: northeast, west",
-      "Obvious exits: northeast, south",
-      "Obvious exits: northeast, east",
-      "Obvious exits: northeast, southwest",
-      "Obvious exits: northeast, southeast"
-    ],
-    "location": "The Hidden Plateau",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "6200": "northeast",
-      "6212": "/rooms/6211/wayto/stringproc-6212.rb"
-    },
-    "timeto": {
-      "6200": 0.2,
-      "6212": 0.2
-    },
-    "tags": [
-      "black hook mushroom",
-      "withered black mushroom",
-      "red trafel mushroom",
-      "soft white mushroom",
-      "white hook mushroom",
-      "blue trafel mushroom",
-      "cave moss",
-      "murdroot",
-      "ironfern root",
-      "bolmara lichen",
-      "meta:forage-sensed",
-      "wingstem root",
-      "meta:forage-sensed:day:2025-02",
-      "meta:forage-sensed:night:2025-06"
-    ],
-    "uid": [
-      2167090
-    ],
-    "image": "wl-wehntoph-1310775397.png",
-    "image_coords": [
-      843,
-      500,
-      879,
-      536
-    ]
-  }
+  "id": 6211,
+  "title": [
+    "[Labyrinth, The Unending Path]"
+  ],
+  "description": [
+    "The tunnel narrows as it continues forward, and the air becomes less stale.  The path transforms slowly from unending darkness and rough walls and flooring to a dimly lit, cobblestone trail.  The walls are crafted from sandstone blocks, and the remains of murals and tapestries hang from its height."
+  ],
+  "paths": [
+    "Obvious exits: northeast, west",
+    "Obvious exits: northeast, south",
+    "Obvious exits: northeast, east",
+    "Obvious exits: northeast, southwest",
+    "Obvious exits: northeast, southeast"
+  ],
+  "location": "The Hidden Plateau",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "6200": "northeast",
+    "6212": "/rooms/6211/wayto/stringproc-6212.rb"
+  },
+  "timeto": {
+    "6200": 0.2,
+    "6212": 0.2
+  },
+  "image": "wl-wehntoph-1310775397.png",
+  "image_coords": [
+    843,
+    500,
+    879,
+    536
+  ],
+  "tags": [
+    "black hook mushroom",
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "cave moss",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "meta:forage-sensed:night:2025-06",
+    "murdroot",
+    "red trafel mushroom",
+    "soft white mushroom",
+    "white hook mushroom",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    2167090
+  ]
 }

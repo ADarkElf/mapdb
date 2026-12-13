@@ -1,55 +1,52 @@
 {
-  "checksum": "727a72b39b716e0e3647bea608bca950",
-  "room": {
-    "id": 7003,
-    "title": [
-      "[Castle Darkstone, Outer Ward]"
-    ],
-    "description": [
-      "A deep trough here seems to be the remains of an attempt to tunnel into the castle from the outside which has long since collapsed into itself.  A section of the outer wall seems to have been destroyed in the collapse, but the northwest tower of the inner keep seems quite undamaged.  To the west of here lies the northwest guardtower."
-    ],
-    "paths": [
-      "Obvious paths: east, west"
-    ],
-    "location": "Darkstone Castle",
-    "climate": "cold, dry",
-    "terrain": "plain dirt",
-    "wayto": {
-      "7002": "west",
-      "7004": "east"
-    },
-    "timeto": {
-      "7002": 0.2,
-      "7004": 0.2
-    },
-    "tags": [
-      "heath aster",
-      "bright red cranberry",
-      "cuctucae berry",
-      "sassafras leaf",
-      "stalk of chicory",
-      "acantha leaf",
-      "wolifrew lichen",
-      "sweetfern stalk",
-      "angelica root",
-      "valerian root",
-      "pennyroyal stem",
-      "ironfern root",
-      "wingstem root",
-      "meta:forage-sensed",
-      "moonlight cactus-bloom",
-      "meta:forage-sensed:night:2023-01",
-      "meta:forage-sensed:day:2025-02"
-    ],
-    "uid": [
-      45109
-    ],
-    "image": "wl-darkstone-1717380773.png",
-    "image_coords": [
-      516,
-      375,
-      526,
-      385
-    ]
-  }
+  "id": 7003,
+  "title": [
+    "[Castle Darkstone, Outer Ward]"
+  ],
+  "description": [
+    "A deep trough here seems to be the remains of an attempt to tunnel into the castle from the outside which has long since collapsed into itself.  A section of the outer wall seems to have been destroyed in the collapse, but the northwest tower of the inner keep seems quite undamaged.  To the west of here lies the northwest guardtower."
+  ],
+  "paths": [
+    "Obvious paths: east, west"
+  ],
+  "location": "Darkstone Castle",
+  "climate": "cold, dry",
+  "terrain": "plain dirt",
+  "wayto": {
+    "7002": "west",
+    "7004": "east"
+  },
+  "timeto": {
+    "7002": 0.2,
+    "7004": 0.2
+  },
+  "image": "wl-darkstone-1717380773.png",
+  "image_coords": [
+    516,
+    375,
+    526,
+    385
+  ],
+  "tags": [
+    "acantha leaf",
+    "angelica root",
+    "bright red cranberry",
+    "cuctucae berry",
+    "heath aster",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "meta:forage-sensed:night:2023-01",
+    "moonlight cactus-bloom",
+    "pennyroyal stem",
+    "sassafras leaf",
+    "stalk of chicory",
+    "sweetfern stalk",
+    "valerian root",
+    "wingstem root",
+    "wolifrew lichen"
+  ],
+  "uid": [
+    45109
+  ]
 }

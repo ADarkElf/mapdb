@@ -1,37 +1,34 @@
 {
-  "checksum": "793dca0ed63034392b40ba622fdb10b8",
-  "room": {
-    "id": 23239,
-    "title": [
-      "[Twilight Tower, Courtyard]"
-    ],
-    "description": [
-      "You find yourself in a walled courtyard of an ornate stone tower.  Despite the lack of vegetation, the area is cozy, with rock formations carved into likenesses of bushes and trees.  The stony flora and walls provide much needed shade and shelter from the constantly blowing wind.  A red cinder rock walkway winds its way to a portcullis, through which you see a long, circular stairway leading up to the top of the tower.",
-      "You find yourself in a walled courtyard of an ornate stone tower.  Despite the lack of vegetation, the area is cozy, with rock formations carved into likenesses of bushes and trees.  The stony flora and walls provide much needed shelter from the constantly blowing wind.  A red cinder rock walkway winds its way to a portcullis, through which you see a long, circular stairway leading up to the top of the tower."
-    ],
-    "paths": [
-      "Obvious paths: none",
-      "Obvious paths: out"
-    ],
-    "location": "the town of Kharam-Dzu",
-    "climate": "arid",
-    "terrain": "hard, flat",
-    "wayto": {
-      "2119": "go bronze gate",
-      "23240": "go portcullis"
-    },
-    "timeto": {
-      "2119": 0.2,
-      "23240": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2023-01",
-      "meta:che:twilight_hall:entrance_annex"
-    ],
-    "uid": [
-      3003706
-    ]
-  }
+  "id": 23239,
+  "title": [
+    "[Twilight Tower, Courtyard]"
+  ],
+  "description": [
+    "You find yourself in a walled courtyard of an ornate stone tower.  Despite the lack of vegetation, the area is cozy, with rock formations carved into likenesses of bushes and trees.  The stony flora and walls provide much needed shade and shelter from the constantly blowing wind.  A red cinder rock walkway winds its way to a portcullis, through which you see a long, circular stairway leading up to the top of the tower.",
+    "You find yourself in a walled courtyard of an ornate stone tower.  Despite the lack of vegetation, the area is cozy, with rock formations carved into likenesses of bushes and trees.  The stony flora and walls provide much needed shelter from the constantly blowing wind.  A red cinder rock walkway winds its way to a portcullis, through which you see a long, circular stairway leading up to the top of the tower."
+  ],
+  "paths": [
+    "Obvious paths: none",
+    "Obvious paths: out"
+  ],
+  "location": "the town of Kharam-Dzu",
+  "climate": "arid",
+  "terrain": "hard, flat",
+  "wayto": {
+    "2119": "go bronze gate",
+    "23240": "go portcullis"
+  },
+  "timeto": {
+    "2119": 0.2,
+    "23240": 0.2
+  },
+  "tags": [
+    "meta:che:twilight_hall:entrance_annex",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    3003706
+  ]
 }

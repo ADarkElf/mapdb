@@ -1,44 +1,41 @@
 {
-  "checksum": "ced358028d7571179411828c1abc6723",
-  "room": {
-    "id": 723,
-    "title": [
-      "[Ta'Illistim, Aaendarein Gaer]"
-    ],
-    "description": [
-      "The gaer ends abruptly at the cliff's edge.  A small cottage clad in fitted dark blue granite bricks is perched safely on a stone outcropping.  A sign swings from the cottage's doorpost, illuminated by a lantern resting on the doorstep.",
-      "The gaer ends abruptly at the cliff's edge.  A small cottage clad in fitted dark blue granite bricks is perched safely on a stone outcropping.  A sign swings from the cottage's doorpost.",
-      "The gaer ends abruptly at the cliff's edge.  A small building clad in fitted dark blue granite bricks is perched safely on a stone outcropping.  A sign swings from the cottage's doorpost, illuminated by a lantern resting on the doorstep.",
-      "The gaer ends abruptly at the cliff's edge.  A small building clad in fitted dark blue granite bricks is perched safely on a stone outcropping.  A sign swings from the cottage's doorpost."
-    ],
-    "paths": [
-      "Obvious paths: west"
-    ],
-    "location": "Ta'Illistim",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "722": "west",
-      "3560": "go small building"
-    },
-    "timeto": {
-      "722": 0.2,
-      "3560": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      13100040
-    ],
-    "image": "en-ta_illistim-new.jpg",
-    "image_coords": [
-      1543,
-      463,
-      1566,
-      486
-    ]
-  }
+  "id": 723,
+  "title": [
+    "[Ta'Illistim, Aaendarein Gaer]"
+  ],
+  "description": [
+    "The gaer ends abruptly at the cliff's edge.  A small cottage clad in fitted dark blue granite bricks is perched safely on a stone outcropping.  A sign swings from the cottage's doorpost, illuminated by a lantern resting on the doorstep.",
+    "The gaer ends abruptly at the cliff's edge.  A small cottage clad in fitted dark blue granite bricks is perched safely on a stone outcropping.  A sign swings from the cottage's doorpost.",
+    "The gaer ends abruptly at the cliff's edge.  A small building clad in fitted dark blue granite bricks is perched safely on a stone outcropping.  A sign swings from the cottage's doorpost, illuminated by a lantern resting on the doorstep.",
+    "The gaer ends abruptly at the cliff's edge.  A small building clad in fitted dark blue granite bricks is perched safely on a stone outcropping.  A sign swings from the cottage's doorpost."
+  ],
+  "paths": [
+    "Obvious paths: west"
+  ],
+  "location": "Ta'Illistim",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "722": "west",
+    "3560": "go small building"
+  },
+  "timeto": {
+    "722": 0.2,
+    "3560": 0.2
+  },
+  "image": "en-ta_illistim-new.jpg",
+  "image_coords": [
+    1543,
+    463,
+    1566,
+    486
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    13100040
+  ]
 }

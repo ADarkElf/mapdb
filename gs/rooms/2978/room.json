@@ -1,41 +1,38 @@
 {
-  "checksum": "534698b682b7a87fc159d0d845bef924",
-  "room": {
-    "id": 2978,
-    "title": [
-      "[Abbey, Ossuary]"
-    ],
-    "description": [
-      "Large ceremonial urns of glazed ceramic have been placed in every corner, each filled with a collection of dried bones.  One has been painted with a stylized wisp of green smoke, one with a skull, another with a pair of jackals, and the last with nothing save a single, unreadable rune."
-    ],
-    "paths": [
-      "Obvious exits: north, southwest, west"
-    ],
-    "location": "the Abbey",
-    "wayto": {
-      "2977": "north",
-      "2979": "southwest",
-      "15944": "west"
-    },
-    "timeto": {
-      "2977": 0.2,
-      "2979": 0.2,
-      "15944": 0.2
-    },
-    "tags": [
-      "arch wight",
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4132114
-    ],
-    "image": "imt-Abbey_Map-1652211219.png",
-    "image_coords": [
-      1730,
-      418,
-      1781,
-      473
-    ]
-  }
+  "id": 2978,
+  "title": [
+    "[Abbey, Ossuary]"
+  ],
+  "description": [
+    "Large ceremonial urns of glazed ceramic have been placed in every corner, each filled with a collection of dried bones.  One has been painted with a stylized wisp of green smoke, one with a skull, another with a pair of jackals, and the last with nothing save a single, unreadable rune."
+  ],
+  "paths": [
+    "Obvious exits: north, southwest, west"
+  ],
+  "location": "the Abbey",
+  "wayto": {
+    "2977": "north",
+    "2979": "southwest",
+    "15944": "west"
+  },
+  "timeto": {
+    "2977": 0.2,
+    "2979": 0.2,
+    "15944": 0.2
+  },
+  "image": "imt-Abbey_Map-1652211219.png",
+  "image_coords": [
+    1730,
+    418,
+    1781,
+    473
+  ],
+  "tags": [
+    "arch wight",
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    4132114
+  ]
 }

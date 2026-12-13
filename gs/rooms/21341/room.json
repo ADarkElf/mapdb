@@ -1,43 +1,40 @@
 {
-  "checksum": "2d3881bcbcb9f744d20b0dc7070f58a4",
-  "room": {
-    "id": 21341,
-    "title": [
-      "[Sylvanfair, Orc's Head Bar]"
-    ],
-    "description": [
-      "The wood of the tree opens into a large gathering area, with dozens of places to sit formed by tree branches and moss-covered stones.  Next to the bar stands a graceful harp, apparently formed of the same wood as the walls.  Hanging on one wall is a polished walnut dart board carved in the image of an owl and off to one side a counter nestles amidst greenery.  The lilac-twined arch leads into the ballroom beyond the bar, and a modwir door leads outside."
-    ],
-    "paths": [
-      "Obvious exits: west"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "21330": "west",
-      "21340": "go lilac-twined arch",
-      "21342": "go modwir door",
-      "21343": "go leafy archway",
-      "21345": "go maple door"
-    },
-    "timeto": {
-      "21330": 0.2,
-      "21340": 0.2,
-      "21342": 0.2,
-      "21343": 0.2,
-      "21345": 0.2
-    },
-    "tags": [
-      "meta:che:House Sylvanfair"
-    ],
-    "uid": [
-      211010
-    ],
-    "image": "wl-sylvanfair.jpg",
-    "image_coords": [
-      644,
-      502,
-      683,
-      541
-    ]
-  }
+  "id": 21341,
+  "title": [
+    "[Sylvanfair, Orc's Head Bar]"
+  ],
+  "description": [
+    "The wood of the tree opens into a large gathering area, with dozens of places to sit formed by tree branches and moss-covered stones.  Next to the bar stands a graceful harp, apparently formed of the same wood as the walls.  Hanging on one wall is a polished walnut dart board carved in the image of an owl and off to one side a counter nestles amidst greenery.  The lilac-twined arch leads into the ballroom beyond the bar, and a modwir door leads outside."
+  ],
+  "paths": [
+    "Obvious exits: west"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "21330": "west",
+    "21340": "go lilac-twined arch",
+    "21342": "go modwir door",
+    "21343": "go leafy archway",
+    "21345": "go maple door"
+  },
+  "timeto": {
+    "21330": 0.2,
+    "21340": 0.2,
+    "21342": 0.2,
+    "21343": 0.2,
+    "21345": 0.2
+  },
+  "image": "wl-sylvanfair.jpg",
+  "image_coords": [
+    644,
+    502,
+    683,
+    541
+  ],
+  "tags": [
+    "meta:che:House Sylvanfair"
+  ],
+  "uid": [
+    211010
+  ]
 }

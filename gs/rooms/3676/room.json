@@ -1,45 +1,42 @@
 {
-  "checksum": "c94aceb0102109c298760e80f8714843",
-  "room": {
-    "id": 3676,
-    "title": [
-      "[Cobblestone Path]"
-    ],
-    "description": [
-      "Shops of all types offer up their wares to all who pass along the path.  Everything from potions to figs can be purchased both here and to the west.  The shops here are extremely crowded, with hardly enough room between them to fit a mouse.  Exquisitely crafted ornate signs distinguish the otherwise identical shops from one another.",
-      "Shops of all types offer up their wares to all who pass along the path.  Everything from potions to figs can be purchased both here and to the west.  The shops here are extremely crowded, with hardly enough room between them to fit a mouse.  Exquisitely crafted ornate signs distinguish the otherwise identical shops from one another.  A white picket fence leads through a rough stone wall, where the pathway beyond disappears beyond a set of cobblestone steps."
-    ],
-    "paths": [
-      "Obvious paths: west",
-      "Obvious paths: southwest, west"
-    ],
-    "location": "the Isle of Four Winds",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "3675": "west",
-      "18220": "southwest",
-      "19346": "go fence"
-    },
-    "timeto": {
-      "3675": 0.2,
-      "18220": 0.2,
-      "19346": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-10"
-    ],
-    "uid": [
-      3201046
-    ],
-    "image": "ifw-isle_of_four_winds-1310232949.png",
-    "image_coords": [
-      3471,
-      1320,
-      3511,
-      1360
-    ]
-  }
+  "id": 3676,
+  "title": [
+    "[Cobblestone Path]"
+  ],
+  "description": [
+    "Shops of all types offer up their wares to all who pass along the path.  Everything from potions to figs can be purchased both here and to the west.  The shops here are extremely crowded, with hardly enough room between them to fit a mouse.  Exquisitely crafted ornate signs distinguish the otherwise identical shops from one another.",
+    "Shops of all types offer up their wares to all who pass along the path.  Everything from potions to figs can be purchased both here and to the west.  The shops here are extremely crowded, with hardly enough room between them to fit a mouse.  Exquisitely crafted ornate signs distinguish the otherwise identical shops from one another.  A white picket fence leads through a rough stone wall, where the pathway beyond disappears beyond a set of cobblestone steps."
+  ],
+  "paths": [
+    "Obvious paths: west",
+    "Obvious paths: southwest, west"
+  ],
+  "location": "the Isle of Four Winds",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "3675": "west",
+    "18220": "southwest",
+    "19346": "go fence"
+  },
+  "timeto": {
+    "3675": 0.2,
+    "18220": 0.2,
+    "19346": 0.2
+  },
+  "image": "ifw-isle_of_four_winds-1310232949.png",
+  "image_coords": [
+    3471,
+    1320,
+    3511,
+    1360
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-10",
+    "no forageables"
+  ],
+  "uid": [
+    3201046
+  ]
 }

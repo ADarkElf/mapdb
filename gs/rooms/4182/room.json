@@ -1,39 +1,36 @@
 {
-  "checksum": "dd6496b485d0f4a79b9a70e1ca97872f",
-  "room": {
-    "id": 4182,
-    "title": [
-      "[Minion Quarters]"
-    ],
-    "description": [
-      "A thin layer of gold reflects from the torch as you enter the room.  There is just enough gold to show itself in the wall, but not enough to be profitable to mine.  This area might have originally been a mine.  Now the use is much different."
-    ],
-    "paths": [
-      "Obvious exits: east, west"
-    ],
-    "location": "the Graveyard",
-    "wayto": {
-      "4181": "west",
-      "4183": "east"
-    },
-    "timeto": {
-      "4181": 0.2,
-      "4183": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      2138134
-    ],
-    "image": "wl-graveyard-1264234799.png",
-    "image_coords": [
-      731,
-      1140,
-      741,
-      1150
-    ]
-  }
+  "id": 4182,
+  "title": [
+    "[Minion Quarters]"
+  ],
+  "description": [
+    "A thin layer of gold reflects from the torch as you enter the room.  There is just enough gold to show itself in the wall, but not enough to be profitable to mine.  This area might have originally been a mine.  Now the use is much different."
+  ],
+  "paths": [
+    "Obvious exits: east, west"
+  ],
+  "location": "the Graveyard",
+  "wayto": {
+    "4181": "west",
+    "4183": "east"
+  },
+  "timeto": {
+    "4181": 0.2,
+    "4183": 0.2
+  },
+  "image": "wl-graveyard-1264234799.png",
+  "image_coords": [
+    731,
+    1140,
+    741,
+    1150
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    2138134
+  ]
 }

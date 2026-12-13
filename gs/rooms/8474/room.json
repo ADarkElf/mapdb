@@ -1,40 +1,37 @@
 {
-  "checksum": "d0e6917c9198115f4c8022cdc9f60b35",
-  "room": {
-    "id": 8474,
-    "title": [
-      "[Temple, Kitchen]"
-    ],
-    "description": [
-      "Chaos abounds in this large stone room.  Cookpots have been strewn about, and crockery has been flung against the wall.  Tattered curtains hang in the small window, fluttering in the breeze whistling through a splintered door in the corner.  The destruction here was thorough and callous, and you are certain that you do not want to meet the perpetrator."
-    ],
-    "paths": [
-      "Obvious exits: south, west"
-    ],
-    "location": "the Temple of Love",
-    "wayto": {
-      "8473": "south",
-      "8475": "west",
-      "8476": "go door"
-    },
-    "timeto": {
-      "8473": 0.2,
-      "8475": 0.2,
-      "8476": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      2155015
-    ],
-    "image": "wl-trollfang-1264234799.png",
-    "image_coords": [
-      216,
-      780,
-      226,
-      790
-    ]
-  }
+  "id": 8474,
+  "title": [
+    "[Temple, Kitchen]"
+  ],
+  "description": [
+    "Chaos abounds in this large stone room.  Cookpots have been strewn about, and crockery has been flung against the wall.  Tattered curtains hang in the small window, fluttering in the breeze whistling through a splintered door in the corner.  The destruction here was thorough and callous, and you are certain that you do not want to meet the perpetrator."
+  ],
+  "paths": [
+    "Obvious exits: south, west"
+  ],
+  "location": "the Temple of Love",
+  "wayto": {
+    "8473": "south",
+    "8475": "west",
+    "8476": "go door"
+  },
+  "timeto": {
+    "8473": 0.2,
+    "8475": 0.2,
+    "8476": 0.2
+  },
+  "image": "wl-trollfang-1264234799.png",
+  "image_coords": [
+    216,
+    780,
+    226,
+    790
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    2155015
+  ]
 }

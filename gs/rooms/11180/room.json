@@ -1,40 +1,37 @@
 {
-  "checksum": "55cbb8d7e2dd4b78730f00f382374f10",
-  "room": {
-    "id": 11180,
-    "title": [
-      "[Garrison, Hallway]"
-    ],
-    "description": [
-      "At the west end of the hallway are the remnants of a once full-length tapestry, long ago cut into shreds so that its meaning would be forever lost.  Skeletons of troll, krolvin, and men lie everywhere, slowly crumbling to dust."
-    ],
-    "paths": [
-      "Obvious exits: east, south"
-    ],
-    "location": "the Citadel",
-    "wayto": {
-      "11176": "east",
-      "11179": "go door",
-      "11181": "south"
-    },
-    "timeto": {
-      "11176": 0.2,
-      "11179": 0.2,
-      "11181": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      2100013
-    ],
-    "image": "rr-citadel-1717856937.png",
-    "image_coords": [
-      489,
-      497,
-      499,
-      507
-    ]
-  }
+  "id": 11180,
+  "title": [
+    "[Garrison, Hallway]"
+  ],
+  "description": [
+    "At the west end of the hallway are the remnants of a once full-length tapestry, long ago cut into shreds so that its meaning would be forever lost.  Skeletons of troll, krolvin, and men lie everywhere, slowly crumbling to dust."
+  ],
+  "paths": [
+    "Obvious exits: east, south"
+  ],
+  "location": "the Citadel",
+  "wayto": {
+    "11176": "east",
+    "11179": "go door",
+    "11181": "south"
+  },
+  "timeto": {
+    "11176": 0.2,
+    "11179": 0.2,
+    "11181": 0.2
+  },
+  "image": "rr-citadel-1717856937.png",
+  "image_coords": [
+    489,
+    497,
+    499,
+    507
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    2100013
+  ]
 }

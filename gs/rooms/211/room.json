@@ -1,48 +1,45 @@
 {
-  "checksum": "2fe79ed3b406f2e0e107ff41063abe7f",
-  "room": {
-    "id": 211,
-    "title": [
-      "[Ta'Illistim, Glimaer Wey]"
-    ],
-    "description": [
-      "A view of the imposing facade of the Ta'Illistim Bank is visible at the far north end of the wey where Aelis meets Erissian Var.  Birds sing merrily along the quiet tree-lined lane, as sunlight filters through the boughs above.",
-      "A view of the imposing facade of the Ta'Illistim Bank is visible at the far north end of the wey where Aelis meets Erissian Var.  Crickets chirp quietly along the quiet tree-lined lane, as moonlight filters through the boughs above.",
-      "A view of the imposing facade of the Ta'Illistim Bank is visible past the far north end of the wey, where the Aelis Var meets the Erissian.  The lane is lined with old growth trees, their gnarled boughs laden with flowers and hung with suspended silver lanterns.",
-      "A view of the imposing facade of the Ta'Illistim Bank is visible past the far north end of the wey, where the Aelis Var meets the Erissian.  The lane is lined with old growth trees, their gnarled boughs laden with flowers."
-    ],
-    "paths": [
-      "Obvious paths: north, east, southwest, northwest"
-    ],
-    "location": "Ta'Illistim",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "210": "southwest",
-      "212": "northwest",
-      "605": "east",
-      "635": "north"
-    },
-    "timeto": {
-      "210": 0.2,
-      "212": 0.2,
-      "605": 0.2,
-      "635": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      13100085
-    ],
-    "image": "en-ta_illistim-new.jpg",
-    "image_coords": [
-      589,
-      678,
-      611,
-      699
-    ]
-  }
+  "id": 211,
+  "title": [
+    "[Ta'Illistim, Glimaer Wey]"
+  ],
+  "description": [
+    "A view of the imposing facade of the Ta'Illistim Bank is visible at the far north end of the wey where Aelis meets Erissian Var.  Birds sing merrily along the quiet tree-lined lane, as sunlight filters through the boughs above.",
+    "A view of the imposing facade of the Ta'Illistim Bank is visible at the far north end of the wey where Aelis meets Erissian Var.  Crickets chirp quietly along the quiet tree-lined lane, as moonlight filters through the boughs above.",
+    "A view of the imposing facade of the Ta'Illistim Bank is visible past the far north end of the wey, where the Aelis Var meets the Erissian.  The lane is lined with old growth trees, their gnarled boughs laden with flowers and hung with suspended silver lanterns.",
+    "A view of the imposing facade of the Ta'Illistim Bank is visible past the far north end of the wey, where the Aelis Var meets the Erissian.  The lane is lined with old growth trees, their gnarled boughs laden with flowers."
+  ],
+  "paths": [
+    "Obvious paths: north, east, southwest, northwest"
+  ],
+  "location": "Ta'Illistim",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "210": "southwest",
+    "212": "northwest",
+    "605": "east",
+    "635": "north"
+  },
+  "timeto": {
+    "210": 0.2,
+    "212": 0.2,
+    "605": 0.2,
+    "635": 0.2
+  },
+  "image": "en-ta_illistim-new.jpg",
+  "image_coords": [
+    589,
+    678,
+    611,
+    699
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    13100085
+  ]
 }

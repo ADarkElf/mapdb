@@ -1,42 +1,39 @@
 {
-  "checksum": "45af94954b9123f67fc3c94706528b8e",
-  "room": {
-    "id": 8758,
-    "title": [
-      "[Liabo Circle, Ronan's Way]"
-    ],
-    "description": [
-      "A horse-drawn carriage waits in front of one stately home, its driver leaning back in sleep.  The animals stare placidly ahead, ignoring a small dog sniffing curiously at their hooves."
-    ],
-    "paths": [
-      "Obvious paths: northeast, west"
-    ],
-    "location": "Wehnimer's Landing",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "8757": "west",
-      "8759": "northeast"
-    },
-    "timeto": {
-      "8757": 0.2,
-      "8759": 0.2
-    },
-    "tags": [
-      "meta:teleport:fwi",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-11"
-    ],
-    "uid": [
-      701060
-    ],
-    "image": "wl-homes-1-1264234799.png",
-    "image_coords": [
-      560,
-      1298,
-      578,
-      1316
-    ]
-  }
+  "id": 8758,
+  "title": [
+    "[Liabo Circle, Ronan's Way]"
+  ],
+  "description": [
+    "A horse-drawn carriage waits in front of one stately home, its driver leaning back in sleep.  The animals stare placidly ahead, ignoring a small dog sniffing curiously at their hooves."
+  ],
+  "paths": [
+    "Obvious paths: northeast, west"
+  ],
+  "location": "Wehnimer's Landing",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "8757": "west",
+    "8759": "northeast"
+  },
+  "timeto": {
+    "8757": 0.2,
+    "8759": 0.2
+  },
+  "image": "wl-homes-1-1264234799.png",
+  "image_coords": [
+    560,
+    1298,
+    578,
+    1316
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-11",
+    "meta:teleport:fwi",
+    "no forageables"
+  ],
+  "uid": [
+    701060
+  ]
 }

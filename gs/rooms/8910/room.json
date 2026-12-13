@@ -1,34 +1,31 @@
 {
-  "checksum": "e9e1dbba422c9928f4bc334e934f5fc0",
-  "room": {
-    "id": 8910,
-    "title": [
-      "[Brewery, Entry Hall]"
-    ],
-    "description": [
-      "The organic, musky smell of fermentation fills this large entry hall.  Here the famous ales and beers of Wehnimer's Landing are brewed.  Deliverymen scurry by with sacks of grain, wheelbarrows filled with hops and casks of spring water.  A corridor lies ahead to the north."
-    ],
-    "paths": [
-      "Obvious exits: out"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "334": "out",
-      "8911": "go door",
-      "14997": "go corridor"
-    },
-    "timeto": {
-      "334": 0.2,
-      "8911": 0.2,
-      "14997": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-11"
-    ],
-    "uid": [
-      5018
-    ]
-  }
+  "id": 8910,
+  "title": [
+    "[Brewery, Entry Hall]"
+  ],
+  "description": [
+    "The organic, musky smell of fermentation fills this large entry hall.  Here the famous ales and beers of Wehnimer's Landing are brewed.  Deliverymen scurry by with sacks of grain, wheelbarrows filled with hops and casks of spring water.  A corridor lies ahead to the north."
+  ],
+  "paths": [
+    "Obvious exits: out"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "334": "out",
+    "8911": "go door",
+    "14997": "go corridor"
+  },
+  "timeto": {
+    "334": 0.2,
+    "8911": 0.2,
+    "14997": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    5018
+  ]
 }

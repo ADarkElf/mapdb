@@ -1,43 +1,40 @@
 {
-  "checksum": "b75f8c5e011b02911b72e754c2848e81",
-  "room": {
-    "id": 7902,
-    "title": [
-      "[Glatoph, Arch]"
-    ],
-    "description": [
-      "You're perched at the very top of the stone arch, overlooking the lava pool.  It's hotter up here than you've ever imagined any place could be, without actually being on fire.  The porous lava rock under your feet is covered with rusty brown stains."
-    ],
-    "paths": [
-      "Obvious exits: northeast, southwest"
-    ],
-    "location": "Glatoph",
-    "wayto": {
-      "4127": "southwest",
-      "4131": "northeast"
-    },
-    "timeto": {
-      "4127": 0.2,
-      "4131": 0.2
-    },
-    "tags": [
-      "node",
-      "meta:mapname:Wehnimer's Landing - Danjirland",
-      "meta:mapshortname:Danjirland",
-      "meta:mapcategory:Wehnimer's Landing",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      35025
-    ],
-    "image": "wl-danjirland-1264234799.png",
-    "image_coords": [
-      228,
-      424,
-      238,
-      434
-    ]
-  }
+  "id": 7902,
+  "title": [
+    "[Glatoph, Arch]"
+  ],
+  "description": [
+    "You're perched at the very top of the stone arch, overlooking the lava pool.  It's hotter up here than you've ever imagined any place could be, without actually being on fire.  The porous lava rock under your feet is covered with rusty brown stains."
+  ],
+  "paths": [
+    "Obvious exits: northeast, southwest"
+  ],
+  "location": "Glatoph",
+  "wayto": {
+    "4127": "southwest",
+    "4131": "northeast"
+  },
+  "timeto": {
+    "4127": 0.2,
+    "4131": 0.2
+  },
+  "image": "wl-danjirland-1264234799.png",
+  "image_coords": [
+    228,
+    424,
+    238,
+    434
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "meta:mapcategory:Wehnimer's Landing",
+    "meta:mapname:Wehnimer's Landing - Danjirland",
+    "meta:mapshortname:Danjirland",
+    "no forageables",
+    "node"
+  ],
+  "uid": [
+    35025
+  ]
 }

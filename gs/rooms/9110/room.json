@@ -1,44 +1,41 @@
 {
-  "checksum": "d2f3f827c8f863d8cbc1ea7b4141b034",
-  "room": {
-    "id": 9110,
-    "title": [
-      "[Great Cavern, Stalagmite Forest]"
-    ],
-    "description": [
-      "The stalagmites and stalactites stand farther apart as the cavern opens to the south.  The cavern slopes downward and is quickly covered by a layer of mud and plant debris.  The thin layers of mist behind you are replaced by a thick yellow fog that shrouds the bog below you."
-    ],
-    "paths": [
-      "Obvious exits: north, east, west, northwest, down"
-    ],
-    "location": "the subterranean tunnels",
-    "wayto": {
-      "9109": "north",
-      "9111": "northwest",
-      "9113": "east",
-      "9114": "down",
-      "9120": "west"
-    },
-    "timeto": {
-      "9109": 0.2,
-      "9111": 0.2,
-      "9113": 0.2,
-      "9114": 0.2,
-      "9120": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4045219
-    ],
-    "image": "imt-underground-1264234799.png",
-    "image_coords": [
-      198,
-      700,
-      208,
-      710
-    ]
-  }
+  "id": 9110,
+  "title": [
+    "[Great Cavern, Stalagmite Forest]"
+  ],
+  "description": [
+    "The stalagmites and stalactites stand farther apart as the cavern opens to the south.  The cavern slopes downward and is quickly covered by a layer of mud and plant debris.  The thin layers of mist behind you are replaced by a thick yellow fog that shrouds the bog below you."
+  ],
+  "paths": [
+    "Obvious exits: north, east, west, northwest, down"
+  ],
+  "location": "the subterranean tunnels",
+  "wayto": {
+    "9109": "north",
+    "9111": "northwest",
+    "9113": "east",
+    "9114": "down",
+    "9120": "west"
+  },
+  "timeto": {
+    "9109": 0.2,
+    "9111": 0.2,
+    "9113": 0.2,
+    "9114": 0.2,
+    "9120": 0.2
+  },
+  "image": "imt-underground-1264234799.png",
+  "image_coords": [
+    198,
+    700,
+    208,
+    710
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    4045219
+  ]
 }

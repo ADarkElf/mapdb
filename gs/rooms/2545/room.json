@@ -1,39 +1,36 @@
 {
-  "checksum": "03f7ea805ba3686e1b3b447144dd0438",
-  "room": {
-    "id": 2545,
-    "title": [
-      "[Glatoph, Icy Passage]"
-    ],
-    "description": [
-      "Small openings in the ceiling allow rays of light to shine in, illuminating the trail beneath you.  Being careful not to slip on the icy floor, you look down through thin ice and see what you can only assume to be the river, moving under your feet.",
-      "Small openings in the ceiling allow rays of moonlight to shine in, illuminating the trail beneath you.  Being careful not to slip on the icy floor, you look down through thin ice and see what you can only assume to be the river, moving under your feet."
-    ],
-    "paths": [
-      "Obvious exits: north, southwest"
-    ],
-    "location": "the Icemule Trail",
-    "wayto": {
-      "2544": "/rooms/2545/wayto/stringproc-2544.rb",
-      "2546": "/rooms/2545/wayto/stringproc-2546.rb"
-    },
-    "timeto": {
-      "2544": 0.2,
-      "2546": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4044013
-    ],
-    "image": "imt-trail-1264234799.png",
-    "image_coords": [
-      782,
-      679,
-      792,
-      689
-    ]
-  }
+  "id": 2545,
+  "title": [
+    "[Glatoph, Icy Passage]"
+  ],
+  "description": [
+    "Small openings in the ceiling allow rays of light to shine in, illuminating the trail beneath you.  Being careful not to slip on the icy floor, you look down through thin ice and see what you can only assume to be the river, moving under your feet.",
+    "Small openings in the ceiling allow rays of moonlight to shine in, illuminating the trail beneath you.  Being careful not to slip on the icy floor, you look down through thin ice and see what you can only assume to be the river, moving under your feet."
+  ],
+  "paths": [
+    "Obvious exits: north, southwest"
+  ],
+  "location": "the Icemule Trail",
+  "wayto": {
+    "2544": "/rooms/2545/wayto/stringproc-2544.rb",
+    "2546": "/rooms/2545/wayto/stringproc-2546.rb"
+  },
+  "timeto": {
+    "2544": 0.2,
+    "2546": 0.2
+  },
+  "image": "imt-trail-1264234799.png",
+  "image_coords": [
+    782,
+    679,
+    792,
+    689
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    4044013
+  ]
 }

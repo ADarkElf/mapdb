@@ -1,35 +1,32 @@
 {
-  "checksum": "b6eb7b1354352c7a55b93a303611dce3",
-  "room": {
-    "id": 27786,
-    "title": [
-      "[Zedarva's Weaponry]"
-    ],
-    "description": [
-      "The broad sweep of the wooden floor is interrupted by a worn rug.  Halfway to the wooden ceiling, a tattered merchant permit hangs on one of the plain wooden walls.  A plain wooden table is pushed to the back of the shop."
-    ],
-    "paths": [
-      "Obvious exits: east, west, out"
-    ],
-    "location": "River's Rest",
-    "wayto": {
-      "10875": "out",
-      "27789": "west",
-      "27790": "east"
-    },
-    "timeto": {
-      "10875": 0.2,
-      "27789": 0.2,
-      "27790": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2023-01",
-      "meta:playershop"
-    ],
-    "uid": [
-      632377
-    ]
-  }
+  "id": 27786,
+  "title": [
+    "[Zedarva's Weaponry]"
+  ],
+  "description": [
+    "The broad sweep of the wooden floor is interrupted by a worn rug.  Halfway to the wooden ceiling, a tattered merchant permit hangs on one of the plain wooden walls.  A plain wooden table is pushed to the back of the shop."
+  ],
+  "paths": [
+    "Obvious exits: east, west, out"
+  ],
+  "location": "River's Rest",
+  "wayto": {
+    "10875": "out",
+    "27789": "west",
+    "27790": "east"
+  },
+  "timeto": {
+    "10875": 0.2,
+    "27789": 0.2,
+    "27790": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-01",
+    "meta:playershop",
+    "no forageables"
+  ],
+  "uid": [
+    632377
+  ]
 }

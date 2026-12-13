@@ -1,24 +1,21 @@
 {
-  "checksum": "24fcdbdc62975cbabb926bec3af4418a",
-  "room": {
-    "id": 24152,
-    "title": [
-      "[Necropolis, Underground Lake]"
-    ],
-    "description": [
-      "Bits and pieces of debris bob in the eerie stillness of the underground lake.  The putrid scent of swamp gas rises from the water, a familiar smell of Feywrot Mire."
-    ],
-    "paths": [
-      "Obvious exits: north, northeast, east, south, west, northwest"
-    ],
-    "location": "the Feywrot Mire",
-    "wayto": {
-      "24151": "/rooms/24152/wayto/stringproc-24151.rb",
-      "24154": "/rooms/24152/wayto/stringproc-24154.rb"
-    },
-    "timeto": {
-      "24151": 0.2,
-      "24154": 0.2
-    }
+  "id": 24152,
+  "title": [
+    "[Necropolis, Underground Lake]"
+  ],
+  "description": [
+    "Bits and pieces of debris bob in the eerie stillness of the underground lake.  The putrid scent of swamp gas rises from the water, a familiar smell of Feywrot Mire."
+  ],
+  "paths": [
+    "Obvious exits: north, northeast, east, south, west, northwest"
+  ],
+  "location": "the Feywrot Mire",
+  "wayto": {
+    "24151": "/rooms/24152/wayto/stringproc-24151.rb",
+    "24154": "/rooms/24152/wayto/stringproc-24154.rb"
+  },
+  "timeto": {
+    "24151": 0.2,
+    "24154": 0.2
   }
 }

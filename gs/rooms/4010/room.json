@@ -1,32 +1,29 @@
 {
-  "checksum": "c3d6468be66074396c00674222b4e12a",
-  "room": {
-    "id": 4010,
-    "title": [
-      "[Aegenis General Store]"
-    ],
-    "description": [
-      "A cavernous fireplace occupies most of the north wall, the flames flickering brightly across the smooth stone floor.  An odd assortment of crates and barrels occupies one corner.  A fat black cat sits upon the mantelpiece, eyeing the customers with unblinking suspicion."
-    ],
-    "paths": [
-      "Obvious exits: south"
-    ],
-    "location": "Ta'Illistim",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "4009": "south"
-    },
-    "timeto": {
-      "4009": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      13104002
-    ]
-  }
+  "id": 4010,
+  "title": [
+    "[Aegenis General Store]"
+  ],
+  "description": [
+    "A cavernous fireplace occupies most of the north wall, the flames flickering brightly across the smooth stone floor.  An odd assortment of crates and barrels occupies one corner.  A fat black cat sits upon the mantelpiece, eyeing the customers with unblinking suspicion."
+  ],
+  "paths": [
+    "Obvious exits: south"
+  ],
+  "location": "Ta'Illistim",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "4009": "south"
+  },
+  "timeto": {
+    "4009": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    13104002
+  ]
 }

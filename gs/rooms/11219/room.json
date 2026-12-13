@@ -1,38 +1,35 @@
 {
-  "checksum": "a51e9d1d45fd2a68b4532bf4589d40fa",
-  "room": {
-    "id": 11219,
-    "title": [
-      "[Armory, Commander's Office]"
-    ],
-    "description": [
-      "The room holds a desk, two chairs, a set of shelves, and two skeletons.  Both skeletons have fallen across warped bows near the arrow slits, one with an arrow through its eye socket.  The desk has been turned over on its side, as though it had been used as a last defense from whatever ransacked this place."
-    ],
-    "paths": [
-      "Obvious exits: east, west"
-    ],
-    "location": "the Citadel",
-    "wayto": {
-      "11204": "east",
-      "11220": "west"
-    },
-    "timeto": {
-      "11204": 0.2,
-      "11220": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      2100103
-    ],
-    "image": "rr-citadel-1717856937.png",
-    "image_coords": [
-      223,
-      260,
-      233,
-      270
-    ]
-  }
+  "id": 11219,
+  "title": [
+    "[Armory, Commander's Office]"
+  ],
+  "description": [
+    "The room holds a desk, two chairs, a set of shelves, and two skeletons.  Both skeletons have fallen across warped bows near the arrow slits, one with an arrow through its eye socket.  The desk has been turned over on its side, as though it had been used as a last defense from whatever ransacked this place."
+  ],
+  "paths": [
+    "Obvious exits: east, west"
+  ],
+  "location": "the Citadel",
+  "wayto": {
+    "11204": "east",
+    "11220": "west"
+  },
+  "timeto": {
+    "11204": 0.2,
+    "11220": 0.2
+  },
+  "image": "rr-citadel-1717856937.png",
+  "image_coords": [
+    223,
+    260,
+    233,
+    270
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    2100103
+  ]
 }

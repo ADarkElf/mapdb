@@ -1,34 +1,31 @@
 {
-  "checksum": "76989e51c225970d33ed52ec7dfc786e",
-  "room": {
-    "id": 25631,
-    "title": [
-      "[Annatto Bridge Shaft, Ladder]"
-    ],
-    "description": [
-      "Damp and slightly slippery from the humidity of the air this close to the Mistydeep River, the ladder rungs descend into darkness, while dim pinpoints of light are still visible on the landing above, at the top of the ladder.  The tang of water and rust permeates the air."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Ta'Vaalor",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "25630": "go ladder",
-      "25633": "go rung"
-    },
-    "timeto": {
-      "25630": 0.2,
-      "25633": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      14115017
-    ]
-  }
+  "id": 25631,
+  "title": [
+    "[Annatto Bridge Shaft, Ladder]"
+  ],
+  "description": [
+    "Damp and slightly slippery from the humidity of the air this close to the Mistydeep River, the ladder rungs descend into darkness, while dim pinpoints of light are still visible on the landing above, at the top of the ladder.  The tang of water and rust permeates the air."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Ta'Vaalor",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "25630": "go ladder",
+    "25633": "go rung"
+  },
+  "timeto": {
+    "25630": 0.2,
+    "25633": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    14115017
+  ]
 }

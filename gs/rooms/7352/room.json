@@ -1,47 +1,44 @@
 {
-  "checksum": "3bae90c93df5430ad9285168d7c2d7e6",
-  "room": {
-    "id": 7352,
-    "title": [
-      "[Shadow Plain]"
-    ],
-    "description": [
-      "Several skeletons lie awkwardly on the ground, with some bones trampled into dusty fragments.  A very faint trail of hoofprints leads from the flats of the plain towards some rolling black hills to the southeast."
-    ],
-    "paths": [
-      "Obvious paths: northeast, southeast, southwest, northwest"
-    ],
-    "location": "the Shadow Valley",
-    "climate": "cold, dry",
-    "terrain": "barren scrub",
-    "wayto": {
-      "7351": "northwest",
-      "7353": "northeast",
-      "7360": "southeast",
-      "7369": "southwest"
-    },
-    "timeto": {
-      "7351": 0.2,
-      "7353": 0.2,
-      "7360": 0.2,
-      "7369": 0.2
-    },
-    "tags": [
-      "longgrass",
-      "wyrm thorn",
-      "meta:forage-sensed",
-      "petrified shadowstalk",
-      "meta:forage-sensed:day:2023-02"
-    ],
-    "uid": [
-      2160005
-    ],
-    "image": "wl-graveyard-1264234799.png",
-    "image_coords": [
-      1254,
-      917,
-      1262,
-      925
-    ]
-  }
+  "id": 7352,
+  "title": [
+    "[Shadow Plain]"
+  ],
+  "description": [
+    "Several skeletons lie awkwardly on the ground, with some bones trampled into dusty fragments.  A very faint trail of hoofprints leads from the flats of the plain towards some rolling black hills to the southeast."
+  ],
+  "paths": [
+    "Obvious paths: northeast, southeast, southwest, northwest"
+  ],
+  "location": "the Shadow Valley",
+  "climate": "cold, dry",
+  "terrain": "barren scrub",
+  "wayto": {
+    "7351": "northwest",
+    "7353": "northeast",
+    "7360": "southeast",
+    "7369": "southwest"
+  },
+  "timeto": {
+    "7351": 0.2,
+    "7353": 0.2,
+    "7360": 0.2,
+    "7369": 0.2
+  },
+  "image": "wl-graveyard-1264234799.png",
+  "image_coords": [
+    1254,
+    917,
+    1262,
+    925
+  ],
+  "tags": [
+    "longgrass",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "petrified shadowstalk",
+    "wyrm thorn"
+  ],
+  "uid": [
+    2160005
+  ]
 }

@@ -1,32 +1,29 @@
 {
-  "checksum": "6af933f13b2ea6f13a7cea43b6ea1ca3",
-  "room": {
-    "id": 33031,
-    "title": [
-      "[House Annex, House Sylvanfair]"
-    ],
-    "description": [
-      "Devoid of nearby furnishings, the western wall is painted twilight silver and dominated by the black silhouette of an ancient tree, which is illuminated by the warm glow of several frosted glaesine globes anchored to the ceiling.  Plush grass green carpeting dappled with ebon threads lends the otherwise austere space a coziness that is enhanced by the presence of a metallic-hued organza settee.  A lacquered beige door leads to the hallway, while a black-edged argent silk curtain provides access to the storage facilities."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Kraken's Fall",
-    "wayto": {
-      "7705": "go beige door",
-      "33032": "go argent curtain"
-    },
-    "timeto": {
-      "7705": 0.2,
-      "33032": 0.2
-    },
-    "tags": [
-      "meta:locker annex:House Sylvanfair",
-      "meta:che:sylvanfair:entrance_locker",
-      "meta:che:sylvanfair:entrance_annex"
-    ],
-    "uid": [
-      7121228
-    ]
-  }
+  "id": 33031,
+  "title": [
+    "[House Annex, House Sylvanfair]"
+  ],
+  "description": [
+    "Devoid of nearby furnishings, the western wall is painted twilight silver and dominated by the black silhouette of an ancient tree, which is illuminated by the warm glow of several frosted glaesine globes anchored to the ceiling.  Plush grass green carpeting dappled with ebon threads lends the otherwise austere space a coziness that is enhanced by the presence of a metallic-hued organza settee.  A lacquered beige door leads to the hallway, while a black-edged argent silk curtain provides access to the storage facilities."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Kraken's Fall",
+  "wayto": {
+    "7705": "go beige door",
+    "33032": "go argent curtain"
+  },
+  "timeto": {
+    "7705": 0.2,
+    "33032": 0.2
+  },
+  "tags": [
+    "meta:che:sylvanfair:entrance_annex",
+    "meta:che:sylvanfair:entrance_locker",
+    "meta:locker annex:House Sylvanfair"
+  ],
+  "uid": [
+    7121228
+  ]
 }

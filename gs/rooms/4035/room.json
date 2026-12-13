@@ -1,41 +1,38 @@
 {
-  "checksum": "627ae14329eac1d8f1000a8a1064cfcc",
-  "room": {
-    "id": 4035,
-    "title": [
-      "[Hall of Patrons, Corridor]"
-    ],
-    "description": [
-      "The walls of the corridor are unadorned except for a pair of brass wall sconces, used to illuminate the area.  Arches flank the eastern and western ends of the corridor and silver-veined marble covers the floor."
-    ],
-    "paths": [
-      "Obvious exits: east"
-    ],
-    "location": "Ta'Illistim",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "745": "east",
-      "24518": "go arch"
-    },
-    "timeto": {
-      "745": 0.2,
-      "24518": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      13109006
-    ],
-    "image": "en-ta_illistim_buildings.png",
-    "image_coords": [
-      244,
-      2012,
-      302,
-      2070
-    ]
-  }
+  "id": 4035,
+  "title": [
+    "[Hall of Patrons, Corridor]"
+  ],
+  "description": [
+    "The walls of the corridor are unadorned except for a pair of brass wall sconces, used to illuminate the area.  Arches flank the eastern and western ends of the corridor and silver-veined marble covers the floor."
+  ],
+  "paths": [
+    "Obvious exits: east"
+  ],
+  "location": "Ta'Illistim",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "745": "east",
+    "24518": "go arch"
+  },
+  "timeto": {
+    "745": 0.2,
+    "24518": 0.2
+  },
+  "image": "en-ta_illistim_buildings.png",
+  "image_coords": [
+    244,
+    2012,
+    302,
+    2070
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    13109006
+  ]
 }

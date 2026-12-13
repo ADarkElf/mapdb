@@ -1,40 +1,37 @@
 {
-  "checksum": "7b0ed3a014bf8871e2454ef37b44bc5e",
-  "room": {
-    "id": 3845,
-    "title": [
-      "[Etaenia's Jewels]"
-    ],
-    "description": [
-      "Blue, green, and purple striped rugs are scattered about on the floor, like small islands, while an oak counter partially spans one side of the room.  A jeweler's loupe rests upon the counter at one end, and jewels in the process of being cut, cleaned, and polished sit at the other, in front of a padded stool.  Curtains matching the rugs hang upon the windows that adorn the walls, the curtains drawn back allowing daylight to enter.",
-      "Blue, green, and purple striped rugs are scattered about on the floor, like small islands, while an oak counter partially spans one side of the room.  A jeweler's loupe rests upon the counter at one end, and jewels in the process of being cut, cleaned, and polished sit at the other, in front of a padded stool.  Curtains matching the rugs hang upon the windows that adorn the walls, and crystal lamps are hung between the windows, providing additional lighting."
-    ],
-    "paths": [
-      "Obvious exits: north, out"
-    ],
-    "location": "the Isle of Four Winds",
-    "wayto": {
-      "3637": "out",
-      "16345": "go archway",
-      "16452": "north",
-      "30718": "/rooms/3845/wayto/stringproc-30718.rb"
-    },
-    "timeto": {
-      "3637": 0.2,
-      "16345": 0.2,
-      "16452": 0.2,
-      "30718": "/rooms/3845/timeto/stringproc-30718.rb"
-    },
-    "tags": [
-      "gemshop",
-      "urchin-access",
-      "urchin guide gemshop",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-10"
-    ],
-    "uid": [
-      3201285
-    ]
-  }
+  "id": 3845,
+  "title": [
+    "[Etaenia's Jewels]"
+  ],
+  "description": [
+    "Blue, green, and purple striped rugs are scattered about on the floor, like small islands, while an oak counter partially spans one side of the room.  A jeweler's loupe rests upon the counter at one end, and jewels in the process of being cut, cleaned, and polished sit at the other, in front of a padded stool.  Curtains matching the rugs hang upon the windows that adorn the walls, the curtains drawn back allowing daylight to enter.",
+    "Blue, green, and purple striped rugs are scattered about on the floor, like small islands, while an oak counter partially spans one side of the room.  A jeweler's loupe rests upon the counter at one end, and jewels in the process of being cut, cleaned, and polished sit at the other, in front of a padded stool.  Curtains matching the rugs hang upon the windows that adorn the walls, and crystal lamps are hung between the windows, providing additional lighting."
+  ],
+  "paths": [
+    "Obvious exits: north, out"
+  ],
+  "location": "the Isle of Four Winds",
+  "wayto": {
+    "3637": "out",
+    "16345": "go archway",
+    "16452": "north",
+    "30718": "/rooms/3845/wayto/stringproc-30718.rb"
+  },
+  "timeto": {
+    "3637": 0.2,
+    "16345": 0.2,
+    "16452": 0.2,
+    "30718": "/rooms/3845/timeto/stringproc-30718.rb"
+  },
+  "tags": [
+    "gemshop",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-10",
+    "no forageables",
+    "urchin guide gemshop",
+    "urchin-access"
+  ],
+  "uid": [
+    3201285
+  ]
 }

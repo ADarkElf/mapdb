@@ -1,40 +1,37 @@
 {
-  "checksum": "51b8e1b4b76accd333d27c7a8c2f26ee",
-  "room": {
-    "id": 11391,
-    "title": [
-      "[Citadel, Battlement]"
-    ],
-    "description": [
-      "An iron bucket filled with rain-packed sand and rusting metal arrowheads sits in the corner of the battlement.  From a flagpole bolted to the wall of the battlement, a blue and buff banner ripples in the warm breezes drifting over the top of the wall, snapping with every strong burst of wind."
-    ],
-    "paths": [
-      "Obvious paths: north, west"
-    ],
-    "location": "the Citadel",
-    "climate": "arid",
-    "terrain": "hard, flat",
-    "wayto": {
-      "11390": "north",
-      "11392": "west"
-    },
-    "timeto": {
-      "11390": 0.2,
-      "11392": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      377330
-    ],
-    "image": "rr-citadel-1717856937.png",
-    "image_coords": [
-      569,
-      1448,
-      579,
-      1458
-    ]
-  }
+  "id": 11391,
+  "title": [
+    "[Citadel, Battlement]"
+  ],
+  "description": [
+    "An iron bucket filled with rain-packed sand and rusting metal arrowheads sits in the corner of the battlement.  From a flagpole bolted to the wall of the battlement, a blue and buff banner ripples in the warm breezes drifting over the top of the wall, snapping with every strong burst of wind."
+  ],
+  "paths": [
+    "Obvious paths: north, west"
+  ],
+  "location": "the Citadel",
+  "climate": "arid",
+  "terrain": "hard, flat",
+  "wayto": {
+    "11390": "north",
+    "11392": "west"
+  },
+  "timeto": {
+    "11390": 0.2,
+    "11392": 0.2
+  },
+  "image": "rr-citadel-1717856937.png",
+  "image_coords": [
+    569,
+    1448,
+    579,
+    1458
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    377330
+  ]
 }

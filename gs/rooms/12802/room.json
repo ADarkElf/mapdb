@@ -1,41 +1,38 @@
 {
-  "checksum": "fe2901d01b1f5809d93e3a4aae743932",
-  "room": {
-    "id": 12802,
-    "title": [
-      "[Lyeonia Hall, Corridor]"
-    ],
-    "description": [
-      "Several carved mahogany chairs are positioned against the walls of the corridor in an impromptu seating arrangement that is divided by slender tables topped in linen.  Treats and morsels are set upon trays, and a carafe of wine with glasses rests beside them.  Twin oak doors framed by brass wall sconces are set to either side of the corridor, and display slender plaques as to their purpose.  To the north, the corridor ends in a steel-banded door, while to the south the corridor leads back to the reception area."
-    ],
-    "paths": [
-      "Obvious exits: north, south"
-    ],
-    "location": "the Adventurer's Guild",
-    "wayto": {
-      "12801": "south",
-      "12803": "north",
-      "12806": "go polished door",
-      "12807": "go worn door"
-    },
-    "timeto": {
-      "12801": 0.2,
-      "12803": 0.2,
-      "12806": 0.2,
-      "12807": 0.2
-    },
-    "tags": [
-      "meta:nomagic"
-    ],
-    "uid": [
-      15002003
-    ],
-    "image": "adventurers_guild-1485358936.png",
-    "image_coords": [
-      1630,
-      950,
-      1698,
-      1018
-    ]
-  }
+  "id": 12802,
+  "title": [
+    "[Lyeonia Hall, Corridor]"
+  ],
+  "description": [
+    "Several carved mahogany chairs are positioned against the walls of the corridor in an impromptu seating arrangement that is divided by slender tables topped in linen.  Treats and morsels are set upon trays, and a carafe of wine with glasses rests beside them.  Twin oak doors framed by brass wall sconces are set to either side of the corridor, and display slender plaques as to their purpose.  To the north, the corridor ends in a steel-banded door, while to the south the corridor leads back to the reception area."
+  ],
+  "paths": [
+    "Obvious exits: north, south"
+  ],
+  "location": "the Adventurer's Guild",
+  "wayto": {
+    "12801": "south",
+    "12803": "north",
+    "12806": "go polished door",
+    "12807": "go worn door"
+  },
+  "timeto": {
+    "12801": 0.2,
+    "12803": 0.2,
+    "12806": 0.2,
+    "12807": 0.2
+  },
+  "image": "adventurers_guild-1485358936.png",
+  "image_coords": [
+    1630,
+    950,
+    1698,
+    1018
+  ],
+  "tags": [
+    "meta:nomagic"
+  ],
+  "uid": [
+    15002003
+  ]
 }

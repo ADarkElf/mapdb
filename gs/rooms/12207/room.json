@@ -1,54 +1,51 @@
 {
-  "checksum": "ad974082881836c258d46ec7b4961bbc",
-  "room": {
-    "id": 12207,
-    "title": [
-      "[The Rift]"
-    ],
-    "description": [
-      "The corridor is narrow, difficult for anyone taller than the average human to make their way through.  Very little light filters in to illuminate your path.  Your feet splash with each footstep, and the floor is slick, made not of stone or soil, or anything else you have likely encountered before.  A low pulsing sound fills your ears, rhythmic and oddly familiar."
-    ],
-    "paths": [
-      "Obvious paths: north, southeast, west",
-      "Obvious exits: north, southeast, west"
-    ],
-    "location": "the Rift",
-    "climate": "cold, dry",
-    "terrain": "hard, flat",
-    "wayto": {
-      "2579": "/rooms/12207/wayto/stringproc-2579.rb",
-      "12162": "southeast",
-      "12165": "west",
-      "12170": "north"
-    },
-    "timeto": {
-      "2579": 6.8,
-      "12162": 0.2,
-      "12165": 0.2,
-      "12170": 0.2
-    },
-    "tags": [
-      "withered deathblossom",
-      "mass of congealed slime",
-      "discolored fleshbinder bud",
-      "oozing fleshsore bulb",
-      "fleshsore bulb",
-      "twisted black mawflower",
-      "fleshbinder bud",
-      "grave blossom",
-      "black mawflower",
-      "green fleshbulb",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4570001
-    ],
-    "image": "imt-rift-1554575848.png",
-    "image_coords": [
-      829,
-      1190,
-      839,
-      1200
-    ]
-  }
+  "id": 12207,
+  "title": [
+    "[The Rift]"
+  ],
+  "description": [
+    "The corridor is narrow, difficult for anyone taller than the average human to make their way through.  Very little light filters in to illuminate your path.  Your feet splash with each footstep, and the floor is slick, made not of stone or soil, or anything else you have likely encountered before.  A low pulsing sound fills your ears, rhythmic and oddly familiar."
+  ],
+  "paths": [
+    "Obvious paths: north, southeast, west",
+    "Obvious exits: north, southeast, west"
+  ],
+  "location": "the Rift",
+  "climate": "cold, dry",
+  "terrain": "hard, flat",
+  "wayto": {
+    "2579": "/rooms/12207/wayto/stringproc-2579.rb",
+    "12162": "southeast",
+    "12165": "west",
+    "12170": "north"
+  },
+  "timeto": {
+    "2579": 6.8,
+    "12162": 0.2,
+    "12165": 0.2,
+    "12170": 0.2
+  },
+  "image": "imt-rift-1554575848.png",
+  "image_coords": [
+    829,
+    1190,
+    839,
+    1200
+  ],
+  "tags": [
+    "black mawflower",
+    "discolored fleshbinder bud",
+    "fleshbinder bud",
+    "fleshsore bulb",
+    "grave blossom",
+    "green fleshbulb",
+    "mass of congealed slime",
+    "meta:forage-sensed",
+    "oozing fleshsore bulb",
+    "twisted black mawflower",
+    "withered deathblossom"
+  ],
+  "uid": [
+    4570001
+  ]
 }

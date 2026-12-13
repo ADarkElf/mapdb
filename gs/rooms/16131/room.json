@@ -1,41 +1,38 @@
 {
-  "checksum": "3201bf30c6946d8c1d71d011865db23c",
-  "room": {
-    "id": 16131,
-    "title": [
-      "[Timor's, House Annex Hallway]"
-    ],
-    "description": [
-      "The hallway floor is warped and uneven.  Ceramic oil lamps hang from the ceiling, bathing the hallway in a flickering light."
-    ],
-    "paths": [
-      "Obvious exits: north, south"
-    ],
-    "location": "River's Rest",
-    "wayto": {
-      "16129": "south",
-      "16132": "go orange curtain",
-      "23197": "north",
-      "32998": "go azure curtain"
-    },
-    "timeto": {
-      "16129": 0.2,
-      "16132": 0.2,
-      "23197": 0.2,
-      "32998": 0.2
-    },
-    "tags": [
-      "meta:mapname:River's Rest - Warrens",
-      "meta:mapshortname:Warrens",
-      "meta:mapcategory:River's Rest",
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      5001052
-    ],
-    "unique_loot": [
-      "azure curtain with the sigil of Rising Phoenix"
-    ]
-  }
+  "id": 16131,
+  "title": [
+    "[Timor's, House Annex Hallway]"
+  ],
+  "description": [
+    "The hallway floor is warped and uneven.  Ceramic oil lamps hang from the ceiling, bathing the hallway in a flickering light."
+  ],
+  "paths": [
+    "Obvious exits: north, south"
+  ],
+  "location": "River's Rest",
+  "wayto": {
+    "16129": "south",
+    "16132": "go orange curtain",
+    "23197": "north",
+    "32998": "go azure curtain"
+  },
+  "timeto": {
+    "16129": 0.2,
+    "16132": 0.2,
+    "23197": 0.2,
+    "32998": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:mapcategory:River's Rest",
+    "meta:mapname:River's Rest - Warrens",
+    "meta:mapshortname:Warrens",
+    "no forageables"
+  ],
+  "unique_loot": [
+    "azure curtain with the sigil of Rising Phoenix"
+  ],
+  "uid": [
+    5001052
+  ]
 }

@@ -1,43 +1,40 @@
 {
-  "checksum": "3c10739185d914e5efb73b6679528a45",
-  "room": {
-    "id": 31960,
-    "title": [
-      "[Vigil's End, Legion Lane]"
-    ],
-    "description": [
-      "Evenly spaced along the eerily quiet road, lampposts with cracked glass panes fail to provide any warm illumination.  The only vibrancy in this dark place comes from the burnt orange oxidization enveloping the iron bars in the sparse windows of a sturdy grime-smeared jail.  A bearded axe is buried deep in a stained execution block atop the platform of a wooden gallows.  From the weathered wood crossbeam, a trio of nooses hangs over the open trap door."
-    ],
-    "paths": [
-      "Obvious paths: east, west"
-    ],
-    "location": "Evermore Hollow",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "31959": "east",
-      "31961": "west",
-      "35836": "go grime-smeared jail"
-    },
-    "timeto": {
-      "31959": 0.2,
-      "31961": 0.2,
-      "35836": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-10"
-    ],
-    "uid": [
-      8083093
-    ],
-    "image": "fest-naidem-part1-1696171838.png",
-    "image_coords": [
-      1205,
-      334,
-      1227,
-      355
-    ]
-  }
+  "id": 31960,
+  "title": [
+    "[Vigil's End, Legion Lane]"
+  ],
+  "description": [
+    "Evenly spaced along the eerily quiet road, lampposts with cracked glass panes fail to provide any warm illumination.  The only vibrancy in this dark place comes from the burnt orange oxidization enveloping the iron bars in the sparse windows of a sturdy grime-smeared jail.  A bearded axe is buried deep in a stained execution block atop the platform of a wooden gallows.  From the weathered wood crossbeam, a trio of nooses hangs over the open trap door."
+  ],
+  "paths": [
+    "Obvious paths: east, west"
+  ],
+  "location": "Evermore Hollow",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "31959": "east",
+    "31961": "west",
+    "35836": "go grime-smeared jail"
+  },
+  "timeto": {
+    "31959": 0.2,
+    "31961": 0.2,
+    "35836": 0.2
+  },
+  "image": "fest-naidem-part1-1696171838.png",
+  "image_coords": [
+    1205,
+    334,
+    1227,
+    355
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-10",
+    "no forageables"
+  ],
+  "uid": [
+    8083093
+  ]
 }

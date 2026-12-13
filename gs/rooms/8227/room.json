@@ -1,42 +1,39 @@
 {
-  "checksum": "3987dbbd452e3e10c64d3fe98f780d27",
-  "room": {
-    "id": 8227,
-    "title": [
-      "[Wolves' Den, Entry Hall]"
-    ],
-    "description": [
-      "A tattered red banner hangs from the grey stones of the north wall.  The sturdy gates to the west have arrow slits to each side.  An armored skeleton lies by each.  A matched pair of doors leads east, and a passage south opens into a larger chamber."
-    ],
-    "paths": [
-      "Obvious exits: south"
-    ],
-    "location": "the Wolves' Den",
-    "wayto": {
-      "8226": "go gate",
-      "8228": "south",
-      "8245": "/rooms/8227/wayto/stringproc-8245.rb",
-      "8247": "/rooms/8227/wayto/stringproc-8247.rb"
-    },
-    "timeto": {
-      "8226": 0.2,
-      "8228": 0.2,
-      "8245": 0.2,
-      "8247": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      390002
-    ],
-    "image": "wl-mineroad-1264234799.png",
-    "image_coords": [
-      132,
-      259,
-      142,
-      269
-    ]
-  }
+  "id": 8227,
+  "title": [
+    "[Wolves' Den, Entry Hall]"
+  ],
+  "description": [
+    "A tattered red banner hangs from the grey stones of the north wall.  The sturdy gates to the west have arrow slits to each side.  An armored skeleton lies by each.  A matched pair of doors leads east, and a passage south opens into a larger chamber."
+  ],
+  "paths": [
+    "Obvious exits: south"
+  ],
+  "location": "the Wolves' Den",
+  "wayto": {
+    "8226": "go gate",
+    "8228": "south",
+    "8245": "/rooms/8227/wayto/stringproc-8245.rb",
+    "8247": "/rooms/8227/wayto/stringproc-8247.rb"
+  },
+  "timeto": {
+    "8226": 0.2,
+    "8228": 0.2,
+    "8245": 0.2,
+    "8247": 0.2
+  },
+  "image": "wl-mineroad-1264234799.png",
+  "image_coords": [
+    132,
+    259,
+    142,
+    269
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    390002
+  ]
 }

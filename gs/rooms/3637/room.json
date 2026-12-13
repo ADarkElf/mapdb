@@ -1,54 +1,51 @@
 {
-  "checksum": "5efb9efeb6f0fab09a9e7178cb25bbdd",
-  "room": {
-    "id": 3637,
-    "title": [
-      "[Honeysuckle Crossing]"
-    ],
-    "description": [
-      "The silver light of the moon pours down and reflects across the large stained glass-trimmed windows of the gemshop.  Lit from within as well, the two opposing hues of light appear to wage their war from opposite sides of the glass as they flicker and glow.  As a cloud passes over the moon, the candlelight appears to take the upper hand, crossing through the window and casting its warm glow upon the cobblestone street.",
-      "Stained glass windows, capped in green and white awnings, decorate the otherwise ordinary facing of the white gemshop that stands opposite an establishment that has a vine-covered roof.  Sunlight slants across the four corners of the crossing to illuminate exquisitely a pair of decorated signs, one hanging over each shop's doorway.",
-      "Stained glass windows, capped in green and white awnings, decorate the otherwise ordinary facing of the white gemshop that stands opposite an establishment that has a vine-covered roof.  Sunlight slants across the four corners of the crossing to illuminate exquisitely painted signs, one hanging over each shop's doorway."
-    ],
-    "paths": [
-      "Obvious paths: north, east, south, west"
-    ],
-    "location": "the Isle of Four Winds",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "3636": "west",
-      "3638": "north",
-      "3639": "east",
-      "3668": "south",
-      "3845": "go gemshop",
-      "16343": "go establishment",
-      "30718": "/rooms/3637/wayto/stringproc-30718.rb"
-    },
-    "timeto": {
-      "3636": 0.2,
-      "3638": 0.2,
-      "3639": 0.2,
-      "3668": 0.8,
-      "3845": 0.2,
-      "16343": 0.2,
-      "30718": "/rooms/3637/timeto/stringproc-30718.rb"
-    },
-    "tags": [
-      "urchin-access",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-10"
-    ],
-    "uid": [
-      3201034
-    ],
-    "image": "ifw-isle_of_four_winds-1310232949.png",
-    "image_coords": [
-      2769,
-      1180,
-      2811,
-      1221
-    ]
-  }
+  "id": 3637,
+  "title": [
+    "[Honeysuckle Crossing]"
+  ],
+  "description": [
+    "The silver light of the moon pours down and reflects across the large stained glass-trimmed windows of the gemshop.  Lit from within as well, the two opposing hues of light appear to wage their war from opposite sides of the glass as they flicker and glow.  As a cloud passes over the moon, the candlelight appears to take the upper hand, crossing through the window and casting its warm glow upon the cobblestone street.",
+    "Stained glass windows, capped in green and white awnings, decorate the otherwise ordinary facing of the white gemshop that stands opposite an establishment that has a vine-covered roof.  Sunlight slants across the four corners of the crossing to illuminate exquisitely a pair of decorated signs, one hanging over each shop's doorway.",
+    "Stained glass windows, capped in green and white awnings, decorate the otherwise ordinary facing of the white gemshop that stands opposite an establishment that has a vine-covered roof.  Sunlight slants across the four corners of the crossing to illuminate exquisitely painted signs, one hanging over each shop's doorway."
+  ],
+  "paths": [
+    "Obvious paths: north, east, south, west"
+  ],
+  "location": "the Isle of Four Winds",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "3636": "west",
+    "3638": "north",
+    "3639": "east",
+    "3668": "south",
+    "3845": "go gemshop",
+    "16343": "go establishment",
+    "30718": "/rooms/3637/wayto/stringproc-30718.rb"
+  },
+  "timeto": {
+    "3636": 0.2,
+    "3638": 0.2,
+    "3639": 0.2,
+    "3668": 0.8,
+    "3845": 0.2,
+    "16343": 0.2,
+    "30718": "/rooms/3637/timeto/stringproc-30718.rb"
+  },
+  "image": "ifw-isle_of_four_winds-1310232949.png",
+  "image_coords": [
+    2769,
+    1180,
+    2811,
+    1221
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-10",
+    "no forageables",
+    "urchin-access"
+  ],
+  "uid": [
+    3201034
+  ]
 }

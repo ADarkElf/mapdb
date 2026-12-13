@@ -1,48 +1,45 @@
 {
-  "checksum": "bd85d9f60eec3ed64141324d879b04a5",
-  "room": {
-    "id": 16183,
-    "title": [
-      "[Beacon Hall, Common Room]"
-    ],
-    "description": [
-      "Several coats of arms hang from the dark modwir walls in this softly lit room.  The south wall displays captured banners and armaments from a variety of military campaigns.  A large fieldstone fireplace dominates the north wall.  A massive oaken table sits surrounded by a horde of oak chairs in the center of the room beneath a black wrought iron chandelier.  Despite the presence of war paraphernalia, a sense of peace pervades the room."
-    ],
-    "paths": [
-      "Obvious exits: east, south, west"
-    ],
-    "location": "Maelstrom Bay",
-    "wayto": {
-      "16182": "south",
-      "16184": "climb staircase",
-      "16185": "west",
-      "16187": "east"
-    },
-    "timeto": {
-      "16182": 0.2,
-      "16184": 0.2,
-      "16185": 0.2,
-      "16187": 0.2
-    },
-    "tags": [
-      "beaconhall",
-      "node",
-      "supernode",
-      "meta:che:Beacon Hall Archive",
-      "fire lily",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2026-01",
-      "no forageables"
-    ],
-    "uid": [
-      216005
-    ],
-    "image": "rr-beacon_hall-1405076623.png",
-    "image_coords": [
-      509,
-      569,
-      555,
-      614
-    ]
-  }
+  "id": 16183,
+  "title": [
+    "[Beacon Hall, Common Room]"
+  ],
+  "description": [
+    "Several coats of arms hang from the dark modwir walls in this softly lit room.  The south wall displays captured banners and armaments from a variety of military campaigns.  A large fieldstone fireplace dominates the north wall.  A massive oaken table sits surrounded by a horde of oak chairs in the center of the room beneath a black wrought iron chandelier.  Despite the presence of war paraphernalia, a sense of peace pervades the room."
+  ],
+  "paths": [
+    "Obvious exits: east, south, west"
+  ],
+  "location": "Maelstrom Bay",
+  "wayto": {
+    "16182": "south",
+    "16184": "climb staircase",
+    "16185": "west",
+    "16187": "east"
+  },
+  "timeto": {
+    "16182": 0.2,
+    "16184": 0.2,
+    "16185": 0.2,
+    "16187": 0.2
+  },
+  "image": "rr-beacon_hall-1405076623.png",
+  "image_coords": [
+    509,
+    569,
+    555,
+    614
+  ],
+  "tags": [
+    "beaconhall",
+    "fire lily",
+    "meta:che:Beacon Hall Archive",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2026-01",
+    "no forageables",
+    "node",
+    "supernode"
+  ],
+  "uid": [
+    216005
+  ]
 }

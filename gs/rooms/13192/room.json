@@ -1,42 +1,39 @@
 {
-  "checksum": "11956793b6e0285d9faff0b1618a8c73",
-  "room": {
-    "id": 13192,
-    "title": [
-      "[Fasthr's Lance, Yard]"
-    ],
-    "description": [
-      "Bordered by a well-maintained but spartan lawn, the training yard's hard riverstone tiles lead up to a whitewashed stone tower.  Moonlight creeps through the branches of a weeping willow tree bending over the eastern half of the courtyard, which is severed from the street by a stygian steel gate.  Numerous training dummies with battered bodies litter the yard, posted on solid oak stakes.",
-      "Bordered by a well-maintained but spartan lawn, the training yard's hard riverstone tiles lead up to a whitewashed stone tower.  Its eastern half partially shaded by a weeping willow tree, the narrow courtyard is severed from the street by a stygian steel gate.  Numerous training dummies with battered bodies litter the yard, posted on solid oak stakes."
-    ],
-    "paths": [
-      "Obvious paths: none"
-    ],
-    "location": "the town of Solhaven",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "1505": "go gate",
-      "13194": "go tower"
-    },
-    "timeto": {
-      "1505": 0.2,
-      "13194": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "no forageables",
-      "meta:forage-sensed:day:2022-11"
-    ],
-    "uid": [
-      4749701
-    ],
-    "image": "vo-solhaven-1675635404.png",
-    "image_coords": [
-      1126,
-      764,
-      1147,
-      789
-    ]
-  }
+  "id": 13192,
+  "title": [
+    "[Fasthr's Lance, Yard]"
+  ],
+  "description": [
+    "Bordered by a well-maintained but spartan lawn, the training yard's hard riverstone tiles lead up to a whitewashed stone tower.  Moonlight creeps through the branches of a weeping willow tree bending over the eastern half of the courtyard, which is severed from the street by a stygian steel gate.  Numerous training dummies with battered bodies litter the yard, posted on solid oak stakes.",
+    "Bordered by a well-maintained but spartan lawn, the training yard's hard riverstone tiles lead up to a whitewashed stone tower.  Its eastern half partially shaded by a weeping willow tree, the narrow courtyard is severed from the street by a stygian steel gate.  Numerous training dummies with battered bodies litter the yard, posted on solid oak stakes."
+  ],
+  "paths": [
+    "Obvious paths: none"
+  ],
+  "location": "the town of Solhaven",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "1505": "go gate",
+    "13194": "go tower"
+  },
+  "timeto": {
+    "1505": 0.2,
+    "13194": 0.2
+  },
+  "image": "vo-solhaven-1675635404.png",
+  "image_coords": [
+    1126,
+    764,
+    1147,
+    789
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    4749701
+  ]
 }

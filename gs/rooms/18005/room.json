@@ -1,41 +1,38 @@
 {
-  "checksum": "ab80567a9d06f173346687bb88fc7e21",
-  "room": {
-    "id": 18005,
-    "title": [
-      "[Rogue Guild, Courtyard]"
-    ],
-    "description": [
-      "A small shrine has been erected in the corner formed by the courtyard walls.  Sheltered from any breeze, the sweet smell of burning incense lingers in the air.  The ivy which clings to the walls has been trimmed away from the shrine.  To the northeast is a salmon-colored awning."
-    ],
-    "paths": [
-      "Obvious paths: north, northeast, east"
-    ],
-    "location": "River's Rest",
-    "wayto": {
-      "18000": "north",
-      "18006": "east",
-      "18007": "northeast"
-    },
-    "timeto": {
-      "18000": 0.2,
-      "18006": 0.2,
-      "18007": 0.2
-    },
-    "tags": [
-      "rogue guild plant",
-      "rogue guild dirt",
-      "no forageables"
-    ],
-    "uid": [
-      263020
-    ],
-    "image": "rr-rogue_guild-1305438533.png",
-    "image_coords": [
-      251,
-      359,
-      277,
-      384
-    ]
-  }
+  "id": 18005,
+  "title": [
+    "[Rogue Guild, Courtyard]"
+  ],
+  "description": [
+    "A small shrine has been erected in the corner formed by the courtyard walls.  Sheltered from any breeze, the sweet smell of burning incense lingers in the air.  The ivy which clings to the walls has been trimmed away from the shrine.  To the northeast is a salmon-colored awning."
+  ],
+  "paths": [
+    "Obvious paths: north, northeast, east"
+  ],
+  "location": "River's Rest",
+  "wayto": {
+    "18000": "north",
+    "18006": "east",
+    "18007": "northeast"
+  },
+  "timeto": {
+    "18000": 0.2,
+    "18006": 0.2,
+    "18007": 0.2
+  },
+  "image": "rr-rogue_guild-1305438533.png",
+  "image_coords": [
+    251,
+    359,
+    277,
+    384
+  ],
+  "tags": [
+    "no forageables",
+    "rogue guild dirt",
+    "rogue guild plant"
+  ],
+  "uid": [
+    263020
+  ]
 }

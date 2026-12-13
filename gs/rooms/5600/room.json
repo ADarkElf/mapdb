@@ -1,35 +1,32 @@
 {
-  "checksum": "8313671ee14f4c9a7dfe66c532e45043",
-  "room": {
-    "id": 5600,
-    "title": [
-      "[Storage Warehouse, Hallway]"
-    ],
-    "description": [
-      "Dimly lit, this hallway runs west to a larger chamber and also turns to the south.  In the north wall is a curtained opening."
-    ],
-    "paths": [
-      "Obvious exits: south, west"
-    ],
-    "location": "Solhaven",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "5599": "west",
-      "5603": "south",
-      "35243": "go opening"
-    },
-    "timeto": {
-      "5599": 0.2,
-      "5603": 0.2,
-      "35243": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "no forageables"
-    ],
-    "uid": [
-      2120203
-    ]
-  }
+  "id": 5600,
+  "title": [
+    "[Storage Warehouse, Hallway]"
+  ],
+  "description": [
+    "Dimly lit, this hallway runs west to a larger chamber and also turns to the south.  In the north wall is a curtained opening."
+  ],
+  "paths": [
+    "Obvious exits: south, west"
+  ],
+  "location": "Solhaven",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "5599": "west",
+    "5603": "south",
+    "35243": "go opening"
+  },
+  "timeto": {
+    "5599": 0.2,
+    "5603": 0.2,
+    "35243": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    2120203
+  ]
 }

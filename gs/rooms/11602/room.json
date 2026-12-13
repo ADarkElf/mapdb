@@ -1,38 +1,35 @@
 {
-  "checksum": "8d3cce35aa40136292b12e204c6035f9",
-  "room": {
-    "id": 11602,
-    "title": [
-      "[Smuggler's Lair, Counting Room]"
-    ],
-    "description": [
-      "The room is sparsely furnished, although it is as large as a storage room.  A trestle table sits in the southwest corner under a pale, glowing orb.  A few dust-ridden crates, all open and empty, line the northern wall.  The floor near the crates is badly scratched.  A faint whisper of a breeze carries a hint of the dank smell of mold."
-    ],
-    "paths": [
-      "Obvious exits: east"
-    ],
-    "location": "the Shattered Moors",
-    "wayto": {
-      "11603": "go entrance",
-      "11610": "east"
-    },
-    "timeto": {
-      "11603": 0.2,
-      "11610": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      420032
-    ],
-    "image": "rr-maelstrom-1619824696.png",
-    "image_coords": [
-      168,
-      564,
-      178,
-      574
-    ]
-  }
+  "id": 11602,
+  "title": [
+    "[Smuggler's Lair, Counting Room]"
+  ],
+  "description": [
+    "The room is sparsely furnished, although it is as large as a storage room.  A trestle table sits in the southwest corner under a pale, glowing orb.  A few dust-ridden crates, all open and empty, line the northern wall.  The floor near the crates is badly scratched.  A faint whisper of a breeze carries a hint of the dank smell of mold."
+  ],
+  "paths": [
+    "Obvious exits: east"
+  ],
+  "location": "the Shattered Moors",
+  "wayto": {
+    "11603": "go entrance",
+    "11610": "east"
+  },
+  "timeto": {
+    "11603": 0.2,
+    "11610": 0.2
+  },
+  "image": "rr-maelstrom-1619824696.png",
+  "image_coords": [
+    168,
+    564,
+    178,
+    574
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    420032
+  ]
 }

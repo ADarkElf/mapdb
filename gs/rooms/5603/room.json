@@ -1,35 +1,32 @@
 {
-  "checksum": "db785915c090de02b833a29fc2b463ac",
-  "room": {
-    "id": 5603,
-    "title": [
-      "[Storage Warehouse, Hallway]"
-    ],
-    "description": [
-      "A guttering lantern provides enough light to avoid tripping on the uneven flooring, but the musty odor of mildew and the black-stained boards of the walls give the hallway a close, malevolent feel.  A curtained opening is visible in the west wall."
-    ],
-    "paths": [
-      "Obvious exits: north, south"
-    ],
-    "location": "Solhaven",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "5600": "north",
-      "5604": "south",
-      "35242": "go opening"
-    },
-    "timeto": {
-      "5600": 0.2,
-      "5604": 0.2,
-      "35242": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "no forageables"
-    ],
-    "uid": [
-      2120204
-    ]
-  }
+  "id": 5603,
+  "title": [
+    "[Storage Warehouse, Hallway]"
+  ],
+  "description": [
+    "A guttering lantern provides enough light to avoid tripping on the uneven flooring, but the musty odor of mildew and the black-stained boards of the walls give the hallway a close, malevolent feel.  A curtained opening is visible in the west wall."
+  ],
+  "paths": [
+    "Obvious exits: north, south"
+  ],
+  "location": "Solhaven",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "5600": "north",
+    "5604": "south",
+    "35242": "go opening"
+  },
+  "timeto": {
+    "5600": 0.2,
+    "5604": 0.2,
+    "35242": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    2120204
+  ]
 }

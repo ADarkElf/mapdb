@@ -1,41 +1,38 @@
 {
-  "checksum": "6a053a6d8520ccb23bd2ea122f7d3e61",
-  "room": {
-    "id": 16195,
-    "title": [
-      "[Beacon Hall, Lighthouse]"
-    ],
-    "description": [
-      "Leaded glass windows spiral upward along the marble walls of this high tower.  A catwalk supporting a complex, crystal-lensed beacon is visible at the top.  In the center of the room a glowing orb rests on an elaborately carved pedestal."
-    ],
-    "paths": [
-      "Obvious exits: east, south"
-    ],
-    "location": "Maelstrom Bay",
-    "wayto": {
-      "16194": "east",
-      "16196": "south"
-    },
-    "timeto": {
-      "16194": 0.2,
-      "16196": 0.2
-    },
-    "tags": [
-      "meta:che:Beacon Hall Archive",
-      "fire lily",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2026-01",
-      "no forageables"
-    ],
-    "uid": [
-      216008
-    ],
-    "image": "rr-beacon_hall-1405076623.png",
-    "image_coords": [
-      409,
-      365,
-      454,
-      410
-    ]
-  }
+  "id": 16195,
+  "title": [
+    "[Beacon Hall, Lighthouse]"
+  ],
+  "description": [
+    "Leaded glass windows spiral upward along the marble walls of this high tower.  A catwalk supporting a complex, crystal-lensed beacon is visible at the top.  In the center of the room a glowing orb rests on an elaborately carved pedestal."
+  ],
+  "paths": [
+    "Obvious exits: east, south"
+  ],
+  "location": "Maelstrom Bay",
+  "wayto": {
+    "16194": "east",
+    "16196": "south"
+  },
+  "timeto": {
+    "16194": 0.2,
+    "16196": 0.2
+  },
+  "image": "rr-beacon_hall-1405076623.png",
+  "image_coords": [
+    409,
+    365,
+    454,
+    410
+  ],
+  "tags": [
+    "fire lily",
+    "meta:che:Beacon Hall Archive",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2026-01",
+    "no forageables"
+  ],
+  "uid": [
+    216008
+  ]
 }

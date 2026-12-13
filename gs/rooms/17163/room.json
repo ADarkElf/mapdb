@@ -1,49 +1,46 @@
 {
-  "checksum": "b9e76fe08531a32d855358a8b78f0254",
-  "room": {
-    "id": 17163,
-    "title": [
-      "[Raechaer's Alchemical Supplies]"
-    ],
-    "description": [
-      "Natural recesses in the stone display various crystal figurines in an assortment of shapes and colors.  A rock formation that is topped with a square piece of glass is obviously serving as a counter.  Mullein torches cast flickering light along the walls, bathing the floor beneath them with a soft glow.  Concealing one of the shop's stone walls is a series of dupioni silk tapestries."
-    ],
-    "paths": [
-      "Obvious exits: north, south"
-    ],
-    "location": "Cysaegir",
-    "wayto": {
-      "4681": "south",
-      "17164": "north",
-      "30717": "/rooms/17163/wayto/stringproc-30717.rb"
-    },
-    "timeto": {
-      "4681": 0.2,
-      "17164": 0.2,
-      "30717": "/rooms/17163/timeto/stringproc-30717.rb"
-    },
-    "tags": [
-      "consignment",
-      "urchin guide alchemy",
-      "urchin-access",
-      "alchemy",
-      "soft white mushroom",
-      "withered black mushroom",
-      "daggerstalk mushroom",
-      "flathead mushroom",
-      "genkew mushroom",
-      "blue trafel mushroom",
-      "cave moss",
-      "pepperthorn root",
-      "murdroot",
-      "ironfern root",
-      "bolmara lichen",
-      "wingstem root",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2023-11"
-    ],
-    "uid": [
-      160020
-    ]
-  }
+  "id": 17163,
+  "title": [
+    "[Raechaer's Alchemical Supplies]"
+  ],
+  "description": [
+    "Natural recesses in the stone display various crystal figurines in an assortment of shapes and colors.  A rock formation that is topped with a square piece of glass is obviously serving as a counter.  Mullein torches cast flickering light along the walls, bathing the floor beneath them with a soft glow.  Concealing one of the shop's stone walls is a series of dupioni silk tapestries."
+  ],
+  "paths": [
+    "Obvious exits: north, south"
+  ],
+  "location": "Cysaegir",
+  "wayto": {
+    "4681": "south",
+    "17164": "north",
+    "30717": "/rooms/17163/wayto/stringproc-30717.rb"
+  },
+  "timeto": {
+    "4681": 0.2,
+    "17164": 0.2,
+    "30717": "/rooms/17163/timeto/stringproc-30717.rb"
+  },
+  "tags": [
+    "alchemy",
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "cave moss",
+    "consignment",
+    "daggerstalk mushroom",
+    "flathead mushroom",
+    "genkew mushroom",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-11",
+    "murdroot",
+    "pepperthorn root",
+    "soft white mushroom",
+    "urchin guide alchemy",
+    "urchin-access",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    160020
+  ]
 }

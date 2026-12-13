@@ -1,45 +1,42 @@
 {
-  "checksum": "8e0e7144840996d2dd8f4ec85c6b4826",
-  "room": {
-    "id": 22106,
-    "title": [
-      "[Cairnfang Manor, Pathway]"
-    ],
-    "description": [
-      "Winding away from the bustle of the busy Freeport, the stone walkway disappears under a driftwood gate.  A polished pewter-framed plaque is attached to one side of the entrance while a blackboard is hung on the other.  A vine-draped stone wall surrounds the garden beyond.  Tall verdant trees rise up from behind the barrier framing a beautiful manor house, the elegant greenery contrasting the stone and white washed facade."
-    ],
-    "paths": [
-      "Obvious paths: none"
-    ],
-    "location": "the free port of Solhaven",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "150": "go stone walkway",
-      "22107": "go driftwood gate"
-    },
-    "timeto": {
-      "150": 0.2,
-      "22107": 0.2
-    },
-    "tags": [
-      "meta:mapcategory:CHE",
-      "meta:mapshortname:Cairnfang Manor",
-      "meta:mapname:Vornavis - Cairnfang Manor",
-      "meta:mapcategory:Vornavis",
-      "meta:forage-sensed",
-      "no forageables",
-      "meta:che:cairnfang_manor:entrance_che"
-    ],
-    "uid": [
-      106001
-    ],
-    "image": "vo-cairnfang_manor-1657584717.png",
-    "image_coords": [
-      179,
-      494,
-      190,
-      506
-    ]
-  }
+  "id": 22106,
+  "title": [
+    "[Cairnfang Manor, Pathway]"
+  ],
+  "description": [
+    "Winding away from the bustle of the busy Freeport, the stone walkway disappears under a driftwood gate.  A polished pewter-framed plaque is attached to one side of the entrance while a blackboard is hung on the other.  A vine-draped stone wall surrounds the garden beyond.  Tall verdant trees rise up from behind the barrier framing a beautiful manor house, the elegant greenery contrasting the stone and white washed facade."
+  ],
+  "paths": [
+    "Obvious paths: none"
+  ],
+  "location": "the free port of Solhaven",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "150": "go stone walkway",
+    "22107": "go driftwood gate"
+  },
+  "timeto": {
+    "150": 0.2,
+    "22107": 0.2
+  },
+  "image": "vo-cairnfang_manor-1657584717.png",
+  "image_coords": [
+    179,
+    494,
+    190,
+    506
+  ],
+  "tags": [
+    "meta:che:cairnfang_manor:entrance_che",
+    "meta:forage-sensed",
+    "meta:mapcategory:CHE",
+    "meta:mapcategory:Vornavis",
+    "meta:mapname:Vornavis - Cairnfang Manor",
+    "meta:mapshortname:Cairnfang Manor",
+    "no forageables"
+  ],
+  "uid": [
+    106001
+  ]
 }

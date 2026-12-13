@@ -1,46 +1,43 @@
 {
-  "checksum": "7cd62151c62f874e215662dc19d77ff7",
-  "room": {
-    "id": 4302,
-    "title": [
-      "[Mine]"
-    ],
-    "description": [
-      "This passage is very dim, but it is wide enough for two people to stand abreast between the wooden supports.  The light fades as you look northward down the long passageway and dark recesses are easily discerned a few yards away."
-    ],
-    "paths": [
-      "Obvious exits: north"
-    ],
-    "location": "the crystal caves",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "4300": "go doorway",
-      "4303": "north"
-    },
-    "timeto": {
-      "4300": 0.2,
-      "4303": 0.2
-    },
-    "tags": [
-      "withered black mushroom",
-      "wolifrew lichen",
-      "cave moss",
-      "murdroot",
-      "ironfern root",
-      "meta:forage-sensed",
-      "wingstem root",
-      "meta:forage-sensed:day:2025-02"
-    ],
-    "uid": [
-      24002
-    ],
-    "image": "wl-mineroad-1264234799.png",
-    "image_coords": [
-      754,
-      657,
-      764,
-      667
-    ]
-  }
+  "id": 4302,
+  "title": [
+    "[Mine]"
+  ],
+  "description": [
+    "This passage is very dim, but it is wide enough for two people to stand abreast between the wooden supports.  The light fades as you look northward down the long passageway and dark recesses are easily discerned a few yards away."
+  ],
+  "paths": [
+    "Obvious exits: north"
+  ],
+  "location": "the crystal caves",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "4300": "go doorway",
+    "4303": "north"
+  },
+  "timeto": {
+    "4300": 0.2,
+    "4303": 0.2
+  },
+  "image": "wl-mineroad-1264234799.png",
+  "image_coords": [
+    754,
+    657,
+    764,
+    667
+  ],
+  "tags": [
+    "cave moss",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "murdroot",
+    "wingstem root",
+    "withered black mushroom",
+    "wolifrew lichen"
+  ],
+  "uid": [
+    24002
+  ]
 }

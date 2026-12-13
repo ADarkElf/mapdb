@@ -1,37 +1,34 @@
 {
-  "checksum": "1b1ee4638ed39bf0c50dfc08ee382ef3",
-  "room": {
-    "id": 28741,
-    "title": [
-      "[Safe Haven, Entryway]"
-    ],
-    "description": [
-      "This room features a high, vaulted ceiling with carved stone trusses, creating a stark contrast to the cavern floor and rough-hewn passages.  Niches line the walls, the small spaces filled with trinkets and baubles that memorialize fallen defenders and the more noteworthy battles of Mist Harbor.  At one end of the room stands a large mithril-banded hatch which opens inwards."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "the Isle of Four Winds",
-    "wayto": {
-      "4013": "go door",
-      "28742": "go hatch"
-    },
-    "timeto": {
-      "4013": 0.2,
-      "28742": 0.2
-    },
-    "tags": [
-      "blackened moss",
-      "pepperthorn root",
-      "murdroot",
-      "ironfern root",
-      "bolmara lichen",
-      "wingstem root",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-10"
-    ],
-    "uid": [
-      3201110
-    ]
-  }
+  "id": 28741,
+  "title": [
+    "[Safe Haven, Entryway]"
+  ],
+  "description": [
+    "This room features a high, vaulted ceiling with carved stone trusses, creating a stark contrast to the cavern floor and rough-hewn passages.  Niches line the walls, the small spaces filled with trinkets and baubles that memorialize fallen defenders and the more noteworthy battles of Mist Harbor.  At one end of the room stands a large mithril-banded hatch which opens inwards."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "the Isle of Four Winds",
+  "wayto": {
+    "4013": "go door",
+    "28742": "go hatch"
+  },
+  "timeto": {
+    "4013": 0.2,
+    "28742": 0.2
+  },
+  "tags": [
+    "blackened moss",
+    "bolmara lichen",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-10",
+    "murdroot",
+    "pepperthorn root",
+    "wingstem root"
+  ],
+  "uid": [
+    3201110
+  ]
 }

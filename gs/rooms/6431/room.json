@@ -1,37 +1,34 @@
 {
-  "checksum": "177c93a2ff553f78741fc7894246f531",
-  "room": {
-    "id": 6431,
-    "title": [
-      "[Lysierian Hills, Shack]"
-    ],
-    "description": [
-      "There is no telling what used to be stored in the crates that now lie shattered on the floor of this shack.  There are a few rusted pieces of iron that may have once been farming tools."
-    ],
-    "paths": [
-      "Obvious exits: out"
-    ],
-    "location": "the Lysierian Hills",
-    "wayto": {
-      "6428": "out"
-    },
-    "timeto": {
-      "6428": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      93065
-    ],
-    "image": "wl-lysierian-1264234799.png",
-    "image_coords": [
-      947,
-      136,
-      957,
-      146
-    ]
-  }
+  "id": 6431,
+  "title": [
+    "[Lysierian Hills, Shack]"
+  ],
+  "description": [
+    "There is no telling what used to be stored in the crates that now lie shattered on the floor of this shack.  There are a few rusted pieces of iron that may have once been farming tools."
+  ],
+  "paths": [
+    "Obvious exits: out"
+  ],
+  "location": "the Lysierian Hills",
+  "wayto": {
+    "6428": "out"
+  },
+  "timeto": {
+    "6428": 0.2
+  },
+  "image": "wl-lysierian-1264234799.png",
+  "image_coords": [
+    947,
+    136,
+    957,
+    146
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    93065
+  ]
 }

@@ -1,42 +1,39 @@
 {
-  "checksum": "062580458fbe9d3fd7c0b95d5196a235",
-  "room": {
-    "id": 7460,
-    "title": [
-      "[Dark Grotto, Small Tunnel]"
-    ],
-    "description": [
-      "The tunnel twists and turns, undulating through the surrounding rock.  The floor, walls and low ceiling are irregular but smooth, as if something had passed this way many times to wear away any jagged edges.  The dim green light given off by patches of glowing lichen shrouds the tunnel in odd shadows that dance and waver before your eyes."
-    ],
-    "paths": [
-      "Obvious exits: southeast, northwest"
-    ],
-    "location": "the Broken Lands",
-    "wayto": {
-      "7459": "/rooms/7460/wayto/stringproc-7459.rb",
-      "7461": "/rooms/7460/wayto/stringproc-7461.rb"
-    },
-    "timeto": {
-      "7459": 0.2,
-      "7461": 0.2
-    },
-    "tags": [
-      "some glowing green lichen",
-      "bone mushroom",
-      "sponge mushroom",
-      "some blackened moss",
-      "some cave moss",
-      "magru"
-    ],
-    "uid": [
-      94003
-    ],
-    "image": "wl-broken-1264234799.png",
-    "image_coords": [
-      807,
-      825,
-      817,
-      835
-    ]
-  }
+  "id": 7460,
+  "title": [
+    "[Dark Grotto, Small Tunnel]"
+  ],
+  "description": [
+    "The tunnel twists and turns, undulating through the surrounding rock.  The floor, walls and low ceiling are irregular but smooth, as if something had passed this way many times to wear away any jagged edges.  The dim green light given off by patches of glowing lichen shrouds the tunnel in odd shadows that dance and waver before your eyes."
+  ],
+  "paths": [
+    "Obvious exits: southeast, northwest"
+  ],
+  "location": "the Broken Lands",
+  "wayto": {
+    "7459": "/rooms/7460/wayto/stringproc-7459.rb",
+    "7461": "/rooms/7460/wayto/stringproc-7461.rb"
+  },
+  "timeto": {
+    "7459": 0.2,
+    "7461": 0.2
+  },
+  "image": "wl-broken-1264234799.png",
+  "image_coords": [
+    807,
+    825,
+    817,
+    835
+  ],
+  "tags": [
+    "bone mushroom",
+    "magru",
+    "some blackened moss",
+    "some cave moss",
+    "some glowing green lichen",
+    "sponge mushroom"
+  ],
+  "uid": [
+    94003
+  ]
 }

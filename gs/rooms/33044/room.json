@@ -1,32 +1,29 @@
 {
-  "checksum": "bcef5f6455e6a5e87fcd4b74499b1c6e",
-  "room": {
-    "id": 33044,
-    "title": [
-      "[Sovyn Annex]"
-    ],
-    "description": [
-      "Two huge toadstools in large stone pots illuminate a large, comfortable room.  Dusky brown granite benches line two of the marble walls, facing each other across the sapphire carpet.  On one wall, a brass arch allows exit to the corridor outside, while on the other wall a curtain provides entrance to the locker area."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Zul Logoth",
-    "wayto": {
-      "9499": "go brass arch",
-      "33045": "go curtain"
-    },
-    "timeto": {
-      "9499": 0.2,
-      "33045": 0.2
-    },
-    "tags": [
-      "meta:locker annex:House Sovyn",
-      "meta:che:sovyn:entrance_locker",
-      "meta:che:sovyn:entrance_annex"
-    ],
-    "uid": [
-      13010147
-    ]
-  }
+  "id": 33044,
+  "title": [
+    "[Sovyn Annex]"
+  ],
+  "description": [
+    "Two huge toadstools in large stone pots illuminate a large, comfortable room.  Dusky brown granite benches line two of the marble walls, facing each other across the sapphire carpet.  On one wall, a brass arch allows exit to the corridor outside, while on the other wall a curtain provides entrance to the locker area."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Zul Logoth",
+  "wayto": {
+    "9499": "go brass arch",
+    "33045": "go curtain"
+  },
+  "timeto": {
+    "9499": 0.2,
+    "33045": 0.2
+  },
+  "tags": [
+    "meta:che:sovyn:entrance_annex",
+    "meta:che:sovyn:entrance_locker",
+    "meta:locker annex:House Sovyn"
+  ],
+  "uid": [
+    13010147
+  ]
 }

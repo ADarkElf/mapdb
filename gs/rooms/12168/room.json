@@ -1,58 +1,55 @@
 {
-  "checksum": "335b3782a0cf4127adb6da5cf0063a84",
-  "room": {
-    "id": 12168,
-    "title": [
-      "[The Rift]"
-    ],
-    "description": [
-      "A battered wooden gate rests against the pitted stone walls surrounding a small city.  Mail-clad guards with pikes and heavy crossbows pace back and forth atop the walls.  Members of an invading force, beasts of burden, and captives travel the broken street leading into the remnants of town.  A bestial military squad drills on the rocky parade ground just inside the gate.  Fog obscures them as they march to and fro, and the gruff barks of their sergeant blend in with the din of the prisoners at the gate."
-    ],
-    "paths": [
-      "Obvious paths: southwest, northwest",
-      "Obvious exits: southwest, northwest"
-    ],
-    "location": "the Rift",
-    "climate": "cold, dry",
-    "terrain": "hard, flat",
-    "wayto": {
-      "2605": "/rooms/12168/wayto/stringproc-2605.rb",
-      "2635": "/rooms/12168/wayto/stringproc-2635.rb",
-      "12093": "/rooms/12168/wayto/stringproc-12093.rb",
-      "12126": "northwest",
-      "12169": "southwest"
-    },
-    "timeto": {
-      "2605": 16,
-      "2635": 16,
-      "12093": 21.6,
-      "12126": 0.2,
-      "12169": 0.2
-    },
-    "tags": [
-      "withered deathblossom",
-      "rotting bile green fleshbulb",
-      "slime-covered grave blossom",
-      "twisted black mawflower",
-      "mass of congealed slime",
-      "oozing fleshsore bulb",
-      "discolored fleshbinder bud",
-      "fleshsore bulb",
-      "fleshbinder bud",
-      "grave blossom",
-      "black mawflower",
-      "green fleshbulb",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4567028
-    ],
-    "image": "imt-rift-1554575848.png",
-    "image_coords": [
-      1029,
-      671,
-      1039,
-      681
-    ]
-  }
+  "id": 12168,
+  "title": [
+    "[The Rift]"
+  ],
+  "description": [
+    "A battered wooden gate rests against the pitted stone walls surrounding a small city.  Mail-clad guards with pikes and heavy crossbows pace back and forth atop the walls.  Members of an invading force, beasts of burden, and captives travel the broken street leading into the remnants of town.  A bestial military squad drills on the rocky parade ground just inside the gate.  Fog obscures them as they march to and fro, and the gruff barks of their sergeant blend in with the din of the prisoners at the gate."
+  ],
+  "paths": [
+    "Obvious paths: southwest, northwest",
+    "Obvious exits: southwest, northwest"
+  ],
+  "location": "the Rift",
+  "climate": "cold, dry",
+  "terrain": "hard, flat",
+  "wayto": {
+    "2605": "/rooms/12168/wayto/stringproc-2605.rb",
+    "2635": "/rooms/12168/wayto/stringproc-2635.rb",
+    "12093": "/rooms/12168/wayto/stringproc-12093.rb",
+    "12126": "northwest",
+    "12169": "southwest"
+  },
+  "timeto": {
+    "2605": 16,
+    "2635": 16,
+    "12093": 21.6,
+    "12126": 0.2,
+    "12169": 0.2
+  },
+  "image": "imt-rift-1554575848.png",
+  "image_coords": [
+    1029,
+    671,
+    1039,
+    681
+  ],
+  "tags": [
+    "black mawflower",
+    "discolored fleshbinder bud",
+    "fleshbinder bud",
+    "fleshsore bulb",
+    "grave blossom",
+    "green fleshbulb",
+    "mass of congealed slime",
+    "meta:forage-sensed",
+    "oozing fleshsore bulb",
+    "rotting bile green fleshbulb",
+    "slime-covered grave blossom",
+    "twisted black mawflower",
+    "withered deathblossom"
+  ],
+  "uid": [
+    4567028
+  ]
 }

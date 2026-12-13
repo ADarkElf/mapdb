@@ -1,99 +1,96 @@
 {
-  "checksum": "18b0acc44dda8fb05a1553fd01b65067",
-  "room": {
-    "id": 223,
-    "title": [
-      "[Wehnimer's, Land's End Rd.]"
-    ],
-    "description": [
-      "Vigilant night guardsmen scrutinize the citizens and travelers arriving and departing through the wide gates spanning the land route into Wehnimer's Landing.  The cluttered streets of the city to the south are a far cry from the deceptively calm expanse of the wilds of Elanith outside.  Two daunting towers survey the countryside and protect the town, flanking the road to the east and west.",
-      "Vigilant night guardsmen scrutinize the citizens and travelers arriving and departing through the wide gateway spanning the land route into Wehnimer's Landing.  The cluttered streets of the city to the south are a far cry from the deceptively calm expanse of the wilds of Elanith outside.  Two daunting towers survey the countryside and protect the town, flanking the road to the east and west.",
-      "Vigilant guardsmen scrutinize the citizens and travelers arriving and departing through the wide gateway spanning the land route into Wehnimer's Landing.  The frenetic pace of the city to the south is a far cry from the deceptive calm of the wilds of Elanith outside.  Two daunting towers survey the countryside and protect the town, flanking the road to the east and west."
-    ],
-    "paths": [
-      "Obvious paths: south"
-    ],
-    "location": "the town of Wehnimer's Landing",
-    "climate": "temperate",
-    "terrain": "plain dirt",
-    "wayto": {
-      "221": "go town gates",
-      "224": "south",
-      "3807": "go east tower",
-      "6929": "go west tower",
-      "30708": "/rooms/223/wayto/stringproc-30708.rb"
-    },
-    "timeto": {
-      "221": 0.2,
-      "224": 0.2,
-      "3807": 0.2,
-      "6929": 0.2,
-      "30708": "/rooms/223/timeto/stringproc-30708.rb"
-    },
-    "tags": [
-      "advpickup",
-      "pepperthorn root",
-      "small rose",
-      "white baneberry",
-      "small daisy",
-      "wild carrot",
-      "small wild rose",
-      "blue whortleberry",
-      "ginger root",
-      "heath aster",
-      "small flower",
-      "stalk of goldenrod",
-      "meta:teleport:fwi",
-      "meta:trashcan:large wooden barrel",
-      "urchin-access",
-      "urchin guide northgate",
-      "northgate",
-      "acantha leaf",
-      "calamia fruit",
-      "sovyn clove",
-      "angelica root",
-      "withered black mushroom",
-      "stalk of chicory",
-      "sprig of alyssum",
-      "yellow primrose",
-      "wild chokecherry",
-      "motherwort",
-      "murkweed",
-      "murdroot",
-      "ironfern root",
-      "wingstem root",
-      "bur-clover root",
-      "meta:forage-sensed",
-      "pink peppercorn",
-      "black peppercorn",
-      "cardamom",
-      "vanilla bean",
-      "nutmeg",
-      "cumin seeds",
-      "star anise",
-      "meta:forage-sensed:night:2022-11",
-      "juniper berry",
-      "dark blue honeyberries",
-      "plump black mulberries",
-      "brown potato",
-      "agave heart",
-      "purple potato",
-      "round grumbleberry",
-      "birch bark",
-      "ghost pepper",
-      "hot pepper",
-      "off-white parsnip",
-      "meta:forage-sensed:day:2025-02"
-    ],
-    "uid": [
-      7000
-    ],
-    "image": "wl-wehnimers-1264234799.png",
-    "image_coords": [
-      277,
-      86,
-      313,
-      123
-    ]
-  }
+  "id": 223,
+  "title": [
+    "[Wehnimer's, Land's End Rd.]"
+  ],
+  "description": [
+    "Vigilant night guardsmen scrutinize the citizens and travelers arriving and departing through the wide gates spanning the land route into Wehnimer's Landing.  The cluttered streets of the city to the south are a far cry from the deceptively calm expanse of the wilds of Elanith outside.  Two daunting towers survey the countryside and protect the town, flanking the road to the east and west.",
+    "Vigilant night guardsmen scrutinize the citizens and travelers arriving and departing through the wide gateway spanning the land route into Wehnimer's Landing.  The cluttered streets of the city to the south are a far cry from the deceptively calm expanse of the wilds of Elanith outside.  Two daunting towers survey the countryside and protect the town, flanking the road to the east and west.",
+    "Vigilant guardsmen scrutinize the citizens and travelers arriving and departing through the wide gateway spanning the land route into Wehnimer's Landing.  The frenetic pace of the city to the south is a far cry from the deceptive calm of the wilds of Elanith outside.  Two daunting towers survey the countryside and protect the town, flanking the road to the east and west."
+  ],
+  "paths": [
+    "Obvious paths: south"
+  ],
+  "location": "the town of Wehnimer's Landing",
+  "climate": "temperate",
+  "terrain": "plain dirt",
+  "wayto": {
+    "221": "go town gates",
+    "224": "south",
+    "3807": "go east tower",
+    "6929": "go west tower",
+    "30708": "/rooms/223/wayto/stringproc-30708.rb"
+  },
+  "timeto": {
+    "221": 0.2,
+    "224": 0.2,
+    "3807": 0.2,
+    "6929": 0.2,
+    "30708": "/rooms/223/timeto/stringproc-30708.rb"
+  },
+  "image": "wl-wehnimers-1264234799.png",
+  "image_coords": [
+    277,
+    86,
+    313,
+    123
+  ],
+  "tags": [
+    "acantha leaf",
+    "advpickup",
+    "agave heart",
+    "angelica root",
+    "birch bark",
+    "black peppercorn",
+    "blue whortleberry",
+    "brown potato",
+    "bur-clover root",
+    "calamia fruit",
+    "cardamom",
+    "cumin seeds",
+    "dark blue honeyberries",
+    "ghost pepper",
+    "ginger root",
+    "heath aster",
+    "hot pepper",
+    "ironfern root",
+    "juniper berry",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "meta:forage-sensed:night:2022-11",
+    "meta:teleport:fwi",
+    "meta:trashcan:large wooden barrel",
+    "motherwort",
+    "murdroot",
+    "murkweed",
+    "northgate",
+    "nutmeg",
+    "off-white parsnip",
+    "pepperthorn root",
+    "pink peppercorn",
+    "plump black mulberries",
+    "purple potato",
+    "round grumbleberry",
+    "small daisy",
+    "small flower",
+    "small rose",
+    "small wild rose",
+    "sovyn clove",
+    "sprig of alyssum",
+    "stalk of chicory",
+    "stalk of goldenrod",
+    "star anise",
+    "urchin guide northgate",
+    "urchin-access",
+    "vanilla bean",
+    "white baneberry",
+    "wild carrot",
+    "wild chokecherry",
+    "wingstem root",
+    "withered black mushroom",
+    "yellow primrose"
+  ],
+  "uid": [
+    7000
+  ]
 }

@@ -1,45 +1,42 @@
 {
-  "checksum": "b6dfa9c22d176b8ff8d4fb6faaad1632",
-  "room": {
-    "id": 3276,
-    "title": [
-      "[Ice Plains, Dark Cavern]"
-    ],
-    "description": [
-      "The passage opens up into a large chamber with additional passages leading off in several other directions.  There is a familiar smell about the place, but no indication of its source.  Chains, whips, and large harnesses are secured to a wooden rack along the east side of the room.  The rest of the area is taken up by several devices that may have been used to torture captives.  Along the walls, several rusted sets of manacles hang lifelessly, awaiting yet another victim."
-    ],
-    "paths": [
-      "Obvious exits: north, northeast, southeast, west"
-    ],
-    "location": "the Ice Plains",
-    "wayto": {
-      "3275": "southeast",
-      "3277": "northeast",
-      "3278": "north",
-      "3279": "west"
-    },
-    "timeto": {
-      "3275": 0.2,
-      "3277": 0.2,
-      "3278": 0.2,
-      "3279": 0.2
-    },
-    "tags": [
-      "some arctic moss",
-      "arctic moss",
-      "meta:forage-sensed",
-      "ironfern root",
-      "meta:forage-sensed:night:2022-09"
-    ],
-    "uid": [
-      4127010
-    ],
-    "image": "imt-east_west_north_gates-1668398077.png",
-    "image_coords": [
-      290,
-      300,
-      300,
-      310
-    ]
-  }
+  "id": 3276,
+  "title": [
+    "[Ice Plains, Dark Cavern]"
+  ],
+  "description": [
+    "The passage opens up into a large chamber with additional passages leading off in several other directions.  There is a familiar smell about the place, but no indication of its source.  Chains, whips, and large harnesses are secured to a wooden rack along the east side of the room.  The rest of the area is taken up by several devices that may have been used to torture captives.  Along the walls, several rusted sets of manacles hang lifelessly, awaiting yet another victim."
+  ],
+  "paths": [
+    "Obvious exits: north, northeast, southeast, west"
+  ],
+  "location": "the Ice Plains",
+  "wayto": {
+    "3275": "southeast",
+    "3277": "northeast",
+    "3278": "north",
+    "3279": "west"
+  },
+  "timeto": {
+    "3275": 0.2,
+    "3277": 0.2,
+    "3278": 0.2,
+    "3279": 0.2
+  },
+  "image": "imt-east_west_north_gates-1668398077.png",
+  "image_coords": [
+    290,
+    300,
+    300,
+    310
+  ],
+  "tags": [
+    "arctic moss",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-09",
+    "some arctic moss"
+  ],
+  "uid": [
+    4127010
+  ]
 }

@@ -1,51 +1,48 @@
 {
-  "checksum": "ede677b350e3d6d3ceacdab827cfa7f6",
-  "room": {
-    "id": 8214,
-    "title": [
-      "[Sea Caverns, Dark Passage]"
-    ],
-    "description": [
-      "A chill draft blows through this low, narrow passage, carrying the distinctive odor of rotting garbage.  The stench is thicker toward the south."
-    ],
-    "paths": [
-      "Obvious exits: north, south"
-    ],
-    "location": "the sea caverns",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "8197": "north",
-      "8215": "south"
-    },
-    "timeto": {
-      "8197": 0.2,
-      "8215": 0.2
-    },
-    "tags": [
-      "red trafel mushroom",
-      "withered black mushroom",
-      "murdroot",
-      "blue trafel mushroom",
-      "soft white mushroom",
-      "black hook mushroom",
-      "white hook mushroom",
-      "cave moss",
-      "ironfern root",
-      "bolmara lichen",
-      "meta:forage-sensed",
-      "wingstem root",
-      "meta:forage-sensed:day:2023-02"
-    ],
-    "uid": [
-      391009
-    ],
-    "image": "wl-mineroad-1264234799.png",
-    "image_coords": [
-      434,
-      130,
-      444,
-      140
-    ]
-  }
+  "id": 8214,
+  "title": [
+    "[Sea Caverns, Dark Passage]"
+  ],
+  "description": [
+    "A chill draft blows through this low, narrow passage, carrying the distinctive odor of rotting garbage.  The stench is thicker toward the south."
+  ],
+  "paths": [
+    "Obvious exits: north, south"
+  ],
+  "location": "the sea caverns",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "8197": "north",
+    "8215": "south"
+  },
+  "timeto": {
+    "8197": 0.2,
+    "8215": 0.2
+  },
+  "image": "wl-mineroad-1264234799.png",
+  "image_coords": [
+    434,
+    130,
+    444,
+    140
+  ],
+  "tags": [
+    "black hook mushroom",
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "cave moss",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "murdroot",
+    "red trafel mushroom",
+    "soft white mushroom",
+    "white hook mushroom",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    391009
+  ]
 }

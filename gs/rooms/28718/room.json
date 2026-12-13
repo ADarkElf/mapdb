@@ -1,39 +1,36 @@
 {
-  "checksum": "25f9f329810f8d084fc8c627f5accda2",
-  "room": {
-    "id": 28718,
-    "title": [
-      "[Locksmithery, Side Room]"
-    ],
-    "description": [
-      "Woven from colorful reeds, a circular carpet covers the polished wooden floor.  A wide ceramic canister rests beside a narrow oak archway that is draped in pale blue fabric.  The room is illuminated in warm, pale light by a series of rounded crystal globes that hang from the ceiling.  Stacks of boxes, crates, and trunks are neatly piled behind a tile-inlaid counter, each clearly labeled."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Cysaegir",
-    "wayto": {
-      "4663": "go oak archway",
-      "30717": "/rooms/28718/wayto/stringproc-30717.rb"
-    },
-    "timeto": {
-      "4663": 0.2,
-      "30717": "/rooms/28718/timeto/stringproc-30717.rb"
-    },
-    "tags": [
-      "locksmith pool",
-      "meta:boxpool:npc:slender aelotoi woman",
-      "meta:boxpool:table:tile-inlaid counter",
-      "supernode",
-      "node",
-      "urchin-access",
-      "urchin guide locksmithpool",
-      "locksmithpool",
-      "meta:trashcan:wide ceramic canister",
-      "no forageables"
-    ],
-    "uid": [
-      14051080
-    ]
-  }
+  "id": 28718,
+  "title": [
+    "[Locksmithery, Side Room]"
+  ],
+  "description": [
+    "Woven from colorful reeds, a circular carpet covers the polished wooden floor.  A wide ceramic canister rests beside a narrow oak archway that is draped in pale blue fabric.  The room is illuminated in warm, pale light by a series of rounded crystal globes that hang from the ceiling.  Stacks of boxes, crates, and trunks are neatly piled behind a tile-inlaid counter, each clearly labeled."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Cysaegir",
+  "wayto": {
+    "4663": "go oak archway",
+    "30717": "/rooms/28718/wayto/stringproc-30717.rb"
+  },
+  "timeto": {
+    "4663": 0.2,
+    "30717": "/rooms/28718/timeto/stringproc-30717.rb"
+  },
+  "tags": [
+    "locksmith pool",
+    "locksmithpool",
+    "meta:boxpool:npc:slender aelotoi woman",
+    "meta:boxpool:table:tile-inlaid counter",
+    "meta:trashcan:wide ceramic canister",
+    "no forageables",
+    "node",
+    "supernode",
+    "urchin guide locksmithpool",
+    "urchin-access"
+  ],
+  "uid": [
+    14051080
+  ]
 }

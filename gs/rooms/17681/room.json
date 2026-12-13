@@ -1,49 +1,46 @@
 {
-  "checksum": "dfdb9defe8337b79400530f9755895c9",
-  "room": {
-    "id": 17681,
-    "title": [
-      "[Smuggler's Tunnels, Tunnel]"
-    ],
-    "description": [
-      "The tunnel widens as it proceeds eastwards with several torches set along its path, providing the light for passage.  A light green lichen covers the floor of the tunnel, except where a pathway has been beaten down by countless feet."
-    ],
-    "paths": [
-      "Obvious exits: east, west"
-    ],
-    "location": "River's Rest",
-    "wayto": {
-      "17654": "west",
-      "17682": "east"
-    },
-    "timeto": {
-      "17654": 0.2,
-      "17682": 0.2
-    },
-    "tags": [
-      "withered black mushroom",
-      "genkew mushroom",
-      "black hook mushroom",
-      "soft white mushroom",
-      "daggerstalk mushroom",
-      "flathead mushroom",
-      "blue trafel mushroom",
-      "cave moss",
-      "murdroot",
-      "bolmara lichen",
-      "meta:forage-sensed",
-      "wingstem root",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      5009010
-    ],
-    "image": "rr-rivers_rest-1618766733.png",
-    "image_coords": [
-      812,
-      1085,
-      851,
-      1123
-    ]
-  }
+  "id": 17681,
+  "title": [
+    "[Smuggler's Tunnels, Tunnel]"
+  ],
+  "description": [
+    "The tunnel widens as it proceeds eastwards with several torches set along its path, providing the light for passage.  A light green lichen covers the floor of the tunnel, except where a pathway has been beaten down by countless feet."
+  ],
+  "paths": [
+    "Obvious exits: east, west"
+  ],
+  "location": "River's Rest",
+  "wayto": {
+    "17654": "west",
+    "17682": "east"
+  },
+  "timeto": {
+    "17654": 0.2,
+    "17682": 0.2
+  },
+  "image": "rr-rivers_rest-1618766733.png",
+  "image_coords": [
+    812,
+    1085,
+    851,
+    1123
+  ],
+  "tags": [
+    "black hook mushroom",
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "cave moss",
+    "daggerstalk mushroom",
+    "flathead mushroom",
+    "genkew mushroom",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-01",
+    "murdroot",
+    "soft white mushroom",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    5009010
+  ]
 }

@@ -1,59 +1,56 @@
 {
-  "checksum": "a52fbc9d6ffc0b75c71f7e5e59c9489c",
-  "room": {
-    "id": 3519,
-    "title": [
-      "[Ta'Vaalor, Victory Court]",
-      "[Ta'Vaalor, Tyrnian Court]",
-      "[Ta'Vaalor, King's Court]"
-    ],
-    "description": [
-      "A small cluster of trees stands near the edge of the court, providing a shady spot and a chance for a brief respite from the bustle of the city.  Several elven guards stand beneath a nearby tree, chatting quietly amongst themselves as they scan the crowded court."
-    ],
-    "paths": [
-      "Obvious paths: north, east, south, west"
-    ],
-    "location": "the city of Ta'Vaalor",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "3518": "west",
-      "3520": "north",
-      "3521": "east",
-      "3542": "south",
-      "30713": "/rooms/3519/wayto/stringproc-30713.rb"
-    },
-    "timeto": {
-      "3518": 0.2,
-      "3520": 0.2,
-      "3521": 0.2,
-      "3542": 0.2,
-      "30713": "/rooms/3519/timeto/stringproc-30713.rb"
-    },
-    "tags": [
-      "node",
-      "town",
-      "supernode",
-      "meta:mapname:Elven Nations - Ta'Vaalor",
-      "meta:mapshortname:Ta'Vaalor",
-      "meta:mapcategory:Elven Nations",
-      "meta:mapcategory:Towns",
-      "urchin guide kingscourt",
-      "urchin-access",
-      "kingscourt",
-      "meta:forage-sensed",
-      "no forageables",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      14100047
-    ],
-    "image": "en-tavaalor-1565907614.png",
-    "image_coords": [
-      924,
-      851,
-      962,
-      888
-    ]
-  }
+  "id": 3519,
+  "title": [
+    "[Ta'Vaalor, Victory Court]",
+    "[Ta'Vaalor, Tyrnian Court]",
+    "[Ta'Vaalor, King's Court]"
+  ],
+  "description": [
+    "A small cluster of trees stands near the edge of the court, providing a shady spot and a chance for a brief respite from the bustle of the city.  Several elven guards stand beneath a nearby tree, chatting quietly amongst themselves as they scan the crowded court."
+  ],
+  "paths": [
+    "Obvious paths: north, east, south, west"
+  ],
+  "location": "the city of Ta'Vaalor",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "3518": "west",
+    "3520": "north",
+    "3521": "east",
+    "3542": "south",
+    "30713": "/rooms/3519/wayto/stringproc-30713.rb"
+  },
+  "timeto": {
+    "3518": 0.2,
+    "3520": 0.2,
+    "3521": 0.2,
+    "3542": 0.2,
+    "30713": "/rooms/3519/timeto/stringproc-30713.rb"
+  },
+  "image": "en-tavaalor-1565907614.png",
+  "image_coords": [
+    924,
+    851,
+    962,
+    888
+  ],
+  "tags": [
+    "kingscourt",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-01",
+    "meta:mapcategory:Elven Nations",
+    "meta:mapcategory:Towns",
+    "meta:mapname:Elven Nations - Ta'Vaalor",
+    "meta:mapshortname:Ta'Vaalor",
+    "no forageables",
+    "node",
+    "supernode",
+    "town",
+    "urchin guide kingscourt",
+    "urchin-access"
+  ],
+  "uid": [
+    14100047
+  ]
 }

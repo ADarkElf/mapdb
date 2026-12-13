@@ -1,42 +1,39 @@
 {
-  "checksum": "7fd6535b64146336ed521a5b7dac33e4",
-  "room": {
-    "id": 17931,
-    "title": [
-      "[A Concealed Room]"
-    ],
-    "description": [
-      "Crates, boxes and pieces of dusty, broken furniture are stacked along the walls of this seemingly forgotten storage room.  A simple desk and chair sit next to a narrow door."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Solhaven",
-    "wayto": {
-      "13243": "go steps",
-      "17932": "/rooms/17931/wayto/stringproc-17932.rb"
-    },
-    "timeto": {
-      "13243": 0.2,
-      "17932": "/rooms/17931/timeto/stringproc-17932.rb"
-    },
-    "tags": [
-      "rogue guild",
-      "meta:mapname:Vornavis - Rogue Guild",
-      "meta:mapshortname:Rogue Guild (VO)",
-      "meta:mapcategory:Vornavis",
-      "meta:mapcategory:Guilds",
-      "rogueguild"
-    ],
-    "uid": [
-      264001
-    ],
-    "image": "vo-rogue_guild-1305438533.png",
-    "image_coords": [
-      428,
-      481,
-      457,
-      508
-    ]
-  }
+  "id": 17931,
+  "title": [
+    "[A Concealed Room]"
+  ],
+  "description": [
+    "Crates, boxes and pieces of dusty, broken furniture are stacked along the walls of this seemingly forgotten storage room.  A simple desk and chair sit next to a narrow door."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Solhaven",
+  "wayto": {
+    "13243": "go steps",
+    "17932": "/rooms/17931/wayto/stringproc-17932.rb"
+  },
+  "timeto": {
+    "13243": 0.2,
+    "17932": "/rooms/17931/timeto/stringproc-17932.rb"
+  },
+  "image": "vo-rogue_guild-1305438533.png",
+  "image_coords": [
+    428,
+    481,
+    457,
+    508
+  ],
+  "tags": [
+    "meta:mapcategory:Guilds",
+    "meta:mapcategory:Vornavis",
+    "meta:mapname:Vornavis - Rogue Guild",
+    "meta:mapshortname:Rogue Guild (VO)",
+    "rogue guild",
+    "rogueguild"
+  ],
+  "uid": [
+    264001
+  ]
 }

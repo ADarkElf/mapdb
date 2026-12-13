@@ -1,39 +1,36 @@
 {
-  "checksum": "b960ca056adc2b86981d5a6aa3a4f283",
-  "room": {
-    "id": 6448,
-    "title": [
-      "[Abandoned Mine, Tunnel]"
-    ],
-    "description": [
-      "The stone floors in this narrow passageway are stable enough, but the boulders jutting out from the walls appear to be teetering precariously from whatever holds them in place.  Faint light is visible at what is probably the northern end of the tunnel, though the winding path snaking through the depths of the mine make it difficult to be certain of compass directions."
-    ],
-    "paths": [
-      "Obvious exits: north, up"
-    ],
-    "location": "the Lysierian Hills",
-    "wayto": {
-      "6447": "up",
-      "6449": "north"
-    },
-    "timeto": {
-      "6447": 0.2,
-      "6449": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      485003
-    ],
-    "image": "wl-lysierian-1264234799.png",
-    "image_coords": [
-      1230,
-      241,
-      1240,
-      251
-    ]
-  }
+  "id": 6448,
+  "title": [
+    "[Abandoned Mine, Tunnel]"
+  ],
+  "description": [
+    "The stone floors in this narrow passageway are stable enough, but the boulders jutting out from the walls appear to be teetering precariously from whatever holds them in place.  Faint light is visible at what is probably the northern end of the tunnel, though the winding path snaking through the depths of the mine make it difficult to be certain of compass directions."
+  ],
+  "paths": [
+    "Obvious exits: north, up"
+  ],
+  "location": "the Lysierian Hills",
+  "wayto": {
+    "6447": "up",
+    "6449": "north"
+  },
+  "timeto": {
+    "6447": 0.2,
+    "6449": 0.2
+  },
+  "image": "wl-lysierian-1264234799.png",
+  "image_coords": [
+    1230,
+    241,
+    1240,
+    251
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    485003
+  ]
 }

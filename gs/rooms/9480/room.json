@@ -1,42 +1,39 @@
 {
-  "checksum": "aa0a3c0cfe9e839fb057cec67335f4c9",
-  "room": {
-    "id": 9480,
-    "title": [
-      "[Brutarius Kodel Weaponry]"
-    ],
-    "description": [
-      "Three displays dominate this small shop.  A tall oak cabinet with a glass front rests against the north wall, while an oak display case occupies much of the west wall's area next to the door.  A narrow marble table nestles between the two displays.  The proprietor keeps a sharp eye on the customers from behind a U-shaped granite counter, and a curtain on the east wall apparently allows egress to another room.  The counter's shape completely blocks patrons from using this curtain."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Zul Logoth",
-    "wayto": {
-      "9414": "go door",
-      "30712": "/rooms/9480/wayto/stringproc-30712.rb"
-    },
-    "timeto": {
-      "9414": 0.2,
-      "30712": "/rooms/9480/timeto/stringproc-30712.rb"
-    },
-    "tags": [
-      "weaponshop",
-      "no forageables",
-      "meta:forage-sensed",
-      "urchin-access",
-      "urchin guide weapons",
-      "weapons"
-    ],
-    "uid": [
-      13010019
-    ],
-    "image": "en-zul_logoth-1639816187.png",
-    "image_coords": [
-      765,
-      478,
-      775,
-      488
-    ]
-  }
+  "id": 9480,
+  "title": [
+    "[Brutarius Kodel Weaponry]"
+  ],
+  "description": [
+    "Three displays dominate this small shop.  A tall oak cabinet with a glass front rests against the north wall, while an oak display case occupies much of the west wall's area next to the door.  A narrow marble table nestles between the two displays.  The proprietor keeps a sharp eye on the customers from behind a U-shaped granite counter, and a curtain on the east wall apparently allows egress to another room.  The counter's shape completely blocks patrons from using this curtain."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Zul Logoth",
+  "wayto": {
+    "9414": "go door",
+    "30712": "/rooms/9480/wayto/stringproc-30712.rb"
+  },
+  "timeto": {
+    "9414": 0.2,
+    "30712": "/rooms/9480/timeto/stringproc-30712.rb"
+  },
+  "image": "en-zul_logoth-1639816187.png",
+  "image_coords": [
+    765,
+    478,
+    775,
+    488
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables",
+    "urchin guide weapons",
+    "urchin-access",
+    "weapons",
+    "weaponshop"
+  ],
+  "uid": [
+    13010019
+  ]
 }

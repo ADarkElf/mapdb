@@ -1,40 +1,37 @@
 {
-  "checksum": "f1e49d92b843197d6bd5f51510ee42ed",
-  "room": {
-    "id": 2675,
-    "title": [
-      "[Antechamber, Hill of Ice]"
-    ],
-    "description": [
-      "An anteroom is flanked with arches to the left and right.  The walls are dark stone, rising overhead to a peak that follows the curve of the vaulting.   Footing is hazardous, owing to the sheet of ice coating everything with its brittle, glistening veneer.  Through the arches, courses of stairs can be glimpsed, composed of the same dark stone and filled with shadows."
-    ],
-    "paths": [
-      "Obvious exits: northeast, northwest"
-    ],
-    "location": "Koar's Shrine",
-    "wayto": {
-      "2674": "northeast",
-      "2676": "northwest",
-      "2677": "/rooms/2675/wayto/stringproc-2677.rb"
-    },
-    "timeto": {
-      "2674": 0.2,
-      "2676": 0.2,
-      "2677": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4562001
-    ],
-    "image": "imt-pinefar-1264234799.png",
-    "image_coords": [
-      363,
-      728,
-      373,
-      738
-    ]
-  }
+  "id": 2675,
+  "title": [
+    "[Antechamber, Hill of Ice]"
+  ],
+  "description": [
+    "An anteroom is flanked with arches to the left and right.  The walls are dark stone, rising overhead to a peak that follows the curve of the vaulting.   Footing is hazardous, owing to the sheet of ice coating everything with its brittle, glistening veneer.  Through the arches, courses of stairs can be glimpsed, composed of the same dark stone and filled with shadows."
+  ],
+  "paths": [
+    "Obvious exits: northeast, northwest"
+  ],
+  "location": "Koar's Shrine",
+  "wayto": {
+    "2674": "northeast",
+    "2676": "northwest",
+    "2677": "/rooms/2675/wayto/stringproc-2677.rb"
+  },
+  "timeto": {
+    "2674": 0.2,
+    "2676": 0.2,
+    "2677": 0.2
+  },
+  "image": "imt-pinefar-1264234799.png",
+  "image_coords": [
+    363,
+    728,
+    373,
+    738
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    4562001
+  ]
 }

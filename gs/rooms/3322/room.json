@@ -1,40 +1,37 @@
 {
-  "checksum": "812f5e5dd72f7fef3108fbcdd58a48c8",
-  "room": {
-    "id": 3322,
-    "title": [
-      "[Icemule, Ruins]"
-    ],
-    "description": [
-      "You must step carefully in this room.  Unfinished (yet rather sharp) sword blades poke out of the ice at your feet, threatening to shorten you by a foot.  They seem to have come from the remains of a shop smashed by the ice, the pieces of a sign in the shape of a sword indicating that this was once the armory."
-    ],
-    "paths": [
-      "Obvious exits: northeast, south"
-    ],
-    "location": "the Glacier",
-    "wayto": {
-      "3321": "south",
-      "3323": "northeast"
-    },
-    "timeto": {
-      "3321": 0.2,
-      "3323": 0.2
-    },
-    "tags": [
-      "some arctic moss",
-      "arctic moss",
-      "meta:forage-sensed",
-      "ironfern root"
-    ],
-    "uid": [
-      4130021
-    ],
-    "image": "imt-east_west_north_gates-1668398077.png",
-    "image_coords": [
-      1365,
-      864,
-      1375,
-      874
-    ]
-  }
+  "id": 3322,
+  "title": [
+    "[Icemule, Ruins]"
+  ],
+  "description": [
+    "You must step carefully in this room.  Unfinished (yet rather sharp) sword blades poke out of the ice at your feet, threatening to shorten you by a foot.  They seem to have come from the remains of a shop smashed by the ice, the pieces of a sign in the shape of a sword indicating that this was once the armory."
+  ],
+  "paths": [
+    "Obvious exits: northeast, south"
+  ],
+  "location": "the Glacier",
+  "wayto": {
+    "3321": "south",
+    "3323": "northeast"
+  },
+  "timeto": {
+    "3321": 0.2,
+    "3323": 0.2
+  },
+  "image": "imt-east_west_north_gates-1668398077.png",
+  "image_coords": [
+    1365,
+    864,
+    1375,
+    874
+  ],
+  "tags": [
+    "arctic moss",
+    "ironfern root",
+    "meta:forage-sensed",
+    "some arctic moss"
+  ],
+  "uid": [
+    4130021
+  ]
 }

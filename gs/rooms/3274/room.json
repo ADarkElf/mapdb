@@ -1,38 +1,35 @@
 {
-  "checksum": "fa7a590526019363e73e7406ddb952fa",
-  "room": {
-    "id": 3274,
-    "title": [
-      "[Ice Plains, Dark Cavern]"
-    ],
-    "description": [
-      "The tunnel is cramped as years of ice have accumulated around the somewhat cylindrical walls.  Although slippery and dangerous, the passage is still passable and leads deeper under the hill."
-    ],
-    "paths": [
-      "Obvious exits: north"
-    ],
-    "location": "the Ice Plains",
-    "wayto": {
-      "3264": "go open",
-      "3275": "north"
-    },
-    "timeto": {
-      "3264": 0.2,
-      "3275": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4127008
-    ],
-    "image": "imt-east_west_north_gates-1668398077.png",
-    "image_coords": [
-      316,
-      353,
-      326,
-      363
-    ]
-  }
+  "id": 3274,
+  "title": [
+    "[Ice Plains, Dark Cavern]"
+  ],
+  "description": [
+    "The tunnel is cramped as years of ice have accumulated around the somewhat cylindrical walls.  Although slippery and dangerous, the passage is still passable and leads deeper under the hill."
+  ],
+  "paths": [
+    "Obvious exits: north"
+  ],
+  "location": "the Ice Plains",
+  "wayto": {
+    "3264": "go open",
+    "3275": "north"
+  },
+  "timeto": {
+    "3264": 0.2,
+    "3275": 0.2
+  },
+  "image": "imt-east_west_north_gates-1668398077.png",
+  "image_coords": [
+    316,
+    353,
+    326,
+    363
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    4127008
+  ]
 }

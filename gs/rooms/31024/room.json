@@ -1,32 +1,29 @@
 {
-  "checksum": "3f7d50db3689e26113b77e7855ef52f8",
-  "room": {
-    "id": 31024,
-    "title": [
-      "[Lockers, Antechamber]"
-    ],
-    "description": [
-      "A simple wooden chair and a short square table are the only furnishings in this bare room.  The open ceiling shows the warehouse roof high above.  The sounds of workers moving crates in the warehouse below can be easily heard through the thin floors."
-    ],
-    "paths": [
-      "Obvious exits: south"
-    ],
-    "location": "Solhaven",
-    "wayto": {
-      "31023": "south",
-      "36009": "go curtained opening"
-    },
-    "timeto": {
-      "31023": 0.2,
-      "36009": 0.2
-    },
-    "tags": [
-      "silvergate locker",
-      "meta:locker annex:Silvergate Inn",
-      "meta:che:silvergate_inn:entrance_locker"
-    ],
-    "uid": [
-      4219404
-    ]
-  }
+  "id": 31024,
+  "title": [
+    "[Lockers, Antechamber]"
+  ],
+  "description": [
+    "A simple wooden chair and a short square table are the only furnishings in this bare room.  The open ceiling shows the warehouse roof high above.  The sounds of workers moving crates in the warehouse below can be easily heard through the thin floors."
+  ],
+  "paths": [
+    "Obvious exits: south"
+  ],
+  "location": "Solhaven",
+  "wayto": {
+    "31023": "south",
+    "36009": "go curtained opening"
+  },
+  "timeto": {
+    "31023": 0.2,
+    "36009": 0.2
+  },
+  "tags": [
+    "meta:che:silvergate_inn:entrance_locker",
+    "meta:locker annex:Silvergate Inn",
+    "silvergate locker"
+  ],
+  "uid": [
+    4219404
+  ]
 }

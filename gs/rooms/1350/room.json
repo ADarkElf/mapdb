@@ -1,41 +1,38 @@
 {
-  "checksum": "e79e95cd4f6a3619d2c842f61eec9de9",
-  "room": {
-    "id": 1350,
-    "title": [
-      "[Zortahg's Spine, Wings]"
-    ],
-    "description": [
-      "The roadway's white granite melds into red granite where matching rock formations grow up to the north and south.  Rising slowly to the east, the formations close in, confining the highroad in an unnatural ravine where the wind moans constantly."
-    ],
-    "paths": [
-      "Obvious paths: east, west"
-    ],
-    "location": "the Central Caravansary",
-    "climate": "cold, dry",
-    "terrain": "hard, flat",
-    "wayto": {
-      "1349": "east",
-      "1351": "west"
-    },
-    "timeto": {
-      "1349": 0.2,
-      "1351": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "no forageables",
-      "meta:forage-sensed:day:2023-01"
-    ],
-    "uid": [
-      4748024
-    ],
-    "image": "vo-trail-1264234799.png",
-    "image_coords": [
-      547,
-      740,
-      557,
-      750
-    ]
-  }
+  "id": 1350,
+  "title": [
+    "[Zortahg's Spine, Wings]"
+  ],
+  "description": [
+    "The roadway's white granite melds into red granite where matching rock formations grow up to the north and south.  Rising slowly to the east, the formations close in, confining the highroad in an unnatural ravine where the wind moans constantly."
+  ],
+  "paths": [
+    "Obvious paths: east, west"
+  ],
+  "location": "the Central Caravansary",
+  "climate": "cold, dry",
+  "terrain": "hard, flat",
+  "wayto": {
+    "1349": "east",
+    "1351": "west"
+  },
+  "timeto": {
+    "1349": 0.2,
+    "1351": 0.2
+  },
+  "image": "vo-trail-1264234799.png",
+  "image_coords": [
+    547,
+    740,
+    557,
+    750
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    4748024
+  ]
 }

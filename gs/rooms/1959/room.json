@@ -1,36 +1,33 @@
 {
-  "checksum": "297d0d3852bc30383ec5ea5097899e36",
-  "room": {
-    "id": 1959,
-    "title": [
-      "[Deputy Commander's Office]"
-    ],
-    "description": [
-      "The weapons rack contains a collection of highly polished axes and knives.  Papers are scattered over the top of the large desk.  A lantern gives off an oily smoke, but lights the room surprisingly well."
-    ],
-    "paths": [
-      "Obvious exits: up, down"
-    ],
-    "location": "the town of Kharam-Dzu",
-    "wayto": {
-      "1958": "down",
-      "1960": "up",
-      "30715": "/rooms/1959/wayto/stringproc-30715.rb"
-    },
-    "timeto": {
-      "1958": 0.2,
-      "1960": 0.2,
-      "30715": "/rooms/1959/timeto/stringproc-30715.rb"
-    },
-    "tags": [
-      "jail",
-      "urchin-access",
-      "urchin guide justice",
-      "justice",
-      "meta:nomagic"
-    ],
-    "uid": [
-      3003052
-    ]
-  }
+  "id": 1959,
+  "title": [
+    "[Deputy Commander's Office]"
+  ],
+  "description": [
+    "The weapons rack contains a collection of highly polished axes and knives.  Papers are scattered over the top of the large desk.  A lantern gives off an oily smoke, but lights the room surprisingly well."
+  ],
+  "paths": [
+    "Obvious exits: up, down"
+  ],
+  "location": "the town of Kharam-Dzu",
+  "wayto": {
+    "1958": "down",
+    "1960": "up",
+    "30715": "/rooms/1959/wayto/stringproc-30715.rb"
+  },
+  "timeto": {
+    "1958": 0.2,
+    "1960": 0.2,
+    "30715": "/rooms/1959/timeto/stringproc-30715.rb"
+  },
+  "tags": [
+    "jail",
+    "justice",
+    "meta:nomagic",
+    "urchin guide justice",
+    "urchin-access"
+  ],
+  "uid": [
+    3003052
+  ]
 }

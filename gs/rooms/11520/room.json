@@ -1,36 +1,33 @@
 {
-  "checksum": "d7087f35eacb9be548d657feaa45cba2",
-  "room": {
-    "id": 11520,
-    "title": [
-      "[Ruined Dungeon, Cell]"
-    ],
-    "description": [
-      "Nothing save a few scattered remnants of a cot are left in this otherwise barren cell.  Only cold stone and the cries of other prisoners would have kept the unfortunate inhabitants of this old dungeon company."
-    ],
-    "paths": [
-      "Obvious exits: northwest"
-    ],
-    "location": "the Ruined Tower",
-    "wayto": {
-      "11519": "northwest"
-    },
-    "timeto": {
-      "11519": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      305012
-    ],
-    "image": "rr-maelstrom-1619824696.png",
-    "image_coords": [
-      1008,
-      1036,
-      1018,
-      1046
-    ]
-  }
+  "id": 11520,
+  "title": [
+    "[Ruined Dungeon, Cell]"
+  ],
+  "description": [
+    "Nothing save a few scattered remnants of a cot are left in this otherwise barren cell.  Only cold stone and the cries of other prisoners would have kept the unfortunate inhabitants of this old dungeon company."
+  ],
+  "paths": [
+    "Obvious exits: northwest"
+  ],
+  "location": "the Ruined Tower",
+  "wayto": {
+    "11519": "northwest"
+  },
+  "timeto": {
+    "11519": 0.2
+  },
+  "image": "rr-maelstrom-1619824696.png",
+  "image_coords": [
+    1008,
+    1036,
+    1018,
+    1046
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    305012
+  ]
 }

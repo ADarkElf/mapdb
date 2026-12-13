@@ -1,38 +1,35 @@
 {
-  "checksum": "4681085770f6cd086fa6a37d903dec8b",
-  "room": {
-    "id": 5565,
-    "title": [
-      "[Outlands Manor, Tower]"
-    ],
-    "description": [
-      "Empty weapon racks line the walls of this room, but not a single sword or bow has been left behind.  Only a pair of short bins that look like they might have once held crossbow quarrels remain."
-    ],
-    "paths": [
-      "Obvious exits: south"
-    ],
-    "location": "the Outlands",
-    "wayto": {
-      "5562": "south"
-    },
-    "timeto": {
-      "5562": 0.2
-    },
-    "tags": [
-      "dobrem",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      4215166
-    ],
-    "image": "vo-outlands-1264234799.png",
-    "image_coords": [
-      976,
-      300,
-      986,
-      310
-    ]
-  }
+  "id": 5565,
+  "title": [
+    "[Outlands Manor, Tower]"
+  ],
+  "description": [
+    "Empty weapon racks line the walls of this room, but not a single sword or bow has been left behind.  Only a pair of short bins that look like they might have once held crossbow quarrels remain."
+  ],
+  "paths": [
+    "Obvious exits: south"
+  ],
+  "location": "the Outlands",
+  "wayto": {
+    "5562": "south"
+  },
+  "timeto": {
+    "5562": 0.2
+  },
+  "image": "vo-outlands-1264234799.png",
+  "image_coords": [
+    976,
+    300,
+    986,
+    310
+  ],
+  "tags": [
+    "dobrem",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    4215166
+  ]
 }

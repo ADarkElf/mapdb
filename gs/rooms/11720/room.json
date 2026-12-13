@@ -1,38 +1,35 @@
 {
-  "checksum": "30047f379b9b73452f05c9d3e3840544",
-  "room": {
-    "id": 11720,
-    "title": [
-      "[Marsh Keep, Landing]"
-    ],
-    "description": [
-      "The spiraling staircase ends evenly with the floor of the landing, next to a turned over column and a partially shattered bust lying on the ground.  A hallway extends to the west, past a row of narrow windows and a small table that provides the setting for a vase full of wilted flowers.  Dust swirls about in the columns of light that pour in from the windows, changing directions with every errant draft of wind."
-    ],
-    "paths": [
-      "Obvious exits: west, down"
-    ],
-    "location": "the Marsh Keep",
-    "wayto": {
-      "11717": "down",
-      "11721": "west"
-    },
-    "timeto": {
-      "11717": 0.2,
-      "11721": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      376057
-    ],
-    "image": "rr-marsh_keep-1266356986.png",
-    "image_coords": [
-      975,
-      811,
-      985,
-      821
-    ]
-  }
+  "id": 11720,
+  "title": [
+    "[Marsh Keep, Landing]"
+  ],
+  "description": [
+    "The spiraling staircase ends evenly with the floor of the landing, next to a turned over column and a partially shattered bust lying on the ground.  A hallway extends to the west, past a row of narrow windows and a small table that provides the setting for a vase full of wilted flowers.  Dust swirls about in the columns of light that pour in from the windows, changing directions with every errant draft of wind."
+  ],
+  "paths": [
+    "Obvious exits: west, down"
+  ],
+  "location": "the Marsh Keep",
+  "wayto": {
+    "11717": "down",
+    "11721": "west"
+  },
+  "timeto": {
+    "11717": 0.2,
+    "11721": 0.2
+  },
+  "image": "rr-marsh_keep-1266356986.png",
+  "image_coords": [
+    975,
+    811,
+    985,
+    821
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    376057
+  ]
 }

@@ -1,47 +1,44 @@
 {
-  "checksum": "5a450f30503d7e0091f62a65324b8f32",
-  "room": {
-    "id": 18850,
-    "title": [
-      "[Twilight Hall, Warble's Parlor]"
-    ],
-    "description": [
-      "The west end of the great hall opens up into a bright, airy parlor.  As you step into the room, your eyes are immediately drawn to an ancient elven harp set up on a small dais.  A plush snowcat rug covers the floor in front of a white marble fireplace, and white cushions made of the softest Arachnian silk lie scattered about the room, inviting you to relax and enjoy yourself.  A spiral staircase in one corner leads both upstairs and downstairs."
-    ],
-    "paths": [
-      "Obvious exits: east, up, down"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "18848": "east",
-      "18851": "go krodera door",
-      "18852": "down",
-      "18856": "up"
-    },
-    "timeto": {
-      "18848": 0.2,
-      "18851": 0.2,
-      "18852": 0.2,
-      "18856": 0.2
-    },
-    "tags": [
-      "node",
-      "supernode",
-      "meta:mapname:Wehnimer's Landing - Twilight Hall",
-      "meta:mapshortname:Twilight Hall",
-      "meta:mapcategory:Wehnimer's Landing",
-      "meta:mapcategory:CHE",
-      "meta:che:Twilight Hall"
-    ],
-    "uid": [
-      108004
-    ],
-    "image": "wl-twilight_hall.jpg",
-    "image_coords": [
-      152,
-      444,
-      236,
-      502
-    ]
-  }
+  "id": 18850,
+  "title": [
+    "[Twilight Hall, Warble's Parlor]"
+  ],
+  "description": [
+    "The west end of the great hall opens up into a bright, airy parlor.  As you step into the room, your eyes are immediately drawn to an ancient elven harp set up on a small dais.  A plush snowcat rug covers the floor in front of a white marble fireplace, and white cushions made of the softest Arachnian silk lie scattered about the room, inviting you to relax and enjoy yourself.  A spiral staircase in one corner leads both upstairs and downstairs."
+  ],
+  "paths": [
+    "Obvious exits: east, up, down"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "18848": "east",
+    "18851": "go krodera door",
+    "18852": "down",
+    "18856": "up"
+  },
+  "timeto": {
+    "18848": 0.2,
+    "18851": 0.2,
+    "18852": 0.2,
+    "18856": 0.2
+  },
+  "image": "wl-twilight_hall.jpg",
+  "image_coords": [
+    152,
+    444,
+    236,
+    502
+  ],
+  "tags": [
+    "meta:che:Twilight Hall",
+    "meta:mapcategory:CHE",
+    "meta:mapcategory:Wehnimer's Landing",
+    "meta:mapname:Wehnimer's Landing - Twilight Hall",
+    "meta:mapshortname:Twilight Hall",
+    "node",
+    "supernode"
+  ],
+  "uid": [
+    108004
+  ]
 }

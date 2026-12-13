@@ -1,42 +1,39 @@
 {
-  "checksum": "2795078f4655d2ec8c7c3a1e4358b68f",
-  "room": {
-    "id": 2658,
-    "title": [
-      "[Stairs of Ice]"
-    ],
-    "description": [
-      "The stairs grow more pitched and hazardous with each step.  To each side, sheer walls rise up toward the arched ceiling, their surfaces covered with archaic sigils punctuated with pictographs.  Many of these portray drakes, in a multitude of postures."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Koar's Shrine",
-    "wayto": {
-      "2647": "/rooms/2658/wayto/stringproc-2647.rb",
-      "2659": "/rooms/2658/wayto/stringproc-2659.rb",
-      "2660": "/rooms/2658/wayto/stringproc-2660.rb",
-      "2661": "/rooms/2658/wayto/stringproc-2661.rb"
-    },
-    "timeto": {
-      "2647": 1,
-      "2659": 1,
-      "2660": 1,
-      "2661": 1
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4562019
-    ],
-    "image": "imt-pinefar-1264234799.png",
-    "image_coords": [
-      363,
-      433,
-      373,
-      443
-    ]
-  }
+  "id": 2658,
+  "title": [
+    "[Stairs of Ice]"
+  ],
+  "description": [
+    "The stairs grow more pitched and hazardous with each step.  To each side, sheer walls rise up toward the arched ceiling, their surfaces covered with archaic sigils punctuated with pictographs.  Many of these portray drakes, in a multitude of postures."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Koar's Shrine",
+  "wayto": {
+    "2647": "/rooms/2658/wayto/stringproc-2647.rb",
+    "2659": "/rooms/2658/wayto/stringproc-2659.rb",
+    "2660": "/rooms/2658/wayto/stringproc-2660.rb",
+    "2661": "/rooms/2658/wayto/stringproc-2661.rb"
+  },
+  "timeto": {
+    "2647": 1,
+    "2659": 1,
+    "2660": 1,
+    "2661": 1
+  },
+  "image": "imt-pinefar-1264234799.png",
+  "image_coords": [
+    363,
+    433,
+    373,
+    443
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    4562019
+  ]
 }

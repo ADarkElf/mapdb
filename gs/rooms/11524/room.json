@@ -1,36 +1,33 @@
 {
-  "checksum": "82bdd8e7d53420546ff0fd34183f4776",
-  "room": {
-    "id": 11524,
-    "title": [
-      "[Ruined Dungeon, Cell]"
-    ],
-    "description": [
-      "A few tattered scraps of ticking are scattered in one corner of this dank cell, the final remnants of a rotted bedding pile.  Faint scratch marks can be seen on the wall beside the door, signifying a long-forgotten prisoner's accounting tablet."
-    ],
-    "paths": [
-      "Obvious exits: northwest"
-    ],
-    "location": "the Ruined Tower",
-    "wayto": {
-      "11523": "northwest"
-    },
-    "timeto": {
-      "11523": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      305010
-    ],
-    "image": "rr-maelstrom-1619824696.png",
-    "image_coords": [
-      1061,
-      982,
-      1071,
-      992
-    ]
-  }
+  "id": 11524,
+  "title": [
+    "[Ruined Dungeon, Cell]"
+  ],
+  "description": [
+    "A few tattered scraps of ticking are scattered in one corner of this dank cell, the final remnants of a rotted bedding pile.  Faint scratch marks can be seen on the wall beside the door, signifying a long-forgotten prisoner's accounting tablet."
+  ],
+  "paths": [
+    "Obvious exits: northwest"
+  ],
+  "location": "the Ruined Tower",
+  "wayto": {
+    "11523": "northwest"
+  },
+  "timeto": {
+    "11523": 0.2
+  },
+  "image": "rr-maelstrom-1619824696.png",
+  "image_coords": [
+    1061,
+    982,
+    1071,
+    992
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    305010
+  ]
 }

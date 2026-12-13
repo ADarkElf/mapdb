@@ -1,41 +1,38 @@
 {
-  "checksum": "92c45e431311de03e98b330d02a29419",
-  "room": {
-    "id": 25162,
-    "title": [
-      "[Sanctum of Scales, Courtyard]"
-    ],
-    "description": [
-      "Spiraling from the northwest, a blue-green floor pattern gradually widens to a breadth of two feet, encircling a cluster of medium-height stands.  Half-cracked and empty, colorless eggs cover the platforms, thin flakes of the sun-blanched stone dusting the floor beneath."
-    ],
-    "paths": [
-      "Obvious paths: west, northwest"
-    ],
-    "location": "the shadow of the Sanctum",
-    "climate": "cold, dry",
-    "terrain": "hard, flat",
-    "wayto": {
-      "25161": "west",
-      "25163": "northwest"
-    },
-    "timeto": {
-      "25161": 0.2,
-      "25163": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      4216011
-    ],
-    "image": "SanctumMap-Eiadh-1643825243.png",
-    "image_coords": [
-      553,
-      671,
-      576,
-      695
-    ]
-  }
+  "id": 25162,
+  "title": [
+    "[Sanctum of Scales, Courtyard]"
+  ],
+  "description": [
+    "Spiraling from the northwest, a blue-green floor pattern gradually widens to a breadth of two feet, encircling a cluster of medium-height stands.  Half-cracked and empty, colorless eggs cover the platforms, thin flakes of the sun-blanched stone dusting the floor beneath."
+  ],
+  "paths": [
+    "Obvious paths: west, northwest"
+  ],
+  "location": "the shadow of the Sanctum",
+  "climate": "cold, dry",
+  "terrain": "hard, flat",
+  "wayto": {
+    "25161": "west",
+    "25163": "northwest"
+  },
+  "timeto": {
+    "25161": 0.2,
+    "25163": 0.2
+  },
+  "image": "SanctumMap-Eiadh-1643825243.png",
+  "image_coords": [
+    553,
+    671,
+    576,
+    695
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    4216011
+  ]
 }

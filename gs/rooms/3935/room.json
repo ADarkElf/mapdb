@@ -1,57 +1,54 @@
 {
-  "checksum": "497fcbe4da1bd028aa7054143eee23aa",
-  "room": {
-    "id": 3935,
-    "title": [
-      "[Catacombs, East-West Tunnel]"
-    ],
-    "description": [
-      "A warm gust of air counteracts the dank chill of the tunnel as it blows in from an opening to the north, and through a side passage to the south.  Graves are excavated at close intervals into the walls along the east-west axis of the tunnel here.  Several small streams flow into this room to connect with a larger one running down the center of the floor."
-    ],
-    "paths": [
-      "Obvious exits: north, east, southeast, south, west"
-    ],
-    "location": "the catacombs",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "3934": "west",
-      "3936": "north",
-      "7502": "east",
-      "7503": "southeast",
-      "7505": "south"
-    },
-    "timeto": {
-      "3934": 0.2,
-      "3936": 0.2,
-      "7502": 0.2,
-      "7503": 0.2,
-      "7505": 0.2
-    },
-    "tags": [
-      "blue trafel mushroom",
-      "soft white mushroom",
-      "withered black mushroom",
-      "black hook mushroom",
-      "white hook mushroom",
-      "cave moss",
-      "murdroot",
-      "ironfern root",
-      "bolmara lichen",
-      "meta:forage-sensed",
-      "red trafel mushroom",
-      "wingstem root",
-      "meta:forage-sensed:day:2023-02"
-    ],
-    "uid": [
-      46038
-    ],
-    "image": "wl-catacombs-1264234799.png",
-    "image_coords": [
-      927,
-      1101,
-      937,
-      1111
-    ]
-  }
+  "id": 3935,
+  "title": [
+    "[Catacombs, East-West Tunnel]"
+  ],
+  "description": [
+    "A warm gust of air counteracts the dank chill of the tunnel as it blows in from an opening to the north, and through a side passage to the south.  Graves are excavated at close intervals into the walls along the east-west axis of the tunnel here.  Several small streams flow into this room to connect with a larger one running down the center of the floor."
+  ],
+  "paths": [
+    "Obvious exits: north, east, southeast, south, west"
+  ],
+  "location": "the catacombs",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "3934": "west",
+    "3936": "north",
+    "7502": "east",
+    "7503": "southeast",
+    "7505": "south"
+  },
+  "timeto": {
+    "3934": 0.2,
+    "3936": 0.2,
+    "7502": 0.2,
+    "7503": 0.2,
+    "7505": 0.2
+  },
+  "image": "wl-catacombs-1264234799.png",
+  "image_coords": [
+    927,
+    1101,
+    937,
+    1111
+  ],
+  "tags": [
+    "black hook mushroom",
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "cave moss",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "murdroot",
+    "red trafel mushroom",
+    "soft white mushroom",
+    "white hook mushroom",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    46038
+  ]
 }

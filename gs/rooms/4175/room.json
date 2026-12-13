@@ -1,43 +1,40 @@
 {
-  "checksum": "8a578bcf2f7007159343d5e6231354e5",
-  "room": {
-    "id": 4175,
-    "title": [
-      "[Minion Quarters]"
-    ],
-    "description": [
-      "Heat as from the depths of the underworld assaults you as you enter the room.  The walls look more like they have been melted into this giant cavern.  This room was not cut by the crude carvings of man or elf.  The light of the flickering torch shows off some movement on the ground.  Looking down, you see a heavy mist floating around your feet."
-    ],
-    "paths": [
-      "Obvious exits: east, southeast, southwest, west"
-    ],
-    "location": "the Graveyard",
-    "wayto": {
-      "4176": "west",
-      "4190": "east",
-      "4191": "southeast",
-      "4194": "southwest"
-    },
-    "timeto": {
-      "4176": 0.2,
-      "4190": 0.2,
-      "4191": 0.2,
-      "4194": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      2138132
-    ],
-    "image": "wl-graveyard-1264234799.png",
-    "image_coords": [
-      764,
-      997,
-      774,
-      1007
-    ]
-  }
+  "id": 4175,
+  "title": [
+    "[Minion Quarters]"
+  ],
+  "description": [
+    "Heat as from the depths of the underworld assaults you as you enter the room.  The walls look more like they have been melted into this giant cavern.  This room was not cut by the crude carvings of man or elf.  The light of the flickering torch shows off some movement on the ground.  Looking down, you see a heavy mist floating around your feet."
+  ],
+  "paths": [
+    "Obvious exits: east, southeast, southwest, west"
+  ],
+  "location": "the Graveyard",
+  "wayto": {
+    "4176": "west",
+    "4190": "east",
+    "4191": "southeast",
+    "4194": "southwest"
+  },
+  "timeto": {
+    "4176": 0.2,
+    "4190": 0.2,
+    "4191": 0.2,
+    "4194": 0.2
+  },
+  "image": "wl-graveyard-1264234799.png",
+  "image_coords": [
+    764,
+    997,
+    774,
+    1007
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    2138132
+  ]
 }

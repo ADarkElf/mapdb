@@ -1,31 +1,28 @@
 {
-  "checksum": "3f173e66e85b5d063280ba3d9325581c",
-  "room": {
-    "id": 10905,
-    "title": [
-      "[Glimmera's Windows]"
-    ],
-    "description": [
-      "Cleverly designed displays house windows of all shapes and sizes.  A skylight, nestled high above, casts moonlight upon the various pieces.",
-      "Cleverly designed displays house windows of all shapes and sizes.  A skylight, nestled high above, casts clear light upon the various pieces."
-    ],
-    "paths": [
-      "Obvious exits: west"
-    ],
-    "location": "River's Rest",
-    "wayto": {
-      "10899": "west"
-    },
-    "timeto": {
-      "10899": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      2300003
-    ]
-  }
+  "id": 10905,
+  "title": [
+    "[Glimmera's Windows]"
+  ],
+  "description": [
+    "Cleverly designed displays house windows of all shapes and sizes.  A skylight, nestled high above, casts moonlight upon the various pieces.",
+    "Cleverly designed displays house windows of all shapes and sizes.  A skylight, nestled high above, casts clear light upon the various pieces."
+  ],
+  "paths": [
+    "Obvious exits: west"
+  ],
+  "location": "River's Rest",
+  "wayto": {
+    "10899": "west"
+  },
+  "timeto": {
+    "10899": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    2300003
+  ]
 }

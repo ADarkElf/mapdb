@@ -1,44 +1,41 @@
 {
-  "checksum": "9686cc16f555914100c012362b7fc7fa",
-  "room": {
-    "id": 6179,
-    "title": [
-      "[Hidden Plateau, Ruins]"
-    ],
-    "description": [
-      "Fallen debris blocks the entry to the north, dust-covered and undisturbed.  Faded paintings hang tilted at angles from the walls, their frames bent and warped with time.  The marble bust of an elven male rests on its side on the floor, its base inscribed with archaic runes."
-    ],
-    "paths": [
-      "Obvious paths: east, south, west"
-    ],
-    "location": "The Hidden Plateau",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "6178": "west",
-      "6180": "east",
-      "6186": "south"
-    },
-    "timeto": {
-      "6178": 0.2,
-      "6180": 0.2,
-      "6186": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "agave heart",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      2167031
-    ],
-    "image": "wl-wehntoph-1310775397.png",
-    "image_coords": [
-      343,
-      392,
-      379,
-      428
-    ]
-  }
+  "id": 6179,
+  "title": [
+    "[Hidden Plateau, Ruins]"
+  ],
+  "description": [
+    "Fallen debris blocks the entry to the north, dust-covered and undisturbed.  Faded paintings hang tilted at angles from the walls, their frames bent and warped with time.  The marble bust of an elven male rests on its side on the floor, its base inscribed with archaic runes."
+  ],
+  "paths": [
+    "Obvious paths: east, south, west"
+  ],
+  "location": "The Hidden Plateau",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "6178": "west",
+    "6180": "east",
+    "6186": "south"
+  },
+  "timeto": {
+    "6178": 0.2,
+    "6180": 0.2,
+    "6186": 0.2
+  },
+  "image": "wl-wehntoph-1310775397.png",
+  "image_coords": [
+    343,
+    392,
+    379,
+    428
+  ],
+  "tags": [
+    "agave heart",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    2167031
+  ]
 }

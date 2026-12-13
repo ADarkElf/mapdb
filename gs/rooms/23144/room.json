@@ -1,31 +1,28 @@
 {
-  "checksum": "4b1fafe85ba5e99126644bb37b065d29",
-  "room": {
-    "id": 23144,
-    "title": [
-      "[Annex, Booth]"
-    ],
-    "description": [
-      "You are standing in a secluded alcove facing a wall of small, locked doors.  One of the lockers has been removed for you and placed on a marble counter."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Mist Harbor",
-    "wayto": {
-      "23138": "/rooms/23144/wayto/stringproc-23138.rb"
-    },
-    "timeto": {
-      "23138": 0.2
-    },
-    "tags": [
-      "peer curtain =~ /^\\[Paupers, Annex Lobby\\]$/",
-      "pauperslocker",
-      "meta:locker",
-      "meta:che:paupers:locker"
-    ],
-    "uid": [
-      3215143
-    ]
-  }
+  "id": 23144,
+  "title": [
+    "[Annex, Booth]"
+  ],
+  "description": [
+    "You are standing in a secluded alcove facing a wall of small, locked doors.  One of the lockers has been removed for you and placed on a marble counter."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Mist Harbor",
+  "wayto": {
+    "23138": "/rooms/23144/wayto/stringproc-23138.rb"
+  },
+  "timeto": {
+    "23138": 0.2
+  },
+  "tags": [
+    "meta:che:paupers:locker",
+    "meta:locker",
+    "pauperslocker",
+    "peer curtain =~ /^\\[Paupers, Annex Lobby\\]$/"
+  ],
+  "uid": [
+    3215143
+  ]
 }

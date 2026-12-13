@@ -1,34 +1,31 @@
 {
-  "checksum": "c0022ddac0b10d3c8501a8b6520447b4",
-  "room": {
-    "id": 32962,
-    "title": [
-      "[Lockers, Antechamber]"
-    ],
-    "description": [
-      "A simple wooden chair and a short square table are the only furnishings in this bare room.  The open ceiling shows the warehouse roof high above.  The sounds of workers moving crates in the warehouse below can be easily heard through the thin floors."
-    ],
-    "paths": [
-      "Obvious exits: north"
-    ],
-    "location": "Solhaven",
-    "wayto": {
-      "25690": "go curtained opening",
-      "30754": "go pine door",
-      "32963": "north"
-    },
-    "timeto": {
-      "25690": 0.2,
-      "30754": 0.2,
-      "32963": 0.2
-    },
-    "tags": [
-      "meta:locker annex:Willow Hall",
-      "meta:che:willow_hall:entrance_locker",
-      "meta:che:willow_hall:entrance_annex"
-    ],
-    "uid": [
-      4219467
-    ]
-  }
+  "id": 32962,
+  "title": [
+    "[Lockers, Antechamber]"
+  ],
+  "description": [
+    "A simple wooden chair and a short square table are the only furnishings in this bare room.  The open ceiling shows the warehouse roof high above.  The sounds of workers moving crates in the warehouse below can be easily heard through the thin floors."
+  ],
+  "paths": [
+    "Obvious exits: north"
+  ],
+  "location": "Solhaven",
+  "wayto": {
+    "25690": "go curtained opening",
+    "30754": "go pine door",
+    "32963": "north"
+  },
+  "timeto": {
+    "25690": 0.2,
+    "30754": 0.2,
+    "32963": 0.2
+  },
+  "tags": [
+    "meta:che:willow_hall:entrance_annex",
+    "meta:che:willow_hall:entrance_locker",
+    "meta:locker annex:Willow Hall"
+  ],
+  "uid": [
+    4219467
+  ]
 }

@@ -1,33 +1,30 @@
 {
-  "checksum": "ddadc8bfd55a5dd8c3133be9984ba0e2",
-  "room": {
-    "id": 18253,
-    "title": [
-      "[Lockers, Antechamber]"
-    ],
-    "description": [
-      "A simple wooden chair and a short square table are the only furnishings in this bare room.  The open ceiling shows the warehouse roof high above.  The sounds of workers moving crates in the warehouse below can be easily heard through the thin floors."
-    ],
-    "paths": [
-      "Obvious exits: south"
-    ],
-    "location": "Solhaven",
-    "wayto": {
-      "18248": "south",
-      "35766": "go curtained opening"
-    },
-    "timeto": {
-      "18248": 0.2,
-      "35766": 0.2
-    },
-    "tags": [
-      "pauperslockers",
-      "paupers locker",
-      "meta:locker annex:House of Paupers",
-      "meta:che:paupers:entrance_locker"
-    ],
-    "uid": [
-      4219374
-    ]
-  }
+  "id": 18253,
+  "title": [
+    "[Lockers, Antechamber]"
+  ],
+  "description": [
+    "A simple wooden chair and a short square table are the only furnishings in this bare room.  The open ceiling shows the warehouse roof high above.  The sounds of workers moving crates in the warehouse below can be easily heard through the thin floors."
+  ],
+  "paths": [
+    "Obvious exits: south"
+  ],
+  "location": "Solhaven",
+  "wayto": {
+    "18248": "south",
+    "35766": "go curtained opening"
+  },
+  "timeto": {
+    "18248": 0.2,
+    "35766": 0.2
+  },
+  "tags": [
+    "meta:che:paupers:entrance_locker",
+    "meta:locker annex:House of Paupers",
+    "paupers locker",
+    "pauperslockers"
+  ],
+  "uid": [
+    4219374
+  ]
 }

@@ -1,50 +1,47 @@
 {
-  "checksum": "a7798e1d9352403ed7235f1156b86db9",
-  "room": {
-    "id": 3423,
-    "title": [
-      "[Icemule Hall, Courtyard]"
-    ],
-    "description": [
-      "A long cobblestone walkway winds through the courtyard, its surface glossy with the sheen of ice.  Lofty pine trees tower high overhead, their boughs low with the weight of new fallen snow.  A multitude of iceblossoms peek out from beneath the trees, brightening the landscape with a riot of color.  At the foot of the walkway is a sprawling oak building, its eaves draped in dripping icicles.  Cobblestone steps lead up to a set of rounded oak doors."
-    ],
-    "paths": [
-      "Obvious paths: out"
-    ],
-    "location": "Icemule Trace",
-    "climate": "cold, dry",
-    "terrain": "hard, flat",
-    "wayto": {
-      "3231": "out",
-      "26816": "go doors",
-      "30709": "/rooms/3423/wayto/stringproc-30709.rb"
-    },
-    "timeto": {
-      "3231": 0.2,
-      "26816": 0.2,
-      "30709": "/rooms/3423/timeto/stringproc-30709.rb"
-    },
-    "tags": [
-      "meta:mapname:Icemule Trace - Icemule Hall (PRO Hall)",
-      "meta:mapshortname:Icemule Hall (PRO Hall)",
-      "meta:mapcategory:Icemule Trace",
-      "mho hall",
-      "urchin-access",
-      "urchin guide townhall",
-      "townhall",
-      "calmintha flower",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2023-01"
-    ],
-    "uid": [
-      855002
-    ],
-    "image": "imt-pro_hall-1512642391.png",
-    "image_coords": [
-      421,
-      483,
-      550,
-      536
-    ]
-  }
+  "id": 3423,
+  "title": [
+    "[Icemule Hall, Courtyard]"
+  ],
+  "description": [
+    "A long cobblestone walkway winds through the courtyard, its surface glossy with the sheen of ice.  Lofty pine trees tower high overhead, their boughs low with the weight of new fallen snow.  A multitude of iceblossoms peek out from beneath the trees, brightening the landscape with a riot of color.  At the foot of the walkway is a sprawling oak building, its eaves draped in dripping icicles.  Cobblestone steps lead up to a set of rounded oak doors."
+  ],
+  "paths": [
+    "Obvious paths: out"
+  ],
+  "location": "Icemule Trace",
+  "climate": "cold, dry",
+  "terrain": "hard, flat",
+  "wayto": {
+    "3231": "out",
+    "26816": "go doors",
+    "30709": "/rooms/3423/wayto/stringproc-30709.rb"
+  },
+  "timeto": {
+    "3231": 0.2,
+    "26816": 0.2,
+    "30709": "/rooms/3423/timeto/stringproc-30709.rb"
+  },
+  "image": "imt-pro_hall-1512642391.png",
+  "image_coords": [
+    421,
+    483,
+    550,
+    536
+  ],
+  "tags": [
+    "calmintha flower",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "meta:mapcategory:Icemule Trace",
+    "meta:mapname:Icemule Trace - Icemule Hall (PRO Hall)",
+    "meta:mapshortname:Icemule Hall (PRO Hall)",
+    "mho hall",
+    "townhall",
+    "urchin guide townhall",
+    "urchin-access"
+  ],
+  "uid": [
+    855002
+  ]
 }

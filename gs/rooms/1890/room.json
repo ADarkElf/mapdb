@@ -1,34 +1,31 @@
 {
-  "checksum": "84ffc761e31ba143aa95d2013748af7b",
-  "room": {
-    "id": 1890,
-    "title": [
-      "[Company Store, Jeweler]"
-    ],
-    "description": [
-      "Everything in the room shines and sparkles in the light.  Even the simple counter manages a fine reflection in its polished glass face.  Your only hint of an actual workplace is a small desk near the back that has a few carefully placed jeweler's tools upon it."
-    ],
-    "paths": [
-      "Obvious exits: east, out"
-    ],
-    "location": "the town of Kharam-Dzu",
-    "wayto": {
-      "1884": "out",
-      "1891": "east",
-      "30715": "/rooms/1890/wayto/stringproc-30715.rb"
-    },
-    "timeto": {
-      "1884": 0.2,
-      "1891": 0.2,
-      "30715": "/rooms/1890/timeto/stringproc-30715.rb"
-    },
-    "tags": [
-      "gemshop",
-      "urchin-access",
-      "urchin guide gemshop"
-    ],
-    "uid": [
-      3003096
-    ]
-  }
+  "id": 1890,
+  "title": [
+    "[Company Store, Jeweler]"
+  ],
+  "description": [
+    "Everything in the room shines and sparkles in the light.  Even the simple counter manages a fine reflection in its polished glass face.  Your only hint of an actual workplace is a small desk near the back that has a few carefully placed jeweler's tools upon it."
+  ],
+  "paths": [
+    "Obvious exits: east, out"
+  ],
+  "location": "the town of Kharam-Dzu",
+  "wayto": {
+    "1884": "out",
+    "1891": "east",
+    "30715": "/rooms/1890/wayto/stringproc-30715.rb"
+  },
+  "timeto": {
+    "1884": 0.2,
+    "1891": 0.2,
+    "30715": "/rooms/1890/timeto/stringproc-30715.rb"
+  },
+  "tags": [
+    "gemshop",
+    "urchin guide gemshop",
+    "urchin-access"
+  ],
+  "uid": [
+    3003096
+  ]
 }

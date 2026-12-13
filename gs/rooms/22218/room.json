@@ -1,65 +1,62 @@
 {
-  "checksum": "544133d1e0fd4ef950c7a32dfacd7b40",
-  "room": {
-    "id": 22218,
-    "title": [
-      "[Miasmal Forest, Spectral Mist]"
-    ],
-    "description": [
-      "Weeds, black and slick with some singularly foul form of rot, grow thick in the malodorous bogs that line the twisting trails.  The bone-grey fog eddies slowly through the bent, skeletal trees.  The listless breeze is tainted with the stink of decay."
-    ],
-    "paths": [
-      "Obvious paths: north, southeast, southwest"
-    ],
-    "location": "the Miasmal Forest",
-    "climate": "cold, damp",
-    "terrain": "muddy wetlands",
-    "wayto": {
-      "11612": "/rooms/22218/wayto/stringproc-11612.rb",
-      "11617": "/rooms/22218/wayto/stringproc-11617.rb",
-      "11618": "/rooms/22218/wayto/stringproc-11618.rb",
-      "11630": "/rooms/22218/wayto/stringproc-11630.rb",
-      "11633": "north",
-      "16122": "southwest"
-    },
-    "timeto": {
-      "11612": 1,
-      "11617": 1,
-      "11618": 0.8,
-      "11630": 0.4,
-      "11633": 0.2,
-      "16122": 0.2
-    },
-    "tags": [
-      "aloeas stem",
-      "soft white mushroom",
-      "withered black mushroom",
-      "blue trafel mushroom",
-      "wild gooseberry",
-      "stalk of cattail",
-      "small wild rose",
-      "mistweed",
-      "murdroot",
-      "wavepetal blossom",
-      "sunburst blossom",
-      "bolmara lichen",
-      "talneo root",
-      "wingstem root",
-      "meta:forage-sensed",
-      "white hook mushroom",
-      "broken twig",
-      "meta:forage-sensed:night:2026-01",
-      "meta:forage-sensed:day:2026-01"
-    ],
-    "uid": [
-      5003039
-    ],
-    "image": "rr-maelstrom-1619824696.png",
-    "image_coords": [
-      528,
-      472,
-      537,
-      479
-    ]
-  }
+  "id": 22218,
+  "title": [
+    "[Miasmal Forest, Spectral Mist]"
+  ],
+  "description": [
+    "Weeds, black and slick with some singularly foul form of rot, grow thick in the malodorous bogs that line the twisting trails.  The bone-grey fog eddies slowly through the bent, skeletal trees.  The listless breeze is tainted with the stink of decay."
+  ],
+  "paths": [
+    "Obvious paths: north, southeast, southwest"
+  ],
+  "location": "the Miasmal Forest",
+  "climate": "cold, damp",
+  "terrain": "muddy wetlands",
+  "wayto": {
+    "11612": "/rooms/22218/wayto/stringproc-11612.rb",
+    "11617": "/rooms/22218/wayto/stringproc-11617.rb",
+    "11618": "/rooms/22218/wayto/stringproc-11618.rb",
+    "11630": "/rooms/22218/wayto/stringproc-11630.rb",
+    "11633": "north",
+    "16122": "southwest"
+  },
+  "timeto": {
+    "11612": 1,
+    "11617": 1,
+    "11618": 0.8,
+    "11630": 0.4,
+    "11633": 0.2,
+    "16122": 0.2
+  },
+  "image": "rr-maelstrom-1619824696.png",
+  "image_coords": [
+    528,
+    472,
+    537,
+    479
+  ],
+  "tags": [
+    "aloeas stem",
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "broken twig",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2026-01",
+    "meta:forage-sensed:night:2026-01",
+    "mistweed",
+    "murdroot",
+    "small wild rose",
+    "soft white mushroom",
+    "stalk of cattail",
+    "sunburst blossom",
+    "talneo root",
+    "wavepetal blossom",
+    "white hook mushroom",
+    "wild gooseberry",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    5003039
+  ]
 }

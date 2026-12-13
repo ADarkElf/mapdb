@@ -1,40 +1,37 @@
 {
-  "checksum": "15f363c6b71ca5833a87400250568282",
-  "room": {
-    "id": 16759,
-    "title": [
-      "[Temple Wyneb, Effluentorium]"
-    ],
-    "description": [
-      "Thick streams enter this room from both the east and the west, meeting in the center where they tumble into a deep sinkhole set against the southern wall.  You cannot see any bottom to the pool, though the roiling water makes it difficult to see much of anything."
-    ],
-    "paths": [
-      "Obvious exits: east, west"
-    ],
-    "location": "Temple Wyneb",
-    "wayto": {
-      "16758": "go pool",
-      "16764": "west",
-      "16765": "east"
-    },
-    "timeto": {
-      "16758": 0.2,
-      "16764": 0.2,
-      "16765": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      13300075
-    ],
-    "image": "en-skull-1264234799.png",
-    "image_coords": [
-      662,
-      681,
-      672,
-      691
-    ]
-  }
+  "id": 16759,
+  "title": [
+    "[Temple Wyneb, Effluentorium]"
+  ],
+  "description": [
+    "Thick streams enter this room from both the east and the west, meeting in the center where they tumble into a deep sinkhole set against the southern wall.  You cannot see any bottom to the pool, though the roiling water makes it difficult to see much of anything."
+  ],
+  "paths": [
+    "Obvious exits: east, west"
+  ],
+  "location": "Temple Wyneb",
+  "wayto": {
+    "16758": "go pool",
+    "16764": "west",
+    "16765": "east"
+  },
+  "timeto": {
+    "16758": 0.2,
+    "16764": 0.2,
+    "16765": 0.2
+  },
+  "image": "en-skull-1264234799.png",
+  "image_coords": [
+    662,
+    681,
+    672,
+    691
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    13300075
+  ]
 }

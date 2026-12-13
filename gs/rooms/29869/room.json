@@ -1,75 +1,72 @@
 {
-  "checksum": "48dafe8fb3424ffa8cf237bfd8b8600e",
-  "room": {
-    "id": 29869,
-    "title": [
-      "[Cold River, Thoroughfare]"
-    ],
-    "description": [
-      "A ramshackle tavern of raw pine presides over the stretch of roadway, the space before its burled wooden doors heavily trodden by countless small feet.  Its swinging sign is painted with a blunt-looking fist.  Several spent ale barrels sit beneath the eaves of the low, sloping roof, tracings of rime glistening on the wood in the aurora's light.  The lazy laughter of rushing water from the west is almost drowned out by the noise from the village center nearby."
-    ],
-    "paths": [
-      "Obvious paths: north, northeast, southeast, west, northwest"
-    ],
-    "location": "the Hinterwilds",
-    "climate": "snowy, arctic",
-    "terrain": "plain dirt",
-    "wayto": {
-      "3668": "/rooms/29869/wayto/stringproc-3668.rb",
-      "29867": "west",
-      "29868": "southeast",
-      "29870": "north",
-      "29871": "northwest",
-      "29872": "northeast",
-      "29877": "go tavern",
-      "31083": "/rooms/29869/wayto/stringproc-31083.rb",
-      "35783": "go stone path"
-    },
-    "timeto": {
-      "3668": "/rooms/29869/timeto/stringproc-3668.rb",
-      "29867": 0.2,
-      "29868": 0.2,
-      "29870": 0.2,
-      "29871": 0.2,
-      "29872": 0.2,
-      "29877": 0.2,
-      "31083": 0.2,
-      "35783": 0.2
-    },
-    "tags": [
-      "sassafras leaf",
-      "sweetfern stalk",
-      "red lichen",
-      "gok nut",
-      "manroot stalk",
-      "angelica root",
-      "valerian root",
-      "pennyroyal stem",
-      "wyrmwood bark",
-      "daggit root",
-      "arctic moss",
-      "tundra grass",
-      "frostweed",
-      "frostflower",
-      "orange rowanberry",
-      "murdroot",
-      "ironfern root",
-      "wingstem root",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2023-01",
-      "meta:fwi:teleport",
-      "feverfew stalk",
-      "meta:forage-sensed:day:2025-03"
-    ],
-    "uid": [
-      7503202
-    ],
-    "image": "imt-Hinterwilds-1651886165.jpg",
-    "image_coords": [
-      502,
-      1065,
-      517,
-      1081
-    ]
-  }
+  "id": 29869,
+  "title": [
+    "[Cold River, Thoroughfare]"
+  ],
+  "description": [
+    "A ramshackle tavern of raw pine presides over the stretch of roadway, the space before its burled wooden doors heavily trodden by countless small feet.  Its swinging sign is painted with a blunt-looking fist.  Several spent ale barrels sit beneath the eaves of the low, sloping roof, tracings of rime glistening on the wood in the aurora's light.  The lazy laughter of rushing water from the west is almost drowned out by the noise from the village center nearby."
+  ],
+  "paths": [
+    "Obvious paths: north, northeast, southeast, west, northwest"
+  ],
+  "location": "the Hinterwilds",
+  "climate": "snowy, arctic",
+  "terrain": "plain dirt",
+  "wayto": {
+    "3668": "/rooms/29869/wayto/stringproc-3668.rb",
+    "29867": "west",
+    "29868": "southeast",
+    "29870": "north",
+    "29871": "northwest",
+    "29872": "northeast",
+    "29877": "go tavern",
+    "31083": "/rooms/29869/wayto/stringproc-31083.rb",
+    "35783": "go stone path"
+  },
+  "timeto": {
+    "3668": "/rooms/29869/timeto/stringproc-3668.rb",
+    "29867": 0.2,
+    "29868": 0.2,
+    "29870": 0.2,
+    "29871": 0.2,
+    "29872": 0.2,
+    "29877": 0.2,
+    "31083": 0.2,
+    "35783": 0.2
+  },
+  "image": "imt-Hinterwilds-1651886165.jpg",
+  "image_coords": [
+    502,
+    1065,
+    517,
+    1081
+  ],
+  "tags": [
+    "angelica root",
+    "arctic moss",
+    "daggit root",
+    "feverfew stalk",
+    "frostflower",
+    "frostweed",
+    "gok nut",
+    "ironfern root",
+    "manroot stalk",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-03",
+    "meta:forage-sensed:night:2023-01",
+    "meta:fwi:teleport",
+    "murdroot",
+    "orange rowanberry",
+    "pennyroyal stem",
+    "red lichen",
+    "sassafras leaf",
+    "sweetfern stalk",
+    "tundra grass",
+    "valerian root",
+    "wingstem root",
+    "wyrmwood bark"
+  ],
+  "uid": [
+    7503202
+  ]
 }

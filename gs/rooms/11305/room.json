@@ -1,38 +1,35 @@
 {
-  "checksum": "39cc60a5a5380fc39e06a86be8956301",
-  "room": {
-    "id": 11305,
-    "title": [
-      "[Alchemist, Secret Tunnel]"
-    ],
-    "description": [
-      "Stone tiles and grey brick walls give way to packed earth at this bend in the tunnel, and the floor slopes subtly downward as it continues to the east.  Red-spotted lichen grows along the wooden supports, slowly weakening them against the indefatigable pressure of the earth."
-    ],
-    "paths": [
-      "Obvious exits: east, northwest"
-    ],
-    "location": "the Citadel",
-    "wayto": {
-      "11304": "northwest",
-      "11306": "east"
-    },
-    "timeto": {
-      "11304": 0.2,
-      "11306": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      377125
-    ],
-    "image": "rr-citadel-1717856937.png",
-    "image_coords": [
-      846,
-      1057,
-      856,
-      1067
-    ]
-  }
+  "id": 11305,
+  "title": [
+    "[Alchemist, Secret Tunnel]"
+  ],
+  "description": [
+    "Stone tiles and grey brick walls give way to packed earth at this bend in the tunnel, and the floor slopes subtly downward as it continues to the east.  Red-spotted lichen grows along the wooden supports, slowly weakening them against the indefatigable pressure of the earth."
+  ],
+  "paths": [
+    "Obvious exits: east, northwest"
+  ],
+  "location": "the Citadel",
+  "wayto": {
+    "11304": "northwest",
+    "11306": "east"
+  },
+  "timeto": {
+    "11304": 0.2,
+    "11306": 0.2
+  },
+  "image": "rr-citadel-1717856937.png",
+  "image_coords": [
+    846,
+    1057,
+    856,
+    1067
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    377125
+  ]
 }

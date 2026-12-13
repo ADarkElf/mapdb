@@ -1,41 +1,38 @@
 {
-  "checksum": "13c048e3f0503fd999e07088d71d8eec",
-  "room": {
-    "id": 11115,
-    "title": [
-      "[Krol Ship, Forecastle]"
-    ],
-    "description": [
-      "The deck here is elevated from the main deck to provide a tactical advantage to the sailors during boardings.  From here most of the river can be viewed, as well as most of the cove to the south."
-    ],
-    "paths": [
-      "Obvious paths: down"
-    ],
-    "location": "the Sea Caves",
-    "climate": "freshwater",
-    "terrain": "hard, flat",
-    "wayto": {
-      "11114": "down",
-      "11116": "climb bowsprit"
-    },
-    "timeto": {
-      "11114": 0.2,
-      "11116": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      26006
-    ],
-    "image": "rr-rivers_rest-1618766733.png",
-    "image_coords": [
-      4071,
-      1714,
-      4094,
-      1736
-    ]
-  }
+  "id": 11115,
+  "title": [
+    "[Krol Ship, Forecastle]"
+  ],
+  "description": [
+    "The deck here is elevated from the main deck to provide a tactical advantage to the sailors during boardings.  From here most of the river can be viewed, as well as most of the cove to the south."
+  ],
+  "paths": [
+    "Obvious paths: down"
+  ],
+  "location": "the Sea Caves",
+  "climate": "freshwater",
+  "terrain": "hard, flat",
+  "wayto": {
+    "11114": "down",
+    "11116": "climb bowsprit"
+  },
+  "timeto": {
+    "11114": 0.2,
+    "11116": 0.2
+  },
+  "image": "rr-rivers_rest-1618766733.png",
+  "image_coords": [
+    4071,
+    1714,
+    4094,
+    1736
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    26006
+  ]
 }

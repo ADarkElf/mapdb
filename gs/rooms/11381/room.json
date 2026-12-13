@@ -1,38 +1,35 @@
 {
-  "checksum": "f6a5b411d20af2caff3a2941ddf5731c",
-  "room": {
-    "id": 11381,
-    "title": [
-      "[Citadel, Hallway]"
-    ],
-    "description": [
-      "The oak paneling of the hallway has decayed into sawdust in several areas revealing the grey stone of the walls beneath.  As you walk down this hallway, your feet make a soft shuffling noise in the sawdust that has fallen to the floor."
-    ],
-    "paths": [
-      "Obvious exits: north, west"
-    ],
-    "location": "the Citadel",
-    "wayto": {
-      "11376": "north",
-      "11380": "west"
-    },
-    "timeto": {
-      "11376": 0.2,
-      "11380": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      377029
-    ],
-    "image": "rr-citadel-1717856937.png",
-    "image_coords": [
-      347,
-      1343,
-      357,
-      1353
-    ]
-  }
+  "id": 11381,
+  "title": [
+    "[Citadel, Hallway]"
+  ],
+  "description": [
+    "The oak paneling of the hallway has decayed into sawdust in several areas revealing the grey stone of the walls beneath.  As you walk down this hallway, your feet make a soft shuffling noise in the sawdust that has fallen to the floor."
+  ],
+  "paths": [
+    "Obvious exits: north, west"
+  ],
+  "location": "the Citadel",
+  "wayto": {
+    "11376": "north",
+    "11380": "west"
+  },
+  "timeto": {
+    "11376": 0.2,
+    "11380": 0.2
+  },
+  "image": "rr-citadel-1717856937.png",
+  "image_coords": [
+    347,
+    1343,
+    357,
+    1353
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    377029
+  ]
 }

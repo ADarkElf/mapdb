@@ -1,39 +1,36 @@
 {
-  "checksum": "6b036c68e78a8a9c0d1965b0cfd71307",
-  "room": {
-    "id": 36124,
-    "title": [
-      "[House Arcane, Storage Vault]"
-    ],
-    "description": [
-      "Dim lighting is provided by small oil lamps affixed to the walls.  The walls, floor, and ceiling are made of inlaid ora, which seems to absorb and muffle all sound.  Built into the rear wall is a series of strongboxes for use by House members."
-    ],
-    "paths": [
-      "Obvious exits: north"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "36123": "go steel door",
-      "36125": "north",
-      "36126": "go curtained opening"
-    },
-    "timeto": {
-      "36123": 0.2,
-      "36125": 0.2,
-      "36126": 0.2
-    },
-    "tags": [
-      "meta:che:arcane_masters:entrance_locker"
-    ],
-    "uid": [
-      105007
-    ],
-    "image": "wl-house_arcane-1765480679.png",
-    "image_coords": [
-      400,
-      1301,
-      481,
-      1383
-    ]
-  }
+  "id": 36124,
+  "title": [
+    "[House Arcane, Storage Vault]"
+  ],
+  "description": [
+    "Dim lighting is provided by small oil lamps affixed to the walls.  The walls, floor, and ceiling are made of inlaid ora, which seems to absorb and muffle all sound.  Built into the rear wall is a series of strongboxes for use by House members."
+  ],
+  "paths": [
+    "Obvious exits: north"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "36123": "go steel door",
+    "36125": "north",
+    "36126": "go curtained opening"
+  },
+  "timeto": {
+    "36123": 0.2,
+    "36125": 0.2,
+    "36126": 0.2
+  },
+  "image": "wl-house_arcane-1765480679.png",
+  "image_coords": [
+    400,
+    1301,
+    481,
+    1383
+  ],
+  "tags": [
+    "meta:che:arcane_masters:entrance_locker"
+  ],
+  "uid": [
+    105007
+  ]
 }

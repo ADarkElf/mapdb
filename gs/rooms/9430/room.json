@@ -1,59 +1,56 @@
 {
-  "checksum": "6be2ea91d20f07cc4b7910c2a067d931",
-  "room": {
-    "id": 9430,
-    "title": [
-      "[Zul Logoth, Sapphire Tunnel]"
-    ],
-    "description": [
-      "A chainmail-clad dwarven guard lounges against the western wall, his posture indicating a lack of attention.  His eyes, however, dart to and fro, scanning each person as he or she wanders through the stone arch just to the south.  He seems to know them all by name, and they give him nods of recognition or brief smiles in a most respectful manner.  The young ones, in particular, seemed somewhat awed by this dwarf.  They deferentially intone, \"Hello, sir,\" as they pass."
-    ],
-    "paths": [
-      "Obvious exits: north, east"
-    ],
-    "location": "the tunnels and caverns of Zul Logoth",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "998": "north",
-      "16917": "east",
-      "30712": "/rooms/9430/wayto/stringproc-30712.rb",
-      "33914": "go arch"
-    },
-    "timeto": {
-      "998": 0.2,
-      "16917": 0.2,
-      "30712": "/rooms/9430/timeto/stringproc-30712.rb",
-      "33914": 0.2
-    },
-    "tags": [
-      "soft white mushroom",
-      "withered black mushroom",
-      "daggerstalk mushroom",
-      "flathead mushroom",
-      "genkew mushroom",
-      "blue trafel mushroom",
-      "pepperthorn root",
-      "murdroot",
-      "ironfern root",
-      "bolmara lichen",
-      "meta:forage-sensed",
-      "urchin guide guard",
-      "urchin-access",
-      "guard",
-      "wingstem root",
-      "meta:forage-sensed:day:2023-02",
-      "meta:forage-sensed:night:2023-02"
-    ],
-    "uid": [
-      13006036
-    ],
-    "image": "en-zul_logoth-1639816187.png",
-    "image_coords": [
-      1018,
-      713,
-      1038,
-      733
-    ]
-  }
+  "id": 9430,
+  "title": [
+    "[Zul Logoth, Sapphire Tunnel]"
+  ],
+  "description": [
+    "A chainmail-clad dwarven guard lounges against the western wall, his posture indicating a lack of attention.  His eyes, however, dart to and fro, scanning each person as he or she wanders through the stone arch just to the south.  He seems to know them all by name, and they give him nods of recognition or brief smiles in a most respectful manner.  The young ones, in particular, seemed somewhat awed by this dwarf.  They deferentially intone, \"Hello, sir,\" as they pass."
+  ],
+  "paths": [
+    "Obvious exits: north, east"
+  ],
+  "location": "the tunnels and caverns of Zul Logoth",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "998": "north",
+    "16917": "east",
+    "30712": "/rooms/9430/wayto/stringproc-30712.rb",
+    "33914": "go arch"
+  },
+  "timeto": {
+    "998": 0.2,
+    "16917": 0.2,
+    "30712": "/rooms/9430/timeto/stringproc-30712.rb",
+    "33914": 0.2
+  },
+  "image": "en-zul_logoth-1639816187.png",
+  "image_coords": [
+    1018,
+    713,
+    1038,
+    733
+  ],
+  "tags": [
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "daggerstalk mushroom",
+    "flathead mushroom",
+    "genkew mushroom",
+    "guard",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "meta:forage-sensed:night:2023-02",
+    "murdroot",
+    "pepperthorn root",
+    "soft white mushroom",
+    "urchin guide guard",
+    "urchin-access",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    13006036
+  ]
 }

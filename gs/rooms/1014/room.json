@@ -1,43 +1,40 @@
 {
-  "checksum": "7ac5d3f03dfecad1d463e9b871e84daf",
-  "room": {
-    "id": 1014,
-    "title": [
-      "[Pass, Entrance]"
-    ],
-    "description": [
-      "A small pass winds around the mountain to the east.  Groups led by dwarven guides appear and disappear around the corner of the pass towards Ta'Illistim and other eastern cities.  Travelers gather around preparing for the trek, while others are resting after a long trip."
-    ],
-    "paths": [
-      "Obvious exits: east, northwest"
-    ],
-    "location": "Khazar's Hold",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "1013": "east",
-      "1015": "northwest"
-    },
-    "timeto": {
-      "1013": 0.2,
-      "1015": 0.2
-    },
-    "tags": [
-      "ironfern root",
-      "bolmara lichen",
-      "meta:forage-sensed",
-      "wingstem root",
-      "meta:forage-sensed:night:2023-02"
-    ],
-    "uid": [
-      13002021
-    ],
-    "image": "en-zul_logoth-1639816187.png",
-    "image_coords": [
-      162,
-      488,
-      172,
-      498
-    ]
-  }
+  "id": 1014,
+  "title": [
+    "[Pass, Entrance]"
+  ],
+  "description": [
+    "A small pass winds around the mountain to the east.  Groups led by dwarven guides appear and disappear around the corner of the pass towards Ta'Illistim and other eastern cities.  Travelers gather around preparing for the trek, while others are resting after a long trip."
+  ],
+  "paths": [
+    "Obvious exits: east, northwest"
+  ],
+  "location": "Khazar's Hold",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "1013": "east",
+    "1015": "northwest"
+  },
+  "timeto": {
+    "1013": 0.2,
+    "1015": 0.2
+  },
+  "image": "en-zul_logoth-1639816187.png",
+  "image_coords": [
+    162,
+    488,
+    172,
+    498
+  ],
+  "tags": [
+    "bolmara lichen",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-02",
+    "wingstem root"
+  ],
+  "uid": [
+    13002021
+  ]
 }

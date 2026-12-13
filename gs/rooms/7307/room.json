@@ -1,49 +1,46 @@
 {
-  "checksum": "bd103e3c37cef5b450599f858dd56997",
-  "room": {
-    "id": 7307,
-    "title": [
-      "[Graveyard, Burial Mound]"
-    ],
-    "description": [
-      "Your eyes adjust to the semi-darkness as a pale shaft of light filters through the tiny natural chimney in the domed roof of the curved chamber.  You see no signs of life yet low, unearthly murmurings, vague rustlings and flickers of faint lights swirl about you.  The only reality you are sure of is the dull thud of your footsteps on the earthern floor, echoing off the packed dirt walls."
-    ],
-    "paths": [
-      "Obvious exits: east, west"
-    ],
-    "location": "the Graveyard",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "7206": "climb chimney",
-      "7306": "west",
-      "7308": "east"
-    },
-    "timeto": {
-      "7206": 0.2,
-      "7306": 0.2,
-      "7308": 0.2
-    },
-    "tags": [
-      "wolifrew lichen",
-      "withered black mushroom",
-      "cave moss",
-      "murdroot",
-      "ironfern root",
-      "wingstem root",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2024-01",
-      "meta:forage-sensed:day:2025-02"
-    ],
-    "uid": [
-      18030
-    ],
-    "image": "wl-graveyard-1264234799.png",
-    "image_coords": [
-      696,
-      333,
-      706,
-      343
-    ]
-  }
+  "id": 7307,
+  "title": [
+    "[Graveyard, Burial Mound]"
+  ],
+  "description": [
+    "Your eyes adjust to the semi-darkness as a pale shaft of light filters through the tiny natural chimney in the domed roof of the curved chamber.  You see no signs of life yet low, unearthly murmurings, vague rustlings and flickers of faint lights swirl about you.  The only reality you are sure of is the dull thud of your footsteps on the earthern floor, echoing off the packed dirt walls."
+  ],
+  "paths": [
+    "Obvious exits: east, west"
+  ],
+  "location": "the Graveyard",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "7206": "climb chimney",
+    "7306": "west",
+    "7308": "east"
+  },
+  "timeto": {
+    "7206": 0.2,
+    "7306": 0.2,
+    "7308": 0.2
+  },
+  "image": "wl-graveyard-1264234799.png",
+  "image_coords": [
+    696,
+    333,
+    706,
+    343
+  ],
+  "tags": [
+    "cave moss",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "meta:forage-sensed:night:2024-01",
+    "murdroot",
+    "wingstem root",
+    "withered black mushroom",
+    "wolifrew lichen"
+  ],
+  "uid": [
+    18030
+  ]
 }

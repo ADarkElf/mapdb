@@ -1,38 +1,35 @@
 {
-  "checksum": "93ce5b41f83e0d13d330588e627758a0",
-  "room": {
-    "id": 114,
-    "title": [
-      "[Temple Wyneb, Calvaria]"
-    ],
-    "description": [
-      "Dark streaks run down the wall like crooked fingers.  A shallow groove has been worn into the center of the floor by years of shuffling feet, and even the dust seems to prefer settling to one side or another."
-    ],
-    "paths": [
-      "Obvious exits: southeast, northwest"
-    ],
-    "location": "Temple Wyneb",
-    "wayto": {
-      "113": "northwest",
-      "115": "southeast"
-    },
-    "timeto": {
-      "113": 0.2,
-      "115": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      13300028
-    ],
-    "image": "en-skull-1264234799.png",
-    "image_coords": [
-      530,
-      654,
-      540,
-      664
-    ]
-  }
+  "id": 114,
+  "title": [
+    "[Temple Wyneb, Calvaria]"
+  ],
+  "description": [
+    "Dark streaks run down the wall like crooked fingers.  A shallow groove has been worn into the center of the floor by years of shuffling feet, and even the dust seems to prefer settling to one side or another."
+  ],
+  "paths": [
+    "Obvious exits: southeast, northwest"
+  ],
+  "location": "Temple Wyneb",
+  "wayto": {
+    "113": "northwest",
+    "115": "southeast"
+  },
+  "timeto": {
+    "113": 0.2,
+    "115": 0.2
+  },
+  "image": "en-skull-1264234799.png",
+  "image_coords": [
+    530,
+    654,
+    540,
+    664
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    13300028
+  ]
 }

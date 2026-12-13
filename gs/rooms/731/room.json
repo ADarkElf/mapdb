@@ -1,46 +1,43 @@
 {
-  "checksum": "403c42a081bd18797899b9d7913e66fd",
-  "room": {
-    "id": 731,
-    "title": [
-      "[Ta'Illistim, Mzaarine Bazaar]"
-    ],
-    "description": [
-      "Vibrant silk awnings project from cozy ivied buildings, nestled away from the cobblestone bazaar.  Tree-lined walkways pass through florid gardens leading to their closed doors.  The air is perfumed with the delightful blend of freesia and roses.",
-      "Vibrant silk awnings project from cozy ivied buildings, nestled away from the cobblestone bazaar.  Tree-lined walkways pass through florid gardens leading to their brightly painted doors.  The air is perfumed with the delightful blend of freesia and roses."
-    ],
-    "paths": [
-      "Obvious paths: west, northwest"
-    ],
-    "location": "Ta'Illistim",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "730": "west",
-      "733": "northwest",
-      "16930": "go simple shop",
-      "24257": "go limestone shop"
-    },
-    "timeto": {
-      "730": 0.2,
-      "733": 0.2,
-      "16930": 0.2,
-      "24257": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      737003
-    ],
-    "image": "en-ta_illistim-new.jpg",
-    "image_coords": [
-      1523,
-      668,
-      1539,
-      684
-    ]
-  }
+  "id": 731,
+  "title": [
+    "[Ta'Illistim, Mzaarine Bazaar]"
+  ],
+  "description": [
+    "Vibrant silk awnings project from cozy ivied buildings, nestled away from the cobblestone bazaar.  Tree-lined walkways pass through florid gardens leading to their closed doors.  The air is perfumed with the delightful blend of freesia and roses.",
+    "Vibrant silk awnings project from cozy ivied buildings, nestled away from the cobblestone bazaar.  Tree-lined walkways pass through florid gardens leading to their brightly painted doors.  The air is perfumed with the delightful blend of freesia and roses."
+  ],
+  "paths": [
+    "Obvious paths: west, northwest"
+  ],
+  "location": "Ta'Illistim",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "730": "west",
+    "733": "northwest",
+    "16930": "go simple shop",
+    "24257": "go limestone shop"
+  },
+  "timeto": {
+    "730": 0.2,
+    "733": 0.2,
+    "16930": 0.2,
+    "24257": 0.2
+  },
+  "image": "en-ta_illistim-new.jpg",
+  "image_coords": [
+    1523,
+    668,
+    1539,
+    684
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    737003
+  ]
 }

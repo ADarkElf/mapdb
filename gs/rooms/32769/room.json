@@ -1,50 +1,47 @@
 {
-  "checksum": "b57e4f66d22d42d017aea8371d671ae3",
-  "room": {
-    "id": 32769,
-    "title": [
-      "[Abandoned Sewer]"
-    ],
-    "description": [
-      "You carefully pick your way around the bits and pieces of debris.  Just thinking about the nature of this debris makes you a bit nauseous.  The smell of the place is revolting, making matters even worse."
-    ],
-    "paths": [
-      "Obvious exits: north, south"
-    ],
-    "location": "the catacombs",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "3937": "north",
-      "32770": "south"
-    },
-    "timeto": {
-      "3937": 0.2,
-      "32770": 0.2
-    },
-    "tags": [
-      "red trafel mushroom",
-      "soft white mushroom",
-      "withered black mushroom",
-      "black hook mushroom",
-      "blue trafel mushroom",
-      "cave moss",
-      "murdroot",
-      "ironfern root",
-      "bolmara lichen",
-      "wingstem root",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2023-02"
-    ],
-    "uid": [
-      2133200
-    ],
-    "image": "wl-catacombs-1264234799.png",
-    "image_coords": [
-      585,
-      517,
-      593,
-      525
-    ]
-  }
+  "id": 32769,
+  "title": [
+    "[Abandoned Sewer]"
+  ],
+  "description": [
+    "You carefully pick your way around the bits and pieces of debris.  Just thinking about the nature of this debris makes you a bit nauseous.  The smell of the place is revolting, making matters even worse."
+  ],
+  "paths": [
+    "Obvious exits: north, south"
+  ],
+  "location": "the catacombs",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "3937": "north",
+    "32770": "south"
+  },
+  "timeto": {
+    "3937": 0.2,
+    "32770": 0.2
+  },
+  "image": "wl-catacombs-1264234799.png",
+  "image_coords": [
+    585,
+    517,
+    593,
+    525
+  ],
+  "tags": [
+    "black hook mushroom",
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "cave moss",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "murdroot",
+    "red trafel mushroom",
+    "soft white mushroom",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    2133200
+  ]
 }

@@ -1,43 +1,40 @@
 {
-  "checksum": "b057ae3e7baff10232570dce6fc4ab6c",
-  "room": {
-    "id": 12677,
-    "title": [
-      "[Ruined Temple, Dais]"
-    ],
-    "description": [
-      "Gentle waves ebb and flow across the short dais, crashing into the carved staircase that leads to the floor above.  Several large metal pots, etched with intricate wavy designs, rest at the base of the staircase, rusted and worn where submerged."
-    ],
-    "paths": [
-      "Obvious exits: down",
-      ""
-    ],
-    "location": "the Ruined Temple",
-    "wayto": {
-      "12662": "/rooms/12677/wayto/stringproc-12662.rb",
-      "12678": "go staircase",
-      "20786": "/rooms/12677/wayto/stringproc-20786.rb"
-    },
-    "timeto": {
-      "12662": 45,
-      "12678": 0.2,
-      "20786": 45
-    },
-    "tags": [
-      "peer down =~ /^Obvious exits: southwest/",
-      "meta:map:ignore-blanks",
-      "no forageables",
-      "meta:splashy"
-    ],
-    "uid": [
-      3031044
-    ],
-    "image": "ti-nelemar-1262373036.png",
-    "image_coords": [
-      745,
-      863,
-      778,
-      896
-    ]
-  }
+  "id": 12677,
+  "title": [
+    "[Ruined Temple, Dais]"
+  ],
+  "description": [
+    "Gentle waves ebb and flow across the short dais, crashing into the carved staircase that leads to the floor above.  Several large metal pots, etched with intricate wavy designs, rest at the base of the staircase, rusted and worn where submerged."
+  ],
+  "paths": [
+    "Obvious exits: down",
+    ""
+  ],
+  "location": "the Ruined Temple",
+  "wayto": {
+    "12662": "/rooms/12677/wayto/stringproc-12662.rb",
+    "12678": "go staircase",
+    "20786": "/rooms/12677/wayto/stringproc-20786.rb"
+  },
+  "timeto": {
+    "12662": 45,
+    "12678": 0.2,
+    "20786": 45
+  },
+  "image": "ti-nelemar-1262373036.png",
+  "image_coords": [
+    745,
+    863,
+    778,
+    896
+  ],
+  "tags": [
+    "meta:map:ignore-blanks",
+    "meta:splashy",
+    "no forageables",
+    "peer down =~ /^Obvious exits: southwest/"
+  ],
+  "uid": [
+    3031044
+  ]
 }

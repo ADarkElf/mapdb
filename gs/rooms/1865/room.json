@@ -1,49 +1,46 @@
 {
-  "checksum": "09a5220a6c62d57d63d5e8e5fd4a30e5",
-  "room": {
-    "id": 1865,
-    "title": [
-      "[Silver and Sapphire]"
-    ],
-    "description": [
-      "Empty of people and void of buildings, this quiet stretch of road seems a perfect place to stop for a moment and forget the hectic bustle of life.  Supple canver trees bend inward, their crowns twining together in a lush green arch over the street.  Clumps of flowers gaze down from among the branches.",
-      "Empty of people and void of buildings, this quiet stretch of road seems a perfect place to stop for a moment and forget the hectic bustle of life.  Supple canver trees bend inward, their crowns twining together in a lush green arch over the street.  Clumps of flowers gaze cheerfully down from among the branches, smiling brightly as you walk by."
-    ],
-    "paths": [
-      "Obvious paths: north, south, west"
-    ],
-    "location": "the town of Kharam-Dzu",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "1848": "north",
-      "1866": "west",
-      "1878": "south",
-      "30715": "/rooms/1865/wayto/stringproc-30715.rb"
-    },
-    "timeto": {
-      "1848": 0.2,
-      "1866": 0.2,
-      "1878": 0.2,
-      "30715": "/rooms/1865/timeto/stringproc-30715.rb"
-    },
-    "tags": [
-      "grocer",
-      "urchin-access",
-      "urchin guide grocer",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2023-01"
-    ],
-    "uid": [
-      3002021
-    ],
-    "image": "ti-teras-1264234799.png",
-    "image_coords": [
-      378,
-      745,
-      414,
-      781
-    ]
-  }
+  "id": 1865,
+  "title": [
+    "[Silver and Sapphire]"
+  ],
+  "description": [
+    "Empty of people and void of buildings, this quiet stretch of road seems a perfect place to stop for a moment and forget the hectic bustle of life.  Supple canver trees bend inward, their crowns twining together in a lush green arch over the street.  Clumps of flowers gaze down from among the branches.",
+    "Empty of people and void of buildings, this quiet stretch of road seems a perfect place to stop for a moment and forget the hectic bustle of life.  Supple canver trees bend inward, their crowns twining together in a lush green arch over the street.  Clumps of flowers gaze cheerfully down from among the branches, smiling brightly as you walk by."
+  ],
+  "paths": [
+    "Obvious paths: north, south, west"
+  ],
+  "location": "the town of Kharam-Dzu",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "1848": "north",
+    "1866": "west",
+    "1878": "south",
+    "30715": "/rooms/1865/wayto/stringproc-30715.rb"
+  },
+  "timeto": {
+    "1848": 0.2,
+    "1866": 0.2,
+    "1878": 0.2,
+    "30715": "/rooms/1865/timeto/stringproc-30715.rb"
+  },
+  "image": "ti-teras-1264234799.png",
+  "image_coords": [
+    378,
+    745,
+    414,
+    781
+  ],
+  "tags": [
+    "grocer",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "no forageables",
+    "urchin guide grocer",
+    "urchin-access"
+  ],
+  "uid": [
+    3002021
+  ]
 }

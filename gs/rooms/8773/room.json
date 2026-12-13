@@ -1,46 +1,43 @@
 {
-  "checksum": "c6e73930f10b708150b9652c2c4888ef",
-  "room": {
-    "id": 8773,
-    "title": [
-      "[Rone Academy, Yard]"
-    ],
-    "description": [
-      "The grounds outside the Academy proper are filled with small groups of students clustered around instructors.  The buzz of animated discussion drifts through the air at all hours of the day.  An imposing set of marble steps rises up to the Academy entrance, polished smooth by the constant footsteps of journeymen and visitors."
-    ],
-    "paths": [
-      "Obvious paths: none"
-    ],
-    "location": "Rone Academy",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "8772": "go brick walkway",
-      "14621": "go marble steps"
-    },
-    "timeto": {
-      "8772": 0.2,
-      "14621": 0.2
-    },
-    "tags": [
-      "meta:mapname:Rone Academy - Wehnimer's Landing",
-      "meta:mapshortname:Rone Academy",
-      "meta:mapcategory:Wehnimer's Landing",
-      "meta:mapcategory:CHE",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2023-01",
-      "meta:che:rone_academy:entrance_che"
-    ],
-    "uid": [
-      217002
-    ],
-    "image": "wl-rone_academy-1619899949.png",
-    "image_coords": [
-      785,
-      375,
-      810,
-      399
-    ]
-  }
+  "id": 8773,
+  "title": [
+    "[Rone Academy, Yard]"
+  ],
+  "description": [
+    "The grounds outside the Academy proper are filled with small groups of students clustered around instructors.  The buzz of animated discussion drifts through the air at all hours of the day.  An imposing set of marble steps rises up to the Academy entrance, polished smooth by the constant footsteps of journeymen and visitors."
+  ],
+  "paths": [
+    "Obvious paths: none"
+  ],
+  "location": "Rone Academy",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "8772": "go brick walkway",
+    "14621": "go marble steps"
+  },
+  "timeto": {
+    "8772": 0.2,
+    "14621": 0.2
+  },
+  "image": "wl-rone_academy-1619899949.png",
+  "image_coords": [
+    785,
+    375,
+    810,
+    399
+  ],
+  "tags": [
+    "meta:che:rone_academy:entrance_che",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-01",
+    "meta:mapcategory:CHE",
+    "meta:mapcategory:Wehnimer's Landing",
+    "meta:mapname:Rone Academy - Wehnimer's Landing",
+    "meta:mapshortname:Rone Academy",
+    "no forageables"
+  ],
+  "uid": [
+    217002
+  ]
 }

@@ -1,47 +1,44 @@
 {
-  "checksum": "1c9c93069647b5d37d5baa9949531225",
-  "room": {
-    "id": 11140,
-    "title": [
-      "[River Tunnels]"
-    ],
-    "description": [
-      "Lichen and other mosses hang from the roof of the tunnels obscuring your view somewhat.  Small droplets of water drip onto your head, making little plopping sounds as they land which is really quite annoying.  The floor here is muddy with the accumulated water dripping from the mosses."
-    ],
-    "paths": [
-      "Obvious exits: southwest, northwest"
-    ],
-    "location": "the Citadel",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "11139": "northwest",
-      "11141": "southwest"
-    },
-    "timeto": {
-      "11139": 0.2,
-      "11141": 0.2
-    },
-    "tags": [
-      "withered black mushroom",
-      "cave moss",
-      "murdroot",
-      "wingstem root",
-      "bur-clover root",
-      "meta:forage-sensed",
-      "golden flax fronds",
-      "meta:forage-sensed:night:2026-01",
-      "meta:forage-sensed:day:2026-01"
-    ],
-    "uid": [
-      2103011
-    ],
-    "image": "rr-rivers_rest-1618766733.png",
-    "image_coords": [
-      3800,
-      930,
-      3836,
-      967
-    ]
-  }
+  "id": 11140,
+  "title": [
+    "[River Tunnels]"
+  ],
+  "description": [
+    "Lichen and other mosses hang from the roof of the tunnels obscuring your view somewhat.  Small droplets of water drip onto your head, making little plopping sounds as they land which is really quite annoying.  The floor here is muddy with the accumulated water dripping from the mosses."
+  ],
+  "paths": [
+    "Obvious exits: southwest, northwest"
+  ],
+  "location": "the Citadel",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "11139": "northwest",
+    "11141": "southwest"
+  },
+  "timeto": {
+    "11139": 0.2,
+    "11141": 0.2
+  },
+  "image": "rr-rivers_rest-1618766733.png",
+  "image_coords": [
+    3800,
+    930,
+    3836,
+    967
+  ],
+  "tags": [
+    "bur-clover root",
+    "cave moss",
+    "golden flax fronds",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2026-01",
+    "meta:forage-sensed:night:2026-01",
+    "murdroot",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    2103011
+  ]
 }

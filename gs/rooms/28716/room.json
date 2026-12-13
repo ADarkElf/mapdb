@@ -1,29 +1,26 @@
 {
-  "checksum": "ec3837fc11d503dc50f43cc58ac3c4d9",
-  "room": {
-    "id": 28716,
-    "title": [
-      "[Company Lockers]"
-    ],
-    "description": [
-      "You are standing in a tiny room whose facing wall is an array of small, locked doors.  One of the lockers has been removed for you and is sitting in a small counter."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "the town of Kharam-Dzu",
-    "wayto": {
-      "13059": "go opening"
-    },
-    "timeto": {
-      "13059": 0.2
-    },
-    "tags": [
-      "peer opening =~ /^Obvious exits: east, west$/",
-      "meta:locker"
-    ],
-    "uid": [
-      3003105
-    ]
-  }
+  "id": 28716,
+  "title": [
+    "[Company Lockers]"
+  ],
+  "description": [
+    "You are standing in a tiny room whose facing wall is an array of small, locked doors.  One of the lockers has been removed for you and is sitting in a small counter."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "the town of Kharam-Dzu",
+  "wayto": {
+    "13059": "go opening"
+  },
+  "timeto": {
+    "13059": 0.2
+  },
+  "tags": [
+    "meta:locker",
+    "peer opening =~ /^Obvious exits: east, west$/"
+  ],
+  "uid": [
+    3003105
+  ]
 }

@@ -1,38 +1,35 @@
 {
-  "checksum": "f3867a22386586dfabd0f522a5c91f96",
-  "room": {
-    "id": 11205,
-    "title": [
-      "[Armory, Hallway]"
-    ],
-    "description": [
-      "The long hallway is still overhung with a thick tangle of vines in place of a real roof.  Occasionally, the leaves rustle, or a twig snaps overhead, causing you to flinch involuntarily.  As you glance into the vines, you see a small bird silent among the branches."
-    ],
-    "paths": [
-      "Obvious exits: north, south"
-    ],
-    "location": "the Citadel",
-    "wayto": {
-      "11204": "south",
-      "11206": "north"
-    },
-    "timeto": {
-      "11204": 0.2,
-      "11206": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      2100108
-    ],
-    "image": "rr-citadel-1717856937.png",
-    "image_coords": [
-      251,
-      233,
-      261,
-      243
-    ]
-  }
+  "id": 11205,
+  "title": [
+    "[Armory, Hallway]"
+  ],
+  "description": [
+    "The long hallway is still overhung with a thick tangle of vines in place of a real roof.  Occasionally, the leaves rustle, or a twig snaps overhead, causing you to flinch involuntarily.  As you glance into the vines, you see a small bird silent among the branches."
+  ],
+  "paths": [
+    "Obvious exits: north, south"
+  ],
+  "location": "the Citadel",
+  "wayto": {
+    "11204": "south",
+    "11206": "north"
+  },
+  "timeto": {
+    "11204": 0.2,
+    "11206": 0.2
+  },
+  "image": "rr-citadel-1717856937.png",
+  "image_coords": [
+    251,
+    233,
+    261,
+    243
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    2100108
+  ]
 }

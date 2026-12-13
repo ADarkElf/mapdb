@@ -1,43 +1,40 @@
 {
-  "checksum": "d8c02ed8e0fedb8138e780cb17d0e945",
-  "room": {
-    "id": 16190,
-    "title": [
-      "[Beacon Hall, Dragon Fountain]"
-    ],
-    "description": [
-      "An enormous stone dragon's head emerges from the dark center of a large hole, dominating this round chamber.  Water pours out of the dragon's gaping maw, creating a swift waterfall that empties into the hole below."
-    ],
-    "paths": [
-      "Obvious exits: southeast, southwest"
-    ],
-    "location": "Maelstrom Bay",
-    "wayto": {
-      "16188": "southwest",
-      "16189": "southeast",
-      "16191": "go hole"
-    },
-    "timeto": {
-      "16188": 0.2,
-      "16189": 0.2,
-      "16191": 0.2
-    },
-    "tags": [
-      "meta:che:Beacon Hall Archive",
-      "fire lily",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2026-01",
-      "no forageables"
-    ],
-    "uid": [
-      216018
-    ],
-    "image": "rr-beacon_hall-1405076623.png",
-    "image_coords": [
-      1009,
-      364,
-      1055,
-      408
-    ]
-  }
+  "id": 16190,
+  "title": [
+    "[Beacon Hall, Dragon Fountain]"
+  ],
+  "description": [
+    "An enormous stone dragon's head emerges from the dark center of a large hole, dominating this round chamber.  Water pours out of the dragon's gaping maw, creating a swift waterfall that empties into the hole below."
+  ],
+  "paths": [
+    "Obvious exits: southeast, southwest"
+  ],
+  "location": "Maelstrom Bay",
+  "wayto": {
+    "16188": "southwest",
+    "16189": "southeast",
+    "16191": "go hole"
+  },
+  "timeto": {
+    "16188": 0.2,
+    "16189": 0.2,
+    "16191": 0.2
+  },
+  "image": "rr-beacon_hall-1405076623.png",
+  "image_coords": [
+    1009,
+    364,
+    1055,
+    408
+  ],
+  "tags": [
+    "fire lily",
+    "meta:che:Beacon Hall Archive",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2026-01",
+    "no forageables"
+  ],
+  "uid": [
+    216018
+  ]
 }

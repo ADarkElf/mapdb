@@ -1,41 +1,38 @@
 {
-  "checksum": "da3c11314c8bf5b60631b493c7a43ba4",
-  "room": {
-    "id": 12525,
-    "title": [
-      "[Riverbank, Rocky Shore]"
-    ],
-    "description": [
-      "Across the river, you can just make out the roofs and tents of the bazaar.  The distant hum of the crowd blends with the gurgling river.  The rocks of the shore extend out into the river, a stone finger pointed west."
-    ],
-    "paths": [
-      "Obvious paths: north, south"
-    ],
-    "location": "the town of Kharam-Dzu",
-    "climate": "arid",
-    "terrain": "hard, flat",
-    "wayto": {
-      "12524": "north",
-      "12526": "south"
-    },
-    "timeto": {
-      "12524": 0.2,
-      "12526": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2023-01"
-    ],
-    "uid": [
-      703212
-    ],
-    "image": "ti-rr-homes-1264234799.png",
-    "image_coords": [
-      145,
-      517,
-      165,
-      537
-    ]
-  }
+  "id": 12525,
+  "title": [
+    "[Riverbank, Rocky Shore]"
+  ],
+  "description": [
+    "Across the river, you can just make out the roofs and tents of the bazaar.  The distant hum of the crowd blends with the gurgling river.  The rocks of the shore extend out into the river, a stone finger pointed west."
+  ],
+  "paths": [
+    "Obvious paths: north, south"
+  ],
+  "location": "the town of Kharam-Dzu",
+  "climate": "arid",
+  "terrain": "hard, flat",
+  "wayto": {
+    "12524": "north",
+    "12526": "south"
+  },
+  "timeto": {
+    "12524": 0.2,
+    "12526": 0.2
+  },
+  "image": "ti-rr-homes-1264234799.png",
+  "image_coords": [
+    145,
+    517,
+    165,
+    537
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    703212
+  ]
 }

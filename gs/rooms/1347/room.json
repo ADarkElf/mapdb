@@ -1,41 +1,38 @@
 {
-  "checksum": "e2a13a20b2e9e0c8d876048637611dda",
-  "room": {
-    "id": 1347,
-    "title": [
-      "[Zortahg's Spine, Wings]"
-    ],
-    "description": [
-      "Sheer rock formations rise abruptly on either side of the road, transforming the ridgeline into a ravine.  Battlements are of no use here, yet the crenellations persist, half-carved from the red granite walls."
-    ],
-    "paths": [
-      "Obvious paths: east, west"
-    ],
-    "location": "the Central Caravansary",
-    "climate": "cold, dry",
-    "terrain": "hard, flat",
-    "wayto": {
-      "1346": "east",
-      "1348": "west"
-    },
-    "timeto": {
-      "1346": 0.2,
-      "1348": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "no forageables",
-      "meta:forage-sensed:day:2023-01"
-    ],
-    "uid": [
-      4748022
-    ],
-    "image": "vo-trail-1264234799.png",
-    "image_coords": [
-      625,
-      741,
-      635,
-      751
-    ]
-  }
+  "id": 1347,
+  "title": [
+    "[Zortahg's Spine, Wings]"
+  ],
+  "description": [
+    "Sheer rock formations rise abruptly on either side of the road, transforming the ridgeline into a ravine.  Battlements are of no use here, yet the crenellations persist, half-carved from the red granite walls."
+  ],
+  "paths": [
+    "Obvious paths: east, west"
+  ],
+  "location": "the Central Caravansary",
+  "climate": "cold, dry",
+  "terrain": "hard, flat",
+  "wayto": {
+    "1346": "east",
+    "1348": "west"
+  },
+  "timeto": {
+    "1346": 0.2,
+    "1348": 0.2
+  },
+  "image": "vo-trail-1264234799.png",
+  "image_coords": [
+    625,
+    741,
+    635,
+    751
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    4748022
+  ]
 }

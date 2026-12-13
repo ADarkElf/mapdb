@@ -1,41 +1,38 @@
 {
-  "checksum": "29e1620ea83271b46dbc000a40e3084c",
-  "room": {
-    "id": 32777,
-    "title": [
-      "[Abandoned Sewer]"
-    ],
-    "description": [
-      "The openings of small pipes are visible through the muck on the walls.  To judge from the smell, they used to deliver raw sewage into this main tunnel.  The tunnel continues to descend, as the darkness and humidity seem to close in around you."
-    ],
-    "paths": [
-      "Obvious exits: east, west"
-    ],
-    "location": "the catacombs",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "3970": "east",
-      "3973": "west"
-    },
-    "timeto": {
-      "3970": 0.2,
-      "3973": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2023-01"
-    ],
-    "uid": [
-      2135105
-    ],
-    "image": "wl-catacombs-1264234799.png",
-    "image_coords": [
-      745,
-      485,
-      753,
-      495
-    ]
-  }
+  "id": 32777,
+  "title": [
+    "[Abandoned Sewer]"
+  ],
+  "description": [
+    "The openings of small pipes are visible through the muck on the walls.  To judge from the smell, they used to deliver raw sewage into this main tunnel.  The tunnel continues to descend, as the darkness and humidity seem to close in around you."
+  ],
+  "paths": [
+    "Obvious exits: east, west"
+  ],
+  "location": "the catacombs",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "3970": "east",
+    "3973": "west"
+  },
+  "timeto": {
+    "3970": 0.2,
+    "3973": 0.2
+  },
+  "image": "wl-catacombs-1264234799.png",
+  "image_coords": [
+    745,
+    485,
+    753,
+    495
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    2135105
+  ]
 }

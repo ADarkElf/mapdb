@@ -1,44 +1,41 @@
 {
-  "checksum": "b73626900e7bd872535c1e2d8a6a2f08",
-  "room": {
-    "id": 5127,
-    "title": [
-      "[Vornavian Coast, Beach]"
-    ],
-    "description": [
-      "The sandy dunes to the north grow to rocky cliffs here, as the surf reaches steadily further inland.  Eventually, the surf meets the cliff face, and northern progress is impossible except by a sandy path winding into the cliffs."
-    ],
-    "paths": [
-      "Obvious paths: east"
-    ],
-    "location": "the Vornavian Coast",
-    "climate": "saltwater",
-    "terrain": "riparian",
-    "wayto": {
-      "5125": "east",
-      "5128": "go path"
-    },
-    "timeto": {
-      "5125": 0.2,
-      "5128": 0.2
-    },
-    "tags": [
-      "yabathilium fruit",
-      "strand of seaweed",
-      "murdroot",
-      "meta:forage-sensed",
-      "wavepetal blossom",
-      "meta:forage-sensed:day:2023-02"
-    ],
-    "uid": [
-      4202111
-    ],
-    "image": "vo-north_beach-1264234799.png",
-    "image_coords": [
-      102,
-      1076,
-      112,
-      1086
-    ]
-  }
+  "id": 5127,
+  "title": [
+    "[Vornavian Coast, Beach]"
+  ],
+  "description": [
+    "The sandy dunes to the north grow to rocky cliffs here, as the surf reaches steadily further inland.  Eventually, the surf meets the cliff face, and northern progress is impossible except by a sandy path winding into the cliffs."
+  ],
+  "paths": [
+    "Obvious paths: east"
+  ],
+  "location": "the Vornavian Coast",
+  "climate": "saltwater",
+  "terrain": "riparian",
+  "wayto": {
+    "5125": "east",
+    "5128": "go path"
+  },
+  "timeto": {
+    "5125": 0.2,
+    "5128": 0.2
+  },
+  "image": "vo-north_beach-1264234799.png",
+  "image_coords": [
+    102,
+    1076,
+    112,
+    1086
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "murdroot",
+    "strand of seaweed",
+    "wavepetal blossom",
+    "yabathilium fruit"
+  ],
+  "uid": [
+    4202111
+  ]
 }

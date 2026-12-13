@@ -1,40 +1,37 @@
 {
-  "checksum": "28f4f22e3f7720124ae840e5624c9703",
-  "room": {
-    "id": 20747,
-    "title": [
-      "[Guardian Keep, Bailey Gate]"
-    ],
-    "description": [
-      "The slope of the lawn creates a natural depression around the bailey gate, where a broad circle of paving stones is bordered by some square-trimmed boxwood bushes.  The cobblestone path divides the lush, green lawn, heading north toward a thick copse of trees and southwest to the stable grounds."
-    ],
-    "paths": [
-      "Obvious paths: north, southwest"
-    ],
-    "location": "Ta'Vaalor",
-    "wayto": {
-      "10444": "go gate",
-      "22193": "north",
-      "22194": "southwest"
-    },
-    "timeto": {
-      "10444": 0.2,
-      "22193": 0.2,
-      "22194": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "meta:citizenship:Ta'Vaalor"
-    ],
-    "uid": [
-      14119009
-    ],
-    "image": "en-tavaalor-1565907614.png",
-    "image_coords": [
-      1064,
-      497,
-      1081,
-      514
-    ]
-  }
+  "id": 20747,
+  "title": [
+    "[Guardian Keep, Bailey Gate]"
+  ],
+  "description": [
+    "The slope of the lawn creates a natural depression around the bailey gate, where a broad circle of paving stones is bordered by some square-trimmed boxwood bushes.  The cobblestone path divides the lush, green lawn, heading north toward a thick copse of trees and southwest to the stable grounds."
+  ],
+  "paths": [
+    "Obvious paths: north, southwest"
+  ],
+  "location": "Ta'Vaalor",
+  "wayto": {
+    "10444": "go gate",
+    "22193": "north",
+    "22194": "southwest"
+  },
+  "timeto": {
+    "10444": 0.2,
+    "22193": 0.2,
+    "22194": 0.2
+  },
+  "image": "en-tavaalor-1565907614.png",
+  "image_coords": [
+    1064,
+    497,
+    1081,
+    514
+  ],
+  "tags": [
+    "meta:citizenship:Ta'Vaalor",
+    "meta:forage-sensed"
+  ],
+  "uid": [
+    14119009
+  ]
 }

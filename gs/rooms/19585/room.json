@@ -1,47 +1,44 @@
 {
-  "checksum": "649c6b9c0a649095b97e5292632db029",
-  "room": {
-    "id": 19585,
-    "title": [
-      "[Tigerlily Avenue]"
-    ],
-    "description": [
-      "Bright orange terra cotta tiles decorate the houses that line the southern edge of the street, while bright white paints create a uniform look to each of their facades.  Shutters, in a plethora of colors, decorate the homes and stand open to the sunlight.  Positioned at the end of a stone-lined walkway, a pale coral-tiled office sits in the middle of a manicured lawn of verdant green jungle grass.",
-      "Bright orange terra cotta tiles decorate the houses that line the southern edge of the street, while bright white paints create a uniform look to each of their facades.  Shutters, in a plethora of colors, decorate the homes and are closed to the cooler airs of the night.  Positioned at the end of a stone-lined walkway, a pale coral-tiled office sits in the middle of a manicured lawn of verdant green jungle grass."
-    ],
-    "paths": [
-      "Obvious paths: east, west"
-    ],
-    "location": "the Isle of Four Winds",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "3638": "west",
-      "3641": "east",
-      "30116": "go coral-tiled office",
-      "30718": "/rooms/19585/wayto/stringproc-30718.rb"
-    },
-    "timeto": {
-      "3638": 0.2,
-      "3641": 0.2,
-      "30116": 0.2,
-      "30718": "/rooms/19585/timeto/stringproc-30718.rb"
-    },
-    "tags": [
-      "urchin-access",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-10"
-    ],
-    "uid": [
-      3201040
-    ],
-    "image": "ifw-isle_of_four_winds-1310232949.png",
-    "image_coords": [
-      2910,
-      1040,
-      2951,
-      1081
-    ]
-  }
+  "id": 19585,
+  "title": [
+    "[Tigerlily Avenue]"
+  ],
+  "description": [
+    "Bright orange terra cotta tiles decorate the houses that line the southern edge of the street, while bright white paints create a uniform look to each of their facades.  Shutters, in a plethora of colors, decorate the homes and stand open to the sunlight.  Positioned at the end of a stone-lined walkway, a pale coral-tiled office sits in the middle of a manicured lawn of verdant green jungle grass.",
+    "Bright orange terra cotta tiles decorate the houses that line the southern edge of the street, while bright white paints create a uniform look to each of their facades.  Shutters, in a plethora of colors, decorate the homes and are closed to the cooler airs of the night.  Positioned at the end of a stone-lined walkway, a pale coral-tiled office sits in the middle of a manicured lawn of verdant green jungle grass."
+  ],
+  "paths": [
+    "Obvious paths: east, west"
+  ],
+  "location": "the Isle of Four Winds",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "3638": "west",
+    "3641": "east",
+    "30116": "go coral-tiled office",
+    "30718": "/rooms/19585/wayto/stringproc-30718.rb"
+  },
+  "timeto": {
+    "3638": 0.2,
+    "3641": 0.2,
+    "30116": 0.2,
+    "30718": "/rooms/19585/timeto/stringproc-30718.rb"
+  },
+  "image": "ifw-isle_of_four_winds-1310232949.png",
+  "image_coords": [
+    2910,
+    1040,
+    2951,
+    1081
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-10",
+    "no forageables",
+    "urchin-access"
+  ],
+  "uid": [
+    3201040
+  ]
 }

@@ -1,38 +1,35 @@
 {
-  "checksum": "9864a244b5f42b1e9821a29fa5b226bc",
-  "room": {
-    "id": 11506,
-    "title": [
-      "[Ruined Tower, Workshop]"
-    ],
-    "description": [
-      "Heavily corroded brass curtain rods are barely intact over the archway leading westward, the curtains that once draped over the arch long gone.  A large crystal orb stands on a pedestal in the middle of the chamber, a bluish-green viscous fluid writhing on the interior of the sphere.  The sphere gives off a faint glow that fills the chamber, highlighting the alembics, phials, crucibles and retorts that rest on an old workbench."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "the Ruined Tower",
-    "wayto": {
-      "11505": "go doorway"
-    },
-    "timeto": {
-      "11505": 0.2
-    },
-    "tags": [
-      "workshop",
-      "node",
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      305029
-    ],
-    "image": "rr-maelstrom-1619824696.png",
-    "image_coords": [
-      815,
-      1009,
-      825,
-      1019
-    ]
-  }
+  "id": 11506,
+  "title": [
+    "[Ruined Tower, Workshop]"
+  ],
+  "description": [
+    "Heavily corroded brass curtain rods are barely intact over the archway leading westward, the curtains that once draped over the arch long gone.  A large crystal orb stands on a pedestal in the middle of the chamber, a bluish-green viscous fluid writhing on the interior of the sphere.  The sphere gives off a faint glow that fills the chamber, highlighting the alembics, phials, crucibles and retorts that rest on an old workbench."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "the Ruined Tower",
+  "wayto": {
+    "11505": "go doorway"
+  },
+  "timeto": {
+    "11505": 0.2
+  },
+  "image": "rr-maelstrom-1619824696.png",
+  "image_coords": [
+    815,
+    1009,
+    825,
+    1019
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables",
+    "node",
+    "workshop"
+  ],
+  "uid": [
+    305029
+  ]
 }

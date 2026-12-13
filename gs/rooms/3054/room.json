@@ -1,41 +1,38 @@
 {
-  "checksum": "b25bf6a1e40ec461e36b53fb4d87f03c",
-  "room": {
-    "id": 3054,
-    "title": [
-      "[Icemule Trace, Exterior]"
-    ],
-    "description": [
-      "Much of the snow has been cleared away from the stone walls, though some streaks of white still cover the frozen ground.  The green peaks of firs and pines dot the surrounding area, covered in a coat of thick snow."
-    ],
-    "paths": [
-      "Obvious paths: east, west"
-    ],
-    "location": "Icemule Trace",
-    "climate": "snowy, arctic",
-    "terrain": "hard, flat",
-    "wayto": {
-      "3053": "east",
-      "3055": "west"
-    },
-    "timeto": {
-      "3053": 0.2,
-      "3055": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-09"
-    ],
-    "uid": [
-      4050322
-    ],
-    "image": "imt-south_gate-1647231707.png",
-    "image_coords": [
-      478,
-      602,
-      488,
-      612
-    ]
-  }
+  "id": 3054,
+  "title": [
+    "[Icemule Trace, Exterior]"
+  ],
+  "description": [
+    "Much of the snow has been cleared away from the stone walls, though some streaks of white still cover the frozen ground.  The green peaks of firs and pines dot the surrounding area, covered in a coat of thick snow."
+  ],
+  "paths": [
+    "Obvious paths: east, west"
+  ],
+  "location": "Icemule Trace",
+  "climate": "snowy, arctic",
+  "terrain": "hard, flat",
+  "wayto": {
+    "3053": "east",
+    "3055": "west"
+  },
+  "timeto": {
+    "3053": 0.2,
+    "3055": 0.2
+  },
+  "image": "imt-south_gate-1647231707.png",
+  "image_coords": [
+    478,
+    602,
+    488,
+    612
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    4050322
+  ]
 }

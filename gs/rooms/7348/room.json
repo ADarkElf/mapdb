@@ -1,45 +1,42 @@
 {
-  "checksum": "805e4272759c326d8481f180b7982415",
-  "room": {
-    "id": 7348,
-    "title": [
-      "[Shadow Valley, Dark Pasture]"
-    ],
-    "description": [
-      "The trail dies out here, swallowed by the desolation surrounding it.  Parched and cracked, the ground crumbles beneath your feet as you walk through."
-    ],
-    "paths": [
-      "Obvious paths: northeast, southeast, northwest"
-    ],
-    "location": "the Shadow Valley",
-    "climate": "cold, dry",
-    "terrain": "barren scrub",
-    "wayto": {
-      "7340": "northeast",
-      "7343": "northwest",
-      "7349": "southeast"
-    },
-    "timeto": {
-      "7340": 0.2,
-      "7343": 0.2,
-      "7349": 0.2
-    },
-    "tags": [
-      "longgrass",
-      "wyrm thorn",
-      "meta:forage-sensed",
-      "petrified shadowstalk",
-      "meta:forage-sensed:day:2023-02"
-    ],
-    "uid": [
-      2161022
-    ],
-    "image": "wl-graveyard-1264234799.png",
-    "image_coords": [
-      1148,
-      864,
-      1156,
-      872
-    ]
-  }
+  "id": 7348,
+  "title": [
+    "[Shadow Valley, Dark Pasture]"
+  ],
+  "description": [
+    "The trail dies out here, swallowed by the desolation surrounding it.  Parched and cracked, the ground crumbles beneath your feet as you walk through."
+  ],
+  "paths": [
+    "Obvious paths: northeast, southeast, northwest"
+  ],
+  "location": "the Shadow Valley",
+  "climate": "cold, dry",
+  "terrain": "barren scrub",
+  "wayto": {
+    "7340": "northeast",
+    "7343": "northwest",
+    "7349": "southeast"
+  },
+  "timeto": {
+    "7340": 0.2,
+    "7343": 0.2,
+    "7349": 0.2
+  },
+  "image": "wl-graveyard-1264234799.png",
+  "image_coords": [
+    1148,
+    864,
+    1156,
+    872
+  ],
+  "tags": [
+    "longgrass",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "petrified shadowstalk",
+    "wyrm thorn"
+  ],
+  "uid": [
+    2161022
+  ]
 }

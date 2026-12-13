@@ -1,50 +1,47 @@
 {
-  "checksum": "7938d62fc15152b5bb34658e08cbd8df",
-  "room": {
-    "id": 3535,
-    "title": [
-      "[Ta'Vaalor, Shimaerslin Wey]"
-    ],
-    "description": [
-      "The trees thin somewhat as they surround an elegant stone structure nestled at the foot of the city wall.  Constructed of amber-hued sandstone, the building boasts numerous glaes-paned windows that reflect the deep green of the surrounding foliage.  A small sign is mounted upon the ironwork doorpost.",
-      "The trees thin somewhat as they surround an elegant stone structure nestled at the foot of the city wall.  Constructed of amber-hued sandstone, the building boasts numerous glaes-paned windows that reflect the moonlight filtering through the foliage.  A small sign is mounted upon the ironwork doorpost.",
-      "The charred trees thin somewhat as they surround the destroyed remains of what appears to be an elegant stone structure nestled at the foot of the city wall.  A number of workers, under the careful eye of a group of soliders, haul away pieces of the rubble.",
-      "The charred trees thin somewhat as they surround the destroyed remains of what appears to be an elegant stone structure nestled at the foot of the city wall.  A number of soldiers stand guard, glaring at anyone who passes by in the night.",
-      "Far off the wey, a thin copse of trees surrounds a large stone building nestled at the foot of the city wall.  Constructed of grey sandstone, the structure boasts numerous windows that reflect the moonlight filtering through the foliage.  To the east side of the wey stands an ornate silver gate, past which can be seen an ivory-walled building.",
-      "Far off the wey, a thin copse of trees surrounds a large stone building nestled at the foot of the city wall.  Constructed of grey sandstone, the structure boasts numerous windows that reflect the deep green of the surrounding foliage.  Numerous soldiers mill outside the building, engaged in a variety of leisure activities.  To the east side of the wey stands an ornate silver gate, past which can be seen an ivory-walled building."
-    ],
-    "paths": [
-      "Obvious paths: north, south"
-    ],
-    "location": "the city of Ta'Vaalor",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "3534": "north",
-      "3540": "south",
-      "10376": "go gate",
-      "25192": "go building"
-    },
-    "timeto": {
-      "3534": 0.2,
-      "3540": 0.2,
-      "10376": 0.2,
-      "25192": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "no forageables",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      14100024
-    ],
-    "image": "en-tavaalor-1565907614.png",
-    "image_coords": [
-      1373,
-      478,
-      1411,
-      515
-    ]
-  }
+  "id": 3535,
+  "title": [
+    "[Ta'Vaalor, Shimaerslin Wey]"
+  ],
+  "description": [
+    "The trees thin somewhat as they surround an elegant stone structure nestled at the foot of the city wall.  Constructed of amber-hued sandstone, the building boasts numerous glaes-paned windows that reflect the deep green of the surrounding foliage.  A small sign is mounted upon the ironwork doorpost.",
+    "The trees thin somewhat as they surround an elegant stone structure nestled at the foot of the city wall.  Constructed of amber-hued sandstone, the building boasts numerous glaes-paned windows that reflect the moonlight filtering through the foliage.  A small sign is mounted upon the ironwork doorpost.",
+    "The charred trees thin somewhat as they surround the destroyed remains of what appears to be an elegant stone structure nestled at the foot of the city wall.  A number of workers, under the careful eye of a group of soliders, haul away pieces of the rubble.",
+    "The charred trees thin somewhat as they surround the destroyed remains of what appears to be an elegant stone structure nestled at the foot of the city wall.  A number of soldiers stand guard, glaring at anyone who passes by in the night.",
+    "Far off the wey, a thin copse of trees surrounds a large stone building nestled at the foot of the city wall.  Constructed of grey sandstone, the structure boasts numerous windows that reflect the moonlight filtering through the foliage.  To the east side of the wey stands an ornate silver gate, past which can be seen an ivory-walled building.",
+    "Far off the wey, a thin copse of trees surrounds a large stone building nestled at the foot of the city wall.  Constructed of grey sandstone, the structure boasts numerous windows that reflect the deep green of the surrounding foliage.  Numerous soldiers mill outside the building, engaged in a variety of leisure activities.  To the east side of the wey stands an ornate silver gate, past which can be seen an ivory-walled building."
+  ],
+  "paths": [
+    "Obvious paths: north, south"
+  ],
+  "location": "the city of Ta'Vaalor",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "3534": "north",
+    "3540": "south",
+    "10376": "go gate",
+    "25192": "go building"
+  },
+  "timeto": {
+    "3534": 0.2,
+    "3540": 0.2,
+    "10376": 0.2,
+    "25192": 0.2
+  },
+  "image": "en-tavaalor-1565907614.png",
+  "image_coords": [
+    1373,
+    478,
+    1411,
+    515
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    14100024
+  ]
 }

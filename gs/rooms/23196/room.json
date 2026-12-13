@@ -1,31 +1,28 @@
 {
-  "checksum": "0576be91263c3c1d1bf0fe9ae1c17e3b",
-  "room": {
-    "id": 23196,
-    "title": [
-      "[Twilight Hall, Cubby]"
-    ],
-    "description": [
-      "This small antechamber to the locker area is lighted by a simple brass oil lamp.  The walls, crafted from smooth panels of yew wood, are bare of any adornment.  A plain cotton rug muffles your footsteps."
-    ],
-    "paths": [
-      "Obvious exits: east"
-    ],
-    "location": "River's Rest",
-    "wayto": {
-      "23195": "east",
-      "24578": "go beaded curtain"
-    },
-    "timeto": {
-      "23195": 0.2,
-      "24578": 0.2
-    },
-    "tags": [
-      "meta:locker annex:Twilight Hall",
-      "meta:che:twilight_hall:entrance_locker"
-    ],
-    "uid": [
-      5001251
-    ]
-  }
+  "id": 23196,
+  "title": [
+    "[Twilight Hall, Cubby]"
+  ],
+  "description": [
+    "This small antechamber to the locker area is lighted by a simple brass oil lamp.  The walls, crafted from smooth panels of yew wood, are bare of any adornment.  A plain cotton rug muffles your footsteps."
+  ],
+  "paths": [
+    "Obvious exits: east"
+  ],
+  "location": "River's Rest",
+  "wayto": {
+    "23195": "east",
+    "24578": "go beaded curtain"
+  },
+  "timeto": {
+    "23195": 0.2,
+    "24578": 0.2
+  },
+  "tags": [
+    "meta:che:twilight_hall:entrance_locker",
+    "meta:locker annex:Twilight Hall"
+  ],
+  "uid": [
+    5001251
+  ]
 }

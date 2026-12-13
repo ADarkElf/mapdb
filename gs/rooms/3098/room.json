@@ -1,37 +1,34 @@
 {
-  "checksum": "57796f48fb3c638860cf0dbaabad3aef",
-  "room": {
-    "id": 3098,
-    "title": [
-      "[Abandoned Farm, Bedroom]"
-    ],
-    "description": [
-      "The low ceiling slopes downward almost to the floor.  As in the hallway below, furniture is piled against the barred window as though the occupants had tried in vain to keep something out."
-    ],
-    "paths": [
-      "Obvious exits: west"
-    ],
-    "location": "the Abandoned Farm",
-    "wayto": {
-      "3095": "west"
-    },
-    "timeto": {
-      "3095": 0.2
-    },
-    "tags": [
-      "zombie",
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4124020
-    ],
-    "image": "imt-south_gate-1647231707.png",
-    "image_coords": [
-      889,
-      539,
-      899,
-      549
-    ]
-  }
+  "id": 3098,
+  "title": [
+    "[Abandoned Farm, Bedroom]"
+  ],
+  "description": [
+    "The low ceiling slopes downward almost to the floor.  As in the hallway below, furniture is piled against the barred window as though the occupants had tried in vain to keep something out."
+  ],
+  "paths": [
+    "Obvious exits: west"
+  ],
+  "location": "the Abandoned Farm",
+  "wayto": {
+    "3095": "west"
+  },
+  "timeto": {
+    "3095": 0.2
+  },
+  "image": "imt-south_gate-1647231707.png",
+  "image_coords": [
+    889,
+    539,
+    899,
+    549
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables",
+    "zombie"
+  ],
+  "uid": [
+    4124020
+  ]
 }

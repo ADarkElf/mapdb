@@ -1,41 +1,38 @@
 {
-  "checksum": "b6edb9331f23de6f9dc87d686ede7bc4",
-  "room": {
-    "id": 31839,
-    "title": [
-      "[Gleyminn Anni River]"
-    ],
-    "description": [
-      "Grassy mounds appear in the middle of the river, the lead-colored water moving silently around the obstructions without even a burbled objection to their presence.  The river bend widens considerably as a fork appears to the northeast.  Along the banks, nightshade sprouts from the undergrowth."
-    ],
-    "paths": [
-      "Obvious paths: northeast, west"
-    ],
-    "location": "Evermore Hollow",
-    "climate": "freshwater",
-    "terrain": "riparian",
-    "wayto": {
-      "31810": "/rooms/31839/wayto/stringproc-31810.rb",
-      "31838": "/rooms/31839/wayto/stringproc-31838.rb"
-    },
-    "timeto": {
-      "31810": 0.2,
-      "31838": 4.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-10"
-    ],
-    "uid": [
-      8083418
-    ],
-    "image": "fest-naidem-part2-1730328833.png",
-    "image_coords": [
-      1593,
-      684,
-      1617,
-      706
-    ]
-  }
+  "id": 31839,
+  "title": [
+    "[Gleyminn Anni River]"
+  ],
+  "description": [
+    "Grassy mounds appear in the middle of the river, the lead-colored water moving silently around the obstructions without even a burbled objection to their presence.  The river bend widens considerably as a fork appears to the northeast.  Along the banks, nightshade sprouts from the undergrowth."
+  ],
+  "paths": [
+    "Obvious paths: northeast, west"
+  ],
+  "location": "Evermore Hollow",
+  "climate": "freshwater",
+  "terrain": "riparian",
+  "wayto": {
+    "31810": "/rooms/31839/wayto/stringproc-31810.rb",
+    "31838": "/rooms/31839/wayto/stringproc-31838.rb"
+  },
+  "timeto": {
+    "31810": 0.2,
+    "31838": 4.2
+  },
+  "image": "fest-naidem-part2-1730328833.png",
+  "image_coords": [
+    1593,
+    684,
+    1617,
+    706
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-10",
+    "no forageables"
+  ],
+  "uid": [
+    8083418
+  ]
 }

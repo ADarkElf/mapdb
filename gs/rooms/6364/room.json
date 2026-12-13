@@ -1,47 +1,44 @@
 {
-  "checksum": "9a3370d608d38d35d6bd28101242fea7",
-  "room": {
-    "id": 6364,
-    "title": [
-      "[Labyrinth, The Dark Altar]"
-    ],
-    "description": [
-      "Moonlight teases the area from the ceiling, hinting at the unreachable surface above.  Unnatural yellow fires burn steadily in bronze fire bowls along the path, but emanate no heat.",
-      "Daylight teases the area from the ceiling, hinting at the unreachable surface above.  Unnatural yellow fires burn steadily in bronze fire bowls along the path, but emanate no heat."
-    ],
-    "paths": [
-      "Obvious exits: west"
-    ],
-    "location": "The Hidden Plateau",
-    "wayto": {
-      "6245": "/rooms/6364/wayto/stringproc-6245.rb",
-      "6365": "west"
-    },
-    "timeto": {
-      "6245": 30,
-      "6365": 0.2
-    },
-    "tags": [
-      "soft white mushroom",
-      "withered black mushroom",
-      "black hook mushroom",
-      "white hook mushroom",
-      "blue trafel mushroom",
-      "cave moss",
-      "murdroot",
-      "ironfern root",
-      "bolmara lichen",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      2167101
-    ],
-    "image": "wl-wehntoph-1310775397.png",
-    "image_coords": [
-      1111,
-      493,
-      1129,
-      511
-    ]
-  }
+  "id": 6364,
+  "title": [
+    "[Labyrinth, The Dark Altar]"
+  ],
+  "description": [
+    "Moonlight teases the area from the ceiling, hinting at the unreachable surface above.  Unnatural yellow fires burn steadily in bronze fire bowls along the path, but emanate no heat.",
+    "Daylight teases the area from the ceiling, hinting at the unreachable surface above.  Unnatural yellow fires burn steadily in bronze fire bowls along the path, but emanate no heat."
+  ],
+  "paths": [
+    "Obvious exits: west"
+  ],
+  "location": "The Hidden Plateau",
+  "wayto": {
+    "6245": "/rooms/6364/wayto/stringproc-6245.rb",
+    "6365": "west"
+  },
+  "timeto": {
+    "6245": 30,
+    "6365": 0.2
+  },
+  "image": "wl-wehntoph-1310775397.png",
+  "image_coords": [
+    1111,
+    493,
+    1129,
+    511
+  ],
+  "tags": [
+    "black hook mushroom",
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "cave moss",
+    "ironfern root",
+    "meta:forage-sensed",
+    "murdroot",
+    "soft white mushroom",
+    "white hook mushroom",
+    "withered black mushroom"
+  ],
+  "uid": [
+    2167101
+  ]
 }

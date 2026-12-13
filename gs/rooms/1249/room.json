@@ -1,39 +1,36 @@
 {
-  "checksum": "76a2d82801895a3552f898cdf0185d35",
-  "room": {
-    "id": 1249,
-    "title": [
-      "[Alchemist's House, Shop]"
-    ],
-    "description": [
-      "The front part of the small house serves as an alchemist's shop.  The cramped room is filled with various ramshackle furnishings holding all manner of amulets, wands, phials, and magical potions.  A locked glass-paned bookcase holds ancient volumes and magical scrolls.  A strong steel door is set into the back wall."
-    ],
-    "paths": [
-      "Obvious exits: out",
-      "Obvious exits: east, out"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "333": "out",
-      "1250": "go doorway",
-      "6256": "east",
-      "23246": "go steel door"
-    },
-    "timeto": {
-      "333": 0.2,
-      "1250": 0.2,
-      "6256": 0.2,
-      "23246": 0.2
-    },
-    "tags": [
-      "alchemist",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-11",
-      "meta:nomagic"
-    ],
-    "uid": [
-      5010
-    ]
-  }
+  "id": 1249,
+  "title": [
+    "[Alchemist's House, Shop]"
+  ],
+  "description": [
+    "The front part of the small house serves as an alchemist's shop.  The cramped room is filled with various ramshackle furnishings holding all manner of amulets, wands, phials, and magical potions.  A locked glass-paned bookcase holds ancient volumes and magical scrolls.  A strong steel door is set into the back wall."
+  ],
+  "paths": [
+    "Obvious exits: out",
+    "Obvious exits: east, out"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "333": "out",
+    "1250": "go doorway",
+    "6256": "east",
+    "23246": "go steel door"
+  },
+  "timeto": {
+    "333": 0.2,
+    "1250": 0.2,
+    "6256": 0.2,
+    "23246": 0.2
+  },
+  "tags": [
+    "alchemist",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-11",
+    "meta:nomagic",
+    "no forageables"
+  ],
+  "uid": [
+    5010
+  ]
 }

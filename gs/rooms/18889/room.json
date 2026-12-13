@@ -1,41 +1,38 @@
 {
-  "checksum": "0aaac329c5f743ea323ab75d7e416a93",
-  "room": {
-    "id": 18889,
-    "title": [
-      "[Beacon Hall, Locker]"
-    ],
-    "description": [
-      "Rows of lockers line the shelves along the walls of this compact space.  Your locker has been removed from the shelf above and sits ready for you on a sturdy counter."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Maelstrom Bay",
-    "wayto": {
-      "18888": "/rooms/18889/wayto/stringproc-18888.rb"
-    },
-    "timeto": {
-      "18888": 0.2
-    },
-    "tags": [
-      "bhalocker",
-      "meta:che:Beacon Hall Archive",
-      "fire lily",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2026-01",
-      "no forageables"
-    ],
-    "uid": [
-      216029,
-      216030
-    ],
-    "image": "rr-beacon_hall-1405076623.png",
-    "image_coords": [
-      1366,
-      667,
-      1456,
-      709
-    ]
-  }
+  "id": 18889,
+  "title": [
+    "[Beacon Hall, Locker]"
+  ],
+  "description": [
+    "Rows of lockers line the shelves along the walls of this compact space.  Your locker has been removed from the shelf above and sits ready for you on a sturdy counter."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Maelstrom Bay",
+  "wayto": {
+    "18888": "/rooms/18889/wayto/stringproc-18888.rb"
+  },
+  "timeto": {
+    "18888": 0.2
+  },
+  "image": "rr-beacon_hall-1405076623.png",
+  "image_coords": [
+    1366,
+    667,
+    1456,
+    709
+  ],
+  "tags": [
+    "bhalocker",
+    "fire lily",
+    "meta:che:Beacon Hall Archive",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2026-01",
+    "no forageables"
+  ],
+  "uid": [
+    216029,
+    216030
+  ]
 }

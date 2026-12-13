@@ -1,38 +1,35 @@
 {
-  "checksum": "3a514257047e9ec9d2db58afd1de4e69",
-  "room": {
-    "id": 9825,
-    "title": [
-      "[Maaghara Labyrinth]"
-    ],
-    "description": [
-      "Thick, smooth roots grow along the walls, their dark forms illuminated by the tiny colonies of luminescent fungi growing upon them.  A light fog creeps across the floor, brought on by the heavy chill hanging over the area.  A few yellowed bones have been staked into the ground, the curling mists rising up to caress each of the macabre artifacts."
-    ],
-    "paths": [
-      "Obvious exits: northeast, south"
-    ],
-    "location": "the Maaghara Tower",
-    "wayto": {
-      "9811": "northeast",
-      "9822": "south"
-    },
-    "timeto": {
-      "9811": 0.2,
-      "9822": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      13022006
-    ],
-    "image": "en-tower-1264234799.png",
-    "image_coords": [
-      1097,
-      464,
-      1107,
-      474
-    ]
-  }
+  "id": 9825,
+  "title": [
+    "[Maaghara Labyrinth]"
+  ],
+  "description": [
+    "Thick, smooth roots grow along the walls, their dark forms illuminated by the tiny colonies of luminescent fungi growing upon them.  A light fog creeps across the floor, brought on by the heavy chill hanging over the area.  A few yellowed bones have been staked into the ground, the curling mists rising up to caress each of the macabre artifacts."
+  ],
+  "paths": [
+    "Obvious exits: northeast, south"
+  ],
+  "location": "the Maaghara Tower",
+  "wayto": {
+    "9811": "northeast",
+    "9822": "south"
+  },
+  "timeto": {
+    "9811": 0.2,
+    "9822": 0.2
+  },
+  "image": "en-tower-1264234799.png",
+  "image_coords": [
+    1097,
+    464,
+    1107,
+    474
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    13022006
+  ]
 }

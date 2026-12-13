@@ -1,39 +1,36 @@
 {
-  "checksum": "4fdd18ea5341f004e6f8387328a7f475",
-  "room": {
-    "id": 2639,
-    "title": [
-      "[Lake of Tears]"
-    ],
-    "description": [
-      "The warm water of the lake churns in the grip of strong currents.  Tossed by the confluence, water droplets spray into the air above the waves, creating shimmering rainbows in the low cavern light.  The bank of the lake beckons with its promise of solid ground, while below, the depths descend into shifting shadows."
-    ],
-    "paths": [
-      "Obvious exits: down"
-    ],
-    "location": "Koar's Shrine",
-    "wayto": {
-      "2637": "go bank",
-      "2640": "/rooms/2639/wayto/stringproc-2640.rb"
-    },
-    "timeto": {
-      "2637": 0.2,
-      "2640": 5
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:nomagic"
-    ],
-    "uid": [
-      4562038
-    ],
-    "image": "imt-pinefar-1264234799.png",
-    "image_coords": [
-      38,
-      174,
-      46,
-      182
-    ]
-  }
+  "id": 2639,
+  "title": [
+    "[Lake of Tears]"
+  ],
+  "description": [
+    "The warm water of the lake churns in the grip of strong currents.  Tossed by the confluence, water droplets spray into the air above the waves, creating shimmering rainbows in the low cavern light.  The bank of the lake beckons with its promise of solid ground, while below, the depths descend into shifting shadows."
+  ],
+  "paths": [
+    "Obvious exits: down"
+  ],
+  "location": "Koar's Shrine",
+  "wayto": {
+    "2637": "go bank",
+    "2640": "/rooms/2639/wayto/stringproc-2640.rb"
+  },
+  "timeto": {
+    "2637": 0.2,
+    "2640": 5
+  },
+  "image": "imt-pinefar-1264234799.png",
+  "image_coords": [
+    38,
+    174,
+    46,
+    182
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:nomagic",
+    "no forageables"
+  ],
+  "uid": [
+    4562038
+  ]
 }

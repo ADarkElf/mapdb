@@ -1,40 +1,37 @@
 {
-  "checksum": "faaff83c72e0ae7188050301c97bf9ec",
-  "room": {
-    "id": 6563,
-    "title": [
-      "[Anwyn Castle Yard]"
-    ],
-    "description": [
-      "The castle yard is bordered here by a quaint, old chapel on the east and the flanking tower of the inner castle wall on the west.  The tower looks to be three stories in height at least, and is topped by a crow-stepped gable.  To the north, the castle yard stops at the foot of a sizable wall."
-    ],
-    "paths": [
-      "Obvious paths: north, southwest"
-    ],
-    "location": "Castle Anwyn",
-    "climate": "cold, damp",
-    "terrain": "hard, flat",
-    "wayto": {
-      "6561": "southwest",
-      "6564": "north"
-    },
-    "timeto": {
-      "6561": 0.2,
-      "6564": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4285024
-    ],
-    "image": "wl-lysierian-1264234799.png",
-    "image_coords": [
-      1392,
-      708,
-      1402,
-      718
-    ]
-  }
+  "id": 6563,
+  "title": [
+    "[Anwyn Castle Yard]"
+  ],
+  "description": [
+    "The castle yard is bordered here by a quaint, old chapel on the east and the flanking tower of the inner castle wall on the west.  The tower looks to be three stories in height at least, and is topped by a crow-stepped gable.  To the north, the castle yard stops at the foot of a sizable wall."
+  ],
+  "paths": [
+    "Obvious paths: north, southwest"
+  ],
+  "location": "Castle Anwyn",
+  "climate": "cold, damp",
+  "terrain": "hard, flat",
+  "wayto": {
+    "6561": "southwest",
+    "6564": "north"
+  },
+  "timeto": {
+    "6561": 0.2,
+    "6564": 0.2
+  },
+  "image": "wl-lysierian-1264234799.png",
+  "image_coords": [
+    1392,
+    708,
+    1402,
+    718
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    4285024
+  ]
 }

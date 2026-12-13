@@ -1,31 +1,28 @@
 {
-  "checksum": "5739e8896482eef28e3b9c0d62f166e0",
-  "room": {
-    "id": 29573,
-    "title": [
-      "[Annex, Booth]"
-    ],
-    "description": [
-      "You are standing in a secluded alcove facing a wall of small, locked doors.  One of the lockers has been removed for you and placed on a marble counter."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Mist Harbor",
-    "wayto": {
-      "27634": "go curtain"
-    },
-    "timeto": {
-      "27634": 0.2
-    },
-    "tags": [
-      "peer curtain =~ /^\\[Annex, Silvergate Inn Lobby\\]$/",
-      "sglocker",
-      "meta:locker",
-      "meta:che:silvergate_inn:locker"
-    ],
-    "uid": [
-      3215144
-    ]
-  }
+  "id": 29573,
+  "title": [
+    "[Annex, Booth]"
+  ],
+  "description": [
+    "You are standing in a secluded alcove facing a wall of small, locked doors.  One of the lockers has been removed for you and placed on a marble counter."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Mist Harbor",
+  "wayto": {
+    "27634": "go curtain"
+  },
+  "timeto": {
+    "27634": 0.2
+  },
+  "tags": [
+    "meta:che:silvergate_inn:locker",
+    "meta:locker",
+    "peer curtain =~ /^\\[Annex, Silvergate Inn Lobby\\]$/",
+    "sglocker"
+  ],
+  "uid": [
+    3215144
+  ]
 }

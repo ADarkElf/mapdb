@@ -1,42 +1,39 @@
 {
-  "checksum": "275e9ac847e1985e6990c3d7cf7141fa",
-  "room": {
-    "id": 30041,
-    "title": [
-      "[Angargreft, Hanging Gardens]"
-    ],
-    "description": [
-      "Two huge copper urns filled with soil flank the soaring red stone arch leading from the cyclopean edifice onto the open-air terrace.  More planters march along the edges of the esplanade.  They are choked with vegetation that has traded verdure for greyness and bright blossoms for an armor of rime.  Runnels and pockmarks mar the surrounding architecture, which looks to be crumbling in places."
-    ],
-    "paths": [
-      "Obvious paths: northeast"
-    ],
-    "location": "the Hinterwilds",
-    "climate": "snowy, arctic",
-    "terrain": "hard, flat",
-    "wayto": {
-      "30040": "northeast",
-      "30042": "go arch"
-    },
-    "timeto": {
-      "30040": 0.2,
-      "30042": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2023-01",
-      "meta:forage-sensed:day:2023-01"
-    ],
-    "uid": [
-      7503467
-    ],
-    "image": "imt-Hinterwilds-1651886165.jpg",
-    "image_coords": [
-      861,
-      388,
-      876,
-      402
-    ]
-  }
+  "id": 30041,
+  "title": [
+    "[Angargreft, Hanging Gardens]"
+  ],
+  "description": [
+    "Two huge copper urns filled with soil flank the soaring red stone arch leading from the cyclopean edifice onto the open-air terrace.  More planters march along the edges of the esplanade.  They are choked with vegetation that has traded verdure for greyness and bright blossoms for an armor of rime.  Runnels and pockmarks mar the surrounding architecture, which looks to be crumbling in places."
+  ],
+  "paths": [
+    "Obvious paths: northeast"
+  ],
+  "location": "the Hinterwilds",
+  "climate": "snowy, arctic",
+  "terrain": "hard, flat",
+  "wayto": {
+    "30040": "northeast",
+    "30042": "go arch"
+  },
+  "timeto": {
+    "30040": 0.2,
+    "30042": 0.2
+  },
+  "image": "imt-Hinterwilds-1651886165.jpg",
+  "image_coords": [
+    861,
+    388,
+    876,
+    402
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    7503467
+  ]
 }

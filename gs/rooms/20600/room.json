@@ -1,59 +1,56 @@
 {
-  "checksum": "4f78402a2a870679de797c11351224dc",
-  "room": {
-    "id": 20600,
-    "title": [
-      "[Wehnimer's, Burrow Way]"
-    ],
-    "description": [
-      "The underground channel descends, as the heat of the torches work to fight off the cold air of the greater depth.  Small embers of fire twirl up from the torches as the flames rise and ebb."
-    ],
-    "paths": [
-      "Obvious exits: east, west",
-      "Obvious exits: north, east, west"
-    ],
-    "location": "the town of Wehnimer's Landing",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "19946": "/rooms/20600/wayto/stringproc-19946.rb",
-      "20599": "east",
-      "20601": "west",
-      "23336": "north"
-    },
-    "timeto": {
-      "19946": 0.2,
-      "20599": 0.2,
-      "20601": 0.2,
-      "23336": 0.2
-    },
-    "tags": [
-      "soft white mushroom",
-      "meta:noteleport:fwi",
-      "withered black mushroom",
-      "daggerstalk mushroom",
-      "flathead mushroom",
-      "genkew mushroom",
-      "blue trafel mushroom",
-      "cave moss",
-      "pepperthorn root",
-      "murdroot",
-      "ironfern root",
-      "bolmara lichen",
-      "wingstem root",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2025-02"
-    ],
-    "uid": [
-      336733
-    ],
-    "image": "wl-burrow_way-1616121316.png",
-    "image_coords": [
-      532,
-      138,
-      568,
-      173
-    ],
-    "check_location": false
-  }
+  "id": 20600,
+  "title": [
+    "[Wehnimer's, Burrow Way]"
+  ],
+  "description": [
+    "The underground channel descends, as the heat of the torches work to fight off the cold air of the greater depth.  Small embers of fire twirl up from the torches as the flames rise and ebb."
+  ],
+  "paths": [
+    "Obvious exits: east, west",
+    "Obvious exits: north, east, west"
+  ],
+  "location": "the town of Wehnimer's Landing",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "19946": "/rooms/20600/wayto/stringproc-19946.rb",
+    "20599": "east",
+    "20601": "west",
+    "23336": "north"
+  },
+  "timeto": {
+    "19946": 0.2,
+    "20599": 0.2,
+    "20601": 0.2,
+    "23336": 0.2
+  },
+  "image": "wl-burrow_way-1616121316.png",
+  "image_coords": [
+    532,
+    138,
+    568,
+    173
+  ],
+  "tags": [
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "cave moss",
+    "daggerstalk mushroom",
+    "flathead mushroom",
+    "genkew mushroom",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "meta:noteleport:fwi",
+    "murdroot",
+    "pepperthorn root",
+    "soft white mushroom",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "check_location": false,
+  "uid": [
+    336733
+  ]
 }

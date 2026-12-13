@@ -1,36 +1,33 @@
 {
-  "checksum": "d29e4e0b7a3ff1910671302116763e20",
-  "room": {
-    "id": 1886,
-    "title": [
-      "[Company Store, Pelts & Mandible]",
-      "[Company Store, Pelt & Mandible]"
-    ],
-    "description": [
-      "Pelts and skins from several creatures are tacked to the walls.  Several creatures have been stuffed and mounted.  Looking behind you, you see over the red archway a huge bone that looks like a giant rib.  It spans from the floor, over the archway and back to the floor again.  The counter before you is haphazardly covered with several hides, as the proprietor has yet to remove them from the counter.",
-      "Several creatures have been stuffed and mounted around the room, while the pelts and skins of others are tacked to the walls.  Spanning the red archway is a huge bone that looks like a giant rib.  The counter before you is haphazardly covered with several hides, apparently awaiting proper storage.  A rickety staircase leads down toward the source of some very powerful odors."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "the town of Kharam-Dzu",
-    "wayto": {
-      "1884": "go archway",
-      "12982": "go staircase",
-      "30715": "/rooms/1886/wayto/stringproc-30715.rb"
-    },
-    "timeto": {
-      "1884": 0.2,
-      "12982": 0.2,
-      "30715": "/rooms/1886/timeto/stringproc-30715.rb"
-    },
-    "tags": [
-      "furrier",
-      "urchin-access",
-      "urchin guide furrier"
-    ],
-    "uid": [
-      3003022
-    ]
-  }
+  "id": 1886,
+  "title": [
+    "[Company Store, Pelts & Mandible]",
+    "[Company Store, Pelt & Mandible]"
+  ],
+  "description": [
+    "Pelts and skins from several creatures are tacked to the walls.  Several creatures have been stuffed and mounted.  Looking behind you, you see over the red archway a huge bone that looks like a giant rib.  It spans from the floor, over the archway and back to the floor again.  The counter before you is haphazardly covered with several hides, as the proprietor has yet to remove them from the counter.",
+    "Several creatures have been stuffed and mounted around the room, while the pelts and skins of others are tacked to the walls.  Spanning the red archway is a huge bone that looks like a giant rib.  The counter before you is haphazardly covered with several hides, apparently awaiting proper storage.  A rickety staircase leads down toward the source of some very powerful odors."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "the town of Kharam-Dzu",
+  "wayto": {
+    "1884": "go archway",
+    "12982": "go staircase",
+    "30715": "/rooms/1886/wayto/stringproc-30715.rb"
+  },
+  "timeto": {
+    "1884": 0.2,
+    "12982": 0.2,
+    "30715": "/rooms/1886/timeto/stringproc-30715.rb"
+  },
+  "tags": [
+    "furrier",
+    "urchin guide furrier",
+    "urchin-access"
+  ],
+  "uid": [
+    3003022
+  ]
 }

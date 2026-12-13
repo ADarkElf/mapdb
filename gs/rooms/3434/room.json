@@ -1,47 +1,44 @@
 {
-  "checksum": "da2179439fba0eb71dc2af3f0da17c2b",
-  "room": {
-    "id": 3434,
-    "title": [
-      "[Silvermule, Corridor]"
-    ],
-    "description": [
-      "The corridor is lined with piles of neatly folded--and empty--money sacks.  Boxes of playing cards are stacked upon closed crates bearing labels from the Borthuum Mining Company."
-    ],
-    "paths": [
-      "Obvious exits: north, south"
-    ],
-    "location": "Icemule Trace",
-    "wayto": {
-      "3433": "south",
-      "20014": "north",
-      "25532": "go elderberry arch",
-      "35990": "go rowanberry arch"
-    },
-    "timeto": {
-      "3433": 0.2,
-      "20014": 0.2,
-      "25532": 0.2,
-      "35990": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-09"
-    ],
-    "uid": [
-      4043241
-    ],
-    "image": "imt-silvermule_gaming_hall-1484821104.png",
-    "image_coords": [
-      912,
-      983,
-      1053,
-      1041
-    ],
-    "unique_loot": [
-      "elderberry arch",
-      "rowanberry arch"
-    ]
-  }
+  "id": 3434,
+  "title": [
+    "[Silvermule, Corridor]"
+  ],
+  "description": [
+    "The corridor is lined with piles of neatly folded--and empty--money sacks.  Boxes of playing cards are stacked upon closed crates bearing labels from the Borthuum Mining Company."
+  ],
+  "paths": [
+    "Obvious exits: north, south"
+  ],
+  "location": "Icemule Trace",
+  "wayto": {
+    "3433": "south",
+    "20014": "north",
+    "25532": "go elderberry arch",
+    "35990": "go rowanberry arch"
+  },
+  "timeto": {
+    "3433": 0.2,
+    "20014": 0.2,
+    "25532": 0.2,
+    "35990": 0.2
+  },
+  "image": "imt-silvermule_gaming_hall-1484821104.png",
+  "image_coords": [
+    912,
+    983,
+    1053,
+    1041
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-09",
+    "no forageables"
+  ],
+  "unique_loot": [
+    "elderberry arch",
+    "rowanberry arch"
+  ],
+  "uid": [
+    4043241
+  ]
 }

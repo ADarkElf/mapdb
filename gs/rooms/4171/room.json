@@ -1,51 +1,48 @@
 {
-  "checksum": "4b4439eaf09d05bd08ac63ad5c5ce990",
-  "room": {
-    "id": 4171,
-    "title": [
-      "[Hall of the Dead, Debtors Vault]"
-    ],
-    "description": [
-      "The scent of decay is still strong here but every one of the crypts is empty.  They look like they might have been used at one time, as blood runs from the wall slots.  You wonder what fate befell those that were here."
-    ],
-    "paths": [
-      "Obvious exits: north, east, south"
-    ],
-    "location": "the Graveyard",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "4170": "east",
-      "4172": "go door",
-      "16794": "south",
-      "16804": "north"
-    },
-    "timeto": {
-      "4170": 0.2,
-      "4172": 0.2,
-      "16794": 0.2,
-      "16804": 0.2
-    },
-    "tags": [
-      "wolifrew lichen",
-      "withered black mushroom",
-      "cave moss",
-      "murdroot",
-      "ironfern root",
-      "wingstem root",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2024-01",
-      "meta:forage-sensed:day:2025-02"
-    ],
-    "uid": [
-      2138114
-    ],
-    "image": "wl-graveyard-1264234799.png",
-    "image_coords": [
-      889,
-      838,
-      899,
-      848
-    ]
-  }
+  "id": 4171,
+  "title": [
+    "[Hall of the Dead, Debtors Vault]"
+  ],
+  "description": [
+    "The scent of decay is still strong here but every one of the crypts is empty.  They look like they might have been used at one time, as blood runs from the wall slots.  You wonder what fate befell those that were here."
+  ],
+  "paths": [
+    "Obvious exits: north, east, south"
+  ],
+  "location": "the Graveyard",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "4170": "east",
+    "4172": "go door",
+    "16794": "south",
+    "16804": "north"
+  },
+  "timeto": {
+    "4170": 0.2,
+    "4172": 0.2,
+    "16794": 0.2,
+    "16804": 0.2
+  },
+  "image": "wl-graveyard-1264234799.png",
+  "image_coords": [
+    889,
+    838,
+    899,
+    848
+  ],
+  "tags": [
+    "cave moss",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "meta:forage-sensed:night:2024-01",
+    "murdroot",
+    "wingstem root",
+    "withered black mushroom",
+    "wolifrew lichen"
+  ],
+  "uid": [
+    2138114
+  ]
 }

@@ -1,46 +1,43 @@
 {
-  "checksum": "151245d0ab6fcf509d67160636176118",
-  "room": {
-    "id": 23417,
-    "title": [
-      "[A Dark Tunnel]"
-    ],
-    "description": [
-      "It is very dark inside this tunnel.  The floor continues to rise as loose bits of rock crunch underfoot."
-    ],
-    "paths": [
-      "Obvious exits: north, south"
-    ],
-    "location": "Zul Logoth",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "23416": "north",
-      "23419": "south"
-    },
-    "timeto": {
-      "23416": 0.2,
-      "23419": 0.2
-    },
-    "tags": [
-      "peer south =~ /^Obvious exits: north, south$/",
-      "white hook mushroom",
-      "glowing toadstool",
-      "ironfern root",
-      "bolmara lichen",
-      "wingstem root",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2023-02"
-    ],
-    "uid": [
-      13018007
-    ],
-    "image": "en-zul_logoth_liaerion-1703216519.png",
-    "image_coords": [
-      100,
-      820,
-      111,
-      831
-    ]
-  }
+  "id": 23417,
+  "title": [
+    "[A Dark Tunnel]"
+  ],
+  "description": [
+    "It is very dark inside this tunnel.  The floor continues to rise as loose bits of rock crunch underfoot."
+  ],
+  "paths": [
+    "Obvious exits: north, south"
+  ],
+  "location": "Zul Logoth",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "23416": "north",
+    "23419": "south"
+  },
+  "timeto": {
+    "23416": 0.2,
+    "23419": 0.2
+  },
+  "image": "en-zul_logoth_liaerion-1703216519.png",
+  "image_coords": [
+    100,
+    820,
+    111,
+    831
+  ],
+  "tags": [
+    "bolmara lichen",
+    "glowing toadstool",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-02",
+    "peer south =~ /^Obvious exits: north, south$/",
+    "white hook mushroom",
+    "wingstem root"
+  ],
+  "uid": [
+    13018007
+  ]
 }

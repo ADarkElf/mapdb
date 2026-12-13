@@ -1,42 +1,39 @@
 {
-  "checksum": "8da2b4da733ae8a4e890b39c39ad6822",
-  "room": {
-    "id": 8671,
-    "title": [
-      "[Raging Thrak Inn, Front Desk]"
-    ],
-    "description": [
-      "A polished wooden desk sits to the side of the staircase, and bears the placard of the Thrak's proprietor.  At the top of the creaky wooden stairs are the establishment's guest rooms."
-    ],
-    "paths": [
-      "Obvious exits: north"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "1195": "north",
-      "8672": "go stairs",
-      "30708": "/rooms/8671/wayto/stringproc-30708.rb"
-    },
-    "timeto": {
-      "1195": 0.2,
-      "8672": 0.2,
-      "30708": "/rooms/8671/timeto/stringproc-30708.rb"
-    },
-    "tags": [
-      "node",
-      "inn",
-      "urchin-access",
-      "urchin guide inn"
-    ],
-    "uid": [
-      1019
-    ],
-    "image": "wl-wehnimers-1264234799.png",
-    "image_coords": [
-      201,
-      354,
-      231,
-      384
-    ]
-  }
+  "id": 8671,
+  "title": [
+    "[Raging Thrak Inn, Front Desk]"
+  ],
+  "description": [
+    "A polished wooden desk sits to the side of the staircase, and bears the placard of the Thrak's proprietor.  At the top of the creaky wooden stairs are the establishment's guest rooms."
+  ],
+  "paths": [
+    "Obvious exits: north"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "1195": "north",
+    "8672": "go stairs",
+    "30708": "/rooms/8671/wayto/stringproc-30708.rb"
+  },
+  "timeto": {
+    "1195": 0.2,
+    "8672": 0.2,
+    "30708": "/rooms/8671/timeto/stringproc-30708.rb"
+  },
+  "image": "wl-wehnimers-1264234799.png",
+  "image_coords": [
+    201,
+    354,
+    231,
+    384
+  ],
+  "tags": [
+    "inn",
+    "node",
+    "urchin guide inn",
+    "urchin-access"
+  ],
+  "uid": [
+    1019
+  ]
 }

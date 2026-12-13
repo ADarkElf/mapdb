@@ -1,32 +1,29 @@
 {
-  "checksum": "84a5ecf0fa97adac1e0006c1eaa54134",
-  "room": {
-    "id": 15002,
-    "title": [
-      "[Annex, Helden Hall Lobby]"
-    ],
-    "description": [
-      "Simple, but elegant, the teakwood flooring of this room is polished to a lustrous sheen.  A blue velvet pennant edged with silver hangs near a heavy, white muslin curtain."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Mist Harbor",
-    "wayto": {
-      "12297": "go pointed arch",
-      "15005": "go curtain"
-    },
-    "timeto": {
-      "12297": 0.2,
-      "15005": 0.2
-    },
-    "tags": [
-      "meta:locker annex:Helden Hall",
-      "meta:che:helden_hall:entrance_annex",
-      "meta:che:helden_hall:entrance_locker"
-    ],
-    "uid": [
-      3215121
-    ]
-  }
+  "id": 15002,
+  "title": [
+    "[Annex, Helden Hall Lobby]"
+  ],
+  "description": [
+    "Simple, but elegant, the teakwood flooring of this room is polished to a lustrous sheen.  A blue velvet pennant edged with silver hangs near a heavy, white muslin curtain."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Mist Harbor",
+  "wayto": {
+    "12297": "go pointed arch",
+    "15005": "go curtain"
+  },
+  "timeto": {
+    "12297": 0.2,
+    "15005": 0.2
+  },
+  "tags": [
+    "meta:che:helden_hall:entrance_annex",
+    "meta:che:helden_hall:entrance_locker",
+    "meta:locker annex:Helden Hall"
+  ],
+  "uid": [
+    3215121
+  ]
 }

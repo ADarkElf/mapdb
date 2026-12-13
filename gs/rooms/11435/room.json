@@ -1,41 +1,38 @@
 {
-  "checksum": "7a580178b5bfc504bd8d169bbde3611a",
-  "room": {
-    "id": 11435,
-    "title": [
-      "[Tempest River, North Fork]"
-    ],
-    "description": [
-      "The current hugs the northern bank of the wide river.  Towering above the rocky bank is a sheer, unclimbable cliff.  The top of the cliff is lost in the moonlight.  Despite the dark, the sandy bottom of the riverbed is visible through the clear water.  To the west the river widens into the mouth of Maelstrom Bay",
-      "The current hugs the northern bank of the wide river.  Towering above the rocky bank is a sheer, unclimbable cliff.  The top of the cliff is lost in the moonlight.  Despite the dark, the sandy bottom of the riverbed is visible through the clear water.  To the west the river widens into the mouth of Maelstrom Bay."
-    ],
-    "paths": [
-      "Obvious paths: east, west"
-    ],
-    "location": "Maelstrom Bay",
-    "climate": "freshwater",
-    "terrain": "",
-    "wayto": {
-      "11433": "/rooms/11435/wayto/stringproc-11433.rb",
-      "11436": "/rooms/11435/wayto/stringproc-11436.rb"
-    },
-    "timeto": {
-      "11433": 2,
-      "11436": 2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      304011
-    ],
-    "image": "rr-maelstrom-1619824696.png",
-    "image_coords": [
-      810,
-      1341,
-      820,
-      1351
-    ]
-  }
+  "id": 11435,
+  "title": [
+    "[Tempest River, North Fork]"
+  ],
+  "description": [
+    "The current hugs the northern bank of the wide river.  Towering above the rocky bank is a sheer, unclimbable cliff.  The top of the cliff is lost in the moonlight.  Despite the dark, the sandy bottom of the riverbed is visible through the clear water.  To the west the river widens into the mouth of Maelstrom Bay",
+    "The current hugs the northern bank of the wide river.  Towering above the rocky bank is a sheer, unclimbable cliff.  The top of the cliff is lost in the moonlight.  Despite the dark, the sandy bottom of the riverbed is visible through the clear water.  To the west the river widens into the mouth of Maelstrom Bay."
+  ],
+  "paths": [
+    "Obvious paths: east, west"
+  ],
+  "location": "Maelstrom Bay",
+  "climate": "freshwater",
+  "terrain": "",
+  "wayto": {
+    "11433": "/rooms/11435/wayto/stringproc-11433.rb",
+    "11436": "/rooms/11435/wayto/stringproc-11436.rb"
+  },
+  "timeto": {
+    "11433": 2,
+    "11436": 2
+  },
+  "image": "rr-maelstrom-1619824696.png",
+  "image_coords": [
+    810,
+    1341,
+    820,
+    1351
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    304011
+  ]
 }

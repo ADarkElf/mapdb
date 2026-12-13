@@ -1,41 +1,38 @@
 {
-  "checksum": "50869580ccbbaa8ed4895e0a5ca70a6a",
-  "room": {
-    "id": 18888,
-    "title": [
-      "[Beacon Hall, Locker Entrance]"
-    ],
-    "description": [
-      "This small, austere room is the entry point for the Beacon Hall lockers.  Two curtains are drawn over the openings to the storage area."
-    ],
-    "paths": [
-      "Obvious exits: out"
-    ],
-    "location": "Maelstrom Bay",
-    "wayto": {
-      "16204": "out",
-      "18889": "go curtained opening"
-    },
-    "timeto": {
-      "16204": 0.2,
-      "18889": 0.2
-    },
-    "tags": [
-      "meta:che:Beacon Hall Archive",
-      "fire lily",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2026-01",
-      "no forageables"
-    ],
-    "uid": [
-      216028
-    ],
-    "image": "rr-beacon_hall-1405076623.png",
-    "image_coords": [
-      1212,
-      668,
-      1258,
-      714
-    ]
-  }
+  "id": 18888,
+  "title": [
+    "[Beacon Hall, Locker Entrance]"
+  ],
+  "description": [
+    "This small, austere room is the entry point for the Beacon Hall lockers.  Two curtains are drawn over the openings to the storage area."
+  ],
+  "paths": [
+    "Obvious exits: out"
+  ],
+  "location": "Maelstrom Bay",
+  "wayto": {
+    "16204": "out",
+    "18889": "go curtained opening"
+  },
+  "timeto": {
+    "16204": 0.2,
+    "18889": 0.2
+  },
+  "image": "rr-beacon_hall-1405076623.png",
+  "image_coords": [
+    1212,
+    668,
+    1258,
+    714
+  ],
+  "tags": [
+    "fire lily",
+    "meta:che:Beacon Hall Archive",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2026-01",
+    "no forageables"
+  ],
+  "uid": [
+    216028
+  ]
 }

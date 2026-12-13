@@ -1,47 +1,44 @@
 {
-  "checksum": "f1ca5eaa43fdf9bac743314c7ebd0d68",
-  "room": {
-    "id": 9497,
-    "title": [
-      "[Rockslinger's, Annex Corridor]"
-    ],
-    "description": [
-      "A long, wide corridor extends north and south, its length lit by a huge amber toadstool planted in a large stone pot.  Tightly woven, sapphire blue carpet covers the floor, muffling footsteps and providing a soft surface on which to walk.  Overhead, timbers spaced two feet apart hold up the grey granite ceiling, the timber ends disappearing into the light blue marble walls on either side of the corridor.  To the north the corridor widens out into a spacious room, while to the south extends more corridor."
-    ],
-    "paths": [
-      "Obvious exits: north, south"
-    ],
-    "location": "Zul Logoth",
-    "wayto": {
-      "9494": "north",
-      "9498": "south",
-      "33199": "go rising arch",
-      "35201": "go argent arch"
-    },
-    "timeto": {
-      "9494": 0.2,
-      "9498": 0.2,
-      "33199": 0.2,
-      "35201": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "houselockers"
-    ],
-    "uid": [
-      13010130
-    ],
-    "image": "en-zul_logoth-1639816187.png",
-    "image_coords": [
-      810,
-      629,
-      820,
-      639
-    ],
-    "unique_loot": [
-      "Rising Phoenix arch",
-      "Argent Aspis arch"
-    ]
-  }
+  "id": 9497,
+  "title": [
+    "[Rockslinger's, Annex Corridor]"
+  ],
+  "description": [
+    "A long, wide corridor extends north and south, its length lit by a huge amber toadstool planted in a large stone pot.  Tightly woven, sapphire blue carpet covers the floor, muffling footsteps and providing a soft surface on which to walk.  Overhead, timbers spaced two feet apart hold up the grey granite ceiling, the timber ends disappearing into the light blue marble walls on either side of the corridor.  To the north the corridor widens out into a spacious room, while to the south extends more corridor."
+  ],
+  "paths": [
+    "Obvious exits: north, south"
+  ],
+  "location": "Zul Logoth",
+  "wayto": {
+    "9494": "north",
+    "9498": "south",
+    "33199": "go rising arch",
+    "35201": "go argent arch"
+  },
+  "timeto": {
+    "9494": 0.2,
+    "9498": 0.2,
+    "33199": 0.2,
+    "35201": 0.2
+  },
+  "image": "en-zul_logoth-1639816187.png",
+  "image_coords": [
+    810,
+    629,
+    820,
+    639
+  ],
+  "tags": [
+    "houselockers",
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "unique_loot": [
+    "Rising Phoenix arch",
+    "Argent Aspis arch"
+  ],
+  "uid": [
+    13010130
+  ]
 }

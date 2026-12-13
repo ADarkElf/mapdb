@@ -1,34 +1,31 @@
 {
-  "checksum": "cc075814bf7dc1e1cf499c1c05087284",
-  "room": {
-    "id": 25633,
-    "title": [
-      "[Annatto Bridge Shaft, Ladder]"
-    ],
-    "description": [
-      "Faint blue luminescence reflects off the stone, emanating from a chamber just visible through an opening in the stone walls below.  The glow illuminates the iron rungs of the ladder, and shows the rust stains on the stone where the ladder is bolted into it."
-    ],
-    "paths": [
-      "Obvious exits: down"
-    ],
-    "location": "Ta'Vaalor",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "25631": "go ladder",
-      "25632": "down"
-    },
-    "timeto": {
-      "25631": 0.2,
-      "25632": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      14115019
-    ]
-  }
+  "id": 25633,
+  "title": [
+    "[Annatto Bridge Shaft, Ladder]"
+  ],
+  "description": [
+    "Faint blue luminescence reflects off the stone, emanating from a chamber just visible through an opening in the stone walls below.  The glow illuminates the iron rungs of the ladder, and shows the rust stains on the stone where the ladder is bolted into it."
+  ],
+  "paths": [
+    "Obvious exits: down"
+  ],
+  "location": "Ta'Vaalor",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "25631": "go ladder",
+    "25632": "down"
+  },
+  "timeto": {
+    "25631": 0.2,
+    "25632": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    14115019
+  ]
 }

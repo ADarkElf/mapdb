@@ -1,89 +1,86 @@
 {
-  "checksum": "228fe12e906473101067f7db3172335e",
-  "room": {
-    "id": 28978,
-    "title": [
-      "[Kraken's Fall, Exterior]"
-    ],
-    "description": [
-      "Evenly spaced along the dusty road, fitfully burning bamboo and hemp torches stand at attention as they guide visitors towards large wooden gates built into the face of a towering stakewall.  Spindly saplings dot the northern edges of the area amid verdant shrubs laden with bright orange and red berries, while tufts of grass sprout along the southern edges where a long guardrail blocks access to the cliff's edge.  A dazzling aerial view of a portside town can be seen from this vantage point.",
-      "Evenly spaced along the dusty road, dormant bamboo and hemp torches stand at attention as they guide visitors towards large wooden gates built into the face of a towering stakewall.  Spindly saplings dot the northern edges of the area amid verdant shrubs laden with bright orange and red berries, while tufts of grass sprout along the southern edges where a long guardrail blocks access to the cliff's edge.  A dazzling aerial view of a portside town can be seen from this vantage point."
-    ],
-    "paths": [
-      "Obvious paths: west"
-    ],
-    "location": "Widowmaker's Road",
-    "climate": "temperate",
-    "terrain": "rough",
-    "wayto": {
-      "28919": "go gates",
-      "29021": "west",
-      "30716": "/rooms/28978/wayto/stringproc-30716.rb"
-    },
-    "timeto": {
-      "28919": 0.2,
-      "29021": 0.2,
-      "30716": "/rooms/28978/timeto/stringproc-30716.rb"
-    },
-    "tags": [
-      "advguard",
-      "sentry",
-      "Luthrek",
-      "meta:mapcategory:Kraken's Fall",
-      "meta:mapshortname:Widowmaker's Road",
-      "meta:mapname:Kraken's Fall - Widowmaker's Road",
-      "guard",
-      "urchin-access",
-      "urchin guide guard",
-      "wintergreen leaf",
-      "bright red teaberry",
-      "wild strawberry",
-      "blueberries",
-      "stalk of chicory",
-      "handful of currants",
-      "elderberries",
-      "wild gooseberry",
-      "fiddlehead fern",
-      "bearberries",
-      "wild grapes",
-      "broken twig",
-      "sprig of alyssum",
-      "heath aster",
-      "golden buttercup",
-      "red clover blossom",
-      "pink clover blossom",
-      "white clover blossom",
-      "purple clover blossom",
-      "yellow clover blossom",
-      "stalk of goldenrod",
-      "sprig of larkspur",
-      "yellow primrose",
-      "small wild rose",
-      "motherwort",
-      "white baneberry",
-      "pepperthorn root",
-      "ironfern root",
-      "soft white plumeria",
-      "turquoise plumeria",
-      "vibrant yellow plumeria",
-      "dark pink plumeria",
-      "bright pink plumeria",
-      "pristine white plumeria",
-      "banana leaf",
-      "stalk of celery",
-      "meta:forage-sensed",
-      "bright red beet",
-      "meta:forage-sensed:day:2023-11"
-    ],
-    "uid": [
-      7119101
-    ],
-    "image": "kf-widowmakers_road-1668643957.png",
-    "image_coords": [
-      759,
-      317,
-      771,
-      329
-    ]
-  }
+  "id": 28978,
+  "title": [
+    "[Kraken's Fall, Exterior]"
+  ],
+  "description": [
+    "Evenly spaced along the dusty road, fitfully burning bamboo and hemp torches stand at attention as they guide visitors towards large wooden gates built into the face of a towering stakewall.  Spindly saplings dot the northern edges of the area amid verdant shrubs laden with bright orange and red berries, while tufts of grass sprout along the southern edges where a long guardrail blocks access to the cliff's edge.  A dazzling aerial view of a portside town can be seen from this vantage point.",
+    "Evenly spaced along the dusty road, dormant bamboo and hemp torches stand at attention as they guide visitors towards large wooden gates built into the face of a towering stakewall.  Spindly saplings dot the northern edges of the area amid verdant shrubs laden with bright orange and red berries, while tufts of grass sprout along the southern edges where a long guardrail blocks access to the cliff's edge.  A dazzling aerial view of a portside town can be seen from this vantage point."
+  ],
+  "paths": [
+    "Obvious paths: west"
+  ],
+  "location": "Widowmaker's Road",
+  "climate": "temperate",
+  "terrain": "rough",
+  "wayto": {
+    "28919": "go gates",
+    "29021": "west",
+    "30716": "/rooms/28978/wayto/stringproc-30716.rb"
+  },
+  "timeto": {
+    "28919": 0.2,
+    "29021": 0.2,
+    "30716": "/rooms/28978/timeto/stringproc-30716.rb"
+  },
+  "image": "kf-widowmakers_road-1668643957.png",
+  "image_coords": [
+    759,
+    317,
+    771,
+    329
+  ],
+  "tags": [
+    "advguard",
+    "banana leaf",
+    "bearberries",
+    "blueberries",
+    "bright pink plumeria",
+    "bright red beet",
+    "bright red teaberry",
+    "broken twig",
+    "dark pink plumeria",
+    "elderberries",
+    "fiddlehead fern",
+    "golden buttercup",
+    "guard",
+    "handful of currants",
+    "heath aster",
+    "ironfern root",
+    "Luthrek",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-11",
+    "meta:mapcategory:Kraken's Fall",
+    "meta:mapname:Kraken's Fall - Widowmaker's Road",
+    "meta:mapshortname:Widowmaker's Road",
+    "motherwort",
+    "pepperthorn root",
+    "pink clover blossom",
+    "pristine white plumeria",
+    "purple clover blossom",
+    "red clover blossom",
+    "sentry",
+    "small wild rose",
+    "soft white plumeria",
+    "sprig of alyssum",
+    "sprig of larkspur",
+    "stalk of celery",
+    "stalk of chicory",
+    "stalk of goldenrod",
+    "turquoise plumeria",
+    "urchin guide guard",
+    "urchin-access",
+    "vibrant yellow plumeria",
+    "white baneberry",
+    "white clover blossom",
+    "wild gooseberry",
+    "wild grapes",
+    "wild strawberry",
+    "wintergreen leaf",
+    "yellow clover blossom",
+    "yellow primrose"
+  ],
+  "uid": [
+    7119101
+  ]
 }

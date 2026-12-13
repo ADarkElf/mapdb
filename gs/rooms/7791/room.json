@@ -1,44 +1,41 @@
 {
-  "checksum": "d0f69d289e62784de7fdee55aeddf077",
-  "room": {
-    "id": 7791,
-    "title": [
-      "[Cave, Sandy Floor]"
-    ],
-    "description": [
-      "The sandy floor of this cave is cool to the touch and smells damp.  The sound of dripping water can be heard from within the cave."
-    ],
-    "paths": [
-      "Obvious exits: northwest, out"
-    ],
-    "location": "the Upper Trollfang",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "7790": "out",
-      "7792": "northwest"
-    },
-    "timeto": {
-      "7790": 0.2,
-      "7792": 0.2
-    },
-    "tags": [
-      "murdroot",
-      "wingstem root",
-      "meta:forage-sensed",
-      "bur-clover root",
-      "meta:forage-sensed:night:2023-02",
-      "meta:forage-sensed:day:2025-05"
-    ],
-    "uid": [
-      14052
-    ],
-    "image": "wl-danjirland-1264234799.png",
-    "image_coords": [
-      146,
-      821,
-      156,
-      831
-    ]
-  }
+  "id": 7791,
+  "title": [
+    "[Cave, Sandy Floor]"
+  ],
+  "description": [
+    "The sandy floor of this cave is cool to the touch and smells damp.  The sound of dripping water can be heard from within the cave."
+  ],
+  "paths": [
+    "Obvious exits: northwest, out"
+  ],
+  "location": "the Upper Trollfang",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "7790": "out",
+    "7792": "northwest"
+  },
+  "timeto": {
+    "7790": 0.2,
+    "7792": 0.2
+  },
+  "image": "wl-danjirland-1264234799.png",
+  "image_coords": [
+    146,
+    821,
+    156,
+    831
+  ],
+  "tags": [
+    "bur-clover root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-05",
+    "meta:forage-sensed:night:2023-02",
+    "murdroot",
+    "wingstem root"
+  ],
+  "uid": [
+    14052
+  ]
 }

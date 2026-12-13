@@ -1,38 +1,35 @@
 {
-  "checksum": "4f2c230ba8e7992022bb54bb2abee2b1",
-  "room": {
-    "id": 6879,
-    "title": [
-      "[Abandoned Inn, Junk Room]"
-    ],
-    "description": [
-      "Rusty-bladed scythes, buckets with holes, bushel baskets, and all manner of things that have seen better days are tossed here with no rhyme or reason.  This seems to be the holding pen for items that no one wants...but no one wants to throw away, either.  A truly hideous painting of an old woman stares out from the back of the room, as if disapproving of the entire mess."
-    ],
-    "paths": [
-      "Obvious exits: north"
-    ],
-    "location": "the Abandoned Inn",
-    "wayto": {
-      "6878": "north",
-      "6888": "go painting"
-    },
-    "timeto": {
-      "6878": 0.2,
-      "6888": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      21130
-    ],
-    "image": "wl-gates-1264234799.png",
-    "image_coords": [
-      959,
-      1053,
-      969,
-      1063
-    ]
-  }
+  "id": 6879,
+  "title": [
+    "[Abandoned Inn, Junk Room]"
+  ],
+  "description": [
+    "Rusty-bladed scythes, buckets with holes, bushel baskets, and all manner of things that have seen better days are tossed here with no rhyme or reason.  This seems to be the holding pen for items that no one wants...but no one wants to throw away, either.  A truly hideous painting of an old woman stares out from the back of the room, as if disapproving of the entire mess."
+  ],
+  "paths": [
+    "Obvious exits: north"
+  ],
+  "location": "the Abandoned Inn",
+  "wayto": {
+    "6878": "north",
+    "6888": "go painting"
+  },
+  "timeto": {
+    "6878": 0.2,
+    "6888": 0.2
+  },
+  "image": "wl-gates-1264234799.png",
+  "image_coords": [
+    959,
+    1053,
+    969,
+    1063
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    21130
+  ]
 }

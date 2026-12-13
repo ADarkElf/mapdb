@@ -1,42 +1,39 @@
 {
-  "checksum": "e73c9c615773cabb379e18015eb3a4aa",
-  "room": {
-    "id": 13017,
-    "title": [
-      "[Bonespear Tower, West Hallway]"
-    ],
-    "description": [
-      "The hall ends at a gruesome doorway constructed completely of teeth.  Only the polished ivory femur used for a handle stands out, the rest of the door is nothing more than a mass of fangs and molars.  This passage won't soon bring a smile to anyone's face."
-    ],
-    "paths": [
-      "Obvious exits: east"
-    ],
-    "location": "Bonespear Tower",
-    "wayto": {
-      "5418": "east",
-      "13018": "go doorway"
-    },
-    "timeto": {
-      "5418": 0.2,
-      "13018": 0.2
-    },
-    "tags": [
-      "waern",
-      "dybbuk",
-      "eidolon",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      319104
-    ],
-    "image": "vo-foggy_valley-1264234799.png",
-    "image_coords": [
-      880,
-      1017,
-      890,
-      1027
-    ]
-  }
+  "id": 13017,
+  "title": [
+    "[Bonespear Tower, West Hallway]"
+  ],
+  "description": [
+    "The hall ends at a gruesome doorway constructed completely of teeth.  Only the polished ivory femur used for a handle stands out, the rest of the door is nothing more than a mass of fangs and molars.  This passage won't soon bring a smile to anyone's face."
+  ],
+  "paths": [
+    "Obvious exits: east"
+  ],
+  "location": "Bonespear Tower",
+  "wayto": {
+    "5418": "east",
+    "13018": "go doorway"
+  },
+  "timeto": {
+    "5418": 0.2,
+    "13018": 0.2
+  },
+  "image": "vo-foggy_valley-1264234799.png",
+  "image_coords": [
+    880,
+    1017,
+    890,
+    1027
+  ],
+  "tags": [
+    "dybbuk",
+    "eidolon",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables",
+    "waern"
+  ],
+  "uid": [
+    319104
+  ]
 }

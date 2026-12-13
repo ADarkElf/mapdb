@@ -1,46 +1,43 @@
 {
-  "checksum": "6f8e8956cf9721df1664a5a6bcc070a0",
-  "room": {
-    "id": 1975,
-    "title": [
-      "[Canyon Alley, Khazar Way]"
-    ],
-    "description": [
-      "Canyon walls, smooth from rain and faded from the light, feature striated bands of color ranging from a deep rust to a pale sandstone.  The matching stripes on parallel sides of the alleyway clearly indicate this stone was once whole, though it's now separated by several lengths.  Twin rows of torches illuminate the pass, their golden light casting dancing shadows.",
-      "Canyon walls, smooth from rain and faded from the sun, feature striated bands of color ranging from a deep rust to a pale sandstone.  The matching stripes on parallel sides of the alleyway clearly indicate this stone was once whole, though it's now separated by several lengths."
-    ],
-    "paths": [
-      "Obvious paths: north, south"
-    ],
-    "location": "Kharam-Dzu",
-    "climate": "arid, temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "1974": "south",
-      "1976": "north",
-      "14752": "go storefront",
-      "14756": "go grassy burrow"
-    },
-    "timeto": {
-      "1974": 0.2,
-      "1976": 0.2,
-      "14752": 0.2,
-      "14756": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2023-01"
-    ],
-    "uid": [
-      732003
-    ],
-    "image": "ti-teras-1264234799.png",
-    "image_coords": [
-      1236,
-      948,
-      1254,
-      966
-    ]
-  }
+  "id": 1975,
+  "title": [
+    "[Canyon Alley, Khazar Way]"
+  ],
+  "description": [
+    "Canyon walls, smooth from rain and faded from the light, feature striated bands of color ranging from a deep rust to a pale sandstone.  The matching stripes on parallel sides of the alleyway clearly indicate this stone was once whole, though it's now separated by several lengths.  Twin rows of torches illuminate the pass, their golden light casting dancing shadows.",
+    "Canyon walls, smooth from rain and faded from the sun, feature striated bands of color ranging from a deep rust to a pale sandstone.  The matching stripes on parallel sides of the alleyway clearly indicate this stone was once whole, though it's now separated by several lengths."
+  ],
+  "paths": [
+    "Obvious paths: north, south"
+  ],
+  "location": "Kharam-Dzu",
+  "climate": "arid, temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "1974": "south",
+    "1976": "north",
+    "14752": "go storefront",
+    "14756": "go grassy burrow"
+  },
+  "timeto": {
+    "1974": 0.2,
+    "1976": 0.2,
+    "14752": 0.2,
+    "14756": 0.2
+  },
+  "image": "ti-teras-1264234799.png",
+  "image_coords": [
+    1236,
+    948,
+    1254,
+    966
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    732003
+  ]
 }

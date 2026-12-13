@@ -1,44 +1,41 @@
 {
-  "checksum": "9be1afa1cceaffadb508bf6b3dfd4752",
-  "room": {
-    "id": 32833,
-    "title": [
-      "[Dead End]"
-    ],
-    "description": [
-      "It is so dark the immediate surroundings are impossible to see.  The walls are rough with the sharp jagged protrusions one would find in the beginning stages of a tunnel being dug.  However cobwebs and dust belie the age of the crude passage.  Feeling around the unfinished tunnel walls reveals no obvious exits."
-    ],
-    "paths": [
-      "Obvious exits: north"
-    ],
-    "location": "Zul Logoth",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "9408": "/rooms/32833/wayto/stringproc-9408.rb",
-      "32832": "north"
-    },
-    "timeto": {
-      "9408": 3.2,
-      "32832": 0.2
-    },
-    "tags": [
-      "soft white mushroom",
-      "withered black mushroom",
-      "daggerstalk mushroom",
-      "flathead mushroom",
-      "genkew mushroom",
-      "blue trafel mushroom",
-      "pepperthorn root",
-      "murdroot",
-      "ironfern root",
-      "bolmara lichen",
-      "wingstem root",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2023-02"
-    ],
-    "uid": [
-      4490013
-    ]
-  }
+  "id": 32833,
+  "title": [
+    "[Dead End]"
+  ],
+  "description": [
+    "It is so dark the immediate surroundings are impossible to see.  The walls are rough with the sharp jagged protrusions one would find in the beginning stages of a tunnel being dug.  However cobwebs and dust belie the age of the crude passage.  Feeling around the unfinished tunnel walls reveals no obvious exits."
+  ],
+  "paths": [
+    "Obvious exits: north"
+  ],
+  "location": "Zul Logoth",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "9408": "/rooms/32833/wayto/stringproc-9408.rb",
+    "32832": "north"
+  },
+  "timeto": {
+    "9408": 3.2,
+    "32832": 0.2
+  },
+  "tags": [
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "daggerstalk mushroom",
+    "flathead mushroom",
+    "genkew mushroom",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-02",
+    "murdroot",
+    "pepperthorn root",
+    "soft white mushroom",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    4490013
+  ]
 }

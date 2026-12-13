@@ -1,52 +1,49 @@
 {
-  "checksum": "d1c1d91386281aaf83e19efe71c23304",
-  "room": {
-    "id": 24863,
-    "title": [
-      "[A Tunneled Approach]"
-    ],
-    "description": [
-      "A narrow inlet of water trickles into a circular pond that lays eerily still, a watery vortex spinning in its center.  Glowing veins of assorted minerals, rich with ore deposits, line the walls from floor to ceiling.  Pooling on the floor of the cavern is a thick white mist that obscures the surroundings."
-    ],
-    "paths": [
-      "Obvious exits: up"
-    ],
-    "location": "Thurfel's Island",
-    "wayto": {
-      "9147": "/rooms/24863/wayto/stringproc-9147.rb",
-      "24864": "up"
-    },
-    "timeto": {
-      "9147": 2,
-      "24864": 0.2
-    },
-    "tags": [
-      "meta:mapname:Icemule Trace - The Settlement of Reim",
-      "meta:mapcategory:Icemule Trace",
-      "red trafel mushroom",
-      "soft white mushroom",
-      "withered black mushroom",
-      "black hook mushroom",
-      "blue trafel mushroom",
-      "murdroot",
-      "ironfern root",
-      "bolmara lichen",
-      "wingstem root",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-10",
-      "meta:mapcategory:Quests",
-      "meta:mapname:Quests - The Settlement of Reim",
-      "meta:mapshortname:Reim Settlement"
-    ],
-    "uid": [
-      7530033
-    ],
-    "image": "imt-Reim-1260914759.png",
-    "image_coords": [
-      769,
-      1067,
-      782,
-      1080
-    ]
-  }
+  "id": 24863,
+  "title": [
+    "[A Tunneled Approach]"
+  ],
+  "description": [
+    "A narrow inlet of water trickles into a circular pond that lays eerily still, a watery vortex spinning in its center.  Glowing veins of assorted minerals, rich with ore deposits, line the walls from floor to ceiling.  Pooling on the floor of the cavern is a thick white mist that obscures the surroundings."
+  ],
+  "paths": [
+    "Obvious exits: up"
+  ],
+  "location": "Thurfel's Island",
+  "wayto": {
+    "9147": "/rooms/24863/wayto/stringproc-9147.rb",
+    "24864": "up"
+  },
+  "timeto": {
+    "9147": 2,
+    "24864": 0.2
+  },
+  "image": "imt-Reim-1260914759.png",
+  "image_coords": [
+    769,
+    1067,
+    782,
+    1080
+  ],
+  "tags": [
+    "black hook mushroom",
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-10",
+    "meta:mapcategory:Icemule Trace",
+    "meta:mapcategory:Quests",
+    "meta:mapname:Icemule Trace - The Settlement of Reim",
+    "meta:mapname:Quests - The Settlement of Reim",
+    "meta:mapshortname:Reim Settlement",
+    "murdroot",
+    "red trafel mushroom",
+    "soft white mushroom",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    7530033
+  ]
 }

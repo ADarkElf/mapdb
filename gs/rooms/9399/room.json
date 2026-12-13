@@ -1,40 +1,37 @@
 {
-  "checksum": "c80eb26c6b06d8680fd283fea05c99db",
-  "room": {
-    "id": 9399,
-    "title": [
-      "[Wizard Guild, Shop]"
-    ],
-    "description": [
-      "Shelves, display cases, and boxes of all sizes line the walls of this little shop.  Most anything an apprentice needs to start a profession as a wizard can be found here.  At the ends of long strings of twine, shards of crystal dangle from the ceiling, emitting a dull glow that illuminates the shop."
-    ],
-    "paths": [
-      "Obvious exits: out"
-    ],
-    "location": "Wehnimer's Landing",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "6328": "out"
-    },
-    "timeto": {
-      "6328": 0.2
-    },
-    "tags": [
-      "wizard guild shop",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-12"
-    ],
-    "uid": [
-      681019
-    ],
-    "image": "wl-wizard_guild.jpg",
-    "image_coords": [
-      213,
-      614,
-      265,
-      664
-    ]
-  }
+  "id": 9399,
+  "title": [
+    "[Wizard Guild, Shop]"
+  ],
+  "description": [
+    "Shelves, display cases, and boxes of all sizes line the walls of this little shop.  Most anything an apprentice needs to start a profession as a wizard can be found here.  At the ends of long strings of twine, shards of crystal dangle from the ceiling, emitting a dull glow that illuminates the shop."
+  ],
+  "paths": [
+    "Obvious exits: out"
+  ],
+  "location": "Wehnimer's Landing",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "6328": "out"
+  },
+  "timeto": {
+    "6328": 0.2
+  },
+  "image": "wl-wizard_guild.jpg",
+  "image_coords": [
+    213,
+    614,
+    265,
+    664
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-12",
+    "no forageables",
+    "wizard guild shop"
+  ],
+  "uid": [
+    681019
+  ]
 }

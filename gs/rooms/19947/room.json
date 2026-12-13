@@ -1,42 +1,39 @@
 {
-  "checksum": "a4ffbe215b9a1ec175f048de97d62e1c",
-  "room": {
-    "id": 19947,
-    "title": [
-      "[Museum, Hall of Technology]"
-    ],
-    "description": [
-      "Smooth white marble flooring stretches across this room, uninterrupted save for a large, gear-shaped silver inlay in the center of the room.  Matching gears in silver, gold, bronze, and steel adorn the walls, each one polished to a mirrored sheen.   A black sign in the corner, directly between the adjacent hallways, bears an explanation of the room.  Framed portraits hang between the varying gears, while a gold marble arch leads out."
-    ],
-    "paths": [
-      "Obvious exits: northeast, northwest"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "14448": "go arch",
-      "19985": "northwest",
-      "19986": "northeast"
-    },
-    "timeto": {
-      "14448": 0.2,
-      "19985": 0.2,
-      "19986": 0.2
-    },
-    "tags": [
-      "meta:teleport:fwi",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-11"
-    ],
-    "uid": [
-      28119
-    ],
-    "image": "wl-museum-1487435869.png",
-    "image_coords": [
-      899,
-      1307,
-      1041,
-      1369
-    ]
-  }
+  "id": 19947,
+  "title": [
+    "[Museum, Hall of Technology]"
+  ],
+  "description": [
+    "Smooth white marble flooring stretches across this room, uninterrupted save for a large, gear-shaped silver inlay in the center of the room.  Matching gears in silver, gold, bronze, and steel adorn the walls, each one polished to a mirrored sheen.   A black sign in the corner, directly between the adjacent hallways, bears an explanation of the room.  Framed portraits hang between the varying gears, while a gold marble arch leads out."
+  ],
+  "paths": [
+    "Obvious exits: northeast, northwest"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "14448": "go arch",
+    "19985": "northwest",
+    "19986": "northeast"
+  },
+  "timeto": {
+    "14448": 0.2,
+    "19985": 0.2,
+    "19986": 0.2
+  },
+  "image": "wl-museum-1487435869.png",
+  "image_coords": [
+    899,
+    1307,
+    1041,
+    1369
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-11",
+    "meta:teleport:fwi",
+    "no forageables"
+  ],
+  "uid": [
+    28119
+  ]
 }

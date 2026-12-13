@@ -1,37 +1,34 @@
 {
-  "checksum": "17a817a080f052b6071c45322b16bdaa",
-  "room": {
-    "id": 32455,
-    "title": [
-      "[Moonsedge Castle, Passage]"
-    ],
-    "description": [
-      "Walls rise high to either side of the passage, culminating in a graceful arch that is mostly lost to the shadows far above.  Torches burn in sconces flanking the walkway, throwing back the immediate darkness and filling the hall with acrid smoke.  More plentiful light, that of countless flickering candles, pours in via a pair of stone double doors leading out into an expansive chamber."
-    ],
-    "paths": [
-      "Obvious exits: north"
-    ],
-    "location": "Moonsedge",
-    "wayto": {
-      "32454": "go double doors",
-      "32465": "north"
-    },
-    "timeto": {
-      "32454": 0.2,
-      "32465": 0.2
-    },
-    "tags": [
-      "no forageables"
-    ],
-    "uid": [
-      4577233
-    ],
-    "image": "moonsedge.png",
-    "image_coords": [
-      1108,
-      586,
-      1129,
-      607
-    ]
-  }
+  "id": 32455,
+  "title": [
+    "[Moonsedge Castle, Passage]"
+  ],
+  "description": [
+    "Walls rise high to either side of the passage, culminating in a graceful arch that is mostly lost to the shadows far above.  Torches burn in sconces flanking the walkway, throwing back the immediate darkness and filling the hall with acrid smoke.  More plentiful light, that of countless flickering candles, pours in via a pair of stone double doors leading out into an expansive chamber."
+  ],
+  "paths": [
+    "Obvious exits: north"
+  ],
+  "location": "Moonsedge",
+  "wayto": {
+    "32454": "go double doors",
+    "32465": "north"
+  },
+  "timeto": {
+    "32454": 0.2,
+    "32465": 0.2
+  },
+  "image": "moonsedge.png",
+  "image_coords": [
+    1108,
+    586,
+    1129,
+    607
+  ],
+  "tags": [
+    "no forageables"
+  ],
+  "uid": [
+    4577233
+  ]
 }

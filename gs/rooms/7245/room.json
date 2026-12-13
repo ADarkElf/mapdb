@@ -1,49 +1,46 @@
 {
-  "checksum": "e3a87c90cd9fad2a74e477f55856d802",
-  "room": {
-    "id": 7245,
-    "title": [
-      "[Graveyard, Tunnel]"
-    ],
-    "description": [
-      "Stone gives way to dirt walls, shored up by several stripped treetrunks.  A short, crude stairway of fir timber leads up to a hole in the earth ceiling."
-    ],
-    "paths": [
-      "Obvious exits: southwest"
-    ],
-    "location": "the Graveyard",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "7244": "go pile",
-      "7305": "southwest",
-      "7306": "go hole"
-    },
-    "timeto": {
-      "7244": 0.2,
-      "7305": 0.2,
-      "7306": 0.2
-    },
-    "tags": [
-      "wolifrew lichen",
-      "withered black mushroom",
-      "cave moss",
-      "murdroot",
-      "ironfern root",
-      "wingstem root",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2024-01",
-      "meta:forage-sensed:day:2025-02"
-    ],
-    "uid": [
-      18065
-    ],
-    "image": "wl-graveyard-1264234799.png",
-    "image_coords": [
-      621,
-      412,
-      631,
-      422
-    ]
-  }
+  "id": 7245,
+  "title": [
+    "[Graveyard, Tunnel]"
+  ],
+  "description": [
+    "Stone gives way to dirt walls, shored up by several stripped treetrunks.  A short, crude stairway of fir timber leads up to a hole in the earth ceiling."
+  ],
+  "paths": [
+    "Obvious exits: southwest"
+  ],
+  "location": "the Graveyard",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "7244": "go pile",
+    "7305": "southwest",
+    "7306": "go hole"
+  },
+  "timeto": {
+    "7244": 0.2,
+    "7305": 0.2,
+    "7306": 0.2
+  },
+  "image": "wl-graveyard-1264234799.png",
+  "image_coords": [
+    621,
+    412,
+    631,
+    422
+  ],
+  "tags": [
+    "cave moss",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "meta:forage-sensed:night:2024-01",
+    "murdroot",
+    "wingstem root",
+    "withered black mushroom",
+    "wolifrew lichen"
+  ],
+  "uid": [
+    18065
+  ]
 }

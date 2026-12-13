@@ -1,36 +1,33 @@
 {
-  "checksum": "6a7602fd21562651f0e0204004693e8c",
-  "room": {
-    "id": 31061,
-    "title": [
-      "[Dwindleberry's Herbs, Parlor]"
-    ],
-    "description": [
-      "Dusty bottles in a variety of deep blues, vivid greens, and bloody reds clutter the shelves that line the walls of the small shop.  Hanging from the low rafters are wrinkled nosegays that sweeten the stale air with a shadow of spent perfume.  A curved counter separates the parlor from the rear of the shop, though glimpses of a small and cluttered bedchamber are visible through a round door behind the counter space."
-    ],
-    "paths": [
-      "Obvious exits: out"
-    ],
-    "location": "the Hinterwilds",
-    "wayto": {
-      "29874": "out",
-      "34399": "/rooms/31061/wayto/stringproc-34399.rb"
-    },
-    "timeto": {
-      "29874": 0.2,
-      "34399": "/rooms/31061/timeto/stringproc-34399.rb"
-    },
-    "tags": [
-      "herbalist",
-      "npchealer",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2023-01",
-      "urchin-access",
-      "urchin guide herbalist"
-    ],
-    "uid": [
-      7503257
-    ]
-  }
+  "id": 31061,
+  "title": [
+    "[Dwindleberry's Herbs, Parlor]"
+  ],
+  "description": [
+    "Dusty bottles in a variety of deep blues, vivid greens, and bloody reds clutter the shelves that line the walls of the small shop.  Hanging from the low rafters are wrinkled nosegays that sweeten the stale air with a shadow of spent perfume.  A curved counter separates the parlor from the rear of the shop, though glimpses of a small and cluttered bedchamber are visible through a round door behind the counter space."
+  ],
+  "paths": [
+    "Obvious exits: out"
+  ],
+  "location": "the Hinterwilds",
+  "wayto": {
+    "29874": "out",
+    "34399": "/rooms/31061/wayto/stringproc-34399.rb"
+  },
+  "timeto": {
+    "29874": 0.2,
+    "34399": "/rooms/31061/timeto/stringproc-34399.rb"
+  },
+  "tags": [
+    "herbalist",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables",
+    "npchealer",
+    "urchin guide herbalist",
+    "urchin-access"
+  ],
+  "uid": [
+    7503257
+  ]
 }

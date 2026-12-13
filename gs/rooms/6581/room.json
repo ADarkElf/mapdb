@@ -1,36 +1,33 @@
 {
-  "checksum": "0c759f11f821bb4849baf09ecdbee048",
-  "room": {
-    "id": 6581,
-    "title": [
-      "[Turret]"
-    ],
-    "description": [
-      "A narrow staircase ends here in the tower's summit.  Large shapes, crates and boxes that miraculously survived time lurk against sloping walls that form an arch overhead.  Little sounds in the shadows give evidence of mice scurrying about."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Castle Anwyn",
-    "wayto": {
-      "6580": "climb staircase"
-    },
-    "timeto": {
-      "6580": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4285040
-    ],
-    "image": "wl-lysierian-1264234799.png",
-    "image_coords": [
-      1017,
-      423,
-      1027,
-      433
-    ]
-  }
+  "id": 6581,
+  "title": [
+    "[Turret]"
+  ],
+  "description": [
+    "A narrow staircase ends here in the tower's summit.  Large shapes, crates and boxes that miraculously survived time lurk against sloping walls that form an arch overhead.  Little sounds in the shadows give evidence of mice scurrying about."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Castle Anwyn",
+  "wayto": {
+    "6580": "climb staircase"
+  },
+  "timeto": {
+    "6580": 0.2
+  },
+  "image": "wl-lysierian-1264234799.png",
+  "image_coords": [
+    1017,
+    423,
+    1027,
+    433
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    4285040
+  ]
 }

@@ -1,44 +1,41 @@
 {
-  "checksum": "3cdc33a97dc1ca17b81d9c522b038c1b",
-  "room": {
-    "id": 8781,
-    "title": [
-      "[Tiger Court, Corners]"
-    ],
-    "description": [
-      "A black cat crouches on the rim of a small stone well, tail flicking as it gazes into the flickering light on the water.  A narrow flagstone path leads into a shaded garden to the southwest.",
-      "A black cat slowly circles the rim of a small stone well, tail flicking as it gazes into the flickering moonlight on the deep water.  A narrow flagstone path leads into a shaded garden to the southwest."
-    ],
-    "paths": [
-      "Obvious paths: north, east"
-    ],
-    "location": "Wehnimer's Landing",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "8780": "north",
-      "8782": "east",
-      "13901": "go path"
-    },
-    "timeto": {
-      "8780": 0.2,
-      "8782": 0.2,
-      "13901": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-11"
-    ],
-    "uid": [
-      700259
-    ],
-    "image": "wl-homes-1-1264234799.png",
-    "image_coords": [
-      236,
-      1136,
-      254,
-      1154
-    ]
-  }
+  "id": 8781,
+  "title": [
+    "[Tiger Court, Corners]"
+  ],
+  "description": [
+    "A black cat crouches on the rim of a small stone well, tail flicking as it gazes into the flickering light on the water.  A narrow flagstone path leads into a shaded garden to the southwest.",
+    "A black cat slowly circles the rim of a small stone well, tail flicking as it gazes into the flickering moonlight on the deep water.  A narrow flagstone path leads into a shaded garden to the southwest."
+  ],
+  "paths": [
+    "Obvious paths: north, east"
+  ],
+  "location": "Wehnimer's Landing",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "8780": "north",
+    "8782": "east",
+    "13901": "go path"
+  },
+  "timeto": {
+    "8780": 0.2,
+    "8782": 0.2,
+    "13901": 0.2
+  },
+  "image": "wl-homes-1-1264234799.png",
+  "image_coords": [
+    236,
+    1136,
+    254,
+    1154
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    700259
+  ]
 }

@@ -1,53 +1,50 @@
 {
-  "checksum": "88b1a051d8ef6a792f10de3fa3a7a676",
-  "room": {
-    "id": 12537,
-    "title": [
-      "[Adventurers' Rest, Deck]"
-    ],
-    "description": [
-      "The deck is bordered by neatly trimmed evergreen hedges, a miniature forest even in the midst of town.  There are some chairs set in cozy groupings, and baskets of flowers swaying from the eaves of the Rest.  Tall iron posts on either side of some swinging doors support glowing lanterns.",
-      "The deck is bordered by neatly trimmed evergreen hedges, a miniature forest even in the midst of town.  There are some chairs set in cozy groupings, and baskets of flowers swaying from the eaves of the Rest.  Tall iron posts on either side of some swinging doors support simple lanterns."
-    ],
-    "paths": [
-      "Obvious paths: none"
-    ],
-    "location": "the town of Kharam-Dzu",
-    "climate": "moist",
-    "terrain": "hard, flat",
-    "wayto": {
-      "1942": "go doors",
-      "30715": "/rooms/12537/wayto/stringproc-30715.rb"
-    },
-    "timeto": {
-      "1942": 0.2,
-      "30715": "/rooms/12537/timeto/stringproc-30715.rb"
-    },
-    "tags": [
-      "node",
-      "supernode",
-      "meta:mapname:Teras Isle - Adventurer's Rest",
-      "meta:mapshortname:Adventurer's Rest",
-      "meta:mapcategory:Teras Isle",
-      "locksmith pool",
-      "meta:boxpool:npc:disheveled dwarven attendant",
-      "meta:boxpool:table:thick mistwood workbench",
-      "urchin-access",
-      "urchin guide locksmithpool",
-      "locksmithpool",
-      "meta:trashcan:ivy-covered iron barrel",
-      "meta:forage-sensed",
-      "no forageables"
-    ],
-    "uid": [
-      3003041
-    ],
-    "image": "ti-adventurers_rest-1486448911.png",
-    "image_coords": [
-      5,
-      841,
-      152,
-      906
-    ]
-  }
+  "id": 12537,
+  "title": [
+    "[Adventurers' Rest, Deck]"
+  ],
+  "description": [
+    "The deck is bordered by neatly trimmed evergreen hedges, a miniature forest even in the midst of town.  There are some chairs set in cozy groupings, and baskets of flowers swaying from the eaves of the Rest.  Tall iron posts on either side of some swinging doors support glowing lanterns.",
+    "The deck is bordered by neatly trimmed evergreen hedges, a miniature forest even in the midst of town.  There are some chairs set in cozy groupings, and baskets of flowers swaying from the eaves of the Rest.  Tall iron posts on either side of some swinging doors support simple lanterns."
+  ],
+  "paths": [
+    "Obvious paths: none"
+  ],
+  "location": "the town of Kharam-Dzu",
+  "climate": "moist",
+  "terrain": "hard, flat",
+  "wayto": {
+    "1942": "go doors",
+    "30715": "/rooms/12537/wayto/stringproc-30715.rb"
+  },
+  "timeto": {
+    "1942": 0.2,
+    "30715": "/rooms/12537/timeto/stringproc-30715.rb"
+  },
+  "image": "ti-adventurers_rest-1486448911.png",
+  "image_coords": [
+    5,
+    841,
+    152,
+    906
+  ],
+  "tags": [
+    "locksmith pool",
+    "locksmithpool",
+    "meta:boxpool:npc:disheveled dwarven attendant",
+    "meta:boxpool:table:thick mistwood workbench",
+    "meta:forage-sensed",
+    "meta:mapcategory:Teras Isle",
+    "meta:mapname:Teras Isle - Adventurer's Rest",
+    "meta:mapshortname:Adventurer's Rest",
+    "meta:trashcan:ivy-covered iron barrel",
+    "no forageables",
+    "node",
+    "supernode",
+    "urchin guide locksmithpool",
+    "urchin-access"
+  ],
+  "uid": [
+    3003041
+  ]
 }

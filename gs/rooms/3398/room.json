@@ -1,41 +1,38 @@
 {
-  "checksum": "d940fa81933f0c4be235a5ecc1aa723c",
-  "room": {
-    "id": 3398,
-    "title": [
-      "[Crumpy's Slightly Used Stuff]"
-    ],
-    "description": [
-      "Dirty, cracked, and broken windows fill this part of a small shop.  Bits and pieces of wood and glass shards litter the floor.  Some attempt has been made to clean the merchandise, but has only succeeded in demonstrating exactly how dirty the windows really are."
-    ],
-    "paths": [
-      "Obvious exits: northeast, northwest, out"
-    ],
-    "location": "Icemule Trace",
-    "wayto": {
-      "2415": "out",
-      "3399": "northwest",
-      "3401": "northeast"
-    },
-    "timeto": {
-      "2415": 0.2,
-      "3399": 0.2,
-      "3401": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-09"
-    ],
-    "uid": [
-      4049010
-    ],
-    "image": "imt-icemule-1474811966.png",
-    "image_coords": [
-      760,
-      1143,
-      796,
-      1179
-    ]
-  }
+  "id": 3398,
+  "title": [
+    "[Crumpy's Slightly Used Stuff]"
+  ],
+  "description": [
+    "Dirty, cracked, and broken windows fill this part of a small shop.  Bits and pieces of wood and glass shards litter the floor.  Some attempt has been made to clean the merchandise, but has only succeeded in demonstrating exactly how dirty the windows really are."
+  ],
+  "paths": [
+    "Obvious exits: northeast, northwest, out"
+  ],
+  "location": "Icemule Trace",
+  "wayto": {
+    "2415": "out",
+    "3399": "northwest",
+    "3401": "northeast"
+  },
+  "timeto": {
+    "2415": 0.2,
+    "3399": 0.2,
+    "3401": 0.2
+  },
+  "image": "imt-icemule-1474811966.png",
+  "image_coords": [
+    760,
+    1143,
+    796,
+    1179
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    4049010
+  ]
 }

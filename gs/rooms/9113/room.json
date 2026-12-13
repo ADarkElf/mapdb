@@ -1,40 +1,37 @@
 {
-  "checksum": "3fffc0a133fce48993266305503717dd",
-  "room": {
-    "id": 9113,
-    "title": [
-      "[Great Cavern, Stalagmite Forest]"
-    ],
-    "description": [
-      "Shattered stone covers the ground, crunching underfoot and seeking to lame the unwary with its sharp edges.  Several columns lie in cracked sections where they seem to have been cast down to either side by some great force.  Whatever the force was, it came from the bog to the south."
-    ],
-    "paths": [
-      "Obvious exits: northeast, west, down"
-    ],
-    "location": "the subterranean tunnels",
-    "wayto": {
-      "9110": "west",
-      "9112": "northeast",
-      "9119": "down"
-    },
-    "timeto": {
-      "9110": 0.2,
-      "9112": 0.2,
-      "9119": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4045221
-    ],
-    "image": "imt-underground-1264234799.png",
-    "image_coords": [
-      223,
-      702,
-      233,
-      712
-    ]
-  }
+  "id": 9113,
+  "title": [
+    "[Great Cavern, Stalagmite Forest]"
+  ],
+  "description": [
+    "Shattered stone covers the ground, crunching underfoot and seeking to lame the unwary with its sharp edges.  Several columns lie in cracked sections where they seem to have been cast down to either side by some great force.  Whatever the force was, it came from the bog to the south."
+  ],
+  "paths": [
+    "Obvious exits: northeast, west, down"
+  ],
+  "location": "the subterranean tunnels",
+  "wayto": {
+    "9110": "west",
+    "9112": "northeast",
+    "9119": "down"
+  },
+  "timeto": {
+    "9110": 0.2,
+    "9112": 0.2,
+    "9119": 0.2
+  },
+  "image": "imt-underground-1264234799.png",
+  "image_coords": [
+    223,
+    702,
+    233,
+    712
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    4045221
+  ]
 }

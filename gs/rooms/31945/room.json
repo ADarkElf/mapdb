@@ -1,52 +1,49 @@
 {
-  "checksum": "ddd40c737de7fe03f418aa890d579269",
-  "room": {
-    "id": 31945,
-    "title": [
-      "[Vigil's End, Armistice Avenue]"
-    ],
-    "description": [
-      "Soot streaks down the exterior of a a compact brick smithy attached to an open, wood-framed workspace cluttered with racks of unfinished weaponry, unrefined armor, and countless rafter-hung tools.  Dark smoke billows from the chimney jutting out of the angled roof, fed by a smoldering forge.  On the opposite side of the street, surrounded by tricolor hydrangea, a modestly sized riverstone barracks stands beside a packed dirt training yard."
-    ],
-    "paths": [
-      "Obvious paths: northeast, southwest, west"
-    ],
-    "location": "Evermore Hollow",
-    "climate": "temperate",
-    "terrain": "plain dirt",
-    "wayto": {
-      "31942": "southwest",
-      "31946": "go smithy",
-      "31949": "west",
-      "31955": "northeast"
-    },
-    "timeto": {
-      "31942": 0.2,
-      "31946": 0.2,
-      "31949": 0.2,
-      "31955": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-10",
-      "marigold blossoms",
-      "reddish black direbloom",
-      "saffron ginger root",
-      "yellow sorrel sprig",
-      "pineapple sage",
-      "white mullein blossom",
-      "meta:forage-sensed:day:2023-10"
-    ],
-    "uid": [
-      8083104
-    ],
-    "image": "fest-naidem-part1-1696171838.png",
-    "image_coords": [
-      1284,
-      412,
-      1305,
-      433
-    ]
-  }
+  "id": 31945,
+  "title": [
+    "[Vigil's End, Armistice Avenue]"
+  ],
+  "description": [
+    "Soot streaks down the exterior of a a compact brick smithy attached to an open, wood-framed workspace cluttered with racks of unfinished weaponry, unrefined armor, and countless rafter-hung tools.  Dark smoke billows from the chimney jutting out of the angled roof, fed by a smoldering forge.  On the opposite side of the street, surrounded by tricolor hydrangea, a modestly sized riverstone barracks stands beside a packed dirt training yard."
+  ],
+  "paths": [
+    "Obvious paths: northeast, southwest, west"
+  ],
+  "location": "Evermore Hollow",
+  "climate": "temperate",
+  "terrain": "plain dirt",
+  "wayto": {
+    "31942": "southwest",
+    "31946": "go smithy",
+    "31949": "west",
+    "31955": "northeast"
+  },
+  "timeto": {
+    "31942": 0.2,
+    "31946": 0.2,
+    "31949": 0.2,
+    "31955": 0.2
+  },
+  "image": "fest-naidem-part1-1696171838.png",
+  "image_coords": [
+    1284,
+    412,
+    1305,
+    433
+  ],
+  "tags": [
+    "marigold blossoms",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-10",
+    "meta:forage-sensed:night:2022-10",
+    "no forageables",
+    "pineapple sage",
+    "reddish black direbloom",
+    "saffron ginger root",
+    "white mullein blossom",
+    "yellow sorrel sprig"
+  ],
+  "uid": [
+    8083104
+  ]
 }

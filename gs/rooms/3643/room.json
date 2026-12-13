@@ -1,46 +1,43 @@
 {
-  "checksum": "40efd69eef0390b3be8665601ef48301",
-  "room": {
-    "id": 3643,
-    "title": [
-      "[Cobblestone Path]"
-    ],
-    "description": [
-      "Small lamps light the way leading up to a large, two-story, wooden tavern at the end of the cobblestone path.  Even in the darkness, the numerous shades of blue used to paint the building are clearly visible.  Beneath a small burning lamp is a large silver-framed sign reading, \"Sea Breeze Tavern.\"",
-      "Small lamps light the way leading up to a large, two-story, wooden tavern at the end of the cobblestone path.  Even in the darkness, the numerous shades of blue used to paint the building are clearly visible.  A seashell pathway leads to the northwest, where the rotating lights of a lighthouse can be clearly seen.",
-      "At the end of the cobblestone pathway sits a two-story, wooden tavern painted in varying shades of blue.  The trim work of the tavern has been painted a deep blue-green, and the shingled roof matches it in color.  A seashell pathway leads to the northwest, where a lighthouse can be glimpsed in the distance."
-    ],
-    "paths": [
-      "Obvious paths: north, south",
-      "Obvious paths: north, south, northwest"
-    ],
-    "location": "the Isle of Four Winds",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "3642": "south",
-      "12313": "north",
-      "16400": "northwest"
-    },
-    "timeto": {
-      "3642": 0.2,
-      "12313": 0.2,
-      "16400": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-10"
-    ],
-    "uid": [
-      3201043
-    ],
-    "image": "ifw-isle_of_four_winds-1310232949.png",
-    "image_coords": [
-      2775,
-      765,
-      2807,
-      792
-    ]
-  }
+  "id": 3643,
+  "title": [
+    "[Cobblestone Path]"
+  ],
+  "description": [
+    "Small lamps light the way leading up to a large, two-story, wooden tavern at the end of the cobblestone path.  Even in the darkness, the numerous shades of blue used to paint the building are clearly visible.  Beneath a small burning lamp is a large silver-framed sign reading, \"Sea Breeze Tavern.\"",
+    "Small lamps light the way leading up to a large, two-story, wooden tavern at the end of the cobblestone path.  Even in the darkness, the numerous shades of blue used to paint the building are clearly visible.  A seashell pathway leads to the northwest, where the rotating lights of a lighthouse can be clearly seen.",
+    "At the end of the cobblestone pathway sits a two-story, wooden tavern painted in varying shades of blue.  The trim work of the tavern has been painted a deep blue-green, and the shingled roof matches it in color.  A seashell pathway leads to the northwest, where a lighthouse can be glimpsed in the distance."
+  ],
+  "paths": [
+    "Obvious paths: north, south",
+    "Obvious paths: north, south, northwest"
+  ],
+  "location": "the Isle of Four Winds",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "3642": "south",
+    "12313": "north",
+    "16400": "northwest"
+  },
+  "timeto": {
+    "3642": 0.2,
+    "12313": 0.2,
+    "16400": 0.2
+  },
+  "image": "ifw-isle_of_four_winds-1310232949.png",
+  "image_coords": [
+    2775,
+    765,
+    2807,
+    792
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-10",
+    "no forageables"
+  ],
+  "uid": [
+    3201043
+  ]
 }

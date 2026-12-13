@@ -1,41 +1,38 @@
 {
-  "checksum": "625af903216249eb91705a259a1ded8b",
-  "room": {
-    "id": 11111,
-    "title": [
-      "[Krol Ship, Passageway]"
-    ],
-    "description": [
-      "This hallway connects the Purser's office and the arms locker to the companionway aft.  This area appears to have been the scene of some recent violence.  The arms locker door hangs uselessly off its hinges, little more than a splintered plank, and the steel door to the Purser's cabin appears to have been forced open by repeated blows with a large hammer."
-    ],
-    "paths": [
-      "Obvious exits: north"
-    ],
-    "location": "the Sea Caves",
-    "wayto": {
-      "11109": "north",
-      "11112": "go steel door",
-      "11113": "go wood door"
-    },
-    "timeto": {
-      "11109": 0.2,
-      "11112": 0.2,
-      "11113": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      26023
-    ],
-    "image": "rr-rivers_rest-1618766733.png",
-    "image_coords": [
-      3802,
-      1526,
-      3825,
-      1547
-    ]
-  }
+  "id": 11111,
+  "title": [
+    "[Krol Ship, Passageway]"
+  ],
+  "description": [
+    "This hallway connects the Purser's office and the arms locker to the companionway aft.  This area appears to have been the scene of some recent violence.  The arms locker door hangs uselessly off its hinges, little more than a splintered plank, and the steel door to the Purser's cabin appears to have been forced open by repeated blows with a large hammer."
+  ],
+  "paths": [
+    "Obvious exits: north"
+  ],
+  "location": "the Sea Caves",
+  "wayto": {
+    "11109": "north",
+    "11112": "go steel door",
+    "11113": "go wood door"
+  },
+  "timeto": {
+    "11109": 0.2,
+    "11112": 0.2,
+    "11113": 0.2
+  },
+  "image": "rr-rivers_rest-1618766733.png",
+  "image_coords": [
+    3802,
+    1526,
+    3825,
+    1547
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    26023
+  ]
 }

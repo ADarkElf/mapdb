@@ -1,43 +1,40 @@
 {
-  "checksum": "225f2bba5c97bbc56c9eb6868c82e7eb",
-  "room": {
-    "id": 7372,
-    "title": [
-      "[Shadow Valley, Dark Pasture]"
-    ],
-    "description": [
-      "A wall of earth blocking passageway to the south slopes roughly to the northeast.  A few starched-white bones stick out from where the wall and the ground adjoin."
-    ],
-    "paths": [
-      "Obvious paths: northeast, west"
-    ],
-    "location": "the Shadow Valley",
-    "climate": "cold, dry",
-    "terrain": "barren scrub",
-    "wayto": {
-      "7343": "northeast",
-      "7376": "west"
-    },
-    "timeto": {
-      "7343": 0.2,
-      "7376": 0.2
-    },
-    "tags": [
-      "longgrass",
-      "wyrm thorn",
-      "meta:forage-sensed",
-      "petrified shadowstalk",
-      "meta:forage-sensed:day:2023-02"
-    ],
-    "uid": [
-      2161021
-    ],
-    "image": "wl-graveyard-1264234799.png",
-    "image_coords": [
-      1093,
-      863,
-      1103,
-      873
-    ]
-  }
+  "id": 7372,
+  "title": [
+    "[Shadow Valley, Dark Pasture]"
+  ],
+  "description": [
+    "A wall of earth blocking passageway to the south slopes roughly to the northeast.  A few starched-white bones stick out from where the wall and the ground adjoin."
+  ],
+  "paths": [
+    "Obvious paths: northeast, west"
+  ],
+  "location": "the Shadow Valley",
+  "climate": "cold, dry",
+  "terrain": "barren scrub",
+  "wayto": {
+    "7343": "northeast",
+    "7376": "west"
+  },
+  "timeto": {
+    "7343": 0.2,
+    "7376": 0.2
+  },
+  "image": "wl-graveyard-1264234799.png",
+  "image_coords": [
+    1093,
+    863,
+    1103,
+    873
+  ],
+  "tags": [
+    "longgrass",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "petrified shadowstalk",
+    "wyrm thorn"
+  ],
+  "uid": [
+    2161021
+  ]
 }

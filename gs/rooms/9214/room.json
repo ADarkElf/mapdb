@@ -1,40 +1,37 @@
 {
-  "checksum": "4f68cd49f0ed2909eb9709aa867b38b5",
-  "room": {
-    "id": 9214,
-    "title": [
-      "[Thurfel's Cellar]"
-    ],
-    "description": [
-      "A thick rope of braided palm fronds knotted around a sturdy iron loop leads downward into the pit.  Parts of the rope look chewed on and frayed, but it still seems to be in serviceable condition."
-    ],
-    "paths": [
-      "Obvious exits: south, west"
-    ],
-    "location": "Thurfel's Island",
-    "wayto": {
-      "9213": "west",
-      "9215": "south",
-      "9239": "climb rope"
-    },
-    "timeto": {
-      "9213": 0.2,
-      "9215": 0.2,
-      "9239": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      7532016
-    ],
-    "image": "imt-underground-1264234799.png",
-    "image_coords": [
-      1252,
-      703,
-      1262,
-      713
-    ]
-  }
+  "id": 9214,
+  "title": [
+    "[Thurfel's Cellar]"
+  ],
+  "description": [
+    "A thick rope of braided palm fronds knotted around a sturdy iron loop leads downward into the pit.  Parts of the rope look chewed on and frayed, but it still seems to be in serviceable condition."
+  ],
+  "paths": [
+    "Obvious exits: south, west"
+  ],
+  "location": "Thurfel's Island",
+  "wayto": {
+    "9213": "west",
+    "9215": "south",
+    "9239": "climb rope"
+  },
+  "timeto": {
+    "9213": 0.2,
+    "9215": 0.2,
+    "9239": 0.2
+  },
+  "image": "imt-underground-1264234799.png",
+  "image_coords": [
+    1252,
+    703,
+    1262,
+    713
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    7532016
+  ]
 }

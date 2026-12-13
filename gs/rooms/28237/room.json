@@ -1,34 +1,31 @@
 {
-  "checksum": "6d4f867f008824c1b788e75d1c44235d",
-  "room": {
-    "id": 28237,
-    "title": [
-      "[Town Barracks, Storage Hall]"
-    ],
-    "description": [
-      "The chamber narrows significantly, cluttered by rows and rows of unopened crates, barrels, and chests, each one labeled as food, ale, or supplies.  A low wooden shelf juts out from a far wall, its surface packed with folded clothing items, from tabards, to gloves, to boots and hats.  A few wooden tables have been stacked up in a corner, along with a number of unused cots."
-    ],
-    "paths": [
-      "Obvious exits: north"
-    ],
-    "location": "the town of Wehnimer's Landing",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "264": "go door",
-      "28232": "north"
-    },
-    "timeto": {
-      "264": 0.2,
-      "28232": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "no forageables",
-      "meta:forage-sensed:day:2022-11"
-    ],
-    "uid": [
-      336218
-    ]
-  }
+  "id": 28237,
+  "title": [
+    "[Town Barracks, Storage Hall]"
+  ],
+  "description": [
+    "The chamber narrows significantly, cluttered by rows and rows of unopened crates, barrels, and chests, each one labeled as food, ale, or supplies.  A low wooden shelf juts out from a far wall, its surface packed with folded clothing items, from tabards, to gloves, to boots and hats.  A few wooden tables have been stacked up in a corner, along with a number of unused cots."
+  ],
+  "paths": [
+    "Obvious exits: north"
+  ],
+  "location": "the town of Wehnimer's Landing",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "264": "go door",
+    "28232": "north"
+  },
+  "timeto": {
+    "264": 0.2,
+    "28232": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    336218
+  ]
 }

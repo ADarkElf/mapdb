@@ -1,43 +1,40 @@
 {
-  "checksum": "04f3e90a0bcc0d9f9246ab05bc15daa5",
-  "room": {
-    "id": 11276,
-    "title": [
-      "[Zoo, Cage Area]"
-    ],
-    "description": [
-      "The stream from the mountain goat cage runs through the cage before you.  Aside from the lush growth of grass within, you see no other outward signs of life."
-    ],
-    "paths": [
-      "Obvious paths: north, south"
-    ],
-    "location": "the Citadel",
-    "climate": "humid",
-    "terrain": "hard, flat",
-    "wayto": {
-      "11275": "north",
-      "11277": "south",
-      "11279": "go door"
-    },
-    "timeto": {
-      "11275": 0.2,
-      "11277": 0.2,
-      "11279": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09",
-      "no forageables"
-    ],
-    "uid": [
-      377065
-    ],
-    "image": "rr-citadel-1717856937.png",
-    "image_coords": [
-      589,
-      815,
-      599,
-      825
-    ]
-  }
+  "id": 11276,
+  "title": [
+    "[Zoo, Cage Area]"
+  ],
+  "description": [
+    "The stream from the mountain goat cage runs through the cage before you.  Aside from the lush growth of grass within, you see no other outward signs of life."
+  ],
+  "paths": [
+    "Obvious paths: north, south"
+  ],
+  "location": "the Citadel",
+  "climate": "humid",
+  "terrain": "hard, flat",
+  "wayto": {
+    "11275": "north",
+    "11277": "south",
+    "11279": "go door"
+  },
+  "timeto": {
+    "11275": 0.2,
+    "11277": 0.2,
+    "11279": 0.2
+  },
+  "image": "rr-citadel-1717856937.png",
+  "image_coords": [
+    589,
+    815,
+    599,
+    825
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    377065
+  ]
 }

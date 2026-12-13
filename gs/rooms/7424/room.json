@@ -1,44 +1,41 @@
 {
-  "checksum": "0e941b88ad9c23de62d5bb3b7294c9a9",
-  "room": {
-    "id": 7424,
-    "title": [
-      "[Mine Tunnels]"
-    ],
-    "description": [
-      "Dark mud covers the ground making each step more difficult in maintaining your balance.  The mud carries a rather putrid scent which you wish you hadn't bothered to breathe in."
-    ],
-    "paths": [
-      "Obvious exits: northeast, south"
-    ],
-    "location": "the Shadow Valley",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "7410": "northeast",
-      "7425": "south"
-    },
-    "timeto": {
-      "7410": 0.2,
-      "7425": 0.2
-    },
-    "tags": [
-      "cave moss",
-      "blackgrove root",
-      "shadowlace moss",
-      "meta:forage-sensed",
-      "blue moss",
-      "meta:forage-sensed:day:2023-02"
-    ],
-    "uid": [
-      2158020
-    ],
-    "image": "wl-graveyard-1264234799.png",
-    "image_coords": [
-      1177,
-      109,
-      1187,
-      119
-    ]
-  }
+  "id": 7424,
+  "title": [
+    "[Mine Tunnels]"
+  ],
+  "description": [
+    "Dark mud covers the ground making each step more difficult in maintaining your balance.  The mud carries a rather putrid scent which you wish you hadn't bothered to breathe in."
+  ],
+  "paths": [
+    "Obvious exits: northeast, south"
+  ],
+  "location": "the Shadow Valley",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "7410": "northeast",
+    "7425": "south"
+  },
+  "timeto": {
+    "7410": 0.2,
+    "7425": 0.2
+  },
+  "image": "wl-graveyard-1264234799.png",
+  "image_coords": [
+    1177,
+    109,
+    1187,
+    119
+  ],
+  "tags": [
+    "blackgrove root",
+    "blue moss",
+    "cave moss",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "shadowlace moss"
+  ],
+  "uid": [
+    2158020
+  ]
 }

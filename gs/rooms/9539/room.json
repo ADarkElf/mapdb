@@ -1,44 +1,41 @@
 {
-  "checksum": "13bda0f62c26dc5bc1f42b13614b1ec5",
-  "room": {
-    "id": 9539,
-    "title": [
-      "[Troll Burial Grounds]"
-    ],
-    "description": [
-      "The high walls narrow to the east and west, but open up into a huge circular chamber here.  Swarms of fireflies flit to and fro over the bones, providing dim, flickering light in the gloom.  The pile of bones flattens out somewhat, though the depth of it is still undeterminable.  Several pillars surround the chamber, their height extending upwards into the darkness."
-    ],
-    "paths": [
-      "Obvious exits: east, west"
-    ],
-    "location": "the Troll Burial Grounds",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "9538": "east",
-      "9540": "west"
-    },
-    "timeto": {
-      "9538": 0.2,
-      "9540": 0.2
-    },
-    "tags": [
-      "soft white mushroom",
-      "blue trafel mushroom",
-      "withered black mushroom",
-      "meta:forage-sensed",
-      "pepperthorn root",
-      "meta:forage-sensed:day:2023-02"
-    ],
-    "uid": [
-      13011032
-    ],
-    "image": "en-zul_logoth-1639816187.png",
-    "image_coords": [
-      633,
-      1131,
-      643,
-      1141
-    ]
-  }
+  "id": 9539,
+  "title": [
+    "[Troll Burial Grounds]"
+  ],
+  "description": [
+    "The high walls narrow to the east and west, but open up into a huge circular chamber here.  Swarms of fireflies flit to and fro over the bones, providing dim, flickering light in the gloom.  The pile of bones flattens out somewhat, though the depth of it is still undeterminable.  Several pillars surround the chamber, their height extending upwards into the darkness."
+  ],
+  "paths": [
+    "Obvious exits: east, west"
+  ],
+  "location": "the Troll Burial Grounds",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "9538": "east",
+    "9540": "west"
+  },
+  "timeto": {
+    "9538": 0.2,
+    "9540": 0.2
+  },
+  "image": "en-zul_logoth-1639816187.png",
+  "image_coords": [
+    633,
+    1131,
+    643,
+    1141
+  ],
+  "tags": [
+    "blue trafel mushroom",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "pepperthorn root",
+    "soft white mushroom",
+    "withered black mushroom"
+  ],
+  "uid": [
+    13011032
+  ]
 }

@@ -1,44 +1,41 @@
 {
-  "checksum": "8e6271f6f6edd09a57acf6efa3b3e6d8",
-  "room": {
-    "id": 7402,
-    "title": [
-      "[Mine Tunnels]"
-    ],
-    "description": [
-      "Strange sounds make their way to your ears from the southwest, nothing quite distinct enough to make out.  The ground feels soft underfoot, making you take greater care with your steps."
-    ],
-    "paths": [
-      "Obvious exits: east, southwest"
-    ],
-    "location": "the Shadow Valley",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "7401": "east",
-      "7403": "southwest"
-    },
-    "timeto": {
-      "7401": 0.2,
-      "7403": 0.2
-    },
-    "tags": [
-      "cave moss",
-      "blackgrove root",
-      "shadowlace moss",
-      "meta:forage-sensed",
-      "blue moss",
-      "meta:forage-sensed:day:2023-02"
-    ],
-    "uid": [
-      2158010
-    ],
-    "image": "wl-graveyard-1264234799.png",
-    "image_coords": [
-      1284,
-      164,
-      1292,
-      172
-    ]
-  }
+  "id": 7402,
+  "title": [
+    "[Mine Tunnels]"
+  ],
+  "description": [
+    "Strange sounds make their way to your ears from the southwest, nothing quite distinct enough to make out.  The ground feels soft underfoot, making you take greater care with your steps."
+  ],
+  "paths": [
+    "Obvious exits: east, southwest"
+  ],
+  "location": "the Shadow Valley",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "7401": "east",
+    "7403": "southwest"
+  },
+  "timeto": {
+    "7401": 0.2,
+    "7403": 0.2
+  },
+  "image": "wl-graveyard-1264234799.png",
+  "image_coords": [
+    1284,
+    164,
+    1292,
+    172
+  ],
+  "tags": [
+    "blackgrove root",
+    "blue moss",
+    "cave moss",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "shadowlace moss"
+  ],
+  "uid": [
+    2158010
+  ]
 }

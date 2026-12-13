@@ -1,42 +1,39 @@
 {
-  "checksum": "c51a3d95dcb86fe5681630fda0341453",
-  "room": {
-    "id": 7917,
-    "title": [
-      "[Twin Canyons, Rockface Slope]"
-    ],
-    "description": [
-      "Atop the rubble, the western wall contains several cracks and crevices that could easily be used as foot and handholds.  About two hundred feet above, a natural ledge juts out from the wall, a small stream of water flowing over the edge and shimmering like liquid silver as it rains down nearby.  To the northeast the jagged top of the rock outcrop can be seen as well as the rim of the eastern canyon.",
-      "Atop the rubble, the western wall contains several cracks and crevices that could easily be used as foot and handholds.  About two hundred feet above, a natural ledge juts out from the wall, a small stream of water flowing over the edge and raining down nearby.  To the northeast the jagged top of the rock outcrop can be seen as well as the rim of the eastern canyon.  The rubble pile appears to be rather stable and the wall appears to be worn from use, not jagged with fresh cracks."
-    ],
-    "paths": [
-      "Obvious paths: down"
-    ],
-    "location": "Wehntoph",
-    "climate": "cold, dry",
-    "terrain": "hard, flat",
-    "wayto": {
-      "6116": "down",
-      "7918": "climb wall"
-    },
-    "timeto": {
-      "6116": 0.2,
-      "7918": "/rooms/7917/timeto/stringproc-7918.rb"
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "restricted:7918:skill:climbing:100"
-    ],
-    "uid": [
-      484013
-    ],
-    "image": "wl-gates-1264234799.png",
-    "image_coords": [
-      207,
-      1358,
-      217,
-      1368
-    ]
-  }
+  "id": 7917,
+  "title": [
+    "[Twin Canyons, Rockface Slope]"
+  ],
+  "description": [
+    "Atop the rubble, the western wall contains several cracks and crevices that could easily be used as foot and handholds.  About two hundred feet above, a natural ledge juts out from the wall, a small stream of water flowing over the edge and shimmering like liquid silver as it rains down nearby.  To the northeast the jagged top of the rock outcrop can be seen as well as the rim of the eastern canyon.",
+    "Atop the rubble, the western wall contains several cracks and crevices that could easily be used as foot and handholds.  About two hundred feet above, a natural ledge juts out from the wall, a small stream of water flowing over the edge and raining down nearby.  To the northeast the jagged top of the rock outcrop can be seen as well as the rim of the eastern canyon.  The rubble pile appears to be rather stable and the wall appears to be worn from use, not jagged with fresh cracks."
+  ],
+  "paths": [
+    "Obvious paths: down"
+  ],
+  "location": "Wehntoph",
+  "climate": "cold, dry",
+  "terrain": "hard, flat",
+  "wayto": {
+    "6116": "down",
+    "7918": "climb wall"
+  },
+  "timeto": {
+    "6116": 0.2,
+    "7918": "/rooms/7917/timeto/stringproc-7918.rb"
+  },
+  "image": "wl-gates-1264234799.png",
+  "image_coords": [
+    207,
+    1358,
+    217,
+    1368
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables",
+    "restricted:7918:skill:climbing:100"
+  ],
+  "uid": [
+    484013
+  ]
 }

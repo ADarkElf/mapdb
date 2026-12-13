@@ -1,36 +1,33 @@
 {
-  "checksum": "7e00a6a7821cda0981e4e575de04ab5e",
-  "room": {
-    "id": 11369,
-    "title": [
-      "[Hall of Records]"
-    ],
-    "description": [
-      "Scribes once worked furiously at these four desks, detailing all of the actions taken by the Council and its servants.  The shelves are crammed from floor to ceiling with papers and scrolls:  census records, imports, exports, treaties, council meetings, and military actions."
-    ],
-    "paths": [
-      "Obvious exits: north"
-    ],
-    "location": "the Citadel",
-    "wayto": {
-      "11368": "north"
-    },
-    "timeto": {
-      "11368": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      377005
-    ],
-    "image": "rr-citadel-1717856937.png",
-    "image_coords": [
-      112,
-      1291,
-      122,
-      1301
-    ]
-  }
+  "id": 11369,
+  "title": [
+    "[Hall of Records]"
+  ],
+  "description": [
+    "Scribes once worked furiously at these four desks, detailing all of the actions taken by the Council and its servants.  The shelves are crammed from floor to ceiling with papers and scrolls:  census records, imports, exports, treaties, council meetings, and military actions."
+  ],
+  "paths": [
+    "Obvious exits: north"
+  ],
+  "location": "the Citadel",
+  "wayto": {
+    "11368": "north"
+  },
+  "timeto": {
+    "11368": 0.2
+  },
+  "image": "rr-citadel-1717856937.png",
+  "image_coords": [
+    112,
+    1291,
+    122,
+    1301
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    377005
+  ]
 }

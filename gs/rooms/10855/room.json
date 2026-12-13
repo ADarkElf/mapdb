@@ -1,47 +1,44 @@
 {
-  "checksum": "004aec15854efa2461756be7b8983c77",
-  "room": {
-    "id": 10855,
-    "title": [
-      "[River's Rest, Sanctuary]"
-    ],
-    "description": [
-      "Deep in the forest rests a small shrine lovingly carved of the silvery haon wood that surrounds you.  Crickets chirping and the gentle rustling of leaves fill the air with a strong sense of life.  From somewhere nearby the gentle sound of running water completes the quiet symphony.  Little else disturbs the peace save for an occasional muted voice drifting on the breeze.",
-      "Deep in the forest rests a small shrine lovingly carved of the silvery haon wood that surrounds you.  Birdsong and the gentle rustling of leaves fill the air with a strong sense of life.  From somewhere nearby the gentle sound of running water completes the quiet symphony.  Little else disturbs the peace save for an occasional muted voice drifting on the breeze."
-    ],
-    "paths": [
-      "Obvious paths: southeast"
-    ],
-    "location": "the town of River's Rest",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "10856": "southeast",
-      "30711": "/rooms/10855/wayto/stringproc-30711.rb"
-    },
-    "timeto": {
-      "10856": 0.2,
-      "30711": "/rooms/10855/timeto/stringproc-30711.rb"
-    },
-    "tags": [
-      "node",
-      "supernode",
-      "sanctuary",
-      "urchin-access",
-      "urchin guide sanctuary",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      2101400
-    ],
-    "image": "rr-rivers_rest-1618766733.png",
-    "image_coords": [
-      1776,
-      926,
-      1811,
-      963
-    ]
-  }
+  "id": 10855,
+  "title": [
+    "[River's Rest, Sanctuary]"
+  ],
+  "description": [
+    "Deep in the forest rests a small shrine lovingly carved of the silvery haon wood that surrounds you.  Crickets chirping and the gentle rustling of leaves fill the air with a strong sense of life.  From somewhere nearby the gentle sound of running water completes the quiet symphony.  Little else disturbs the peace save for an occasional muted voice drifting on the breeze.",
+    "Deep in the forest rests a small shrine lovingly carved of the silvery haon wood that surrounds you.  Birdsong and the gentle rustling of leaves fill the air with a strong sense of life.  From somewhere nearby the gentle sound of running water completes the quiet symphony.  Little else disturbs the peace save for an occasional muted voice drifting on the breeze."
+  ],
+  "paths": [
+    "Obvious paths: southeast"
+  ],
+  "location": "the town of River's Rest",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "10856": "southeast",
+    "30711": "/rooms/10855/wayto/stringproc-30711.rb"
+  },
+  "timeto": {
+    "10856": 0.2,
+    "30711": "/rooms/10855/timeto/stringproc-30711.rb"
+  },
+  "image": "rr-rivers_rest-1618766733.png",
+  "image_coords": [
+    1776,
+    926,
+    1811,
+    963
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables",
+    "node",
+    "sanctuary",
+    "supernode",
+    "urchin guide sanctuary",
+    "urchin-access"
+  ],
+  "uid": [
+    2101400
+  ]
 }

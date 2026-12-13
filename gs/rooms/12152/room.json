@@ -1,52 +1,49 @@
 {
-  "checksum": "5884c16eef8cee792f4c4a437d40b359",
-  "room": {
-    "id": 12152,
-    "title": [
-      "[The Rift]"
-    ],
-    "description": [
-      "Rain pours from the molten lead sky, and winds whip the ocean into a froth of vicious foam.  The waves crash against the rocky shore, upon which rest two immense harps.  Entrails take the place of strings, and with each crash of the waves, the harps sing out in a wail of anguish and pain."
-    ],
-    "paths": [
-      "Obvious paths: southwest, west, northwest",
-      "Obvious exits: southwest, west, northwest"
-    ],
-    "location": "the Rift",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "12103": "northwest",
-      "12133": "southwest",
-      "12207": "/rooms/12152/wayto/stringproc-12207.rb",
-      "12235": "/rooms/12152/wayto/stringproc-12235.rb",
-      "12248": "west"
-    },
-    "timeto": {
-      "12103": 0.2,
-      "12133": 0.2,
-      "12207": 11.4,
-      "12235": 11.4,
-      "12248": 0.2
-    },
-    "tags": [
-      "oozing fleshsore bulb",
-      "mass of congealed slime",
-      "twisted black mawflower",
-      "slime-covered grave blossom",
-      "discolored fleshbinder bud",
-      "congealed slime",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4569011
-    ],
-    "image": "imt-rift-1554575848.png",
-    "image_coords": [
-      567,
-      1207,
-      577,
-      1217
-    ]
-  }
+  "id": 12152,
+  "title": [
+    "[The Rift]"
+  ],
+  "description": [
+    "Rain pours from the molten lead sky, and winds whip the ocean into a froth of vicious foam.  The waves crash against the rocky shore, upon which rest two immense harps.  Entrails take the place of strings, and with each crash of the waves, the harps sing out in a wail of anguish and pain."
+  ],
+  "paths": [
+    "Obvious paths: southwest, west, northwest",
+    "Obvious exits: southwest, west, northwest"
+  ],
+  "location": "the Rift",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "12103": "northwest",
+    "12133": "southwest",
+    "12207": "/rooms/12152/wayto/stringproc-12207.rb",
+    "12235": "/rooms/12152/wayto/stringproc-12235.rb",
+    "12248": "west"
+  },
+  "timeto": {
+    "12103": 0.2,
+    "12133": 0.2,
+    "12207": 11.4,
+    "12235": 11.4,
+    "12248": 0.2
+  },
+  "image": "imt-rift-1554575848.png",
+  "image_coords": [
+    567,
+    1207,
+    577,
+    1217
+  ],
+  "tags": [
+    "congealed slime",
+    "discolored fleshbinder bud",
+    "mass of congealed slime",
+    "meta:forage-sensed",
+    "oozing fleshsore bulb",
+    "slime-covered grave blossom",
+    "twisted black mawflower"
+  ],
+  "uid": [
+    4569011
+  ]
 }

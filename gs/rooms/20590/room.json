@@ -1,59 +1,56 @@
 {
-  "checksum": "e169e47a206b3651de02adb81f50e787",
-  "room": {
-    "id": 20590,
-    "title": [
-      "[Wehnimer's, Burrow Way]"
-    ],
-    "description": [
-      "Crude symbols have been scratched into the rocks along a tunnel wall here.  Nearby, a crude wooden ladder leads up to a hinged trapdoor."
-    ],
-    "paths": [
-      "Obvious exits: east",
-      "Obvious exits: east, northwest"
-    ],
-    "location": "the town of Wehnimer's Landing",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "20588": "go trapdoor",
-      "20591": "east",
-      "28699": "northwest"
-    },
-    "timeto": {
-      "20588": 0.2,
-      "20591": 0.2,
-      "28699": 0.2
-    },
-    "tags": [
-      "meta:mapname:Wehnimer's Landing - Burrow Way",
-      "meta:mapshortname:Burrow Way",
-      "meta:mapcategory:Wehnimer's Landing",
-      "meta:noteleport:fwi",
-      "soft white mushroom",
-      "withered black mushroom",
-      "daggerstalk mushroom",
-      "flathead mushroom",
-      "genkew mushroom",
-      "blue trafel mushroom",
-      "cave moss",
-      "pepperthorn root",
-      "murdroot",
-      "ironfern root",
-      "bolmara lichen",
-      "wingstem root",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2025-02"
-    ],
-    "uid": [
-      336711
-    ],
-    "image": "wl-burrow_way-1616121316.png",
-    "image_coords": [
-      567,
-      400,
-      605,
-      437
-    ]
-  }
+  "id": 20590,
+  "title": [
+    "[Wehnimer's, Burrow Way]"
+  ],
+  "description": [
+    "Crude symbols have been scratched into the rocks along a tunnel wall here.  Nearby, a crude wooden ladder leads up to a hinged trapdoor."
+  ],
+  "paths": [
+    "Obvious exits: east",
+    "Obvious exits: east, northwest"
+  ],
+  "location": "the town of Wehnimer's Landing",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "20588": "go trapdoor",
+    "20591": "east",
+    "28699": "northwest"
+  },
+  "timeto": {
+    "20588": 0.2,
+    "20591": 0.2,
+    "28699": 0.2
+  },
+  "image": "wl-burrow_way-1616121316.png",
+  "image_coords": [
+    567,
+    400,
+    605,
+    437
+  ],
+  "tags": [
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "cave moss",
+    "daggerstalk mushroom",
+    "flathead mushroom",
+    "genkew mushroom",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "meta:mapcategory:Wehnimer's Landing",
+    "meta:mapname:Wehnimer's Landing - Burrow Way",
+    "meta:mapshortname:Burrow Way",
+    "meta:noteleport:fwi",
+    "murdroot",
+    "pepperthorn root",
+    "soft white mushroom",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    336711
+  ]
 }

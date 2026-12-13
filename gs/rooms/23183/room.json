@@ -1,41 +1,38 @@
 {
-  "checksum": "fe0843acf96dda79965dd3a58bd18045",
-  "room": {
-    "id": 23183,
-    "title": [
-      "[Twilight Hall, Lockers]"
-    ],
-    "description": [
-      "Several sturdy lockers line the walls here, decorated with elegant golden leafwork and intricate etchings.  Your locker has been removed from the shelf above and sits ready for you on a sturdy counter."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "18853": "go curtained opening"
-    },
-    "timeto": {
-      "18853": 0.2
-    },
-    "tags": [
-      "peer opening =~ /Twilight, West Tapestry Room/",
-      "meta:che:Twilight Hall",
-      "meta:locker",
-      "meta:che:twilight_hall:locker"
-    ],
-    "uid": [
-      108117
-    ],
-    "image": "wl-twilight_hall.jpg",
-    "image_coords": [
-      271,
-      839,
-      328,
-      883
-    ],
-    "unique_loot": [
-      "curtained opening"
-    ]
-  }
+  "id": 23183,
+  "title": [
+    "[Twilight Hall, Lockers]"
+  ],
+  "description": [
+    "Several sturdy lockers line the walls here, decorated with elegant golden leafwork and intricate etchings.  Your locker has been removed from the shelf above and sits ready for you on a sturdy counter."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "18853": "go curtained opening"
+  },
+  "timeto": {
+    "18853": 0.2
+  },
+  "image": "wl-twilight_hall.jpg",
+  "image_coords": [
+    271,
+    839,
+    328,
+    883
+  ],
+  "tags": [
+    "meta:che:Twilight Hall",
+    "meta:che:twilight_hall:locker",
+    "meta:locker",
+    "peer opening =~ /Twilight, West Tapestry Room/"
+  ],
+  "unique_loot": [
+    "curtained opening"
+  ],
+  "uid": [
+    108117
+  ]
 }

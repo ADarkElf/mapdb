@@ -1,41 +1,38 @@
 {
-  "checksum": "3ccb58b384c257bfe429e58449251a89",
-  "room": {
-    "id": 19058,
-    "title": [
-      "[Spitfire, Main Deck Starboard]"
-    ],
-    "description": [
-      "A couple of halfling sailors are kneeling on the deck, discussing the condition of the \"trunnels\" in their colorful burr.  This section of the main deck offers entrances into the deckhouse.  A delicious scent wafts out, indicating the presence of the galley inside.  Smoke curls from a black smokepipe extending out of the roof of the deckhouse galley."
-    ],
-    "paths": [
-      "Obvious paths: north, south, west"
-    ],
-    "location": "the bay",
-    "wayto": {
-      "19054": "west",
-      "19059": "go galley door",
-      "19060": "go deckhouse door",
-      "19061": "go shrouds",
-      "19062": "south",
-      "19068": "north",
-      "19075": "/rooms/19058/wayto/stringproc-19075.rb"
-    },
-    "timeto": {
-      "19054": 0.2,
-      "19059": 0.2,
-      "19060": 0.2,
-      "19061": 0.2,
-      "19062": 0.2,
-      "19068": 0.2,
-      "19075": 2
-    },
-    "image": "fest-spitfire-1302895531.jpg",
-    "image_coords": [
-      160,
-      312,
-      198,
-      350
-    ]
-  }
+  "id": 19058,
+  "title": [
+    "[Spitfire, Main Deck Starboard]"
+  ],
+  "description": [
+    "A couple of halfling sailors are kneeling on the deck, discussing the condition of the \"trunnels\" in their colorful burr.  This section of the main deck offers entrances into the deckhouse.  A delicious scent wafts out, indicating the presence of the galley inside.  Smoke curls from a black smokepipe extending out of the roof of the deckhouse galley."
+  ],
+  "paths": [
+    "Obvious paths: north, south, west"
+  ],
+  "location": "the bay",
+  "wayto": {
+    "19054": "west",
+    "19059": "go galley door",
+    "19060": "go deckhouse door",
+    "19061": "go shrouds",
+    "19062": "south",
+    "19068": "north",
+    "19075": "/rooms/19058/wayto/stringproc-19075.rb"
+  },
+  "timeto": {
+    "19054": 0.2,
+    "19059": 0.2,
+    "19060": 0.2,
+    "19061": 0.2,
+    "19062": 0.2,
+    "19068": 0.2,
+    "19075": 2
+  },
+  "image": "fest-spitfire-1302895531.jpg",
+  "image_coords": [
+    160,
+    312,
+    198,
+    350
+  ]
 }

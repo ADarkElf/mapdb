@@ -1,33 +1,30 @@
 {
-  "checksum": "86094c1a62ae77a3068956c3a58f2022",
-  "room": {
-    "id": 12350,
-    "title": [
-      "[The Ta'Vaalor Armory]"
-    ],
-    "description": [
-      "Standing in the center of the highly polished checkered-marble floors, is a life-sized crystal replica of an antique forge.  This masterfully created structure serves as the counter in this distinguished armory.  An impressive display of well-maintained ancient suits of armor, encased in rectangular shaped frosted-glass cabinets, stands in the far corner.  Various scenes from days of yore are depicted on a black-velvet tapestry with raised silver stitching, which covers the back wall of the shop."
-    ],
-    "paths": [
-      "Obvious exits: out"
-    ],
-    "location": "Ta'Vaalor",
-    "wayto": {
-      "3516": "out",
-      "30713": "/rooms/12350/wayto/stringproc-30713.rb"
-    },
-    "timeto": {
-      "3516": 0.2,
-      "30713": "/rooms/12350/timeto/stringproc-30713.rb"
-    },
-    "tags": [
-      "armorshop",
-      "urchin-access",
-      "urchin guide armor",
-      "armor"
-    ],
-    "uid": [
-      14103001
-    ]
-  }
+  "id": 12350,
+  "title": [
+    "[The Ta'Vaalor Armory]"
+  ],
+  "description": [
+    "Standing in the center of the highly polished checkered-marble floors, is a life-sized crystal replica of an antique forge.  This masterfully created structure serves as the counter in this distinguished armory.  An impressive display of well-maintained ancient suits of armor, encased in rectangular shaped frosted-glass cabinets, stands in the far corner.  Various scenes from days of yore are depicted on a black-velvet tapestry with raised silver stitching, which covers the back wall of the shop."
+  ],
+  "paths": [
+    "Obvious exits: out"
+  ],
+  "location": "Ta'Vaalor",
+  "wayto": {
+    "3516": "out",
+    "30713": "/rooms/12350/wayto/stringproc-30713.rb"
+  },
+  "timeto": {
+    "3516": 0.2,
+    "30713": "/rooms/12350/timeto/stringproc-30713.rb"
+  },
+  "tags": [
+    "armor",
+    "armorshop",
+    "urchin guide armor",
+    "urchin-access"
+  ],
+  "uid": [
+    14103001
+  ]
 }

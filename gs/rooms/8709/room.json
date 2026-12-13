@@ -1,42 +1,39 @@
 {
-  "checksum": "a53ffb7a3295f710007105e06d766e55",
-  "room": {
-    "id": 8709,
-    "title": [
-      "[Cothinar Gardens, Sunflower Way]"
-    ],
-    "description": [
-      "A low stone wall bounds the lane on one side.  Sparrows and finches flutter down to roost on the wall, searching the rocks for fallen seeds from the bright yellow sunflowers that rise above the stones."
-    ],
-    "paths": [
-      "Obvious paths: northeast, south"
-    ],
-    "location": "Wehnimer's Landing",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "8697": "northeast",
-      "8708": "south"
-    },
-    "timeto": {
-      "8697": 0.2,
-      "8708": 0.2
-    },
-    "tags": [
-      "meta:teleport:fwi",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-11"
-    ],
-    "uid": [
-      701115
-    ],
-    "image": "wl-homes-1-1264234799.png",
-    "image_coords": [
-      861,
-      420,
-      879,
-      438
-    ]
-  }
+  "id": 8709,
+  "title": [
+    "[Cothinar Gardens, Sunflower Way]"
+  ],
+  "description": [
+    "A low stone wall bounds the lane on one side.  Sparrows and finches flutter down to roost on the wall, searching the rocks for fallen seeds from the bright yellow sunflowers that rise above the stones."
+  ],
+  "paths": [
+    "Obvious paths: northeast, south"
+  ],
+  "location": "Wehnimer's Landing",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "8697": "northeast",
+    "8708": "south"
+  },
+  "timeto": {
+    "8697": 0.2,
+    "8708": 0.2
+  },
+  "image": "wl-homes-1-1264234799.png",
+  "image_coords": [
+    861,
+    420,
+    879,
+    438
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-11",
+    "meta:teleport:fwi",
+    "no forageables"
+  ],
+  "uid": [
+    701115
+  ]
 }

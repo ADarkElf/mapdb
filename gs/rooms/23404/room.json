@@ -1,46 +1,43 @@
 {
-  "checksum": "058f5fb5a5dd58c30860274ea8fc4460",
-  "room": {
-    "id": 23404,
-    "title": [
-      "[A Dark Tunnel]"
-    ],
-    "description": [
-      "The ground levels out a bit as the temperature continues to drop.  Ice crunches underfoot."
-    ],
-    "paths": [
-      "Obvious exits: north, south"
-    ],
-    "location": "Zul Logoth",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "23403": "/rooms/23404/wayto/stringproc-23403.rb",
-      "23405": "/rooms/23404/wayto/stringproc-23405.rb"
-    },
-    "timeto": {
-      "23403": 0.2,
-      "23405": 0.2
-    },
-    "tags": [
-      "white hook mushroom",
-      "glowing toadstool",
-      "ironfern root",
-      "bolmara lichen",
-      "wingstem root",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2023-02"
-    ],
-    "uid": [
-      13018020
-    ],
-    "image": "en-zul_logoth_liaerion-1703216519.png",
-    "image_coords": [
-      190,
-      551,
-      199,
-      560
-    ],
-    "check_location": true
-  }
+  "id": 23404,
+  "title": [
+    "[A Dark Tunnel]"
+  ],
+  "description": [
+    "The ground levels out a bit as the temperature continues to drop.  Ice crunches underfoot."
+  ],
+  "paths": [
+    "Obvious exits: north, south"
+  ],
+  "location": "Zul Logoth",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "23403": "/rooms/23404/wayto/stringproc-23403.rb",
+    "23405": "/rooms/23404/wayto/stringproc-23405.rb"
+  },
+  "timeto": {
+    "23403": 0.2,
+    "23405": 0.2
+  },
+  "image": "en-zul_logoth_liaerion-1703216519.png",
+  "image_coords": [
+    190,
+    551,
+    199,
+    560
+  ],
+  "tags": [
+    "bolmara lichen",
+    "glowing toadstool",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-02",
+    "white hook mushroom",
+    "wingstem root"
+  ],
+  "check_location": true,
+  "uid": [
+    13018020
+  ]
 }

@@ -1,44 +1,41 @@
 {
-  "checksum": "8741a15877829c6a9ca54b2dbad75c90",
-  "room": {
-    "id": 21075,
-    "title": [
-      "[Alhan'naht River, Jungle Pass]"
-    ],
-    "description": [
-      "Dark boulders rise out of the wide river along the southern end, their thick and sturdy angles neatly bisecting the water course in half.  The western edge continues to amble peacefully through the jungle, while the eastern edge picks up speed and rushes off towards the distant, thunderous sound of water falling from a great height.  A series of thick hemp nets stretches across the eastern passage, preventing travel in that direction.  The nets are clogged with logs, twigs, and other debris."
-    ],
-    "paths": [
-      "Obvious paths: north, southwest"
-    ],
-    "location": "Mist Harbor",
-    "climate": "freshwater",
-    "terrain": "riparian",
-    "wayto": {
-      "21074": "/rooms/21075/wayto/stringproc-21074.rb",
-      "21076": "/rooms/21075/wayto/stringproc-21076.rb"
-    },
-    "timeto": {
-      "21074": 2,
-      "21076": 2
-    },
-    "tags": [
-      "stalk of cattail",
-      "murdroot",
-      "meta:forage-sensed",
-      "wavepetal blossom",
-      "sunburst blossom",
-      "meta:forage-sensed:day:2024-05"
-    ],
-    "uid": [
-      3217014
-    ],
-    "image": "ifw-wilds-1368242816.png",
-    "image_coords": [
-      1659,
-      2479,
-      1680,
-      2499
-    ]
-  }
+  "id": 21075,
+  "title": [
+    "[Alhan'naht River, Jungle Pass]"
+  ],
+  "description": [
+    "Dark boulders rise out of the wide river along the southern end, their thick and sturdy angles neatly bisecting the water course in half.  The western edge continues to amble peacefully through the jungle, while the eastern edge picks up speed and rushes off towards the distant, thunderous sound of water falling from a great height.  A series of thick hemp nets stretches across the eastern passage, preventing travel in that direction.  The nets are clogged with logs, twigs, and other debris."
+  ],
+  "paths": [
+    "Obvious paths: north, southwest"
+  ],
+  "location": "Mist Harbor",
+  "climate": "freshwater",
+  "terrain": "riparian",
+  "wayto": {
+    "21074": "/rooms/21075/wayto/stringproc-21074.rb",
+    "21076": "/rooms/21075/wayto/stringproc-21076.rb"
+  },
+  "timeto": {
+    "21074": 2,
+    "21076": 2
+  },
+  "image": "ifw-wilds-1368242816.png",
+  "image_coords": [
+    1659,
+    2479,
+    1680,
+    2499
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2024-05",
+    "murdroot",
+    "stalk of cattail",
+    "sunburst blossom",
+    "wavepetal blossom"
+  ],
+  "uid": [
+    3217014
+  ]
 }

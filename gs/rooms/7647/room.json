@@ -1,41 +1,38 @@
 {
-  "checksum": "e31b43ea282caee08f14007151054fe2",
-  "room": {
-    "id": 7647,
-    "title": [
-      "[Sailors' Haven, Common Room]"
-    ],
-    "description": [
-      "You get the feeling no one has gathered here in ages as you enter this once cheerful room.  Trying to avoid the rotted fishing nets that hang from the ceiling proves to be quite tricky.  A musty smell emanates from several overstuffed chairs that are strewn about the room.  You hear strange sounds that seem to come from behind the soggy planks nailed loosely to the fireplace."
-    ],
-    "paths": [
-      "Obvious exits: east, south"
-    ],
-    "location": "the Coastal Cliffs",
-    "wayto": {
-      "7646": "go passage",
-      "7648": "east",
-      "7649": "south"
-    },
-    "timeto": {
-      "7646": 0.2,
-      "7648": 0.2,
-      "7649": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      84111
-    ],
-    "image": "wl-coastal_cliffs-1264234799.png",
-    "image_coords": [
-      300,
-      633,
-      310,
-      643
-    ]
-  }
+  "id": 7647,
+  "title": [
+    "[Sailors' Haven, Common Room]"
+  ],
+  "description": [
+    "You get the feeling no one has gathered here in ages as you enter this once cheerful room.  Trying to avoid the rotted fishing nets that hang from the ceiling proves to be quite tricky.  A musty smell emanates from several overstuffed chairs that are strewn about the room.  You hear strange sounds that seem to come from behind the soggy planks nailed loosely to the fireplace."
+  ],
+  "paths": [
+    "Obvious exits: east, south"
+  ],
+  "location": "the Coastal Cliffs",
+  "wayto": {
+    "7646": "go passage",
+    "7648": "east",
+    "7649": "south"
+  },
+  "timeto": {
+    "7646": 0.2,
+    "7648": 0.2,
+    "7649": 0.2
+  },
+  "image": "wl-coastal_cliffs-1264234799.png",
+  "image_coords": [
+    300,
+    633,
+    310,
+    643
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    84111
+  ]
 }

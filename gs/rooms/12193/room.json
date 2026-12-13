@@ -1,54 +1,51 @@
 {
-  "checksum": "d985e07e39a9d92827d7026d51c2f444",
-  "room": {
-    "id": 12193,
-    "title": [
-      "[The Rift]"
-    ],
-    "description": [
-      "The fog you wander through parts to reveal thousands of stairways surrounding you.  Sets of stairs lead to unknown destinations around you, up and down, horizontal and vertical.  The bizarre monument fills your vision as far as you can see, none of the stairs really appear to be going anywhere except to other stairs."
-    ],
-    "paths": [
-      "Obvious paths: north, south",
-      "Obvious exits: north, south"
-    ],
-    "location": "the Rift",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "2635": "/rooms/12193/wayto/stringproc-2635.rb",
-      "12089": "/rooms/12193/wayto/stringproc-12089.rb",
-      "12152": "/rooms/12193/wayto/stringproc-12152.rb",
-      "12192": "south",
-      "12194": "north"
-    },
-    "timeto": {
-      "2635": 21.6,
-      "12089": 21.6,
-      "12152": 21.6,
-      "12192": 0.2,
-      "12194": 0.2
-    },
-    "tags": [
-      "twisted black mawflower",
-      "slime-covered grave blossom",
-      "mass of congealed slime",
-      "discolored fleshbinder bud",
-      "withered deathblossom",
-      "rotting bile green fleshbulb",
-      "oozing fleshsore bulb",
-      "congealed slime",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4568024
-    ],
-    "image": "imt-rift-1554575848.png",
-    "image_coords": [
-      78,
-      1194,
-      88,
-      1204
-    ]
-  }
+  "id": 12193,
+  "title": [
+    "[The Rift]"
+  ],
+  "description": [
+    "The fog you wander through parts to reveal thousands of stairways surrounding you.  Sets of stairs lead to unknown destinations around you, up and down, horizontal and vertical.  The bizarre monument fills your vision as far as you can see, none of the stairs really appear to be going anywhere except to other stairs."
+  ],
+  "paths": [
+    "Obvious paths: north, south",
+    "Obvious exits: north, south"
+  ],
+  "location": "the Rift",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "2635": "/rooms/12193/wayto/stringproc-2635.rb",
+    "12089": "/rooms/12193/wayto/stringproc-12089.rb",
+    "12152": "/rooms/12193/wayto/stringproc-12152.rb",
+    "12192": "south",
+    "12194": "north"
+  },
+  "timeto": {
+    "2635": 21.6,
+    "12089": 21.6,
+    "12152": 21.6,
+    "12192": 0.2,
+    "12194": 0.2
+  },
+  "image": "imt-rift-1554575848.png",
+  "image_coords": [
+    78,
+    1194,
+    88,
+    1204
+  ],
+  "tags": [
+    "congealed slime",
+    "discolored fleshbinder bud",
+    "mass of congealed slime",
+    "meta:forage-sensed",
+    "oozing fleshsore bulb",
+    "rotting bile green fleshbulb",
+    "slime-covered grave blossom",
+    "twisted black mawflower",
+    "withered deathblossom"
+  ],
+  "uid": [
+    4568024
+  ]
 }

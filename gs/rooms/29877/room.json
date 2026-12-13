@@ -1,43 +1,40 @@
 {
-  "checksum": "9772e5131c5056572a9b93d8e0ceec08",
-  "room": {
-    "id": 29877,
-    "title": [
-      "[Rawknuckle's, Watering Hole]"
-    ],
-    "description": [
-      "Low eaves, stained black with smoke, do little to keep out the icy chill of the outdoors, though they have been sealed in many places with acrid pine pitch.  The floor is an artless mosaic of uneven planks, most badly warped, and the nails securing them are more rust than iron.  Behind a carved counter of time-silvered wood is a collection of racks holding dusty bottles in a variety of colors, the containers framing a fur-covered ironwood door.",
-      "Low eaves, stained black with smoke, do little to keep out the icy chill of the outdoors, though they have been sealed in many places with acrid pine pitch.  The floor is an artless mosaic of uneven planks, most badly warped, and the nails securing them are more rust than iron.  Behind a carved counter of time-silvered wood is a collection of racks holding dusty bottles in a variety of colors."
-    ],
-    "paths": [
-      "Obvious exits: east, out"
-    ],
-    "location": "the Hinterwilds",
-    "wayto": {
-      "29869": "out",
-      "29881": "east",
-      "34399": "/rooms/29877/wayto/stringproc-34399.rb",
-      "35783": "go ironwood door"
-    },
-    "timeto": {
-      "29869": 0.2,
-      "29881": 0.2,
-      "34399": "/rooms/29877/timeto/stringproc-34399.rb",
-      "35783": 0.2
-    },
-    "tags": [
-      "guard",
-      "advguard",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2023-01",
-      "urchin-access",
-      "urchin guide guard",
-      "tavern",
-      "artificer"
-    ],
-    "uid": [
-      7503251
-    ]
-  }
+  "id": 29877,
+  "title": [
+    "[Rawknuckle's, Watering Hole]"
+  ],
+  "description": [
+    "Low eaves, stained black with smoke, do little to keep out the icy chill of the outdoors, though they have been sealed in many places with acrid pine pitch.  The floor is an artless mosaic of uneven planks, most badly warped, and the nails securing them are more rust than iron.  Behind a carved counter of time-silvered wood is a collection of racks holding dusty bottles in a variety of colors, the containers framing a fur-covered ironwood door.",
+    "Low eaves, stained black with smoke, do little to keep out the icy chill of the outdoors, though they have been sealed in many places with acrid pine pitch.  The floor is an artless mosaic of uneven planks, most badly warped, and the nails securing them are more rust than iron.  Behind a carved counter of time-silvered wood is a collection of racks holding dusty bottles in a variety of colors."
+  ],
+  "paths": [
+    "Obvious exits: east, out"
+  ],
+  "location": "the Hinterwilds",
+  "wayto": {
+    "29869": "out",
+    "29881": "east",
+    "34399": "/rooms/29877/wayto/stringproc-34399.rb",
+    "35783": "go ironwood door"
+  },
+  "timeto": {
+    "29869": 0.2,
+    "29881": 0.2,
+    "34399": "/rooms/29877/timeto/stringproc-34399.rb",
+    "35783": 0.2
+  },
+  "tags": [
+    "advguard",
+    "artificer",
+    "guard",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables",
+    "tavern",
+    "urchin guide guard",
+    "urchin-access"
+  ],
+  "uid": [
+    7503251
+  ]
 }

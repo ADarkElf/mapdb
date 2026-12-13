@@ -1,42 +1,39 @@
 {
-  "checksum": "4639667be1fb071c628a320d8863696a",
-  "room": {
-    "id": 23693,
-    "title": [
-      "[Tanglevine Hall, Office]"
-    ],
-    "description": [
-      "An ancient suit of vultite armor stands on the floor as sentry beside the arch to the office.  A wooden desk dominates the room, piled high with papers and scrolls, a sword laying across the top of it all.  A banner hangs from the back wall bearing the Warrior Guild Crest.  Set into the wall at the back of the room, two large alcoves house wooden stage doors in one and metal stage doors in the other, leading off to other rooms."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Mist Harbor",
-    "wayto": {
-      "23664": "go arch",
-      "23694": "go metal doors",
-      "23695": "go wooden doors"
-    },
-    "timeto": {
-      "23664": 0.2,
-      "23694": 0.2,
-      "23695": 0.2
-    },
-    "tags": [
-      "warrior guild metal stage doors",
-      "warrior guild wooden stage doors",
-      "warrior guild floor",
-      "warrior guild armor"
-    ],
-    "uid": [
-      255041
-    ],
-    "image": "ifw-Warrior Guild.jpg",
-    "image_coords": [
-      336,
-      328,
-      359,
-      351
-    ]
-  }
+  "id": 23693,
+  "title": [
+    "[Tanglevine Hall, Office]"
+  ],
+  "description": [
+    "An ancient suit of vultite armor stands on the floor as sentry beside the arch to the office.  A wooden desk dominates the room, piled high with papers and scrolls, a sword laying across the top of it all.  A banner hangs from the back wall bearing the Warrior Guild Crest.  Set into the wall at the back of the room, two large alcoves house wooden stage doors in one and metal stage doors in the other, leading off to other rooms."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Mist Harbor",
+  "wayto": {
+    "23664": "go arch",
+    "23694": "go metal doors",
+    "23695": "go wooden doors"
+  },
+  "timeto": {
+    "23664": 0.2,
+    "23694": 0.2,
+    "23695": 0.2
+  },
+  "image": "ifw-Warrior Guild.jpg",
+  "image_coords": [
+    336,
+    328,
+    359,
+    351
+  ],
+  "tags": [
+    "warrior guild armor",
+    "warrior guild floor",
+    "warrior guild metal stage doors",
+    "warrior guild wooden stage doors"
+  ],
+  "uid": [
+    255041
+  ]
 }

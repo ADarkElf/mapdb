@@ -1,42 +1,39 @@
 {
-  "checksum": "1167ef36595994d66a839a983863f37a",
-  "room": {
-    "id": 24853,
-    "title": [
-      "[Krolvin Warship, Brig]"
-    ],
-    "description": [
-      "Grimy copper-banded barrels, dented and scarred from misuse, stand to the side of a series of iron-barred cells.  Each barrel is filled to overflowing with tattered and rotting garments, most of which are so faded that it is hard to discern their original hues.  One barrel lies on its side, pinned between a cell wall and another container, its contents spilled in a heap across the stained decking."
-    ],
-    "paths": [
-      "Obvious exits: north, south, southwest, west, northwest"
-    ],
-    "location": "somewhere on the Great Western Sea",
-    "wayto": {
-      "18249": "south",
-      "18700": "southwest",
-      "18703": "/rooms/24853/wayto/stringproc-18703.rb",
-      "18706": "west",
-      "18707": "northwest",
-      "18708": "north"
-    },
-    "timeto": {
-      "18249": 0.2,
-      "18700": 0.2,
-      "18703": 0.2,
-      "18706": 0.2,
-      "18707": 0.2,
-      "18708": 0.2
-    },
-    "uid": [
-      4031029
-    ],
-    "image": "quest-troubled_waters.png",
-    "image_coords": [
-      632,
-      401,
-      649,
-      420
-    ]
-  }
+  "id": 24853,
+  "title": [
+    "[Krolvin Warship, Brig]"
+  ],
+  "description": [
+    "Grimy copper-banded barrels, dented and scarred from misuse, stand to the side of a series of iron-barred cells.  Each barrel is filled to overflowing with tattered and rotting garments, most of which are so faded that it is hard to discern their original hues.  One barrel lies on its side, pinned between a cell wall and another container, its contents spilled in a heap across the stained decking."
+  ],
+  "paths": [
+    "Obvious exits: north, south, southwest, west, northwest"
+  ],
+  "location": "somewhere on the Great Western Sea",
+  "wayto": {
+    "18249": "south",
+    "18700": "southwest",
+    "18703": "/rooms/24853/wayto/stringproc-18703.rb",
+    "18706": "west",
+    "18707": "northwest",
+    "18708": "north"
+  },
+  "timeto": {
+    "18249": 0.2,
+    "18700": 0.2,
+    "18703": 0.2,
+    "18706": 0.2,
+    "18707": 0.2,
+    "18708": 0.2
+  },
+  "image": "quest-troubled_waters.png",
+  "image_coords": [
+    632,
+    401,
+    649,
+    420
+  ],
+  "uid": [
+    4031029
+  ]
 }

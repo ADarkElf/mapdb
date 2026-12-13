@@ -1,34 +1,31 @@
 {
-  "checksum": "736701ff23f0bf75c896c63b685b354e",
-  "room": {
-    "id": 29568,
-    "title": [
-      "[Annex, Willow Hall Lobby]"
-    ],
-    "description": [
-      "Simple, but elegant, the teakwood flooring of this room is polished to a lustrous sheen.  A black velvet pennant edged with green hangs near a heavy, white muslin curtain."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Mist Harbor",
-    "wayto": {
-      "16700": "go pointed arch",
-      "29570": "go white curtain"
-    },
-    "timeto": {
-      "16700": 0.2,
-      "29570": 0.2
-    },
-    "tags": [
-      "WillowHall",
-      "Willowhall",
-      "meta:locker annex:Willow Hall",
-      "meta:che:willow_hall:entrance_locker",
-      "meta:che:willow_hall:entrance_annex"
-    ],
-    "uid": [
-      3215127
-    ]
-  }
+  "id": 29568,
+  "title": [
+    "[Annex, Willow Hall Lobby]"
+  ],
+  "description": [
+    "Simple, but elegant, the teakwood flooring of this room is polished to a lustrous sheen.  A black velvet pennant edged with green hangs near a heavy, white muslin curtain."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Mist Harbor",
+  "wayto": {
+    "16700": "go pointed arch",
+    "29570": "go white curtain"
+  },
+  "timeto": {
+    "16700": 0.2,
+    "29570": 0.2
+  },
+  "tags": [
+    "meta:che:willow_hall:entrance_annex",
+    "meta:che:willow_hall:entrance_locker",
+    "meta:locker annex:Willow Hall",
+    "WillowHall",
+    "Willowhall"
+  ],
+  "uid": [
+    3215127
+  ]
 }

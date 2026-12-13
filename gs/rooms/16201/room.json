@@ -1,41 +1,38 @@
 {
-  "checksum": "bdb43fe46830bfb30818dab2aca4102e",
-  "room": {
-    "id": 16201,
-    "title": [
-      "[Beacon Hall, Staircase]"
-    ],
-    "description": [
-      "This long, cramped, wooden staircase connects the kitchen with the rooms above.  The servants use it to transport meals, dishes, linens and other assorted odds and ends between the two floors so as not to be seen on the main staircase.  The construction is rather shoddy, and several of the boards creak loudly with the passing of footsteps."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Maelstrom Bay",
-    "wayto": {
-      "16200": "go door",
-      "16203": "climb staircase"
-    },
-    "timeto": {
-      "16200": 0.2,
-      "16203": 0.2
-    },
-    "tags": [
-      "meta:che:Beacon Hall Archive",
-      "fire lily",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2026-01",
-      "no forageables"
-    ],
-    "uid": [
-      216021
-    ],
-    "image": "rr-beacon_hall-1405076623.png",
-    "image_coords": [
-      714,
-      463,
-      765,
-      512
-    ]
-  }
+  "id": 16201,
+  "title": [
+    "[Beacon Hall, Staircase]"
+  ],
+  "description": [
+    "This long, cramped, wooden staircase connects the kitchen with the rooms above.  The servants use it to transport meals, dishes, linens and other assorted odds and ends between the two floors so as not to be seen on the main staircase.  The construction is rather shoddy, and several of the boards creak loudly with the passing of footsteps."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Maelstrom Bay",
+  "wayto": {
+    "16200": "go door",
+    "16203": "climb staircase"
+  },
+  "timeto": {
+    "16200": 0.2,
+    "16203": 0.2
+  },
+  "image": "rr-beacon_hall-1405076623.png",
+  "image_coords": [
+    714,
+    463,
+    765,
+    512
+  ],
+  "tags": [
+    "fire lily",
+    "meta:che:Beacon Hall Archive",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2026-01",
+    "no forageables"
+  ],
+  "uid": [
+    216021
+  ]
 }

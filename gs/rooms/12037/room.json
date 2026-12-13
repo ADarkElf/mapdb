@@ -1,46 +1,43 @@
 {
-  "checksum": "d215e3c10c754752d053e320b1741c4a",
-  "room": {
-    "id": 12037,
-    "title": [
-      "[Basilica Platform, Second Level]"
-    ],
-    "description": [
-      "The irregular shadows of night darkened ruins spread out to the east of the pyramid.  Wide stone steps lead down to the platform below.  Another set of steps lead up to the third level of the pyramid.",
-      "From this lofty height it is possible to see the dense forest to the east of the city walls.  Wide stone steps lead down to the streets below.  Another set of steps lead up to the third level of the pyramid."
-    ],
-    "paths": [
-      "Obvious paths: north, west, down"
-    ],
-    "location": "Old Ta'Faendryl",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "12033": "down",
-      "12036": "west",
-      "12038": "north",
-      "12040": "climb steps"
-    },
-    "timeto": {
-      "12033": 0.2,
-      "12036": 0.2,
-      "12038": 0.2,
-      "12040": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      17004167
-    ],
-    "image": "en-old_ta_faendryl-1716923763.png",
-    "image_coords": [
-      778,
-      539,
-      788,
-      549
-    ]
-  }
+  "id": 12037,
+  "title": [
+    "[Basilica Platform, Second Level]"
+  ],
+  "description": [
+    "The irregular shadows of night darkened ruins spread out to the east of the pyramid.  Wide stone steps lead down to the platform below.  Another set of steps lead up to the third level of the pyramid.",
+    "From this lofty height it is possible to see the dense forest to the east of the city walls.  Wide stone steps lead down to the streets below.  Another set of steps lead up to the third level of the pyramid."
+  ],
+  "paths": [
+    "Obvious paths: north, west, down"
+  ],
+  "location": "Old Ta'Faendryl",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "12033": "down",
+    "12036": "west",
+    "12038": "north",
+    "12040": "climb steps"
+  },
+  "timeto": {
+    "12033": 0.2,
+    "12036": 0.2,
+    "12038": 0.2,
+    "12040": 0.2
+  },
+  "image": "en-old_ta_faendryl-1716923763.png",
+  "image_coords": [
+    778,
+    539,
+    788,
+    549
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    17004167
+  ]
 }

@@ -1,38 +1,35 @@
 {
-  "checksum": "3755f3297a56e639f67890582373afd8",
-  "room": {
-    "id": 9815,
-    "title": [
-      "[Maaghara Labyrinth]"
-    ],
-    "description": [
-      "A very faint, flickering light filters in from above, fending off the encroaching darkness that threatens to consume the area.  The cramped surroundings are littered with the remnants of fallen sconces, the stone objects shattered into jagged shards.  Only a few remain aloft to combat the invasive shadows.  Small roots twist their way along the walls, their pale needle-thin forms creating delicate swirling patterns upon the earth."
-    ],
-    "paths": [
-      "Obvious exits: northeast, south"
-    ],
-    "location": "the Maaghara Tower",
-    "wayto": {
-      "9802": "south",
-      "9812": "northeast"
-    },
-    "timeto": {
-      "9802": 0.2,
-      "9812": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      13022007
-    ],
-    "image": "en-tower-1264234799.png",
-    "image_coords": [
-      1125,
-      464,
-      1135,
-      474
-    ]
-  }
+  "id": 9815,
+  "title": [
+    "[Maaghara Labyrinth]"
+  ],
+  "description": [
+    "A very faint, flickering light filters in from above, fending off the encroaching darkness that threatens to consume the area.  The cramped surroundings are littered with the remnants of fallen sconces, the stone objects shattered into jagged shards.  Only a few remain aloft to combat the invasive shadows.  Small roots twist their way along the walls, their pale needle-thin forms creating delicate swirling patterns upon the earth."
+  ],
+  "paths": [
+    "Obvious exits: northeast, south"
+  ],
+  "location": "the Maaghara Tower",
+  "wayto": {
+    "9802": "south",
+    "9812": "northeast"
+  },
+  "timeto": {
+    "9802": 0.2,
+    "9812": 0.2
+  },
+  "image": "en-tower-1264234799.png",
+  "image_coords": [
+    1125,
+    464,
+    1135,
+    474
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    13022007
+  ]
 }

@@ -1,34 +1,31 @@
 {
-  "checksum": "dd7b5dc1afb492af93f232976444fd2d",
-  "room": {
-    "id": 19988,
-    "title": [
-      "[Begetting Besiegers, Sky Arena]"
-    ],
-    "description": [
-      "High walls rise up to encase this open arena in a solid cover, muting the sounds of the town to a quiet muffle.  Sunlight from the open sky glints off the surface of tall flag poles, their banners stirring slightly with the breeze.  The arena itself is a circular stretch of scuffed dark slate, surrounded by a set of wide stone steps which lead up to an observation deck."
-    ],
-    "paths": [
-      "Obvious paths: out"
-    ],
-    "location": "Wehnimer's Landing",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "19928": "out",
-      "19989": "go steps"
-    },
-    "timeto": {
-      "19928": 0.2,
-      "19989": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      336403
-    ]
-  }
+  "id": 19988,
+  "title": [
+    "[Begetting Besiegers, Sky Arena]"
+  ],
+  "description": [
+    "High walls rise up to encase this open arena in a solid cover, muting the sounds of the town to a quiet muffle.  Sunlight from the open sky glints off the surface of tall flag poles, their banners stirring slightly with the breeze.  The arena itself is a circular stretch of scuffed dark slate, surrounded by a set of wide stone steps which lead up to an observation deck."
+  ],
+  "paths": [
+    "Obvious paths: out"
+  ],
+  "location": "Wehnimer's Landing",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "19928": "out",
+    "19989": "go steps"
+  },
+  "timeto": {
+    "19928": 0.2,
+    "19989": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    336403
+  ]
 }

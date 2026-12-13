@@ -1,44 +1,41 @@
 {
-  "checksum": "bd104a17ed9ce597e51a47830c0c5388",
-  "room": {
-    "id": 12702,
-    "title": [
-      "[Ruined Temple, Second Floor]"
-    ],
-    "description": [
-      "A break in the debris of the west wall allows access to the parallel hallway.  Above a gap leading to a wide stone causeway, the remains of a large mosaic still cling to the eastern wall, though most are badly marred or burned."
-    ],
-    "paths": [
-      "Obvious exits: north, south, west"
-    ],
-    "location": "the Ruined Temple",
-    "wayto": {
-      "12701": "go causeway",
-      "12703": "west",
-      "12704": "south",
-      "12708": "north"
-    },
-    "timeto": {
-      "12701": 0.2,
-      "12703": 0.2,
-      "12704": 0.2,
-      "12708": 0.2
-    },
-    "tags": [
-      "fire lily",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2026-01",
-      "meta:splashy"
-    ],
-    "uid": [
-      3031084
-    ],
-    "image": "ti-nelemar-1262373036.png",
-    "image_coords": [
-      473,
-      438,
-      509,
-      474
-    ]
-  }
+  "id": 12702,
+  "title": [
+    "[Ruined Temple, Second Floor]"
+  ],
+  "description": [
+    "A break in the debris of the west wall allows access to the parallel hallway.  Above a gap leading to a wide stone causeway, the remains of a large mosaic still cling to the eastern wall, though most are badly marred or burned."
+  ],
+  "paths": [
+    "Obvious exits: north, south, west"
+  ],
+  "location": "the Ruined Temple",
+  "wayto": {
+    "12701": "go causeway",
+    "12703": "west",
+    "12704": "south",
+    "12708": "north"
+  },
+  "timeto": {
+    "12701": 0.2,
+    "12703": 0.2,
+    "12704": 0.2,
+    "12708": 0.2
+  },
+  "image": "ti-nelemar-1262373036.png",
+  "image_coords": [
+    473,
+    438,
+    509,
+    474
+  ],
+  "tags": [
+    "fire lily",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2026-01",
+    "meta:splashy"
+  ],
+  "uid": [
+    3031084
+  ]
 }

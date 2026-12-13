@@ -1,69 +1,66 @@
 {
-  "checksum": "a7b4431ebe6b21cec87df06bd4b057bc",
-  "room": {
-    "id": 6955,
-    "title": [
-      "[Gorge, Intersection]"
-    ],
-    "description": [
-      "A large stream, or perhaps a small river, has carved a deep, narrow gorge into the native sedimentary stone here.  The walls of the gorge are almost vertical and provide no purchase.  In places, the limestone walls turn to glassy marbleized outcrops, as though some intense heat or force had crystallized or fused the rock together.  Such patches make it impossible to climb your way out."
-    ],
-    "paths": [
-      "Obvious paths: north"
-    ],
-    "location": "Darkstone Castle",
-    "climate": "cold, dry",
-    "terrain": "deciduous",
-    "wayto": {
-      "6954": "north",
-      "6985": "/rooms/6955/wayto/stringproc-6985.rb",
-      "22229": "go pool"
-    },
-    "timeto": {
-      "6954": 0.2,
-      "6985": "/rooms/6955/timeto/stringproc-6985.rb",
-      "22229": "/rooms/6955/timeto/stringproc-22229.rb"
-    },
-    "tags": [
-      "wild pink geranium",
-      "stalk of bluebells",
-      "tkaro root",
-      "bright red cranberry",
-      "bright red teaberry",
-      "sassafras leaf",
-      "white hook mushroom",
-      "sweetfern stalk",
-      "acantha leaf",
-      "wolifrew lichen",
-      "ephlox moss",
-      "sticks",
-      "angelica root",
-      "valerian root",
-      "pennyroyal stem",
-      "wintergreen leaf",
-      "broken twig",
-      "tree bark",
-      "willow twig",
-      "yew twig",
-      "oak twig",
-      "luckbloom blossom",
-      "twisted twig",
-      "slender twig",
-      "bolmara lichen",
-      "brostheras grass",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2023-01",
-      "meta:forage-sensed:day:2025-02"
-    ],
-    "uid": [
-      43062
-    ],
-    "image": "wl-darkstone-1717380773.png",
-    "image_coords": [
-      158,
-      206,
-      168,
-      216
-    ]
-  }
+  "id": 6955,
+  "title": [
+    "[Gorge, Intersection]"
+  ],
+  "description": [
+    "A large stream, or perhaps a small river, has carved a deep, narrow gorge into the native sedimentary stone here.  The walls of the gorge are almost vertical and provide no purchase.  In places, the limestone walls turn to glassy marbleized outcrops, as though some intense heat or force had crystallized or fused the rock together.  Such patches make it impossible to climb your way out."
+  ],
+  "paths": [
+    "Obvious paths: north"
+  ],
+  "location": "Darkstone Castle",
+  "climate": "cold, dry",
+  "terrain": "deciduous",
+  "wayto": {
+    "6954": "north",
+    "6985": "/rooms/6955/wayto/stringproc-6985.rb",
+    "22229": "go pool"
+  },
+  "timeto": {
+    "6954": 0.2,
+    "6985": "/rooms/6955/timeto/stringproc-6985.rb",
+    "22229": "/rooms/6955/timeto/stringproc-22229.rb"
+  },
+  "image": "wl-darkstone-1717380773.png",
+  "image_coords": [
+    158,
+    206,
+    168,
+    216
+  ],
+  "tags": [
+    "acantha leaf",
+    "angelica root",
+    "bolmara lichen",
+    "bright red cranberry",
+    "bright red teaberry",
+    "broken twig",
+    "brostheras grass",
+    "ephlox moss",
+    "luckbloom blossom",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "meta:forage-sensed:night:2023-01",
+    "oak twig",
+    "pennyroyal stem",
+    "sassafras leaf",
+    "slender twig",
+    "stalk of bluebells",
+    "sticks",
+    "sweetfern stalk",
+    "tkaro root",
+    "tree bark",
+    "twisted twig",
+    "valerian root",
+    "white hook mushroom",
+    "wild pink geranium",
+    "willow twig",
+    "wintergreen leaf",
+    "wolifrew lichen",
+    "yew twig"
+  ],
+  "uid": [
+    43062
+  ]
 }

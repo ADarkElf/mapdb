@@ -1,35 +1,32 @@
 {
-  "checksum": "0395e732170c372761e93157a4e11985",
-  "room": {
-    "id": 32580,
-    "title": [
-      "[Darkstone Bay]"
-    ],
-    "description": [
-      "The ocean swells rise up high, crashing down in loud splashes of water and foam.  Small bits of kelp float along the surface of the dark waters."
-    ],
-    "paths": [
-      "Obvious paths: north, south"
-    ],
-    "location": "the town of Wehnimer's Landing",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "32575": "/rooms/32580/wayto/stringproc-32575.rb",
-      "32576": "/rooms/32580/wayto/stringproc-32576.rb"
-    },
-    "timeto": {
-      "32575": 3.2,
-      "32576": 3.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09",
-      "no forageables",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      336804
-    ]
-  }
+  "id": 32580,
+  "title": [
+    "[Darkstone Bay]"
+  ],
+  "description": [
+    "The ocean swells rise up high, crashing down in loud splashes of water and foam.  Small bits of kelp float along the surface of the dark waters."
+  ],
+  "paths": [
+    "Obvious paths: north, south"
+  ],
+  "location": "the town of Wehnimer's Landing",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "32575": "/rooms/32580/wayto/stringproc-32575.rb",
+    "32576": "/rooms/32580/wayto/stringproc-32576.rb"
+  },
+  "timeto": {
+    "32575": 3.2,
+    "32576": 3.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    336804
+  ]
 }

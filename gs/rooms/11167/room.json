@@ -1,38 +1,35 @@
 {
-  "checksum": "834310b8a4086f1282fd325ab7cc1b9d",
-  "room": {
-    "id": 11167,
-    "title": [
-      "[Garrison, Entrance]"
-    ],
-    "description": [
-      "Krolvin and troll remains litter the area.  Large stains on the huge limestone blocks are a sure sign that this was a bloody battle.  Apparently, many lives were lost in just reaching the portcullis and entering the garrison."
-    ],
-    "paths": [
-      "Obvious exits: out"
-    ],
-    "location": "the Citadel",
-    "wayto": {
-      "11166": "out",
-      "11168": "go portcullis"
-    },
-    "timeto": {
-      "11166": 0.2,
-      "11168": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      2100001
-    ],
-    "image": "rr-citadel-1717856937.png",
-    "image_coords": [
-      674,
-      497,
-      684,
-      507
-    ]
-  }
+  "id": 11167,
+  "title": [
+    "[Garrison, Entrance]"
+  ],
+  "description": [
+    "Krolvin and troll remains litter the area.  Large stains on the huge limestone blocks are a sure sign that this was a bloody battle.  Apparently, many lives were lost in just reaching the portcullis and entering the garrison."
+  ],
+  "paths": [
+    "Obvious exits: out"
+  ],
+  "location": "the Citadel",
+  "wayto": {
+    "11166": "out",
+    "11168": "go portcullis"
+  },
+  "timeto": {
+    "11166": 0.2,
+    "11168": 0.2
+  },
+  "image": "rr-citadel-1717856937.png",
+  "image_coords": [
+    674,
+    497,
+    684,
+    507
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    2100001
+  ]
 }

@@ -1,45 +1,42 @@
 {
-  "checksum": "9034d28883fc809e957b18ed470532b4",
-  "room": {
-    "id": 7583,
-    "title": [
-      "[Ant Nest, Passage]"
-    ],
-    "description": [
-      "Water flows down through the hole above you, pooling in a muddy pond at the southeast wall.  Unlike the natural passage above, this tunnel seems to have been intentionally dug, its walls smooth and packed with mineral deposits.  The passage leads deeper to the northwest."
-    ],
-    "paths": [
-      "Obvious exits: northwest"
-    ],
-    "location": "the dark caverns",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "7575": "go dark hole",
-      "7587": "northwest"
-    },
-    "timeto": {
-      "7575": 0.2,
-      "7587": 0.2
-    },
-    "tags": [
-      "withered black mushroom",
-      "cave moss",
-      "murdroot",
-      "wingstem root",
-      "meta:forage-sensed",
-      "bur-clover root",
-      "meta:forage-sensed:day:2023-02"
-    ],
-    "uid": [
-      47017
-    ],
-    "image": "wl-catacombs-1264234799.png",
-    "image_coords": [
-      135,
-      1155,
-      145,
-      1165
-    ]
-  }
+  "id": 7583,
+  "title": [
+    "[Ant Nest, Passage]"
+  ],
+  "description": [
+    "Water flows down through the hole above you, pooling in a muddy pond at the southeast wall.  Unlike the natural passage above, this tunnel seems to have been intentionally dug, its walls smooth and packed with mineral deposits.  The passage leads deeper to the northwest."
+  ],
+  "paths": [
+    "Obvious exits: northwest"
+  ],
+  "location": "the dark caverns",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "7575": "go dark hole",
+    "7587": "northwest"
+  },
+  "timeto": {
+    "7575": 0.2,
+    "7587": 0.2
+  },
+  "image": "wl-catacombs-1264234799.png",
+  "image_coords": [
+    135,
+    1155,
+    145,
+    1165
+  ],
+  "tags": [
+    "bur-clover root",
+    "cave moss",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "murdroot",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    47017
+  ]
 }

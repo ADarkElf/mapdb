@@ -1,53 +1,50 @@
 {
-  "checksum": "4f8e580f6a3d1ede22b53765795aaa33",
-  "room": {
-    "id": 11439,
-    "title": [
-      "[Maelstrom Bay, Surface]"
-    ],
-    "description": [
-      "The green waters of Maelstrom Bay stretch out in all directions.  Low, gentle swells roll in rhythmically from the great western sea.  To the east, the mainland is marked by a sheer, rocky cliff.  The green swells reflect the moonlight, making them shine strangely as they roll in.",
-      "The green waters of Maelstrom Bay stretch out in all directions.  Low, gentle swells roll in rhythmically from the great western sea.  To the east, the mainland is marked by a sheer, rocky cliff.  The green swells refract the sunlight, making them sparkle as they roll in."
-    ],
-    "paths": [
-      "Obvious paths: north, northeast, east, southeast, south, west, northwest, down"
-    ],
-    "location": "Maelstrom Bay",
-    "climate": "saltwater",
-    "terrain": "",
-    "wayto": {
-      "11438": "/rooms/11439/wayto/stringproc-11438.rb",
-      "11446": "/rooms/11439/wayto/stringproc-11446.rb",
-      "11447": "/rooms/11439/wayto/stringproc-11447.rb",
-      "11450": "/rooms/11439/wayto/stringproc-11450.rb",
-      "11451": "/rooms/11439/wayto/stringproc-11451.rb",
-      "11455": "/rooms/11439/wayto/stringproc-11455.rb",
-      "11461": "/rooms/11439/wayto/stringproc-11461.rb",
-      "16041": "/rooms/11439/wayto/stringproc-16041.rb"
-    },
-    "timeto": {
-      "11438": 2,
-      "11446": 2,
-      "11447": 2,
-      "11450": 2,
-      "11451": 2,
-      "11455": 2,
-      "11461": 3,
-      "16041": 2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      304019
-    ],
-    "image": "rr-maelstrom-1619824696.png",
-    "image_coords": [
-      702,
-      1260,
-      712,
-      1270
-    ]
-  }
+  "id": 11439,
+  "title": [
+    "[Maelstrom Bay, Surface]"
+  ],
+  "description": [
+    "The green waters of Maelstrom Bay stretch out in all directions.  Low, gentle swells roll in rhythmically from the great western sea.  To the east, the mainland is marked by a sheer, rocky cliff.  The green swells reflect the moonlight, making them shine strangely as they roll in.",
+    "The green waters of Maelstrom Bay stretch out in all directions.  Low, gentle swells roll in rhythmically from the great western sea.  To the east, the mainland is marked by a sheer, rocky cliff.  The green swells refract the sunlight, making them sparkle as they roll in."
+  ],
+  "paths": [
+    "Obvious paths: north, northeast, east, southeast, south, west, northwest, down"
+  ],
+  "location": "Maelstrom Bay",
+  "climate": "saltwater",
+  "terrain": "",
+  "wayto": {
+    "11438": "/rooms/11439/wayto/stringproc-11438.rb",
+    "11446": "/rooms/11439/wayto/stringproc-11446.rb",
+    "11447": "/rooms/11439/wayto/stringproc-11447.rb",
+    "11450": "/rooms/11439/wayto/stringproc-11450.rb",
+    "11451": "/rooms/11439/wayto/stringproc-11451.rb",
+    "11455": "/rooms/11439/wayto/stringproc-11455.rb",
+    "11461": "/rooms/11439/wayto/stringproc-11461.rb",
+    "16041": "/rooms/11439/wayto/stringproc-16041.rb"
+  },
+  "timeto": {
+    "11438": 2,
+    "11446": 2,
+    "11447": 2,
+    "11450": 2,
+    "11451": 2,
+    "11455": 2,
+    "11461": 3,
+    "16041": 2
+  },
+  "image": "rr-maelstrom-1619824696.png",
+  "image_coords": [
+    702,
+    1260,
+    712,
+    1270
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    304019
+  ]
 }

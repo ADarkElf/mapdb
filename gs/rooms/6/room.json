@@ -1,41 +1,38 @@
 {
-  "checksum": "68cbd48dc4b66b77504fb3bbd9241c74",
-  "room": {
-    "id": 6,
-    "title": [
-      "[Moonglae Inn, South Lobby]"
-    ],
-    "description": [
-      "Heavy oak doors open into the expansive lobby of the Moonglae Inn.  Greystone walls rise high overhead, where polished ironwood beams reinforce the sharply sloping roof.  Bustling porters usher new guests toward the front desk, while other visitors mingle in small groups, discussing the news of the day.  The room is dominated by a large eahnor planter circled by a round sofa that sits atop a plush red carpet in the center of the room."
-    ],
-    "paths": [
-      "Obvious exits: north, out"
-    ],
-    "location": "the Moonglae Inn",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "5": "north",
-      "7": "out"
-    },
-    "timeto": {
-      "5": 0.2,
-      "7": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      13107001
-    ],
-    "image": "en-ta_illistim_buildings.png",
-    "image_coords": [
-      1271,
-      2345,
-      1330,
-      2403
-    ]
-  }
+  "id": 6,
+  "title": [
+    "[Moonglae Inn, South Lobby]"
+  ],
+  "description": [
+    "Heavy oak doors open into the expansive lobby of the Moonglae Inn.  Greystone walls rise high overhead, where polished ironwood beams reinforce the sharply sloping roof.  Bustling porters usher new guests toward the front desk, while other visitors mingle in small groups, discussing the news of the day.  The room is dominated by a large eahnor planter circled by a round sofa that sits atop a plush red carpet in the center of the room."
+  ],
+  "paths": [
+    "Obvious exits: north, out"
+  ],
+  "location": "the Moonglae Inn",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "5": "north",
+    "7": "out"
+  },
+  "timeto": {
+    "5": 0.2,
+    "7": 0.2
+  },
+  "image": "en-ta_illistim_buildings.png",
+  "image_coords": [
+    1271,
+    2345,
+    1330,
+    2403
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    13107001
+  ]
 }

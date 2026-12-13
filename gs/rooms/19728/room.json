@@ -1,44 +1,41 @@
 {
-  "checksum": "d8c314cfd6a824fd705f2a76fcc5aafa",
-  "room": {
-    "id": 19728,
-    "title": [
-      "[Cavernhold, Lake Shore]"
-    ],
-    "description": [
-      "This is the northeast shore of the lake.  A small stream runs silently across the sands of this area and effectively stops progress to the south.  The shore itself seems to be well travelled, though."
-    ],
-    "paths": [
-      "Obvious exits: northwest"
-    ],
-    "location": "the foothills of Zeltoph",
-    "wayto": {
-      "19729": "go stone",
-      "19732": "northwest",
-      "19992": "/rooms/19728/wayto/stringproc-19992.rb"
-    },
-    "timeto": {
-      "19729": 8,
-      "19732": 0.2,
-      "19992": 0.2
-    },
-    "tags": [
-      "murdroot",
-      "wingstem root",
-      "bur-clover root",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09",
-      "meta:trap"
-    ],
-    "uid": [
-      11008
-    ],
-    "image": "wl-cavernhold-1295073688.png",
-    "image_coords": [
-      403,
-      552,
-      413,
-      562
-    ]
-  }
+  "id": 19728,
+  "title": [
+    "[Cavernhold, Lake Shore]"
+  ],
+  "description": [
+    "This is the northeast shore of the lake.  A small stream runs silently across the sands of this area and effectively stops progress to the south.  The shore itself seems to be well travelled, though."
+  ],
+  "paths": [
+    "Obvious exits: northwest"
+  ],
+  "location": "the foothills of Zeltoph",
+  "wayto": {
+    "19729": "go stone",
+    "19732": "northwest",
+    "19992": "/rooms/19728/wayto/stringproc-19992.rb"
+  },
+  "timeto": {
+    "19729": 8,
+    "19732": 0.2,
+    "19992": 0.2
+  },
+  "image": "wl-cavernhold-1295073688.png",
+  "image_coords": [
+    403,
+    552,
+    413,
+    562
+  ],
+  "tags": [
+    "bur-clover root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "meta:trap",
+    "murdroot",
+    "wingstem root"
+  ],
+  "uid": [
+    11008
+  ]
 }

@@ -1,32 +1,29 @@
 {
-  "checksum": "a2b73967b7fbcf1fdaafc893aa56aa6f",
-  "room": {
-    "id": 33178,
-    "title": [
-      "[Twilight Annex]"
-    ],
-    "description": [
-      "Two huge toadstools in large stone pots illuminate a large, comfortable room.  Dusky brown granite benches line two of the marble walls, facing each other across the sapphire carpet.  On one wall, a brass arch allows exit to the corridor outside, while on the other wall a curtain provides entrance to the locker area."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Zul Logoth",
-    "wayto": {
-      "28672": "go brass arch",
-      "33179": "go curtain"
-    },
-    "timeto": {
-      "28672": 0.2,
-      "33179": 0.2
-    },
-    "tags": [
-      "meta:locker annex:Twilight Hall",
-      "meta:che:twilight_hall:entrance_locker",
-      "meta:che:twilight_hall:entrance_annex"
-    ],
-    "uid": [
-      13010145
-    ]
-  }
+  "id": 33178,
+  "title": [
+    "[Twilight Annex]"
+  ],
+  "description": [
+    "Two huge toadstools in large stone pots illuminate a large, comfortable room.  Dusky brown granite benches line two of the marble walls, facing each other across the sapphire carpet.  On one wall, a brass arch allows exit to the corridor outside, while on the other wall a curtain provides entrance to the locker area."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Zul Logoth",
+  "wayto": {
+    "28672": "go brass arch",
+    "33179": "go curtain"
+  },
+  "timeto": {
+    "28672": 0.2,
+    "33179": 0.2
+  },
+  "tags": [
+    "meta:che:twilight_hall:entrance_annex",
+    "meta:che:twilight_hall:entrance_locker",
+    "meta:locker annex:Twilight Hall"
+  ],
+  "uid": [
+    13010145
+  ]
 }

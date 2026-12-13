@@ -1,59 +1,56 @@
 {
-  "checksum": "d6f16d5e81e764af2a2df7577ea25e30",
-  "room": {
-    "id": 6910,
-    "title": [
-      "[Smuggling Tunnels, Passage]"
-    ],
-    "description": [
-      "A maze of tunnels branches off from this small pocket in the dirt.  There is barely room for a giantman to squeeze through, let alone someone laden with merchandise.  No lanterns or torches have been placed here, leaving the only light to filter in from the surrounding areas."
-    ],
-    "paths": [
-      "Obvious exits: north, northeast, south, southwest, west"
-    ],
-    "location": "the smuggling tunnels",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "6909": "northeast",
-      "6911": "west",
-      "6913": "southwest",
-      "6914": "north",
-      "6926": "south"
-    },
-    "timeto": {
-      "6909": 0.2,
-      "6911": 0.2,
-      "6913": 0.2,
-      "6914": 0.2,
-      "6926": 0.2
-    },
-    "tags": [
-      "withered black mushroom",
-      "pepperthorn root",
-      "cave moss",
-      "murdroot",
-      "ironfern root",
-      "wingstem root",
-      "meta:forage-sensed",
-      "bur-clover root",
-      "round grumbleberry",
-      "meta:forage-sensed:day:2024-01",
-      "birch bark",
-      "ghost pepper",
-      "hot pepper",
-      "off-white parsnip",
-      "meta:forage-sensed:night:2025-03"
-    ],
-    "uid": [
-      37004
-    ],
-    "image": "wl-gates-1264234799.png",
-    "image_coords": [
-      987,
-      1275,
-      997,
-      1285
-    ]
-  }
+  "id": 6910,
+  "title": [
+    "[Smuggling Tunnels, Passage]"
+  ],
+  "description": [
+    "A maze of tunnels branches off from this small pocket in the dirt.  There is barely room for a giantman to squeeze through, let alone someone laden with merchandise.  No lanterns or torches have been placed here, leaving the only light to filter in from the surrounding areas."
+  ],
+  "paths": [
+    "Obvious exits: north, northeast, south, southwest, west"
+  ],
+  "location": "the smuggling tunnels",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "6909": "northeast",
+    "6911": "west",
+    "6913": "southwest",
+    "6914": "north",
+    "6926": "south"
+  },
+  "timeto": {
+    "6909": 0.2,
+    "6911": 0.2,
+    "6913": 0.2,
+    "6914": 0.2,
+    "6926": 0.2
+  },
+  "image": "wl-gates-1264234799.png",
+  "image_coords": [
+    987,
+    1275,
+    997,
+    1285
+  ],
+  "tags": [
+    "birch bark",
+    "bur-clover root",
+    "cave moss",
+    "ghost pepper",
+    "hot pepper",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2024-01",
+    "meta:forage-sensed:night:2025-03",
+    "murdroot",
+    "off-white parsnip",
+    "pepperthorn root",
+    "round grumbleberry",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    37004
+  ]
 }

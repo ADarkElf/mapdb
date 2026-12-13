@@ -1,53 +1,50 @@
 {
-  "checksum": "cc2373c443113b7dc76f9e27e7b69c7e",
-  "room": {
-    "id": 11605,
-    "title": [
-      "[Smuggler's Tunnel]"
-    ],
-    "description": [
-      "Pale yellow light filters through the tunnel from upstairs, reflecting on the thin trickle of dark, tannic water that dribbles down the wide plank steps.  The rough walls of the narrow tunnel are shored up with stout, tarred timbers.  The smell of loamy dirt fills the tunnel."
-    ],
-    "paths": [
-      "Obvious exits: up, down"
-    ],
-    "location": "the Shattered Moors",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "11604": "up",
-      "11606": "down"
-    },
-    "timeto": {
-      "11604": 0.2,
-      "11606": 0.2
-    },
-    "tags": [
-      "soft white mushroom",
-      "withered black mushroom",
-      "daggerstalk mushroom",
-      "flathead mushroom",
-      "genkew mushroom",
-      "blue trafel mushroom",
-      "cave moss",
-      "pepperthorn root",
-      "murdroot",
-      "ironfern root",
-      "bolmara lichen",
-      "meta:forage-sensed",
-      "wingstem root",
-      "meta:forage-sensed:night:2026-01",
-      "meta:forage-sensed:day:2026-01"
-    ],
-    "uid": [
-      420042
-    ],
-    "image": "rr-maelstrom-1619824696.png",
-    "image_coords": [
-      82,
-      564,
-      92,
-      574
-    ]
-  }
+  "id": 11605,
+  "title": [
+    "[Smuggler's Tunnel]"
+  ],
+  "description": [
+    "Pale yellow light filters through the tunnel from upstairs, reflecting on the thin trickle of dark, tannic water that dribbles down the wide plank steps.  The rough walls of the narrow tunnel are shored up with stout, tarred timbers.  The smell of loamy dirt fills the tunnel."
+  ],
+  "paths": [
+    "Obvious exits: up, down"
+  ],
+  "location": "the Shattered Moors",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "11604": "up",
+    "11606": "down"
+  },
+  "timeto": {
+    "11604": 0.2,
+    "11606": 0.2
+  },
+  "image": "rr-maelstrom-1619824696.png",
+  "image_coords": [
+    82,
+    564,
+    92,
+    574
+  ],
+  "tags": [
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "cave moss",
+    "daggerstalk mushroom",
+    "flathead mushroom",
+    "genkew mushroom",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2026-01",
+    "meta:forage-sensed:night:2026-01",
+    "murdroot",
+    "pepperthorn root",
+    "soft white mushroom",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    420042
+  ]
 }

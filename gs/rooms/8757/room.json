@@ -1,42 +1,39 @@
 {
-  "checksum": "4a415e0d7f70871a9799187440298308",
-  "room": {
-    "id": 8757,
-    "title": [
-      "[Liabo Circle, Koar's Way]"
-    ],
-    "description": [
-      "A dignified old halfling couple walks deliberately down the street, finely dressed and holding hands.  Off to one side of the road, some giantman children play at a game involving a ball, some string and lots of giggling."
-    ],
-    "paths": [
-      "Obvious paths: east, northwest"
-    ],
-    "location": "Wehnimer's Landing",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "8756": "northwest",
-      "8758": "east"
-    },
-    "timeto": {
-      "8756": 0.2,
-      "8758": 0.2
-    },
-    "tags": [
-      "meta:teleport:fwi",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-11"
-    ],
-    "uid": [
-      701061
-    ],
-    "image": "wl-homes-1-1264234799.png",
-    "image_coords": [
-      524,
-      1298,
-      542,
-      1316
-    ]
-  }
+  "id": 8757,
+  "title": [
+    "[Liabo Circle, Koar's Way]"
+  ],
+  "description": [
+    "A dignified old halfling couple walks deliberately down the street, finely dressed and holding hands.  Off to one side of the road, some giantman children play at a game involving a ball, some string and lots of giggling."
+  ],
+  "paths": [
+    "Obvious paths: east, northwest"
+  ],
+  "location": "Wehnimer's Landing",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "8756": "northwest",
+    "8758": "east"
+  },
+  "timeto": {
+    "8756": 0.2,
+    "8758": 0.2
+  },
+  "image": "wl-homes-1-1264234799.png",
+  "image_coords": [
+    524,
+    1298,
+    542,
+    1316
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-11",
+    "meta:teleport:fwi",
+    "no forageables"
+  ],
+  "uid": [
+    701061
+  ]
 }

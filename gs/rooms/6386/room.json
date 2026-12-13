@@ -1,43 +1,40 @@
 {
-  "checksum": "f81eb5f14c780bf156824778fff5a54a",
-  "room": {
-    "id": 6386,
-    "title": [
-      "[Smokey Cave, Tunnel]"
-    ],
-    "description": [
-      "You are in a wide straight tunnel that stretches from the southeast to the northwest.  The tunnel branches in two directions at the northwest end.  Everything here continues to be covered in the same black gritty substance."
-    ],
-    "paths": [
-      "Obvious exits: north, southeast, west"
-    ],
-    "location": "the Lysierian Hills",
-    "wayto": {
-      "6385": "southeast",
-      "6388": "north",
-      "6389": "west"
-    },
-    "timeto": {
-      "6385": 0.2,
-      "6388": 0.2,
-      "6389": 0.2
-    },
-    "tags": [
-      "fire rat",
-      "fire cat",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      92034
-    ],
-    "image": "wl-lysierian-1264234799.png",
-    "image_coords": [
-      528,
-      376,
-      538,
-      386
-    ]
-  }
+  "id": 6386,
+  "title": [
+    "[Smokey Cave, Tunnel]"
+  ],
+  "description": [
+    "You are in a wide straight tunnel that stretches from the southeast to the northwest.  The tunnel branches in two directions at the northwest end.  Everything here continues to be covered in the same black gritty substance."
+  ],
+  "paths": [
+    "Obvious exits: north, southeast, west"
+  ],
+  "location": "the Lysierian Hills",
+  "wayto": {
+    "6385": "southeast",
+    "6388": "north",
+    "6389": "west"
+  },
+  "timeto": {
+    "6385": 0.2,
+    "6388": 0.2,
+    "6389": 0.2
+  },
+  "image": "wl-lysierian-1264234799.png",
+  "image_coords": [
+    528,
+    376,
+    538,
+    386
+  ],
+  "tags": [
+    "fire cat",
+    "fire rat",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    92034
+  ]
 }

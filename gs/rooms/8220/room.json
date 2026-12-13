@@ -1,51 +1,48 @@
 {
-  "checksum": "d7eb8f93008f859fd1b1f9a34191adc2",
-  "room": {
-    "id": 8220,
-    "title": [
-      "[Sea Caverns, Dark Tunnel]"
-    ],
-    "description": [
-      "A damp draft blows toward the east down this narrow tunnel.  Discarded husks, the skin of some worm or snake, litter the floor."
-    ],
-    "paths": [
-      "Obvious exits: east, west"
-    ],
-    "location": "the sea caverns",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "8216": "east",
-      "8221": "west"
-    },
-    "timeto": {
-      "8216": 0.2,
-      "8221": 0.2
-    },
-    "tags": [
-      "black hook mushroom",
-      "red trafel mushroom",
-      "soft white mushroom",
-      "withered black mushroom",
-      "white hook mushroom",
-      "blue trafel mushroom",
-      "cave moss",
-      "murdroot",
-      "ironfern root",
-      "bolmara lichen",
-      "meta:forage-sensed",
-      "wingstem root",
-      "meta:forage-sensed:day:2023-02"
-    ],
-    "uid": [
-      392004
-    ],
-    "image": "wl-mineroad-1264234799.png",
-    "image_coords": [
-      409,
-      231,
-      419,
-      241
-    ]
-  }
+  "id": 8220,
+  "title": [
+    "[Sea Caverns, Dark Tunnel]"
+  ],
+  "description": [
+    "A damp draft blows toward the east down this narrow tunnel.  Discarded husks, the skin of some worm or snake, litter the floor."
+  ],
+  "paths": [
+    "Obvious exits: east, west"
+  ],
+  "location": "the sea caverns",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "8216": "east",
+    "8221": "west"
+  },
+  "timeto": {
+    "8216": 0.2,
+    "8221": 0.2
+  },
+  "image": "wl-mineroad-1264234799.png",
+  "image_coords": [
+    409,
+    231,
+    419,
+    241
+  ],
+  "tags": [
+    "black hook mushroom",
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "cave moss",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "murdroot",
+    "red trafel mushroom",
+    "soft white mushroom",
+    "white hook mushroom",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    392004
+  ]
 }

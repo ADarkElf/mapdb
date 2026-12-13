@@ -1,43 +1,40 @@
 {
-  "checksum": "05c3d9e995ab9e9dd3b044d8912ee05b",
-  "room": {
-    "id": 14058,
-    "title": [
-      "[Castle Varunar, Inner Ward]"
-    ],
-    "description": [
-      "Built along the south wall is a large wooden open-air structure.  Underneath its planked roof you see rows of steel cauldrons with long copper coils on top of them.  Underneath each cauldron is a shuttered brazier with numerous adjustment slots on the covering.  The smell of sour mash permeates the area.  Sitting just east of the cauldrons you see a rack that must have once held casks, but is now empty.  To the southwest, you see a stout wooden door leading into one of the castle towers."
-    ],
-    "paths": [
-      "Obvious paths: north, east"
-    ],
-    "location": "Castle Varunar",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "14057": "east",
-      "14061": "go door",
-      "14071": "north"
-    },
-    "timeto": {
-      "14057": 0.2,
-      "14061": 0.2,
-      "14071": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "no forageables",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      4750042
-    ],
-    "image": "vo-trail-1264234799.png",
-    "image_coords": [
-      651,
-      287,
-      661,
-      297
-    ]
-  }
+  "id": 14058,
+  "title": [
+    "[Castle Varunar, Inner Ward]"
+  ],
+  "description": [
+    "Built along the south wall is a large wooden open-air structure.  Underneath its planked roof you see rows of steel cauldrons with long copper coils on top of them.  Underneath each cauldron is a shuttered brazier with numerous adjustment slots on the covering.  The smell of sour mash permeates the area.  Sitting just east of the cauldrons you see a rack that must have once held casks, but is now empty.  To the southwest, you see a stout wooden door leading into one of the castle towers."
+  ],
+  "paths": [
+    "Obvious paths: north, east"
+  ],
+  "location": "Castle Varunar",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "14057": "east",
+    "14061": "go door",
+    "14071": "north"
+  },
+  "timeto": {
+    "14057": 0.2,
+    "14061": 0.2,
+    "14071": 0.2
+  },
+  "image": "vo-trail-1264234799.png",
+  "image_coords": [
+    651,
+    287,
+    661,
+    297
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    4750042
+  ]
 }

@@ -1,38 +1,35 @@
 {
-  "checksum": "13b7558f416b4cf337f05a9141402864",
-  "room": {
-    "id": 19666,
-    "title": [
-      "[Cavernhold, Store Room]"
-    ],
-    "description": [
-      "This large cavern appears to have been a mine at one time, but is now used for storage.  Wide bands of green copper ore create wavy patterns on the walls."
-    ],
-    "paths": [
-      "Obvious exits: west"
-    ],
-    "location": "the foothills of Zeltoph",
-    "wayto": {
-      "19664": "west"
-    },
-    "timeto": {
-      "19664": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09",
-      "meta:trap"
-    ],
-    "uid": [
-      10027
-    ],
-    "image": "wl-cavernhold-1295073688.png",
-    "image_coords": [
-      775,
-      1001,
-      785,
-      1014
-    ]
-  }
+  "id": 19666,
+  "title": [
+    "[Cavernhold, Store Room]"
+  ],
+  "description": [
+    "This large cavern appears to have been a mine at one time, but is now used for storage.  Wide bands of green copper ore create wavy patterns on the walls."
+  ],
+  "paths": [
+    "Obvious exits: west"
+  ],
+  "location": "the foothills of Zeltoph",
+  "wayto": {
+    "19664": "west"
+  },
+  "timeto": {
+    "19664": 0.2
+  },
+  "image": "wl-cavernhold-1295073688.png",
+  "image_coords": [
+    775,
+    1001,
+    785,
+    1014
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "meta:trap",
+    "no forageables"
+  ],
+  "uid": [
+    10027
+  ]
 }

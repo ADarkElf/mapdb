@@ -1,36 +1,33 @@
 {
-  "checksum": "ced5cdfd7e532b8eb00a68de5a238bcc",
-  "room": {
-    "id": 8334,
-    "title": [
-      "[Spider Temple, Leg of Drevthrel]"
-    ],
-    "description": [
-      "Plain wool blankets cover the simple bed here, clearly a sign this room is used only for sleep."
-    ],
-    "paths": [
-      "Obvious exits: west"
-    ],
-    "location": "the Spider Temple",
-    "wayto": {
-      "8333": "west"
-    },
-    "timeto": {
-      "8333": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      13006
-    ],
-    "image": "wl-spider_temple-1264234799.png",
-    "image_coords": [
-      659,
-      984,
-      669,
-      994
-    ]
-  }
+  "id": 8334,
+  "title": [
+    "[Spider Temple, Leg of Drevthrel]"
+  ],
+  "description": [
+    "Plain wool blankets cover the simple bed here, clearly a sign this room is used only for sleep."
+  ],
+  "paths": [
+    "Obvious exits: west"
+  ],
+  "location": "the Spider Temple",
+  "wayto": {
+    "8333": "west"
+  },
+  "timeto": {
+    "8333": 0.2
+  },
+  "image": "wl-spider_temple-1264234799.png",
+  "image_coords": [
+    659,
+    984,
+    669,
+    994
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    13006
+  ]
 }

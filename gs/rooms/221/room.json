@@ -1,95 +1,92 @@
 {
-  "checksum": "2afacacd6f583ed42284d467147947bf",
-  "room": {
-    "id": 221,
-    "title": [
-      "[Wehnimer's, Outside Gate]"
-    ],
-    "description": [
-      "Citizens, merchants and assorted dregs of society jostle against you before the great wooden gates of Wehnimer's Landing.  Harried guards and militiamen try to keep the chaos to a minimum, but it is hard to keep track of those entering, let alone leaving, this large trading post.  A dirt path encircling the wooden palisade of the town leads east and southwest.  Nailed prominently to the wooden wall beside the gate is a sign you really should read.",
-      "Citizens, merchants and assorted dregs of society jostle against you before the great wooden gates of Wehnimer's Landing.  Harried guards and militiamen try to keep the chaos to a minimum, but it is hard to keep track of those entering, let alone leaving, this large trading post.  A dirt path encircling the wooden palisade of the town leads east and southwest.  Nailed prominently to the wooden wall beside the gate is  you really should read."
-    ],
-    "paths": [
-      "Obvious paths: north, east, southwest, northwest"
-    ],
-    "location": "the Lower Dragonsclaw",
-    "climate": "temperate",
-    "terrain": "plain dirt",
-    "wayto": {
-      "220": "southwest",
-      "222": "north",
-      "223": "go wooden gates",
-      "411": "east",
-      "415": "northwest",
-      "3619": "go Wayside inn"
-    },
-    "timeto": {
-      "220": 0.2,
-      "222": 0.2,
-      "223": 0.2,
-      "411": 0.2,
-      "415": 0.2,
-      "3619": 0.2
-    },
-    "tags": [
-      "pepperthorn root",
-      "wild carrot",
-      "stalk of chicory",
-      "murdroot",
-      "heath aster",
-      "small daisy",
-      "yellow primrose",
-      "ironfern root",
-      "stalk of goldenrod",
-      "small wild rose",
-      "small rose",
-      "white baneberry",
-      "ginger root",
-      "wild chokecherry",
-      "sprig of alyssum",
-      "small flower",
-      "withered black mushroom",
-      "blue whortleberry",
-      "acantha leaf",
-      "calamia fruit",
-      "sovyn clove",
-      "angelica root",
-      "motherwort",
-      "murkweed",
-      "wingstem root",
-      "bur-clover root",
-      "meta:noteleport:fwi",
-      "meta:forage-sensed",
-      "pink peppercorn",
-      "black peppercorn",
-      "cardamom",
-      "vanilla bean",
-      "nutmeg",
-      "cumin seeds",
-      "star anise",
-      "meta:forage-sensed:night:2022-11",
-      "juniper berry",
-      "dark blue honeyberries",
-      "plump black mulberries",
-      "brown potato",
-      "agave heart",
-      "purple potato",
-      "round grumbleberry",
-      "birch bark",
-      "ghost pepper",
-      "hot pepper",
-      "off-white parsnip",
-      "meta:forage-sensed:day:2025-02"
-    ],
-    "uid": [
-      9004
-    ],
-    "image": "wl-gates-1264234799.png",
-    "image_coords": [
-      658,
-      251,
-      668,
-      261
-    ]
-  }
+  "id": 221,
+  "title": [
+    "[Wehnimer's, Outside Gate]"
+  ],
+  "description": [
+    "Citizens, merchants and assorted dregs of society jostle against you before the great wooden gates of Wehnimer's Landing.  Harried guards and militiamen try to keep the chaos to a minimum, but it is hard to keep track of those entering, let alone leaving, this large trading post.  A dirt path encircling the wooden palisade of the town leads east and southwest.  Nailed prominently to the wooden wall beside the gate is a sign you really should read.",
+    "Citizens, merchants and assorted dregs of society jostle against you before the great wooden gates of Wehnimer's Landing.  Harried guards and militiamen try to keep the chaos to a minimum, but it is hard to keep track of those entering, let alone leaving, this large trading post.  A dirt path encircling the wooden palisade of the town leads east and southwest.  Nailed prominently to the wooden wall beside the gate is  you really should read."
+  ],
+  "paths": [
+    "Obvious paths: north, east, southwest, northwest"
+  ],
+  "location": "the Lower Dragonsclaw",
+  "climate": "temperate",
+  "terrain": "plain dirt",
+  "wayto": {
+    "220": "southwest",
+    "222": "north",
+    "223": "go wooden gates",
+    "411": "east",
+    "415": "northwest",
+    "3619": "go Wayside inn"
+  },
+  "timeto": {
+    "220": 0.2,
+    "222": 0.2,
+    "223": 0.2,
+    "411": 0.2,
+    "415": 0.2,
+    "3619": 0.2
+  },
+  "image": "wl-gates-1264234799.png",
+  "image_coords": [
+    658,
+    251,
+    668,
+    261
+  ],
+  "tags": [
+    "acantha leaf",
+    "agave heart",
+    "angelica root",
+    "birch bark",
+    "black peppercorn",
+    "blue whortleberry",
+    "brown potato",
+    "bur-clover root",
+    "calamia fruit",
+    "cardamom",
+    "cumin seeds",
+    "dark blue honeyberries",
+    "ghost pepper",
+    "ginger root",
+    "heath aster",
+    "hot pepper",
+    "ironfern root",
+    "juniper berry",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "meta:forage-sensed:night:2022-11",
+    "meta:noteleport:fwi",
+    "motherwort",
+    "murdroot",
+    "murkweed",
+    "nutmeg",
+    "off-white parsnip",
+    "pepperthorn root",
+    "pink peppercorn",
+    "plump black mulberries",
+    "purple potato",
+    "round grumbleberry",
+    "small daisy",
+    "small flower",
+    "small rose",
+    "small wild rose",
+    "sovyn clove",
+    "sprig of alyssum",
+    "stalk of chicory",
+    "stalk of goldenrod",
+    "star anise",
+    "vanilla bean",
+    "white baneberry",
+    "wild carrot",
+    "wild chokecherry",
+    "wingstem root",
+    "withered black mushroom",
+    "yellow primrose"
+  ],
+  "uid": [
+    9004
+  ]
 }

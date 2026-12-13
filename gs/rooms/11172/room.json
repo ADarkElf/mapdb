@@ -1,38 +1,35 @@
 {
-  "checksum": "c9a0344f9fc2b15bb9e10d13b0570cf3",
-  "room": {
-    "id": 11172,
-    "title": [
-      "[Garrison, Outer Room]"
-    ],
-    "description": [
-      "A long table of polished modwir stands in the center of the room, flanked by benches.  Campaign chairs with brass hinges are still neatly positioned at the head and the foot of the  table.  A third bench stands against the far wall.  Over it is a fresco of a shield divided into six fields, each showing a bird or beast and representing the six companies assigned to the garrison."
-    ],
-    "paths": [
-      "Obvious exits: southwest, west"
-    ],
-    "location": "the Citadel",
-    "wayto": {
-      "11171": "southwest",
-      "11173": "west"
-    },
-    "timeto": {
-      "11171": 0.2,
-      "11173": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      2100007
-    ],
-    "image": "rr-citadel-1717856937.png",
-    "image_coords": [
-      598,
-      438,
-      608,
-      448
-    ]
-  }
+  "id": 11172,
+  "title": [
+    "[Garrison, Outer Room]"
+  ],
+  "description": [
+    "A long table of polished modwir stands in the center of the room, flanked by benches.  Campaign chairs with brass hinges are still neatly positioned at the head and the foot of the  table.  A third bench stands against the far wall.  Over it is a fresco of a shield divided into six fields, each showing a bird or beast and representing the six companies assigned to the garrison."
+  ],
+  "paths": [
+    "Obvious exits: southwest, west"
+  ],
+  "location": "the Citadel",
+  "wayto": {
+    "11171": "southwest",
+    "11173": "west"
+  },
+  "timeto": {
+    "11171": 0.2,
+    "11173": 0.2
+  },
+  "image": "rr-citadel-1717856937.png",
+  "image_coords": [
+    598,
+    438,
+    608,
+    448
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    2100007
+  ]
 }

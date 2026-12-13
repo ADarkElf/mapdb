@@ -1,31 +1,28 @@
 {
-  "checksum": "de7c5f7a546ba0b8ebb69f04dd49a2c7",
-  "room": {
-    "id": 17580,
-    "title": [
-      "[Annex, Booth]"
-    ],
-    "description": [
-      "You are standing in a secluded alcove facing a wall of small, locked doors.  One of the lockers has been removed for you and placed on a marble counter."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Mist Harbor",
-    "wayto": {
-      "17579": "go curtain"
-    },
-    "timeto": {
-      "17579": 0.2
-    },
-    "tags": [
-      "peer curtain =~ /^\\[Annex, Twilight Hall Lobby\\]$/",
-      "locker:twilighthall",
-      "meta:locker",
-      "meta:che:twilight_hall:locker"
-    ],
-    "uid": [
-      3215141
-    ]
-  }
+  "id": 17580,
+  "title": [
+    "[Annex, Booth]"
+  ],
+  "description": [
+    "You are standing in a secluded alcove facing a wall of small, locked doors.  One of the lockers has been removed for you and placed on a marble counter."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Mist Harbor",
+  "wayto": {
+    "17579": "go curtain"
+  },
+  "timeto": {
+    "17579": 0.2
+  },
+  "tags": [
+    "locker:twilighthall",
+    "meta:che:twilight_hall:locker",
+    "meta:locker",
+    "peer curtain =~ /^\\[Annex, Twilight Hall Lobby\\]$/"
+  ],
+  "uid": [
+    3215141
+  ]
 }

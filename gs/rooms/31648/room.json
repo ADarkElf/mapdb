@@ -1,32 +1,29 @@
 {
-  "checksum": "a9c3e9ba9ce66dbd0456c28086028622",
-  "room": {
-    "id": 31648,
-    "title": [
-      "[Second Floor, West Hallway]"
-    ],
-    "description": [
-      "A duo of portraits flank the sides of a feather-carved door, the paintings choked by a tangle of ivy vines creeping from tall pewter urns set beneath each rectangular frame.  An ebonwood cabinet stands flush against the emerald-colored wall, filled with a variety of curiosities contained beneath the thick panes of cloudy glass, their surfaces covered in vein-like fractures.  Perched upon the container is a tiny stuffed wren, its lifeless eyes angled down at the torn pashmina rug."
-    ],
-    "paths": [
-      "Obvious exits: east"
-    ],
-    "location": "Evermore Hollow",
-    "wayto": {
-      "31645": "east",
-      "31649": "go door"
-    },
-    "timeto": {
-      "31645": 0.2,
-      "31649": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-10"
-    ],
-    "uid": [
-      8084046
-    ]
-  }
+  "id": 31648,
+  "title": [
+    "[Second Floor, West Hallway]"
+  ],
+  "description": [
+    "A duo of portraits flank the sides of a feather-carved door, the paintings choked by a tangle of ivy vines creeping from tall pewter urns set beneath each rectangular frame.  An ebonwood cabinet stands flush against the emerald-colored wall, filled with a variety of curiosities contained beneath the thick panes of cloudy glass, their surfaces covered in vein-like fractures.  Perched upon the container is a tiny stuffed wren, its lifeless eyes angled down at the torn pashmina rug."
+  ],
+  "paths": [
+    "Obvious exits: east"
+  ],
+  "location": "Evermore Hollow",
+  "wayto": {
+    "31645": "east",
+    "31649": "go door"
+  },
+  "timeto": {
+    "31645": 0.2,
+    "31649": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-10",
+    "no forageables"
+  ],
+  "uid": [
+    8084046
+  ]
 }

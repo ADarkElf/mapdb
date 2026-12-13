@@ -1,42 +1,39 @@
 {
-  "checksum": "8c35ab26527b886b4d92b8224007135b",
-  "room": {
-    "id": 29744,
-    "title": [
-      "[Inking Den, Annex Hallway]"
-    ],
-    "description": [
-      "Frosted globes nestled within decorative wall sconces provide a steady glow of welcoming light down the long corridor.  The walls are hidden behind bright ivory white silk drapery, the soft ends of which pool upon the thick cerulean and azure carpet.  Built into opposing walls, a lacquered white door and a lacquered beige door part the drapery and have a trio of brightly glowing globes directly above their pointed, cinquefoil frames."
-    ],
-    "paths": [
-      "Obvious exits: northeast, southwest"
-    ],
-    "location": "Kraken's Fall",
-    "wayto": {
-      "28957": "southwest",
-      "29753": "northeast",
-      "33172": "go white door",
-      "35209": "go beige door"
-    },
-    "timeto": {
-      "28957": 0.2,
-      "29753": 0.2,
-      "33172": 0.2,
-      "35209": 0.2
-    },
-    "tags": [
-      "peer door =~ /Rising Phoenix|Argent Aspis/",
-      "houselockers"
-    ],
-    "uid": [
-      7121201
-    ],
-    "image": "kf-inking_den-1615857364.png",
-    "image_coords": [
-      433,
-      551,
-      460,
-      574
-    ]
-  }
+  "id": 29744,
+  "title": [
+    "[Inking Den, Annex Hallway]"
+  ],
+  "description": [
+    "Frosted globes nestled within decorative wall sconces provide a steady glow of welcoming light down the long corridor.  The walls are hidden behind bright ivory white silk drapery, the soft ends of which pool upon the thick cerulean and azure carpet.  Built into opposing walls, a lacquered white door and a lacquered beige door part the drapery and have a trio of brightly glowing globes directly above their pointed, cinquefoil frames."
+  ],
+  "paths": [
+    "Obvious exits: northeast, southwest"
+  ],
+  "location": "Kraken's Fall",
+  "wayto": {
+    "28957": "southwest",
+    "29753": "northeast",
+    "33172": "go white door",
+    "35209": "go beige door"
+  },
+  "timeto": {
+    "28957": 0.2,
+    "29753": 0.2,
+    "33172": 0.2,
+    "35209": 0.2
+  },
+  "image": "kf-inking_den-1615857364.png",
+  "image_coords": [
+    433,
+    551,
+    460,
+    574
+  ],
+  "tags": [
+    "houselockers",
+    "peer door =~ /Rising Phoenix|Argent Aspis/"
+  ],
+  "uid": [
+    7121201
+  ]
 }

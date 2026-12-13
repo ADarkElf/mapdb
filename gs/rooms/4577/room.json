@@ -1,50 +1,47 @@
 {
-  "checksum": "847cd3f44844dd5624cb3b9929a84840",
-  "room": {
-    "id": 4577,
-    "title": [
-      "[Griffin's Keen, Topaz Point]"
-    ],
-    "description": [
-      "The uneven trail is almost vertical here, and keeping your balance is difficult.  The ice-covered wall of the mountain is veined with spidery cracks which might give purchase to a grasping hand.  A collection of sticks or bones is wedged into the bottom of one of the larger ones."
-    ],
-    "paths": [
-      "Obvious paths: northwest, down"
-    ],
-    "location": "Griffin's Keen",
-    "climate": "glacial",
-    "terrain": "mountainous",
-    "wayto": {
-      "4576": "/rooms/4577/wayto/stringproc-4576.rb",
-      "4578": "/rooms/4577/wayto/stringproc-4578.rb"
-    },
-    "timeto": {
-      "4576": 4.2,
-      "4578": 4.2
-    },
-    "tags": [
-      "sassafras leaf",
-      "sweetfern stalk",
-      "angelica root",
-      "valerian root",
-      "pennyroyal stem",
-      "sprig of holly",
-      "meta:forage-sensed",
-      "ironfern root",
-      "sunburst blossom",
-      "deep purple shockroot",
-      "meta:forage-sensed:day:2023-11",
-      "meta:forage-sensed:night:2024-05"
-    ],
-    "uid": [
-      13302107
-    ],
-    "image": "en-skull-1264234799.png",
-    "image_coords": [
-      586,
-      167,
-      596,
-      177
-    ]
-  }
+  "id": 4577,
+  "title": [
+    "[Griffin's Keen, Topaz Point]"
+  ],
+  "description": [
+    "The uneven trail is almost vertical here, and keeping your balance is difficult.  The ice-covered wall of the mountain is veined with spidery cracks which might give purchase to a grasping hand.  A collection of sticks or bones is wedged into the bottom of one of the larger ones."
+  ],
+  "paths": [
+    "Obvious paths: northwest, down"
+  ],
+  "location": "Griffin's Keen",
+  "climate": "glacial",
+  "terrain": "mountainous",
+  "wayto": {
+    "4576": "/rooms/4577/wayto/stringproc-4576.rb",
+    "4578": "/rooms/4577/wayto/stringproc-4578.rb"
+  },
+  "timeto": {
+    "4576": 4.2,
+    "4578": 4.2
+  },
+  "image": "en-skull-1264234799.png",
+  "image_coords": [
+    586,
+    167,
+    596,
+    177
+  ],
+  "tags": [
+    "angelica root",
+    "deep purple shockroot",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-11",
+    "meta:forage-sensed:night:2024-05",
+    "pennyroyal stem",
+    "sassafras leaf",
+    "sprig of holly",
+    "sunburst blossom",
+    "sweetfern stalk",
+    "valerian root"
+  ],
+  "uid": [
+    13302107
+  ]
 }

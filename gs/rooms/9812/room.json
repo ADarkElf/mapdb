@@ -1,42 +1,39 @@
 {
-  "checksum": "2ac7e1da94ed92968e2bad66f4c417ee",
-  "room": {
-    "id": 9812,
-    "title": [
-      "[Maaghara Labyrinth]"
-    ],
-    "description": [
-      "Sconces line the walls in neatly ordered rows, their bright orange flames casting flickering shadows across the smooth earthen floor.  The dank air holds a faint scent of decay, the smell hardly noticeable through the moist air.  A deep pit has been dug into the middle of the floor, the iron bars of an oubliette barely discernable in the murky shadows."
-    ],
-    "paths": [
-      "Obvious exits: east, southeast, southwest, west"
-    ],
-    "location": "the Maaghara Tower",
-    "wayto": {
-      "9811": "west",
-      "9813": "east",
-      "9815": "southwest",
-      "9816": "southeast"
-    },
-    "timeto": {
-      "9811": 0.2,
-      "9813": 0.2,
-      "9815": 0.2,
-      "9816": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      13022002
-    ],
-    "image": "en-tower-1264234799.png",
-    "image_coords": [
-      1150,
-      438,
-      1160,
-      448
-    ]
-  }
+  "id": 9812,
+  "title": [
+    "[Maaghara Labyrinth]"
+  ],
+  "description": [
+    "Sconces line the walls in neatly ordered rows, their bright orange flames casting flickering shadows across the smooth earthen floor.  The dank air holds a faint scent of decay, the smell hardly noticeable through the moist air.  A deep pit has been dug into the middle of the floor, the iron bars of an oubliette barely discernable in the murky shadows."
+  ],
+  "paths": [
+    "Obvious exits: east, southeast, southwest, west"
+  ],
+  "location": "the Maaghara Tower",
+  "wayto": {
+    "9811": "west",
+    "9813": "east",
+    "9815": "southwest",
+    "9816": "southeast"
+  },
+  "timeto": {
+    "9811": 0.2,
+    "9813": 0.2,
+    "9815": 0.2,
+    "9816": 0.2
+  },
+  "image": "en-tower-1264234799.png",
+  "image_coords": [
+    1150,
+    438,
+    1160,
+    448
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    13022002
+  ]
 }

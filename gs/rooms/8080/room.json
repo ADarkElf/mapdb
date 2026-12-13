@@ -1,54 +1,51 @@
 {
-  "checksum": "6968fe71818fde39523b8ea4b837e0b8",
-  "room": {
-    "id": 8080,
-    "title": [
-      "[Luinne Bheinn, Outer Watch]"
-    ],
-    "description": [
-      "Rusted pieces of metal are scattered around, staining the nearby rock reddish brown.  Some of the pieces can be identified as remnants of weapons or armor, but most are just flaky chunks waiting to weather into nothingness."
-    ],
-    "paths": [
-      "Obvious paths: east, west"
-    ],
-    "location": "Luinne Bheinn",
-    "climate": "cold, dry",
-    "terrain": "mountainous",
-    "wayto": {
-      "8079": "west",
-      "8081": "east"
-    },
-    "timeto": {
-      "8079": 0.2,
-      "8081": 0.2
-    },
-    "tags": [
-      "marallis berry",
-      "cuctucae berry",
-      "sassafras leaf",
-      "sweetfern stalk",
-      "angelica root",
-      "valerian root",
-      "pennyroyal stem",
-      "stalk of bluebells",
-      "wild pink geranium",
-      "sprig of larkspur",
-      "ironfern root",
-      "bolmara lichen",
-      "meta:forage-sensed",
-      "wingstem root",
-      "sunburst blossom",
-      "meta:forage-sensed:day:2025-02"
-    ],
-    "uid": [
-      4251034
-    ],
-    "image": "wl-mineroad-1264234799.png",
-    "image_coords": [
-      1053,
-      682,
-      1063,
-      692
-    ]
-  }
+  "id": 8080,
+  "title": [
+    "[Luinne Bheinn, Outer Watch]"
+  ],
+  "description": [
+    "Rusted pieces of metal are scattered around, staining the nearby rock reddish brown.  Some of the pieces can be identified as remnants of weapons or armor, but most are just flaky chunks waiting to weather into nothingness."
+  ],
+  "paths": [
+    "Obvious paths: east, west"
+  ],
+  "location": "Luinne Bheinn",
+  "climate": "cold, dry",
+  "terrain": "mountainous",
+  "wayto": {
+    "8079": "west",
+    "8081": "east"
+  },
+  "timeto": {
+    "8079": 0.2,
+    "8081": 0.2
+  },
+  "image": "wl-mineroad-1264234799.png",
+  "image_coords": [
+    1053,
+    682,
+    1063,
+    692
+  ],
+  "tags": [
+    "angelica root",
+    "bolmara lichen",
+    "cuctucae berry",
+    "ironfern root",
+    "marallis berry",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "pennyroyal stem",
+    "sassafras leaf",
+    "sprig of larkspur",
+    "stalk of bluebells",
+    "sunburst blossom",
+    "sweetfern stalk",
+    "valerian root",
+    "wild pink geranium",
+    "wingstem root"
+  ],
+  "uid": [
+    4251034
+  ]
 }

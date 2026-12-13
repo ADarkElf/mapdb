@@ -1,38 +1,35 @@
 {
-  "checksum": "bbd2e8fb88407e9c1b469f4e71677163",
-  "room": {
-    "id": 119,
-    "title": [
-      "[Temple Wyneb, Calvaria]"
-    ],
-    "description": [
-      "No light reaches the soaring ceiling in this section of the cavern.  High-pitched squeaks and soft rustlings filter down through the chilly air, leaving you to guess at the size of the colony dangling overhead."
-    ],
-    "paths": [
-      "Obvious exits: east, northwest"
-    ],
-    "location": "Temple Wyneb",
-    "wayto": {
-      "118": "northwest",
-      "120": "east"
-    },
-    "timeto": {
-      "118": 0.2,
-      "120": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      13300023
-    ],
-    "image": "en-skull-1264234799.png",
-    "image_coords": [
-      610,
-      790,
-      620,
-      800
-    ]
-  }
+  "id": 119,
+  "title": [
+    "[Temple Wyneb, Calvaria]"
+  ],
+  "description": [
+    "No light reaches the soaring ceiling in this section of the cavern.  High-pitched squeaks and soft rustlings filter down through the chilly air, leaving you to guess at the size of the colony dangling overhead."
+  ],
+  "paths": [
+    "Obvious exits: east, northwest"
+  ],
+  "location": "Temple Wyneb",
+  "wayto": {
+    "118": "northwest",
+    "120": "east"
+  },
+  "timeto": {
+    "118": 0.2,
+    "120": 0.2
+  },
+  "image": "en-skull-1264234799.png",
+  "image_coords": [
+    610,
+    790,
+    620,
+    800
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    13300023
+  ]
 }

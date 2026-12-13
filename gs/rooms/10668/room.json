@@ -1,41 +1,38 @@
 {
-  "checksum": "16854811ad60f1f4901253e707f4e457",
-  "room": {
-    "id": 10668,
-    "title": [
-      "[Neartofar Forest, Barracks]"
-    ],
-    "description": [
-      "Originally a large, single-room structure, the log blockhouse has been divided up into smaller rooms by interior brick walls.  This chamber once served as an armory, the walls covered with various racks and pegs designed to hold arms, armor, and shields.  The stores have long been depleted, leaving only broken remnants in a large pile at each corner of the room."
-    ],
-    "paths": [
-      "Obvious exits: north, west, out"
-    ],
-    "location": "the Neartofar Forest",
-    "wayto": {
-      "10660": "out",
-      "10669": "north",
-      "10671": "west"
-    },
-    "timeto": {
-      "10660": 0.2,
-      "10669": 0.2,
-      "10671": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-09"
-    ],
-    "uid": [
-      14015205
-    ],
-    "image": "en-cemetery-1617615116.png",
-    "image_coords": [
-      870,
-      920,
-      882,
-      932
-    ]
-  }
+  "id": 10668,
+  "title": [
+    "[Neartofar Forest, Barracks]"
+  ],
+  "description": [
+    "Originally a large, single-room structure, the log blockhouse has been divided up into smaller rooms by interior brick walls.  This chamber once served as an armory, the walls covered with various racks and pegs designed to hold arms, armor, and shields.  The stores have long been depleted, leaving only broken remnants in a large pile at each corner of the room."
+  ],
+  "paths": [
+    "Obvious exits: north, west, out"
+  ],
+  "location": "the Neartofar Forest",
+  "wayto": {
+    "10660": "out",
+    "10669": "north",
+    "10671": "west"
+  },
+  "timeto": {
+    "10660": 0.2,
+    "10669": 0.2,
+    "10671": 0.2
+  },
+  "image": "en-cemetery-1617615116.png",
+  "image_coords": [
+    870,
+    920,
+    882,
+    932
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    14015205
+  ]
 }

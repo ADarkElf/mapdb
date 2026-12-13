@@ -1,51 +1,48 @@
 {
-  "checksum": "a59f404082c6f29df9b5f4f57630f051",
-  "room": {
-    "id": 5941,
-    "title": [
-      "[Catacombs, Trophy Room]"
-    ],
-    "description": [
-      "In one corner of the chamber, a table created from rocks holds a dozen human skulls.",
-      "In one corner of the chamber, a table created from rocks holds a dozen human skulls.  Huge gaping holes are evident in some of the skulls, a clear indication of how the victim's life had brutally ended.  The remainder of the skeletons are contained within carefully carved out niches from the stone walls.  Some tattered and torn clothing still clings to some of the bones."
-    ],
-    "paths": [
-      "Obvious exits: northeast, south"
-    ],
-    "location": "the catacombs",
-    "wayto": {
-      "5940": "northeast",
-      "5942": "south",
-      "5943": "go door"
-    },
-    "timeto": {
-      "5940": 0.2,
-      "5942": 0.2,
-      "5943": 0.2
-    },
-    "tags": [
-      "some wingstem root",
-      "blue trafel mushroom",
-      "white hook mushroom",
-      "soft white mushroom",
-      "withered black mushroom",
-      "black hook mushroom",
-      "murdroot",
-      "ironfern root",
-      "bolmara lichen",
-      "wingstem root",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      14009024
-    ],
-    "image": "en-tavaalor-1565907614.png",
-    "image_coords": [
-      119,
-      874,
-      127,
-      883
-    ]
-  }
+  "id": 5941,
+  "title": [
+    "[Catacombs, Trophy Room]"
+  ],
+  "description": [
+    "In one corner of the chamber, a table created from rocks holds a dozen human skulls.",
+    "In one corner of the chamber, a table created from rocks holds a dozen human skulls.  Huge gaping holes are evident in some of the skulls, a clear indication of how the victim's life had brutally ended.  The remainder of the skeletons are contained within carefully carved out niches from the stone walls.  Some tattered and torn clothing still clings to some of the bones."
+  ],
+  "paths": [
+    "Obvious exits: northeast, south"
+  ],
+  "location": "the catacombs",
+  "wayto": {
+    "5940": "northeast",
+    "5942": "south",
+    "5943": "go door"
+  },
+  "timeto": {
+    "5940": 0.2,
+    "5942": 0.2,
+    "5943": 0.2
+  },
+  "image": "en-tavaalor-1565907614.png",
+  "image_coords": [
+    119,
+    874,
+    127,
+    883
+  ],
+  "tags": [
+    "black hook mushroom",
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-01",
+    "murdroot",
+    "soft white mushroom",
+    "some wingstem root",
+    "white hook mushroom",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    14009024
+  ]
 }

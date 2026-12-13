@@ -1,38 +1,35 @@
 {
-  "checksum": "82106d42e79f61d59fd34760fd750c9f",
-  "room": {
-    "id": 18706,
-    "title": [
-      "[Krolvin Warship, Brig]"
-    ],
-    "description": [
-      "Bisecting the narrow companionway between the rows of wrought iron cells is a large wooden framing post marred by nicks and scratches down its rough expanse.  A black iron ring supports the manacled form of a rotted skeleton draped in tattered clothing that might once have been an Imperial Navy uniform.  Foul odors fill this section of the ship, made worse by the damp, sea-laden air."
-    ],
-    "paths": [
-      "Obvious exits: north, east, south"
-    ],
-    "location": "somewhere on the Great Western Sea",
-    "wayto": {
-      "18256": "/rooms/18706/wayto/stringproc-18256.rb",
-      "18700": "south",
-      "18707": "north",
-      "24853": "east"
-    },
-    "timeto": {
-      "18256": 0.2,
-      "18700": 0.2,
-      "18707": 0.2,
-      "24853": 0.2
-    },
-    "uid": [
-      4031026
-    ],
-    "image": "quest-troubled_waters.png",
-    "image_coords": [
-      586,
-      400,
-      605,
-      419
-    ]
-  }
+  "id": 18706,
+  "title": [
+    "[Krolvin Warship, Brig]"
+  ],
+  "description": [
+    "Bisecting the narrow companionway between the rows of wrought iron cells is a large wooden framing post marred by nicks and scratches down its rough expanse.  A black iron ring supports the manacled form of a rotted skeleton draped in tattered clothing that might once have been an Imperial Navy uniform.  Foul odors fill this section of the ship, made worse by the damp, sea-laden air."
+  ],
+  "paths": [
+    "Obvious exits: north, east, south"
+  ],
+  "location": "somewhere on the Great Western Sea",
+  "wayto": {
+    "18256": "/rooms/18706/wayto/stringproc-18256.rb",
+    "18700": "south",
+    "18707": "north",
+    "24853": "east"
+  },
+  "timeto": {
+    "18256": 0.2,
+    "18700": 0.2,
+    "18707": 0.2,
+    "24853": 0.2
+  },
+  "image": "quest-troubled_waters.png",
+  "image_coords": [
+    586,
+    400,
+    605,
+    419
+  ],
+  "uid": [
+    4031026
+  ]
 }

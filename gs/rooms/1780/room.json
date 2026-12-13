@@ -1,38 +1,35 @@
 {
-  "checksum": "e306087856e6ccf91dff692f10a16b37",
-  "room": {
-    "id": 1780,
-    "title": [
-      "[Ta'Illistim, Hall of Justice]"
-    ],
-    "description": [
-      "The high stone walled room is rather featureless, save for a towering statue which dominates the center of the room.  The statue appears to be that of a heavily armored swordsman, his sword pointed downward as if judging all who enter.  Opposite the Hall's entrance, you can see another set of double doors leading to the courtroom."
-    ],
-    "paths": [
-      "Obvious exits: east, out"
-    ],
-    "location": "Ta'Illistim",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "717": "out",
-      "1779": "go doors",
-      "1781": "east",
-      "33371": "go silver-gilt arch"
-    },
-    "timeto": {
-      "717": 0.2,
-      "1779": 0.2,
-      "1781": 0.2,
-      "33371": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      13105001
-    ]
-  }
+  "id": 1780,
+  "title": [
+    "[Ta'Illistim, Hall of Justice]"
+  ],
+  "description": [
+    "The high stone walled room is rather featureless, save for a towering statue which dominates the center of the room.  The statue appears to be that of a heavily armored swordsman, his sword pointed downward as if judging all who enter.  Opposite the Hall's entrance, you can see another set of double doors leading to the courtroom."
+  ],
+  "paths": [
+    "Obvious exits: east, out"
+  ],
+  "location": "Ta'Illistim",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "717": "out",
+    "1779": "go doors",
+    "1781": "east",
+    "33371": "go silver-gilt arch"
+  },
+  "timeto": {
+    "717": 0.2,
+    "1779": 0.2,
+    "1781": 0.2,
+    "33371": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    13105001
+  ]
 }

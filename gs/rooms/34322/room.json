@@ -1,46 +1,43 @@
 {
-  "checksum": "29b6115748e445c40e698213c6aa08a8",
-  "room": {
-    "id": 34322,
-    "title": [
-      "[Thunder Plateau, Northern Mesa]"
-    ],
-    "description": [
-      "Splintered tree branches encased in silver lichen reinforced with bits of dying flora and feathers comprise an enormous nest that partially encompasses this unusually flat plateau.  Two bracing beams support a large wooden column that has been driven through the ground at the eastern edge, and an immense iron wheel guides thick metal cables through an opening at the top and out across the open landscape below.  A sketchy rope bridge connects to another plateau to the south."
-    ],
-    "paths": [
-      "Obvious paths: none"
-    ],
-    "location": "Stormpeak",
-    "climate": "moist",
-    "terrain": "rough",
-    "wayto": {
-      "34319": "jump hook",
-      "34323": "go bridge",
-      "34324": "/rooms/34322/wayto/stringproc-34324.rb"
-    },
-    "timeto": {
-      "34319": 0.2,
-      "34323": 0.2,
-      "34324": 0.2
-    },
-    "tags": [
-      "broken twig",
-      "wild chokecherry",
-      "cabbage rose",
-      "virescent rose",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2024-05"
-    ],
-    "uid": [
-      13150306
-    ],
-    "image": "en-zul_logoth-storm_peaks-1703220375.png",
-    "image_coords": [
-      1347,
-      159,
-      1367,
-      178
-    ]
-  }
+  "id": 34322,
+  "title": [
+    "[Thunder Plateau, Northern Mesa]"
+  ],
+  "description": [
+    "Splintered tree branches encased in silver lichen reinforced with bits of dying flora and feathers comprise an enormous nest that partially encompasses this unusually flat plateau.  Two bracing beams support a large wooden column that has been driven through the ground at the eastern edge, and an immense iron wheel guides thick metal cables through an opening at the top and out across the open landscape below.  A sketchy rope bridge connects to another plateau to the south."
+  ],
+  "paths": [
+    "Obvious paths: none"
+  ],
+  "location": "Stormpeak",
+  "climate": "moist",
+  "terrain": "rough",
+  "wayto": {
+    "34319": "jump hook",
+    "34323": "go bridge",
+    "34324": "/rooms/34322/wayto/stringproc-34324.rb"
+  },
+  "timeto": {
+    "34319": 0.2,
+    "34323": 0.2,
+    "34324": 0.2
+  },
+  "image": "en-zul_logoth-storm_peaks-1703220375.png",
+  "image_coords": [
+    1347,
+    159,
+    1367,
+    178
+  ],
+  "tags": [
+    "broken twig",
+    "cabbage rose",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2024-05",
+    "virescent rose",
+    "wild chokecherry"
+  ],
+  "uid": [
+    13150306
+  ]
 }

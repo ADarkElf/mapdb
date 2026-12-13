@@ -1,47 +1,44 @@
 {
-  "checksum": "26b9bc6b930412b1814be208fb3ff1c0",
-  "room": {
-    "id": 4173,
-    "title": [
-      "[Minion Quarters]"
-    ],
-    "description": [
-      "This cavern is caked with dried blood which coats the floor and walls in this area drinking in all the light.  Every cave looks like the last as you struggle to find your way around inside them."
-    ],
-    "paths": [
-      "Obvious exits: north, southeast, south, southwest"
-    ],
-    "location": "the Graveyard",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "4172": "north",
-      "16805": "southeast"
-    },
-    "timeto": {
-      "4172": 0.2,
-      "16805": 0.2
-    },
-    "tags": [
-      "wolifrew lichen",
-      "withered black mushroom",
-      "cave moss",
-      "murdroot",
-      "ironfern root",
-      "wingstem root",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2024-01",
-      "meta:forage-sensed:day:2025-02"
-    ],
-    "uid": [
-      2138117
-    ],
-    "image": "wl-graveyard-1264234799.png",
-    "image_coords": [
-      769,
-      862,
-      777,
-      870
-    ]
-  }
+  "id": 4173,
+  "title": [
+    "[Minion Quarters]"
+  ],
+  "description": [
+    "This cavern is caked with dried blood which coats the floor and walls in this area drinking in all the light.  Every cave looks like the last as you struggle to find your way around inside them."
+  ],
+  "paths": [
+    "Obvious exits: north, southeast, south, southwest"
+  ],
+  "location": "the Graveyard",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "4172": "north",
+    "16805": "southeast"
+  },
+  "timeto": {
+    "4172": 0.2,
+    "16805": 0.2
+  },
+  "image": "wl-graveyard-1264234799.png",
+  "image_coords": [
+    769,
+    862,
+    777,
+    870
+  ],
+  "tags": [
+    "cave moss",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "meta:forage-sensed:night:2024-01",
+    "murdroot",
+    "wingstem root",
+    "withered black mushroom",
+    "wolifrew lichen"
+  ],
+  "uid": [
+    2138117
+  ]
 }

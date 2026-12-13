@@ -1,37 +1,34 @@
 {
-  "checksum": "54d0769e30750830d902724e13ca7a8b",
-  "room": {
-    "id": 7688,
-    "title": [
-      "[Underground Ruin, Cold Storage]"
-    ],
-    "description": [
-      "The faint smell of mold permeates the air here.  Dried out fruits and vegetables are piled in crates and bins stacked on the floor and on shelves all over the rooms."
-    ],
-    "paths": [
-      "Obvious exits: northwest"
-    ],
-    "location": "the Coastal Cliffs",
-    "wayto": {
-      "7686": "northwest"
-    },
-    "timeto": {
-      "7686": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      68013
-    ],
-    "image": "wl-coastal_cliffs-1264234799.png",
-    "image_coords": [
-      525,
-      1150,
-      535,
-      1160
-    ]
-  }
+  "id": 7688,
+  "title": [
+    "[Underground Ruin, Cold Storage]"
+  ],
+  "description": [
+    "The faint smell of mold permeates the air here.  Dried out fruits and vegetables are piled in crates and bins stacked on the floor and on shelves all over the rooms."
+  ],
+  "paths": [
+    "Obvious exits: northwest"
+  ],
+  "location": "the Coastal Cliffs",
+  "wayto": {
+    "7686": "northwest"
+  },
+  "timeto": {
+    "7686": 0.2
+  },
+  "image": "wl-coastal_cliffs-1264234799.png",
+  "image_coords": [
+    525,
+    1150,
+    535,
+    1160
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    68013
+  ]
 }

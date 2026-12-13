@@ -1,41 +1,38 @@
 {
-  "checksum": "d141b5756dd04a2e59798f8ff5006465",
-  "room": {
-    "id": 1457,
-    "title": [
-      "[Solhaven, Abalone Street]"
-    ],
-    "description": [
-      "The rough, cobblestone street dead-ends a the copper-faced doors of the Tradesman's Gates of the Solhaven-Vornavis wall.  Far to the west, you can hear the bustling sounds of the North Market.  A group of travelers mills about, drifting through the gates or off to the distant market, while a Vornavis Baronial guard converses with each of them one by one.",
-      "The rough, cobblestone street dead-ends here in the shadow of Vornavis' soaring west wall.  Far to the west, you can hear the bustling sounds of the North Market.  A group of travelers mills about, drifting westward one by one."
-    ],
-    "paths": [
-      "Obvious paths: west"
-    ],
-    "location": "the free port of Solhaven",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "1456": "west",
-      "33283": "go copper-faced doors"
-    },
-    "timeto": {
-      "1456": 0.2,
-      "33283": "/rooms/1457/timeto/stringproc-33283.rb"
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "no forageables"
-    ],
-    "uid": [
-      4209036
-    ],
-    "image": "vo-solhaven-1675635404.png",
-    "image_coords": [
-      1307,
-      576,
-      1331,
-      600
-    ]
-  }
+  "id": 1457,
+  "title": [
+    "[Solhaven, Abalone Street]"
+  ],
+  "description": [
+    "The rough, cobblestone street dead-ends a the copper-faced doors of the Tradesman's Gates of the Solhaven-Vornavis wall.  Far to the west, you can hear the bustling sounds of the North Market.  A group of travelers mills about, drifting through the gates or off to the distant market, while a Vornavis Baronial guard converses with each of them one by one.",
+    "The rough, cobblestone street dead-ends here in the shadow of Vornavis' soaring west wall.  Far to the west, you can hear the bustling sounds of the North Market.  A group of travelers mills about, drifting westward one by one."
+  ],
+  "paths": [
+    "Obvious paths: west"
+  ],
+  "location": "the free port of Solhaven",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "1456": "west",
+    "33283": "go copper-faced doors"
+  },
+  "timeto": {
+    "1456": 0.2,
+    "33283": "/rooms/1457/timeto/stringproc-33283.rb"
+  },
+  "image": "vo-solhaven-1675635404.png",
+  "image_coords": [
+    1307,
+    576,
+    1331,
+    600
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    4209036
+  ]
 }

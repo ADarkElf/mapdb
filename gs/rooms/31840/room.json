@@ -1,41 +1,38 @@
 {
-  "checksum": "635fea43d2470196cc6b322e06c488fc",
-  "room": {
-    "id": 31840,
-    "title": [
-      "[Gleyminn Anni River, Cottage]"
-    ],
-    "description": [
-      "Tendrils of mist creep across the slate-colored waters and wrap around the trunk of an immense willow affording a leafy bower on the western embankment.  The mild river washes across a vast slab of rock poking up from the depths, the current eroding a swirl-like pattern on its face.  A grey stone cottage with a thatched roof can be glimpsed, nestled far back in a copse of trees."
-    ],
-    "paths": [
-      "Obvious paths: north, south"
-    ],
-    "location": "Evermore Hollow",
-    "climate": "freshwater",
-    "terrain": "riparian",
-    "wayto": {
-      "31810": "/rooms/31840/wayto/stringproc-31810.rb",
-      "31841": "/rooms/31840/wayto/stringproc-31841.rb"
-    },
-    "timeto": {
-      "31810": 2.2,
-      "31841": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-10"
-    ],
-    "uid": [
-      8083423
-    ],
-    "image": "fest-naidem-part2-1730328833.png",
-    "image_coords": [
-      1633,
-      608,
-      1656,
-      631
-    ]
-  }
+  "id": 31840,
+  "title": [
+    "[Gleyminn Anni River, Cottage]"
+  ],
+  "description": [
+    "Tendrils of mist creep across the slate-colored waters and wrap around the trunk of an immense willow affording a leafy bower on the western embankment.  The mild river washes across a vast slab of rock poking up from the depths, the current eroding a swirl-like pattern on its face.  A grey stone cottage with a thatched roof can be glimpsed, nestled far back in a copse of trees."
+  ],
+  "paths": [
+    "Obvious paths: north, south"
+  ],
+  "location": "Evermore Hollow",
+  "climate": "freshwater",
+  "terrain": "riparian",
+  "wayto": {
+    "31810": "/rooms/31840/wayto/stringproc-31810.rb",
+    "31841": "/rooms/31840/wayto/stringproc-31841.rb"
+  },
+  "timeto": {
+    "31810": 2.2,
+    "31841": 0.2
+  },
+  "image": "fest-naidem-part2-1730328833.png",
+  "image_coords": [
+    1633,
+    608,
+    1656,
+    631
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-10",
+    "no forageables"
+  ],
+  "uid": [
+    8083423
+  ]
 }

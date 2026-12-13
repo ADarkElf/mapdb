@@ -1,55 +1,52 @@
 {
-  "checksum": "710b0ac1e4b14ea9a1307ad8dc07abf4",
-  "room": {
-    "id": 23528,
-    "title": [
-      "[Mistydeep, Northern Strand]"
-    ],
-    "description": [
-      "Wild geese congregate midstream, honking noisily at anyone or anything that comes near.  Upstream, a tree-covered isle parts the waters, its lush shore creating a haven for fish and small animals.  To the east, a wide game trail leads from the riverbank into the untamed weald.  Rustling brush is accompanied by a quick glimpse of something brown, though it moved far too quickly to identify with surety.  Across the river, the shore bends gently south, with boulders of varying size extending into the water.",
-      "Small bubbles break the surface of the water as fish come to the surface to feed.  Upstream, a tree-covered isle parts the waters, its lush shore creating a haven for fish and small animals.  To the east, a wide game trail leads from the riverbank into the untamed weald.  Rustling brush is accompanied by a quick glimpse of something dark, though it moved far too quickly to identify with surety.  Across the river, the shore bends gently south, with boulders of varying size extending into the water."
-    ],
-    "paths": [
-      "Obvious paths: south, southwest, west, northwest, down"
-    ],
-    "location": "the northern reaches of the Mistydeep River",
-    "climate": "freshwater",
-    "terrain": "riparian",
-    "wayto": {
-      "18823": "/rooms/23528/wayto/stringproc-18823.rb",
-      "23527": "/rooms/23528/wayto/stringproc-23527.rb",
-      "25543": "/rooms/23528/wayto/stringproc-25543.rb",
-      "25544": "/rooms/23528/wayto/stringproc-25544.rb",
-      "30512": "swim down"
-    },
-    "timeto": {
-      "18823": "/rooms/23528/timeto/stringproc-18823.rb",
-      "23527": "/rooms/23528/timeto/stringproc-23527.rb",
-      "25543": "/rooms/23528/timeto/stringproc-25543.rb",
-      "25544": "/rooms/23528/timeto/stringproc-25544.rb",
-      "30512": "/rooms/23528/timeto/stringproc-30512.rb"
-    },
-    "tags": [
-      "aloeas stem",
-      "wild gooseberry",
-      "water chestnut",
-      "stalk of cattail",
-      "wood violet",
-      "murdroot",
-      "wavepetal blossom",
-      "orchil lichen",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2024-05"
-    ],
-    "uid": [
-      14117020
-    ],
-    "image": "en-ravelin.png",
-    "image_coords": [
-      1278,
-      846,
-      1303,
-      871
-    ]
-  }
+  "id": 23528,
+  "title": [
+    "[Mistydeep, Northern Strand]"
+  ],
+  "description": [
+    "Wild geese congregate midstream, honking noisily at anyone or anything that comes near.  Upstream, a tree-covered isle parts the waters, its lush shore creating a haven for fish and small animals.  To the east, a wide game trail leads from the riverbank into the untamed weald.  Rustling brush is accompanied by a quick glimpse of something brown, though it moved far too quickly to identify with surety.  Across the river, the shore bends gently south, with boulders of varying size extending into the water.",
+    "Small bubbles break the surface of the water as fish come to the surface to feed.  Upstream, a tree-covered isle parts the waters, its lush shore creating a haven for fish and small animals.  To the east, a wide game trail leads from the riverbank into the untamed weald.  Rustling brush is accompanied by a quick glimpse of something dark, though it moved far too quickly to identify with surety.  Across the river, the shore bends gently south, with boulders of varying size extending into the water."
+  ],
+  "paths": [
+    "Obvious paths: south, southwest, west, northwest, down"
+  ],
+  "location": "the northern reaches of the Mistydeep River",
+  "climate": "freshwater",
+  "terrain": "riparian",
+  "wayto": {
+    "18823": "/rooms/23528/wayto/stringproc-18823.rb",
+    "23527": "/rooms/23528/wayto/stringproc-23527.rb",
+    "25543": "/rooms/23528/wayto/stringproc-25543.rb",
+    "25544": "/rooms/23528/wayto/stringproc-25544.rb",
+    "30512": "swim down"
+  },
+  "timeto": {
+    "18823": "/rooms/23528/timeto/stringproc-18823.rb",
+    "23527": "/rooms/23528/timeto/stringproc-23527.rb",
+    "25543": "/rooms/23528/timeto/stringproc-25543.rb",
+    "25544": "/rooms/23528/timeto/stringproc-25544.rb",
+    "30512": "/rooms/23528/timeto/stringproc-30512.rb"
+  },
+  "image": "en-ravelin.png",
+  "image_coords": [
+    1278,
+    846,
+    1303,
+    871
+  ],
+  "tags": [
+    "aloeas stem",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2024-05",
+    "murdroot",
+    "orchil lichen",
+    "stalk of cattail",
+    "water chestnut",
+    "wavepetal blossom",
+    "wild gooseberry",
+    "wood violet"
+  ],
+  "uid": [
+    14117020
+  ]
 }

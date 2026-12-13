@@ -1,43 +1,40 @@
 {
-  "checksum": "3cf198405a998de7df9c191490994162",
-  "room": {
-    "id": 7833,
-    "title": [
-      "[Glatoph, Ruins]"
-    ],
-    "description": [
-      "This is an intersection in a dull grey corridor.  There's a door on the west wall, and passages lead in three directions."
-    ],
-    "paths": [
-      "Obvious exits: north, east, southeast"
-    ],
-    "location": "Glatoph",
-    "wayto": {
-      "7831": "southeast",
-      "7832": "east",
-      "7837": "north",
-      "7849": "go door"
-    },
-    "timeto": {
-      "7831": 0.2,
-      "7832": 0.2,
-      "7837": 0.2,
-      "7849": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      35045
-    ],
-    "image": "wl-danjirland-1264234799.png",
-    "image_coords": [
-      491,
-      519,
-      501,
-      528
-    ]
-  }
+  "id": 7833,
+  "title": [
+    "[Glatoph, Ruins]"
+  ],
+  "description": [
+    "This is an intersection in a dull grey corridor.  There's a door on the west wall, and passages lead in three directions."
+  ],
+  "paths": [
+    "Obvious exits: north, east, southeast"
+  ],
+  "location": "Glatoph",
+  "wayto": {
+    "7831": "southeast",
+    "7832": "east",
+    "7837": "north",
+    "7849": "go door"
+  },
+  "timeto": {
+    "7831": 0.2,
+    "7832": 0.2,
+    "7837": 0.2,
+    "7849": 0.2
+  },
+  "image": "wl-danjirland-1264234799.png",
+  "image_coords": [
+    491,
+    519,
+    501,
+    528
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    35045
+  ]
 }

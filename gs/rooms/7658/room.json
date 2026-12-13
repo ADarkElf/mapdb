@@ -1,39 +1,36 @@
 {
-  "checksum": "24bd8a958971a59b3c02abd9cdeb113a",
-  "room": {
-    "id": 7658,
-    "title": [
-      "[Sea Cave, Stone Bridge]"
-    ],
-    "description": [
-      "From either side of this wide rock slab you can see the river rushing under you.  The dangerous speed of the current whips foam and spray around the rocks below.  You carefully stay away from the edges as you make your way to the other side."
-    ],
-    "paths": [
-      "Obvious exits: east, west"
-    ],
-    "location": "the Coastal Cliffs",
-    "wayto": {
-      "7657": "east",
-      "7659": "west"
-    },
-    "timeto": {
-      "7657": 0.2,
-      "7659": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      84404
-    ],
-    "image": "wl-coastal_cliffs-1264234799.png",
-    "image_coords": [
-      961,
-      385,
-      971,
-      395
-    ]
-  }
+  "id": 7658,
+  "title": [
+    "[Sea Cave, Stone Bridge]"
+  ],
+  "description": [
+    "From either side of this wide rock slab you can see the river rushing under you.  The dangerous speed of the current whips foam and spray around the rocks below.  You carefully stay away from the edges as you make your way to the other side."
+  ],
+  "paths": [
+    "Obvious exits: east, west"
+  ],
+  "location": "the Coastal Cliffs",
+  "wayto": {
+    "7657": "east",
+    "7659": "west"
+  },
+  "timeto": {
+    "7657": 0.2,
+    "7659": 0.2
+  },
+  "image": "wl-coastal_cliffs-1264234799.png",
+  "image_coords": [
+    961,
+    385,
+    971,
+    395
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    84404
+  ]
 }

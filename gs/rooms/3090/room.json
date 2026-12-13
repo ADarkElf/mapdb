@@ -1,41 +1,38 @@
 {
-  "checksum": "d46c77e6ec271a2a6010731f967b12f5",
-  "room": {
-    "id": 3090,
-    "title": [
-      "[Snowfields, Avalanche Road]"
-    ],
-    "description": [
-      "A huge ice-covered boulder blocks the road, forcing the flow of traffic to split around its massive bulk to get by.  A set of stairs is cut into the stone, enabling the more adventurous to climb to its windswept top for a view of the valley to the northwest.  A chain across the bottom of the stairs announces that the vantage point is closed until further notice."
-    ],
-    "paths": [
-      "Obvious paths: southeast, southwest"
-    ],
-    "location": "Icemule Trace",
-    "climate": "snowy, arctic",
-    "terrain": "hard, flat",
-    "wayto": {
-      "3075": "southwest",
-      "3089": "southeast"
-    },
-    "timeto": {
-      "3075": 0.2,
-      "3089": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2023-01"
-    ],
-    "uid": [
-      704103
-    ],
-    "image": "imt-homes-1264234799.png",
-    "image_coords": [
-      244,
-      860,
-      264,
-      880
-    ]
-  }
+  "id": 3090,
+  "title": [
+    "[Snowfields, Avalanche Road]"
+  ],
+  "description": [
+    "A huge ice-covered boulder blocks the road, forcing the flow of traffic to split around its massive bulk to get by.  A set of stairs is cut into the stone, enabling the more adventurous to climb to its windswept top for a view of the valley to the northwest.  A chain across the bottom of the stairs announces that the vantage point is closed until further notice."
+  ],
+  "paths": [
+    "Obvious paths: southeast, southwest"
+  ],
+  "location": "Icemule Trace",
+  "climate": "snowy, arctic",
+  "terrain": "hard, flat",
+  "wayto": {
+    "3075": "southwest",
+    "3089": "southeast"
+  },
+  "timeto": {
+    "3075": 0.2,
+    "3089": 0.2
+  },
+  "image": "imt-homes-1264234799.png",
+  "image_coords": [
+    244,
+    860,
+    264,
+    880
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    704103
+  ]
 }

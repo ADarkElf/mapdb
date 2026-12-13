@@ -1,43 +1,40 @@
 {
-  "checksum": "4bbb8e7fdc4048c1484f377c57727a84",
-  "room": {
-    "id": 7683,
-    "title": [
-      "[Underground Ruin, Entrance Hall]"
-    ],
-    "description": [
-      "The huge entrance hall continues both north and south.  The murals, however, cover only part way.  To the south, the painting is unfinished, lacking detail or, in some cases, the stone is not even primed."
-    ],
-    "paths": [
-      "Obvious exits: north, southeast, south, southwest"
-    ],
-    "location": "the Coastal Cliffs",
-    "wayto": {
-      "7682": "north",
-      "7684": "southeast",
-      "7690": "south",
-      "7691": "southwest"
-    },
-    "timeto": {
-      "7682": 0.2,
-      "7684": 0.2,
-      "7690": 0.2,
-      "7691": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      68001
-    ],
-    "image": "wl-coastal_cliffs-1264234799.png",
-    "image_coords": [
-      349,
-      1124,
-      359,
-      1134
-    ]
-  }
+  "id": 7683,
+  "title": [
+    "[Underground Ruin, Entrance Hall]"
+  ],
+  "description": [
+    "The huge entrance hall continues both north and south.  The murals, however, cover only part way.  To the south, the painting is unfinished, lacking detail or, in some cases, the stone is not even primed."
+  ],
+  "paths": [
+    "Obvious exits: north, southeast, south, southwest"
+  ],
+  "location": "the Coastal Cliffs",
+  "wayto": {
+    "7682": "north",
+    "7684": "southeast",
+    "7690": "south",
+    "7691": "southwest"
+  },
+  "timeto": {
+    "7682": 0.2,
+    "7684": 0.2,
+    "7690": 0.2,
+    "7691": 0.2
+  },
+  "image": "wl-coastal_cliffs-1264234799.png",
+  "image_coords": [
+    349,
+    1124,
+    359,
+    1134
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    68001
+  ]
 }

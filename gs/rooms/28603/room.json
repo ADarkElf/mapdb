@@ -1,33 +1,30 @@
 {
-  "checksum": "33d1d4f8d04783f68a5f4b579c183b42",
-  "room": {
-    "id": 28603,
-    "title": [
-      "[Zelia's Temple, Confessional]"
-    ],
-    "description": [
-      "Entering this typical confessional proves to be anything but normal, as when the door closes, the far panel slides aside to reveal another small room.  A mix of voices can faintly be heard, melding together in a confusing murmur."
-    ],
-    "paths": [
-      "Obvious exits: out"
-    ],
-    "location": "the southern part of Solhaven",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "28601": "go door",
-      "28605": "out"
-    },
-    "timeto": {
-      "28601": 0.2,
-      "28605": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "no forageables"
-    ],
-    "uid": [
-      4900507
-    ]
-  }
+  "id": 28603,
+  "title": [
+    "[Zelia's Temple, Confessional]"
+  ],
+  "description": [
+    "Entering this typical confessional proves to be anything but normal, as when the door closes, the far panel slides aside to reveal another small room.  A mix of voices can faintly be heard, melding together in a confusing murmur."
+  ],
+  "paths": [
+    "Obvious exits: out"
+  ],
+  "location": "the southern part of Solhaven",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "28601": "go door",
+    "28605": "out"
+  },
+  "timeto": {
+    "28601": 0.2,
+    "28605": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    4900507
+  ]
 }

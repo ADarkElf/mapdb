@@ -1,37 +1,34 @@
 {
-  "checksum": "1a002a018f46a01d24fe3cafa01f5a7b",
-  "room": {
-    "id": 2784,
-    "title": [
-      "[Pinefar, Smoke Shop]"
-    ],
-    "description": [
-      "The spicy scent of tobacco permeates the cozy room tucked beneath the inn's wide staircase.  Its walls are painted a deep shade of hunter green that compliments the rich grain of polished oak shelves lining the walls.  On the back wall, the shelves are filled with wooden tobacco boxes, while books crowd the others.  A painting of a hunting scene occupies the only expanse sans shelves, keeping watch above two over-stuffed leather armchairs."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "the Pinefar Trading Post",
-    "wayto": {
-      "2783": "go door"
-    },
-    "timeto": {
-      "2783": 0.2
-    },
-    "tags": [
-      "smokeshop",
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4564007
-    ],
-    "image": "imt-PinefarTradingPost-1615312810.png",
-    "image_coords": [
-      541,
-      153,
-      633,
-      204
-    ]
-  }
+  "id": 2784,
+  "title": [
+    "[Pinefar, Smoke Shop]"
+  ],
+  "description": [
+    "The spicy scent of tobacco permeates the cozy room tucked beneath the inn's wide staircase.  Its walls are painted a deep shade of hunter green that compliments the rich grain of polished oak shelves lining the walls.  On the back wall, the shelves are filled with wooden tobacco boxes, while books crowd the others.  A painting of a hunting scene occupies the only expanse sans shelves, keeping watch above two over-stuffed leather armchairs."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "the Pinefar Trading Post",
+  "wayto": {
+    "2783": "go door"
+  },
+  "timeto": {
+    "2783": 0.2
+  },
+  "image": "imt-PinefarTradingPost-1615312810.png",
+  "image_coords": [
+    541,
+    153,
+    633,
+    204
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables",
+    "smokeshop"
+  ],
+  "uid": [
+    4564007
+  ]
 }

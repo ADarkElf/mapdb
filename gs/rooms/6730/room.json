@@ -1,54 +1,51 @@
 {
-  "checksum": "0b3d106bccc5088c9d57e868b04462be",
-  "room": {
-    "id": 6730,
-    "title": [
-      "[Upper Dragonsclaw, Twisted Path]"
-    ],
-    "description": [
-      "Breathing heavily in the thin cold air, you manuever around a fallen log that blocks the trail.  Dead lichen blankets the log, chewed partly away by some unknown animal.  Winding off to the east, the trail heads higher into the mountains."
-    ],
-    "paths": [
-      "Obvious paths: southeast, southwest"
-    ],
-    "location": "the Upper Dragonsclaw",
-    "climate": "cold, dry",
-    "terrain": "mountainous",
-    "wayto": {
-      "6729": "southwest",
-      "6731": "southeast"
-    },
-    "timeto": {
-      "6729": 0.2,
-      "6731": 0.2
-    },
-    "tags": [
-      "marallis berry",
-      "cuctucae berry",
-      "sweetfern stalk",
-      "sunburst blossom",
-      "sassafras leaf",
-      "angelica root",
-      "valerian root",
-      "pennyroyal stem",
-      "stalk of bluebells",
-      "wild pink geranium",
-      "sprig of larkspur",
-      "ironfern root",
-      "bolmara lichen",
-      "meta:forage-sensed",
-      "wingstem root",
-      "meta:forage-sensed:day:2025-02"
-    ],
-    "uid": [
-      4121014
-    ],
-    "image": "wl-gates-1264234799.png",
-    "image_coords": [
-      256,
-      847,
-      266,
-      857
-    ]
-  }
+  "id": 6730,
+  "title": [
+    "[Upper Dragonsclaw, Twisted Path]"
+  ],
+  "description": [
+    "Breathing heavily in the thin cold air, you manuever around a fallen log that blocks the trail.  Dead lichen blankets the log, chewed partly away by some unknown animal.  Winding off to the east, the trail heads higher into the mountains."
+  ],
+  "paths": [
+    "Obvious paths: southeast, southwest"
+  ],
+  "location": "the Upper Dragonsclaw",
+  "climate": "cold, dry",
+  "terrain": "mountainous",
+  "wayto": {
+    "6729": "southwest",
+    "6731": "southeast"
+  },
+  "timeto": {
+    "6729": 0.2,
+    "6731": 0.2
+  },
+  "image": "wl-gates-1264234799.png",
+  "image_coords": [
+    256,
+    847,
+    266,
+    857
+  ],
+  "tags": [
+    "angelica root",
+    "bolmara lichen",
+    "cuctucae berry",
+    "ironfern root",
+    "marallis berry",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "pennyroyal stem",
+    "sassafras leaf",
+    "sprig of larkspur",
+    "stalk of bluebells",
+    "sunburst blossom",
+    "sweetfern stalk",
+    "valerian root",
+    "wild pink geranium",
+    "wingstem root"
+  ],
+  "uid": [
+    4121014
+  ]
 }

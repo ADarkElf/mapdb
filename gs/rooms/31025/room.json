@@ -1,29 +1,26 @@
 {
-  "checksum": "4ce71f27f9b52c9fcbc17ae35078ac05",
-  "room": {
-    "id": 31025,
-    "title": [
-      "[Warehouse, Lockers]"
-    ],
-    "description": [
-      "The far wall of this small room is filled with an array of small, locked doors."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Solhaven",
-    "wayto": {
-      "31023": "go curtained opening"
-    },
-    "timeto": {
-      "31023": 0.2
-    },
-    "tags": [
-      "meta:locker",
-      "meta:che:silvergate_inn:locker"
-    ],
-    "uid": [
-      4219403
-    ]
-  }
+  "id": 31025,
+  "title": [
+    "[Warehouse, Lockers]"
+  ],
+  "description": [
+    "The far wall of this small room is filled with an array of small, locked doors."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Solhaven",
+  "wayto": {
+    "31023": "go curtained opening"
+  },
+  "timeto": {
+    "31023": 0.2
+  },
+  "tags": [
+    "meta:che:silvergate_inn:locker",
+    "meta:locker"
+  ],
+  "uid": [
+    4219403
+  ]
 }

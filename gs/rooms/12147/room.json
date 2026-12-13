@@ -1,56 +1,53 @@
 {
-  "checksum": "7d69b0efcfe45dae0bd255ad8d1ede8b",
-  "room": {
-    "id": 12147,
-    "title": [
-      "[The Rift]"
-    ],
-    "description": [
-      "A huge cliff looms before you, stretching far into the sky above.  About halfway up the face an immense red-skinned man rides the air currents, flapping his leathery wings to hold his position.  On the wall next to him are crude columns made of bodies impaled to the wall, each column topped off with a different type of weapon resting on rough hooks."
-    ],
-    "paths": [
-      "Obvious paths: north, southeast",
-      "Obvious exits: north, southeast"
-    ],
-    "location": "the Rift",
-    "climate": "cold, dry",
-    "terrain": "hard, flat",
-    "wayto": {
-      "2605": "/rooms/12147/wayto/stringproc-2605.rb",
-      "2635": "/rooms/12147/wayto/stringproc-2635.rb",
-      "12093": "/rooms/12147/wayto/stringproc-12093.rb",
-      "12143": "southeast",
-      "12144": "north"
-    },
-    "timeto": {
-      "2605": 16,
-      "2635": 16,
-      "12093": 21.6,
-      "12143": 0.2,
-      "12144": 0.2
-    },
-    "tags": [
-      "withered deathblossom",
-      "slime-covered grave blossom",
-      "rotting bile green fleshbulb",
-      "discolored fleshbinder bud",
-      "oozing fleshsore bulb",
-      "fleshsore bulb",
-      "fleshbinder bud",
-      "grave blossom",
-      "black mawflower",
-      "green fleshbulb",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4567036
-    ],
-    "image": "imt-rift-1554575848.png",
-    "image_coords": [
-      869,
-      727,
-      877,
-      735
-    ]
-  }
+  "id": 12147,
+  "title": [
+    "[The Rift]"
+  ],
+  "description": [
+    "A huge cliff looms before you, stretching far into the sky above.  About halfway up the face an immense red-skinned man rides the air currents, flapping his leathery wings to hold his position.  On the wall next to him are crude columns made of bodies impaled to the wall, each column topped off with a different type of weapon resting on rough hooks."
+  ],
+  "paths": [
+    "Obvious paths: north, southeast",
+    "Obvious exits: north, southeast"
+  ],
+  "location": "the Rift",
+  "climate": "cold, dry",
+  "terrain": "hard, flat",
+  "wayto": {
+    "2605": "/rooms/12147/wayto/stringproc-2605.rb",
+    "2635": "/rooms/12147/wayto/stringproc-2635.rb",
+    "12093": "/rooms/12147/wayto/stringproc-12093.rb",
+    "12143": "southeast",
+    "12144": "north"
+  },
+  "timeto": {
+    "2605": 16,
+    "2635": 16,
+    "12093": 21.6,
+    "12143": 0.2,
+    "12144": 0.2
+  },
+  "image": "imt-rift-1554575848.png",
+  "image_coords": [
+    869,
+    727,
+    877,
+    735
+  ],
+  "tags": [
+    "black mawflower",
+    "discolored fleshbinder bud",
+    "fleshbinder bud",
+    "fleshsore bulb",
+    "grave blossom",
+    "green fleshbulb",
+    "meta:forage-sensed",
+    "oozing fleshsore bulb",
+    "rotting bile green fleshbulb",
+    "slime-covered grave blossom",
+    "withered deathblossom"
+  ],
+  "uid": [
+    4567036
+  ]
 }

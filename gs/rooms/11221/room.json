@@ -1,36 +1,33 @@
 {
-  "checksum": "588fd1a56cba93a80fba82e48d7f7d1c",
-  "room": {
-    "id": 11221,
-    "title": [
-      "[Armory, Latrine]"
-    ],
-    "description": [
-      "Only half of the latrine pit's wooden cover remains in place.  The thick stone walls here have kept the stench from the open pit contained, much to your discomfort.  Every sound is amplified and echoed back in disorienting confusion."
-    ],
-    "paths": [
-      "Obvious exits: south"
-    ],
-    "location": "the Citadel",
-    "wayto": {
-      "11220": "south"
-    },
-    "timeto": {
-      "11220": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      2100106
-    ],
-    "image": "rr-citadel-1717856937.png",
-    "image_coords": [
-      196,
-      233,
-      206,
-      243
-    ]
-  }
+  "id": 11221,
+  "title": [
+    "[Armory, Latrine]"
+  ],
+  "description": [
+    "Only half of the latrine pit's wooden cover remains in place.  The thick stone walls here have kept the stench from the open pit contained, much to your discomfort.  Every sound is amplified and echoed back in disorienting confusion."
+  ],
+  "paths": [
+    "Obvious exits: south"
+  ],
+  "location": "the Citadel",
+  "wayto": {
+    "11220": "south"
+  },
+  "timeto": {
+    "11220": 0.2
+  },
+  "image": "rr-citadel-1717856937.png",
+  "image_coords": [
+    196,
+    233,
+    206,
+    243
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    2100106
+  ]
 }

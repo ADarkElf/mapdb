@@ -1,50 +1,47 @@
 {
-  "checksum": "98543bec5a200a30f213725eac3fa8db",
-  "room": {
-    "id": 32775,
-    "title": [
-      "[Abandoned Sewer]"
-    ],
-    "description": [
-      "A faint light trickles in through the cracks in the ceiling, as the tunnel continues to drop.  In the distance, you can hear the faint scratching sounds of vermin being about their business."
-    ],
-    "paths": [
-      "Obvious exits: north, south"
-    ],
-    "location": "the catacombs",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "3949": "south",
-      "3950": "north"
-    },
-    "timeto": {
-      "3949": 0.2,
-      "3950": 0.2
-    },
-    "tags": [
-      "red trafel mushroom",
-      "soft white mushroom",
-      "withered black mushroom",
-      "black hook mushroom",
-      "blue trafel mushroom",
-      "cave moss",
-      "murdroot",
-      "ironfern root",
-      "bolmara lichen",
-      "wingstem root",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2023-02"
-    ],
-    "uid": [
-      2133104
-    ],
-    "image": "wl-catacombs-1264234799.png",
-    "image_coords": [
-      585,
-      357,
-      594,
-      366
-    ]
-  }
+  "id": 32775,
+  "title": [
+    "[Abandoned Sewer]"
+  ],
+  "description": [
+    "A faint light trickles in through the cracks in the ceiling, as the tunnel continues to drop.  In the distance, you can hear the faint scratching sounds of vermin being about their business."
+  ],
+  "paths": [
+    "Obvious exits: north, south"
+  ],
+  "location": "the catacombs",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "3949": "south",
+    "3950": "north"
+  },
+  "timeto": {
+    "3949": 0.2,
+    "3950": 0.2
+  },
+  "image": "wl-catacombs-1264234799.png",
+  "image_coords": [
+    585,
+    357,
+    594,
+    366
+  ],
+  "tags": [
+    "black hook mushroom",
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "cave moss",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "murdroot",
+    "red trafel mushroom",
+    "soft white mushroom",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    2133104
+  ]
 }

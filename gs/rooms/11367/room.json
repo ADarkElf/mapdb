@@ -1,36 +1,33 @@
 {
-  "checksum": "654f28deb25fb589b04462acb47cf0d6",
-  "room": {
-    "id": 11367,
-    "title": [
-      "[Guard Post]"
-    ],
-    "description": [
-      "You are greeted by the scenes of a battle fought long ago as you enter the small guard post.  An overturned table lies in the middle of the room and the shattered pieces of several chairs lie strewn about.  Several dried, dark brown stains cover the floor.  Could they be the dried blood of the former guardians?"
-    ],
-    "paths": [
-      "Obvious exits: north"
-    ],
-    "location": "the Citadel",
-    "wayto": {
-      "11366": "north"
-    },
-    "timeto": {
-      "11366": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      377006
-    ],
-    "image": "rr-citadel-1717856937.png",
-    "image_coords": [
-      176,
-      1251,
-      186,
-      1261
-    ]
-  }
+  "id": 11367,
+  "title": [
+    "[Guard Post]"
+  ],
+  "description": [
+    "You are greeted by the scenes of a battle fought long ago as you enter the small guard post.  An overturned table lies in the middle of the room and the shattered pieces of several chairs lie strewn about.  Several dried, dark brown stains cover the floor.  Could they be the dried blood of the former guardians?"
+  ],
+  "paths": [
+    "Obvious exits: north"
+  ],
+  "location": "the Citadel",
+  "wayto": {
+    "11366": "north"
+  },
+  "timeto": {
+    "11366": 0.2
+  },
+  "image": "rr-citadel-1717856937.png",
+  "image_coords": [
+    176,
+    1251,
+    186,
+    1261
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    377006
+  ]
 }

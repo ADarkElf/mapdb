@@ -1,38 +1,35 @@
 {
-  "checksum": "2b9370b043df941a7738f99b4f44f3fb",
-  "room": {
-    "id": 9103,
-    "title": [
-      "[Great Cavern, Stalagmite Forest]"
-    ],
-    "description": [
-      "A particularly large stalagmite squats here among the others.  The sides are awash with natural flowing stone deposits. Its tip merges with a stalactite above, resembling a giant apple core."
-    ],
-    "paths": [
-      "Obvious exits: southwest, west"
-    ],
-    "location": "the subterranean tunnels",
-    "wayto": {
-      "9102": "southwest",
-      "9104": "west"
-    },
-    "timeto": {
-      "9102": 0.2,
-      "9104": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4045212
-    ],
-    "image": "imt-underground-1264234799.png",
-    "image_coords": [
-      177,
-      544,
-      187,
-      554
-    ]
-  }
+  "id": 9103,
+  "title": [
+    "[Great Cavern, Stalagmite Forest]"
+  ],
+  "description": [
+    "A particularly large stalagmite squats here among the others.  The sides are awash with natural flowing stone deposits. Its tip merges with a stalactite above, resembling a giant apple core."
+  ],
+  "paths": [
+    "Obvious exits: southwest, west"
+  ],
+  "location": "the subterranean tunnels",
+  "wayto": {
+    "9102": "southwest",
+    "9104": "west"
+  },
+  "timeto": {
+    "9102": 0.2,
+    "9104": 0.2
+  },
+  "image": "imt-underground-1264234799.png",
+  "image_coords": [
+    177,
+    544,
+    187,
+    554
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    4045212
+  ]
 }

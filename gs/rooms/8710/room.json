@@ -1,42 +1,39 @@
 {
-  "checksum": "e5737b7dc42fc8cc8a274c11cddfceef",
-  "room": {
-    "id": 8710,
-    "title": [
-      "[Cothinar Gardens, Violet Lane]"
-    ],
-    "description": [
-      "Bees buzz around the ceramic planters atop the brick wall that lines the flagstone lane on both sides, feeding on the colorful blossoms.  Flowering dogwood trees shade the lawns of the small cottages that rest behind the gaps in the wall."
-    ],
-    "paths": [
-      "Obvious paths: north, south"
-    ],
-    "location": "Wehnimer's Landing",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "8707": "south",
-      "8711": "north"
-    },
-    "timeto": {
-      "8707": 0.2,
-      "8711": 0.2
-    },
-    "tags": [
-      "meta:teleport:fwi",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-11"
-    ],
-    "uid": [
-      701116
-    ],
-    "image": "wl-homes-1-1264234799.png",
-    "image_coords": [
-      896,
-      456,
-      914,
-      474
-    ]
-  }
+  "id": 8710,
+  "title": [
+    "[Cothinar Gardens, Violet Lane]"
+  ],
+  "description": [
+    "Bees buzz around the ceramic planters atop the brick wall that lines the flagstone lane on both sides, feeding on the colorful blossoms.  Flowering dogwood trees shade the lawns of the small cottages that rest behind the gaps in the wall."
+  ],
+  "paths": [
+    "Obvious paths: north, south"
+  ],
+  "location": "Wehnimer's Landing",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "8707": "south",
+    "8711": "north"
+  },
+  "timeto": {
+    "8707": 0.2,
+    "8711": 0.2
+  },
+  "image": "wl-homes-1-1264234799.png",
+  "image_coords": [
+    896,
+    456,
+    914,
+    474
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-11",
+    "meta:teleport:fwi",
+    "no forageables"
+  ],
+  "uid": [
+    701116
+  ]
 }

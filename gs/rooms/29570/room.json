@@ -1,30 +1,27 @@
 {
-  "checksum": "64a64c67fd78df3638a881954e8fa7e9",
-  "room": {
-    "id": 29570,
-    "title": [
-      "[Annex, Booth]"
-    ],
-    "description": [
-      "You are standing in a secluded alcove facing a wall of small, locked doors.  One of the lockers has been removed for you and placed on a marble counter."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Mist Harbor",
-    "wayto": {
-      "29568": "go curtain"
-    },
-    "timeto": {
-      "29568": 0.2
-    },
-    "tags": [
-      "peer curtain =~ /^\\[Annex, Willow Hall Lobby\\]$/",
-      "meta:locker",
-      "meta:che:willow_hall:locker"
-    ],
-    "uid": [
-      3215128
-    ]
-  }
+  "id": 29570,
+  "title": [
+    "[Annex, Booth]"
+  ],
+  "description": [
+    "You are standing in a secluded alcove facing a wall of small, locked doors.  One of the lockers has been removed for you and placed on a marble counter."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Mist Harbor",
+  "wayto": {
+    "29568": "go curtain"
+  },
+  "timeto": {
+    "29568": 0.2
+  },
+  "tags": [
+    "meta:che:willow_hall:locker",
+    "meta:locker",
+    "peer curtain =~ /^\\[Annex, Willow Hall Lobby\\]$/"
+  ],
+  "uid": [
+    3215128
+  ]
 }

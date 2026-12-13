@@ -1,48 +1,45 @@
 {
-  "checksum": "502585bf2ee6d489d983a63757a33926",
-  "room": {
-    "id": 732,
-    "title": [
-      "[Ta'Illistim, Mzaarine Bazaar]"
-    ],
-    "description": [
-      "Situated at a desirable corner of the bazaar, a rather tall grey-blue granite building rises above its neighboring shops.  Its glaesine windows are illuminated from within, while silvery moonlight plays off the bas-reliefs etched into the granite walls, depicting merchants in the act of trading.",
-      "Situated at a desirable corner of the bazaar, a rather tall grey-blue granite building rises above its neighboring shops.  Its glaesine windows glimmer in the sunshine, while the reflected light plays off the bas-reliefs etched into the granite walls, depicting merchants in the act of trading."
-    ],
-    "paths": [
-      "Obvious paths: northeast, west, northwest"
-    ],
-    "location": "Ta'Illistim",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "642": "west",
-      "733": "northeast",
-      "737": "northwest",
-      "7435": "go granite building",
-      "9300": "go simple shop"
-    },
-    "timeto": {
-      "642": 0.2,
-      "733": 0.2,
-      "737": 0.2,
-      "7435": 0.2,
-      "9300": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      737005
-    ],
-    "image": "en-ta_illistim-new.jpg",
-    "image_coords": [
-      1464,
-      667,
-      1480,
-      685
-    ]
-  }
+  "id": 732,
+  "title": [
+    "[Ta'Illistim, Mzaarine Bazaar]"
+  ],
+  "description": [
+    "Situated at a desirable corner of the bazaar, a rather tall grey-blue granite building rises above its neighboring shops.  Its glaesine windows are illuminated from within, while silvery moonlight plays off the bas-reliefs etched into the granite walls, depicting merchants in the act of trading.",
+    "Situated at a desirable corner of the bazaar, a rather tall grey-blue granite building rises above its neighboring shops.  Its glaesine windows glimmer in the sunshine, while the reflected light plays off the bas-reliefs etched into the granite walls, depicting merchants in the act of trading."
+  ],
+  "paths": [
+    "Obvious paths: northeast, west, northwest"
+  ],
+  "location": "Ta'Illistim",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "642": "west",
+    "733": "northeast",
+    "737": "northwest",
+    "7435": "go granite building",
+    "9300": "go simple shop"
+  },
+  "timeto": {
+    "642": 0.2,
+    "733": 0.2,
+    "737": 0.2,
+    "7435": 0.2,
+    "9300": 0.2
+  },
+  "image": "en-ta_illistim-new.jpg",
+  "image_coords": [
+    1464,
+    667,
+    1480,
+    685
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    737005
+  ]
 }

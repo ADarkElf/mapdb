@@ -1,41 +1,38 @@
 {
-  "checksum": "310a923d6fc08d2067f8f193437162ae",
-  "room": {
-    "id": 12726,
-    "title": [
-      "[Teras Isle, Underwater]"
-    ],
-    "description": [
-      "Strong currents twist and spin rapidly, stirring up sand in a shifting curtain.  Weak shafts of lights splice through the surface of the water, flickering as debris swirls wildly about them."
-    ],
-    "paths": [
-      "Obvious paths: northeast, east",
-      ""
-    ],
-    "location": "the Ruined Temple",
-    "wayto": {
-      "12662": "/rooms/12726/wayto/stringproc-12662.rb",
-      "12677": "/rooms/12726/wayto/stringproc-12677.rb",
-      "20786": "/rooms/12726/wayto/stringproc-20786.rb"
-    },
-    "timeto": {
-      "12662": 45,
-      "12677": 45,
-      "20786": 45
-    },
-    "tags": [
-      "meta:map:ignore-blanks",
-      "meta:underwater"
-    ],
-    "uid": [
-      3031004
-    ],
-    "image": "ti-nelemar-1262373036.png",
-    "image_coords": [
-      995,
-      817,
-      1015,
-      837
-    ]
-  }
+  "id": 12726,
+  "title": [
+    "[Teras Isle, Underwater]"
+  ],
+  "description": [
+    "Strong currents twist and spin rapidly, stirring up sand in a shifting curtain.  Weak shafts of lights splice through the surface of the water, flickering as debris swirls wildly about them."
+  ],
+  "paths": [
+    "Obvious paths: northeast, east",
+    ""
+  ],
+  "location": "the Ruined Temple",
+  "wayto": {
+    "12662": "/rooms/12726/wayto/stringproc-12662.rb",
+    "12677": "/rooms/12726/wayto/stringproc-12677.rb",
+    "20786": "/rooms/12726/wayto/stringproc-20786.rb"
+  },
+  "timeto": {
+    "12662": 45,
+    "12677": 45,
+    "20786": 45
+  },
+  "image": "ti-nelemar-1262373036.png",
+  "image_coords": [
+    995,
+    817,
+    1015,
+    837
+  ],
+  "tags": [
+    "meta:map:ignore-blanks",
+    "meta:underwater"
+  ],
+  "uid": [
+    3031004
+  ]
 }

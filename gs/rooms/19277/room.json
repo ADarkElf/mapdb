@@ -1,41 +1,38 @@
 {
-  "checksum": "7c3acbd4943a18ad7b9670b3084e4362",
-  "room": {
-    "id": 19277,
-    "title": [
-      "[Moot Hall, Observation Balcony]"
-    ],
-    "description": [
-      "Several rows of hardwood benches line the balcony, each row a bit higher than the previous one in order to provide a view of the proceedings below from every seat.  A polished oak railing forms the front barrier of the viewing area, and a narrow stairway leads down."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "the town of Wehnimer's Landing",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "19276": "go stairway"
-    },
-    "timeto": {
-      "19276": 0.2
-    },
-    "tags": [
-      "meta:noteleport:fwi",
-      "meta:forage-sensed",
-      "no forageables",
-      "meta:forage-sensed:day:2022-11"
-    ],
-    "uid": [
-      336306
-    ],
-    "image": "wl-wehnimers-1264234799.png",
-    "image_coords": [
-      356,
-      613,
-      391,
-      649
-    ],
-    "check_location": false
-  }
+  "id": 19277,
+  "title": [
+    "[Moot Hall, Observation Balcony]"
+  ],
+  "description": [
+    "Several rows of hardwood benches line the balcony, each row a bit higher than the previous one in order to provide a view of the proceedings below from every seat.  A polished oak railing forms the front barrier of the viewing area, and a narrow stairway leads down."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "the town of Wehnimer's Landing",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "19276": "go stairway"
+  },
+  "timeto": {
+    "19276": 0.2
+  },
+  "image": "wl-wehnimers-1264234799.png",
+  "image_coords": [
+    356,
+    613,
+    391,
+    649
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-11",
+    "meta:noteleport:fwi",
+    "no forageables"
+  ],
+  "check_location": false,
+  "uid": [
+    336306
+  ]
 }

@@ -1,43 +1,40 @@
 {
-  "checksum": "b43e7b7f8bf8ebc777a9181ef1109ac3",
-  "room": {
-    "id": 10332,
-    "title": [
-      "[Adventurers' Guild, Hiring Hall]"
-    ],
-    "description": [
-      "This long gathering hall is lined with rough wooden benches and a few posting boards with odd scraps of parchment tacked on them.  A few anxious-looking young men hover about the edges of the room, their nervous pacing a sharp contrast to the resigned attitude of some older folks resting on the benches.  At the far end of the hall, a sturdy maoral table serves as a desk, its contents meticulously arranged.",
-      "This long gathering hall is lined with rough wooden benches and posting boards with odd scraps of parchment tacked on them.  A few anxious-looking young men hover about the edges of the room, their nervous pacing a sharp contrast to the resigned attitude of some older folks resting on the benches.  At the far end of the hall, a sturdy maoral table serves as a desk, its contents meticulously arranged."
-    ],
-    "paths": [
-      "Obvious exits: west"
-    ],
-    "location": "Ta'Vaalor",
-    "wayto": {
-      "10331": "west",
-      "30713": "/rooms/10332/wayto/stringproc-30713.rb"
-    },
-    "timeto": {
-      "10331": 0.2,
-      "30713": "/rooms/10332/timeto/stringproc-30713.rb"
-    },
-    "tags": [
-      "advguild",
-      "urchin-access",
-      "urchin guide bounty",
-      "bounty",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-09"
-    ],
-    "uid": [
-      14103502
-    ],
-    "image": "adventurers_guild-1485358936.png",
-    "image_coords": [
-      1058,
-      2455,
-      1126,
-      2521
-    ]
-  }
+  "id": 10332,
+  "title": [
+    "[Adventurers' Guild, Hiring Hall]"
+  ],
+  "description": [
+    "This long gathering hall is lined with rough wooden benches and a few posting boards with odd scraps of parchment tacked on them.  A few anxious-looking young men hover about the edges of the room, their nervous pacing a sharp contrast to the resigned attitude of some older folks resting on the benches.  At the far end of the hall, a sturdy maoral table serves as a desk, its contents meticulously arranged.",
+    "This long gathering hall is lined with rough wooden benches and posting boards with odd scraps of parchment tacked on them.  A few anxious-looking young men hover about the edges of the room, their nervous pacing a sharp contrast to the resigned attitude of some older folks resting on the benches.  At the far end of the hall, a sturdy maoral table serves as a desk, its contents meticulously arranged."
+  ],
+  "paths": [
+    "Obvious exits: west"
+  ],
+  "location": "Ta'Vaalor",
+  "wayto": {
+    "10331": "west",
+    "30713": "/rooms/10332/wayto/stringproc-30713.rb"
+  },
+  "timeto": {
+    "10331": 0.2,
+    "30713": "/rooms/10332/timeto/stringproc-30713.rb"
+  },
+  "image": "adventurers_guild-1485358936.png",
+  "image_coords": [
+    1058,
+    2455,
+    1126,
+    2521
+  ],
+  "tags": [
+    "advguild",
+    "bounty",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-09",
+    "urchin guide bounty",
+    "urchin-access"
+  ],
+  "uid": [
+    14103502
+  ]
 }

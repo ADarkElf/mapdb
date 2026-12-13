@@ -1,35 +1,32 @@
 {
-  "checksum": "a34669bf9e774db443f6860d8fc0bf73",
-  "room": {
-    "id": 5604,
-    "title": [
-      "[Storage Warehouse, Hallway]"
-    ],
-    "description": [
-      "Lit only by what light manages to leak around the corner to the east, this short length of hallway turns north at its eastern end, but otherwise runs west.  A curtained opening is set into the north wall."
-    ],
-    "paths": [
-      "Obvious exits: north, west"
-    ],
-    "location": "Solhaven",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "5602": "west",
-      "5603": "north",
-      "35241": "go opening"
-    },
-    "timeto": {
-      "5602": 0.2,
-      "5603": 0.2,
-      "35241": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "no forageables"
-    ],
-    "uid": [
-      2120205
-    ]
-  }
+  "id": 5604,
+  "title": [
+    "[Storage Warehouse, Hallway]"
+  ],
+  "description": [
+    "Lit only by what light manages to leak around the corner to the east, this short length of hallway turns north at its eastern end, but otherwise runs west.  A curtained opening is set into the north wall."
+  ],
+  "paths": [
+    "Obvious exits: north, west"
+  ],
+  "location": "Solhaven",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "5602": "west",
+    "5603": "north",
+    "35241": "go opening"
+  },
+  "timeto": {
+    "5602": 0.2,
+    "5603": 0.2,
+    "35241": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    2120205
+  ]
 }

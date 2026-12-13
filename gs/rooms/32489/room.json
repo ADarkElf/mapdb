@@ -1,42 +1,39 @@
 {
-  "checksum": "e9ab978f9235f0e518de33ae2557e9d3",
-  "room": {
-    "id": 32489,
-    "title": [
-      "[Moonsedge Castle, Service Door]"
-    ],
-    "description": [
-      "Guarded by an abandoned watch post, an unimpressive servant's entrance occupies a bend in the castle's walls.  Crates and barrels, some emitting powerful aromas of rot and fetor, sit by a pair of double doors that lead into the castle.  One barrel has begun to leak, exuding a sappy black substance that stinks intensely of death."
-    ],
-    "paths": [
-      "Obvious paths: west"
-    ],
-    "location": "Moonsedge",
-    "climate": "cold, dry",
-    "terrain": "hard, flat",
-    "wayto": {
-      "32488": "go double doors",
-      "32491": "west"
-    },
-    "timeto": {
-      "32488": 0.2,
-      "32491": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2023-01",
-      "stalk of bluebells",
-      "meta:forage-sensed:night:2025-11"
-    ],
-    "uid": [
-      4577113
-    ],
-    "image": "moonsedge.png",
-    "image_coords": [
-      927,
-      586,
-      944,
-      607
-    ]
-  }
+  "id": 32489,
+  "title": [
+    "[Moonsedge Castle, Service Door]"
+  ],
+  "description": [
+    "Guarded by an abandoned watch post, an unimpressive servant's entrance occupies a bend in the castle's walls.  Crates and barrels, some emitting powerful aromas of rot and fetor, sit by a pair of double doors that lead into the castle.  One barrel has begun to leak, exuding a sappy black substance that stinks intensely of death."
+  ],
+  "paths": [
+    "Obvious paths: west"
+  ],
+  "location": "Moonsedge",
+  "climate": "cold, dry",
+  "terrain": "hard, flat",
+  "wayto": {
+    "32488": "go double doors",
+    "32491": "west"
+  },
+  "timeto": {
+    "32488": 0.2,
+    "32491": 0.2
+  },
+  "image": "moonsedge.png",
+  "image_coords": [
+    927,
+    586,
+    944,
+    607
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "meta:forage-sensed:night:2025-11",
+    "stalk of bluebells"
+  ],
+  "uid": [
+    4577113
+  ]
 }

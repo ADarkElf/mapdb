@@ -1,45 +1,42 @@
 {
-  "checksum": "8f8d81795a92491d0c0199bdd63f13ee",
-  "room": {
-    "id": 9684,
-    "title": [
-      "[Morvaeyn's Armory]"
-    ],
-    "description": [
-      "Despite the banner reading, \"Morvaeyn's Armory\" on the far wall, there is no actual armor on display in this shop.  Instead, the chiseled stone-block walls feature a panoramic showcase of the wares, rendered in vivid paints.  Hanging above each painting, a large sign boasts the benefits and values of the individual armament."
-    ],
-    "paths": [
-      "Obvious exits: out"
-    ],
-    "location": "Cysaegir",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "4662": "out",
-      "30717": "/rooms/9684/wayto/stringproc-30717.rb"
-    },
-    "timeto": {
-      "4662": 0.2,
-      "30717": "/rooms/9684/timeto/stringproc-30717.rb"
-    },
-    "tags": [
-      "armorshop",
-      "no forageables",
-      "meta:forage-sensed",
-      "urchin-access",
-      "urchin guide armor",
-      "armor",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      14051002
-    ],
-    "image": "en-cysaegir-1679641246.png",
-    "image_coords": [
-      701,
-      521,
-      726,
-      544
-    ]
-  }
+  "id": 9684,
+  "title": [
+    "[Morvaeyn's Armory]"
+  ],
+  "description": [
+    "Despite the banner reading, \"Morvaeyn's Armory\" on the far wall, there is no actual armor on display in this shop.  Instead, the chiseled stone-block walls feature a panoramic showcase of the wares, rendered in vivid paints.  Hanging above each painting, a large sign boasts the benefits and values of the individual armament."
+  ],
+  "paths": [
+    "Obvious exits: out"
+  ],
+  "location": "Cysaegir",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "4662": "out",
+    "30717": "/rooms/9684/wayto/stringproc-30717.rb"
+  },
+  "timeto": {
+    "4662": 0.2,
+    "30717": "/rooms/9684/timeto/stringproc-30717.rb"
+  },
+  "image": "en-cysaegir-1679641246.png",
+  "image_coords": [
+    701,
+    521,
+    726,
+    544
+  ],
+  "tags": [
+    "armor",
+    "armorshop",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables",
+    "urchin guide armor",
+    "urchin-access"
+  ],
+  "uid": [
+    14051002
+  ]
 }

@@ -1,42 +1,39 @@
 {
-  "checksum": "ae37b509c040562f14157586f6f1a697",
-  "room": {
-    "id": 32451,
-    "title": [
-      "[Moonsedge Castle, Entrance]"
-    ],
-    "description": [
-      "Vaulting grey stone doors mark the entrance of the castle.  Panels on each depict a briar sprig and rising moon, though the images are difficult to pick out on the dark surfaces.  Two colossal grotesques stand on plinths to either side of the entryway, their horned heads bent as if in reverence and their wings folded.  One's mouth is carved in an unsavory smirk."
-    ],
-    "paths": [
-      "Obvious paths: southwest"
-    ],
-    "location": "Moonsedge",
-    "climate": "cold, dry",
-    "terrain": "hard, flat",
-    "wayto": {
-      "32452": "go grey doors",
-      "32453": "southwest"
-    },
-    "timeto": {
-      "32452": 0.2,
-      "32453": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2023-01",
-      "stalk of bluebells",
-      "meta:forage-sensed:night:2025-11"
-    ],
-    "uid": [
-      4577123
-    ],
-    "image": "moonsedge.png",
-    "image_coords": [
-      1045,
-      767,
-      1070,
-      788
-    ]
-  }
+  "id": 32451,
+  "title": [
+    "[Moonsedge Castle, Entrance]"
+  ],
+  "description": [
+    "Vaulting grey stone doors mark the entrance of the castle.  Panels on each depict a briar sprig and rising moon, though the images are difficult to pick out on the dark surfaces.  Two colossal grotesques stand on plinths to either side of the entryway, their horned heads bent as if in reverence and their wings folded.  One's mouth is carved in an unsavory smirk."
+  ],
+  "paths": [
+    "Obvious paths: southwest"
+  ],
+  "location": "Moonsedge",
+  "climate": "cold, dry",
+  "terrain": "hard, flat",
+  "wayto": {
+    "32452": "go grey doors",
+    "32453": "southwest"
+  },
+  "timeto": {
+    "32452": 0.2,
+    "32453": 0.2
+  },
+  "image": "moonsedge.png",
+  "image_coords": [
+    1045,
+    767,
+    1070,
+    788
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "meta:forage-sensed:night:2025-11",
+    "stalk of bluebells"
+  ],
+  "uid": [
+    4577123
+  ]
 }

@@ -1,39 +1,36 @@
 {
-  "checksum": "7dbd8e2787cea600adf4312e0bfe5f62",
-  "room": {
-    "id": 10937,
-    "title": [
-      "[Hortinger's Armory, Lobby]"
-    ],
-    "description": [
-      "Colorful and detailed murals cover the walls of this shop, depicting battles large and small.  Many of the weapons on display in racks scattered throughout the room figure prominently in the scenes.  However, a few look very unfamiliar.  Wandering between the racks and a large counter, the store's clerk polishes the inventory to a bright sheen, helping his customers as he does so."
-    ],
-    "paths": [
-      "Obvious exits: west, out"
-    ],
-    "location": "the town of River's Rest",
-    "wayto": {
-      "10846": "out",
-      "10938": "west",
-      "30711": "/rooms/10937/wayto/stringproc-30711.rb"
-    },
-    "timeto": {
-      "10846": 0.2,
-      "10938": 0.2,
-      "30711": "/rooms/10937/timeto/stringproc-30711.rb"
-    },
-    "tags": [
-      "armorshop",
-      "weaponshop",
-      "urchin-access",
-      "urchin guide weapons",
-      "weapons",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      2101907
-    ]
-  }
+  "id": 10937,
+  "title": [
+    "[Hortinger's Armory, Lobby]"
+  ],
+  "description": [
+    "Colorful and detailed murals cover the walls of this shop, depicting battles large and small.  Many of the weapons on display in racks scattered throughout the room figure prominently in the scenes.  However, a few look very unfamiliar.  Wandering between the racks and a large counter, the store's clerk polishes the inventory to a bright sheen, helping his customers as he does so."
+  ],
+  "paths": [
+    "Obvious exits: west, out"
+  ],
+  "location": "the town of River's Rest",
+  "wayto": {
+    "10846": "out",
+    "10938": "west",
+    "30711": "/rooms/10937/wayto/stringproc-30711.rb"
+  },
+  "timeto": {
+    "10846": 0.2,
+    "10938": 0.2,
+    "30711": "/rooms/10937/timeto/stringproc-30711.rb"
+  },
+  "tags": [
+    "armorshop",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables",
+    "urchin guide weapons",
+    "urchin-access",
+    "weapons",
+    "weaponshop"
+  ],
+  "uid": [
+    2101907
+  ]
 }

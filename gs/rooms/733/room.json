@@ -1,50 +1,47 @@
 {
-  "checksum": "2169b1f328d0e2dbe471919068cd303e",
-  "room": {
-    "id": 733,
-    "title": [
-      "[Ta'Illistim, Mzaarine Bazaar]"
-    ],
-    "description": [
-      "A pure white marble fountain swept with glimmers of mica is flanked by a pair of simple benches, offering a moment of quietude amid the bustling bazaar.  Wooden carts overflowing with goods are continually in transit here, shaking ever so slightly as their wheels pass over the cobblestones."
-    ],
-    "paths": [
-      "Obvious paths: southeast, southwest",
-      "Obvious paths: northeast, southeast, southwest"
-    ],
-    "location": "Ta'Illistim",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "731": "southeast",
-      "732": "southwest",
-      "16405": "northeast",
-      "27835": "go silvery keep",
-      "27838": "go alabaster building",
-      "27839": "go alabaster cottage"
-    },
-    "timeto": {
-      "731": 0.2,
-      "732": 0.2,
-      "16405": 0.2,
-      "27835": 0.2,
-      "27838": 0.2,
-      "27839": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      737004
-    ],
-    "image": "en-ta_illistim-new.jpg",
-    "image_coords": [
-      1492,
-      638,
-      1510,
-      654
-    ]
-  }
+  "id": 733,
+  "title": [
+    "[Ta'Illistim, Mzaarine Bazaar]"
+  ],
+  "description": [
+    "A pure white marble fountain swept with glimmers of mica is flanked by a pair of simple benches, offering a moment of quietude amid the bustling bazaar.  Wooden carts overflowing with goods are continually in transit here, shaking ever so slightly as their wheels pass over the cobblestones."
+  ],
+  "paths": [
+    "Obvious paths: southeast, southwest",
+    "Obvious paths: northeast, southeast, southwest"
+  ],
+  "location": "Ta'Illistim",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "731": "southeast",
+    "732": "southwest",
+    "16405": "northeast",
+    "27835": "go silvery keep",
+    "27838": "go alabaster building",
+    "27839": "go alabaster cottage"
+  },
+  "timeto": {
+    "731": 0.2,
+    "732": 0.2,
+    "16405": 0.2,
+    "27835": 0.2,
+    "27838": 0.2,
+    "27839": 0.2
+  },
+  "image": "en-ta_illistim-new.jpg",
+  "image_coords": [
+    1492,
+    638,
+    1510,
+    654
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    737004
+  ]
 }

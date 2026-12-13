@@ -1,51 +1,48 @@
 {
-  "checksum": "dd54c6c4c4096ba0e3afb56b5f02a5a5",
-  "room": {
-    "id": 4170,
-    "title": [
-      "[Hall of the Dead, Debtors Vault]"
-    ],
-    "description": [
-      "Again you see the dried blood trail.  There is just too much blood on the ground for only one person to have been bleeding.  It looks like the dead were dragged through the area and not carried to their final resting place."
-    ],
-    "paths": [
-      "Obvious exits: north, east, southwest, west"
-    ],
-    "location": "the Graveyard",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "4169": "east",
-      "4171": "west",
-      "16794": "southwest",
-      "16803": "north"
-    },
-    "timeto": {
-      "4169": 0.2,
-      "4171": 0.2,
-      "16794": 0.2,
-      "16803": 0.2
-    },
-    "tags": [
-      "wolifrew lichen",
-      "withered black mushroom",
-      "cave moss",
-      "murdroot",
-      "ironfern root",
-      "wingstem root",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2024-01",
-      "meta:forage-sensed:day:2025-02"
-    ],
-    "uid": [
-      2138109
-    ],
-    "image": "wl-graveyard-1264234799.png",
-    "image_coords": [
-      916,
-      838,
-      926,
-      848
-    ]
-  }
+  "id": 4170,
+  "title": [
+    "[Hall of the Dead, Debtors Vault]"
+  ],
+  "description": [
+    "Again you see the dried blood trail.  There is just too much blood on the ground for only one person to have been bleeding.  It looks like the dead were dragged through the area and not carried to their final resting place."
+  ],
+  "paths": [
+    "Obvious exits: north, east, southwest, west"
+  ],
+  "location": "the Graveyard",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "4169": "east",
+    "4171": "west",
+    "16794": "southwest",
+    "16803": "north"
+  },
+  "timeto": {
+    "4169": 0.2,
+    "4171": 0.2,
+    "16794": 0.2,
+    "16803": 0.2
+  },
+  "image": "wl-graveyard-1264234799.png",
+  "image_coords": [
+    916,
+    838,
+    926,
+    848
+  ],
+  "tags": [
+    "cave moss",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "meta:forage-sensed:night:2024-01",
+    "murdroot",
+    "wingstem root",
+    "withered black mushroom",
+    "wolifrew lichen"
+  ],
+  "uid": [
+    2138109
+  ]
 }

@@ -1,40 +1,37 @@
 {
-  "checksum": "6fd55a9e3f6ccfdc158dfe60c049fb05",
-  "room": {
-    "id": 11523,
-    "title": [
-      "[Ruined Dungeon, Passageway]"
-    ],
-    "description": [
-      "The black-brown walls encroach upon the passage, stones jutting from the sides as the corridor narrows.  Aging oak doors to the northeast and southeast stand ajar, their rusted hinges locking them in place.  Shadows shroud the rooms beyond the decaying portals, unwilling to reveal the secrets that they have held for so long."
-    ],
-    "paths": [
-      "Obvious exits: northeast, southeast, southwest"
-    ],
-    "location": "the Ruined Tower",
-    "wayto": {
-      "11521": "southwest",
-      "11524": "southeast",
-      "11525": "northeast"
-    },
-    "timeto": {
-      "11521": 0.2,
-      "11524": 0.2,
-      "11525": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      305008
-    ],
-    "image": "rr-maelstrom-1619824696.png",
-    "image_coords": [
-      1035,
-      955,
-      1045,
-      965
-    ]
-  }
+  "id": 11523,
+  "title": [
+    "[Ruined Dungeon, Passageway]"
+  ],
+  "description": [
+    "The black-brown walls encroach upon the passage, stones jutting from the sides as the corridor narrows.  Aging oak doors to the northeast and southeast stand ajar, their rusted hinges locking them in place.  Shadows shroud the rooms beyond the decaying portals, unwilling to reveal the secrets that they have held for so long."
+  ],
+  "paths": [
+    "Obvious exits: northeast, southeast, southwest"
+  ],
+  "location": "the Ruined Tower",
+  "wayto": {
+    "11521": "southwest",
+    "11524": "southeast",
+    "11525": "northeast"
+  },
+  "timeto": {
+    "11521": 0.2,
+    "11524": 0.2,
+    "11525": 0.2
+  },
+  "image": "rr-maelstrom-1619824696.png",
+  "image_coords": [
+    1035,
+    955,
+    1045,
+    965
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    305008
+  ]
 }

@@ -1,54 +1,51 @@
 {
-  "checksum": "3bbbac894a0ca335c69c43ccbdca07a5",
-  "room": {
-    "id": 1025,
-    "title": [
-      "[Western DragonSpine, Slope]"
-    ],
-    "description": [
-      "The thin ledge slowly disappears against the mountain towards the northwest, leaving the ledge to the southeast or the sheer rock cliff leading upward the only directions of travel.  The damp, cold air creates a raw atmosphere, its heavy mist blanketing the area.  Green and brown moss clings to many of the jagged rocks forming the ledge and wall of the mountain."
-    ],
-    "paths": [
-      "Obvious paths: southeast"
-    ],
-    "location": "Khazar's Hold",
-    "climate": "cold, dry",
-    "terrain": "mountainous",
-    "wayto": {
-      "1024": "/rooms/1025/wayto/stringproc-1024.rb",
-      "1026": "southeast"
-    },
-    "timeto": {
-      "1024": 0.2,
-      "1026": 0.2
-    },
-    "tags": [
-      "marallis berry",
-      "cuctucae berry",
-      "sassafras leaf",
-      "sweetfern stalk",
-      "angelica root",
-      "valerian root",
-      "pennyroyal stem",
-      "stalk of bluebells",
-      "wild pink geranium",
-      "sprig of larkspur",
-      "ironfern root",
-      "sunburst blossom",
-      "bolmara lichen",
-      "meta:forage-sensed",
-      "wingstem root",
-      "meta:forage-sensed:night:2023-02"
-    ],
-    "uid": [
-      13002007
-    ],
-    "image": "en-trail-1264234799.png",
-    "image_coords": [
-      1294,
-      338,
-      1304,
-      348
-    ]
-  }
+  "id": 1025,
+  "title": [
+    "[Western DragonSpine, Slope]"
+  ],
+  "description": [
+    "The thin ledge slowly disappears against the mountain towards the northwest, leaving the ledge to the southeast or the sheer rock cliff leading upward the only directions of travel.  The damp, cold air creates a raw atmosphere, its heavy mist blanketing the area.  Green and brown moss clings to many of the jagged rocks forming the ledge and wall of the mountain."
+  ],
+  "paths": [
+    "Obvious paths: southeast"
+  ],
+  "location": "Khazar's Hold",
+  "climate": "cold, dry",
+  "terrain": "mountainous",
+  "wayto": {
+    "1024": "/rooms/1025/wayto/stringproc-1024.rb",
+    "1026": "southeast"
+  },
+  "timeto": {
+    "1024": 0.2,
+    "1026": 0.2
+  },
+  "image": "en-trail-1264234799.png",
+  "image_coords": [
+    1294,
+    338,
+    1304,
+    348
+  ],
+  "tags": [
+    "angelica root",
+    "bolmara lichen",
+    "cuctucae berry",
+    "ironfern root",
+    "marallis berry",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-02",
+    "pennyroyal stem",
+    "sassafras leaf",
+    "sprig of larkspur",
+    "stalk of bluebells",
+    "sunburst blossom",
+    "sweetfern stalk",
+    "valerian root",
+    "wild pink geranium",
+    "wingstem root"
+  ],
+  "uid": [
+    13002007
+  ]
 }

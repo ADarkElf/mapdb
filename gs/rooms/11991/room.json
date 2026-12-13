@@ -1,42 +1,39 @@
 {
-  "checksum": "b0a7a79b7e263e311885d3816e4089e8",
-  "room": {
-    "id": 11991,
-    "title": [
-      "[Old Ta'Faendryl, Observatory]"
-    ],
-    "description": [
-      "A grey tower thrusts itself up from the pinnacle of the hill like a finger pointing toward the stars.  Each block of granite making up the wall of the tower is carved with varying sizes of eight-pointed stars. Etched into the keystone of the arched entrance leading into the tower is the rounded orb of a full moon.  A flight of broken stone steps leads back down the side of the hill.",
-      "A grey tower thrusts itself up from the pinnacle of the hill like a finger pointing toward the sun.  Each block of granite making up the wall of the tower is carved with varying sizes of eight-pointed stars. Etched into the keystone of the arched entrance leading into the tower is a multi-rayed representation of the sky.  A flight of broken stone steps leads back down the side of the hill."
-    ],
-    "paths": [
-      "Obvious paths: none"
-    ],
-    "location": "Old Ta'Faendryl",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "11990": "climb steps",
-      "11992": "go entrance"
-    },
-    "timeto": {
-      "11990": 0.2,
-      "11992": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      17004150
-    ],
-    "image": "en-old_ta_faendryl-1716923763.png",
-    "image_coords": [
-      216,
-      61,
-      226,
-      71
-    ]
-  }
+  "id": 11991,
+  "title": [
+    "[Old Ta'Faendryl, Observatory]"
+  ],
+  "description": [
+    "A grey tower thrusts itself up from the pinnacle of the hill like a finger pointing toward the stars.  Each block of granite making up the wall of the tower is carved with varying sizes of eight-pointed stars. Etched into the keystone of the arched entrance leading into the tower is the rounded orb of a full moon.  A flight of broken stone steps leads back down the side of the hill.",
+    "A grey tower thrusts itself up from the pinnacle of the hill like a finger pointing toward the sun.  Each block of granite making up the wall of the tower is carved with varying sizes of eight-pointed stars. Etched into the keystone of the arched entrance leading into the tower is a multi-rayed representation of the sky.  A flight of broken stone steps leads back down the side of the hill."
+  ],
+  "paths": [
+    "Obvious paths: none"
+  ],
+  "location": "Old Ta'Faendryl",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "11990": "climb steps",
+    "11992": "go entrance"
+  },
+  "timeto": {
+    "11990": 0.2,
+    "11992": 0.2
+  },
+  "image": "en-old_ta_faendryl-1716923763.png",
+  "image_coords": [
+    216,
+    61,
+    226,
+    71
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    17004150
+  ]
 }

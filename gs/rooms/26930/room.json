@@ -1,49 +1,46 @@
 {
-  "checksum": "d0f45438921be32c1b1fa0404c1eda92",
-  "room": {
-    "id": 26930,
-    "title": [
-      "[Fenog's Regulars, Frozen Pond]"
-    ],
-    "description": [
-      "A small wooden dock juts out into the center of the frozen pond where a hole has been carved into the ice, providing access to the fish deep below.  A rhimar-lined chest sits beside a large fallen limb that is carved with a scene of two friends fishing from a dock.  A sizable slug appears to be making its way slowly across a large nearby rock.  A pair of lor trees guard a curved path of small snowberry bushes covered in a thin frost."
-    ],
-    "paths": [
-      "Obvious paths: none"
-    ],
-    "location": "Icemule Trace",
-    "climate": "glacial",
-    "terrain": "barren scrub",
-    "wayto": {
-      "26922": "go path",
-      "26929": "go doors",
-      "26931": "go archway",
-      "26932": "go gate"
-    },
-    "timeto": {
-      "26922": 0.2,
-      "26929": 0.2,
-      "26931": 0.2,
-      "26932": 0.2
-    },
-    "tags": [
-      "snow pansy",
-      "arctic moss",
-      "broken twig",
-      "ironfern root",
-      "sunburst blossom",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2023-01"
-    ],
-    "uid": [
-      18064002
-    ],
-    "image": "imt-fenogslodge.png",
-    "image_coords": [
-      302,
-      63,
-      417,
-      147
-    ]
-  }
+  "id": 26930,
+  "title": [
+    "[Fenog's Regulars, Frozen Pond]"
+  ],
+  "description": [
+    "A small wooden dock juts out into the center of the frozen pond where a hole has been carved into the ice, providing access to the fish deep below.  A rhimar-lined chest sits beside a large fallen limb that is carved with a scene of two friends fishing from a dock.  A sizable slug appears to be making its way slowly across a large nearby rock.  A pair of lor trees guard a curved path of small snowberry bushes covered in a thin frost."
+  ],
+  "paths": [
+    "Obvious paths: none"
+  ],
+  "location": "Icemule Trace",
+  "climate": "glacial",
+  "terrain": "barren scrub",
+  "wayto": {
+    "26922": "go path",
+    "26929": "go doors",
+    "26931": "go archway",
+    "26932": "go gate"
+  },
+  "timeto": {
+    "26922": 0.2,
+    "26929": 0.2,
+    "26931": 0.2,
+    "26932": 0.2
+  },
+  "image": "imt-fenogslodge.png",
+  "image_coords": [
+    302,
+    63,
+    417,
+    147
+  ],
+  "tags": [
+    "arctic moss",
+    "broken twig",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "snow pansy",
+    "sunburst blossom"
+  ],
+  "uid": [
+    18064002
+  ]
 }

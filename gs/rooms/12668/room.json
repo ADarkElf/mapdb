@@ -1,41 +1,38 @@
 {
-  "checksum": "7e927e11a882c4ba1c55b1eb3805cf60",
-  "room": {
-    "id": 12668,
-    "title": [
-      "[Teras Isle, Underwater]"
-    ],
-    "description": [
-      "The water swirls slowly and calms slightly as a current eddies gently upward.  It lasts only for a brief moment, however, as the tranquility is quickly obliterated by the brutal renewal of the vortex."
-    ],
-    "paths": [
-      "Obvious paths: north, northeast",
-      ""
-    ],
-    "location": "the Ruined Temple",
-    "wayto": {
-      "12662": "/rooms/12668/wayto/stringproc-12662.rb",
-      "12677": "/rooms/12668/wayto/stringproc-12677.rb",
-      "20786": "/rooms/12668/wayto/stringproc-20786.rb"
-    },
-    "timeto": {
-      "12662": 45,
-      "12677": 45,
-      "20786": 45
-    },
-    "tags": [
-      "meta:map:ignore-blanks",
-      "meta:underwater"
-    ],
-    "uid": [
-      3031013
-    ],
-    "image": "ti-nelemar-1262373036.png",
-    "image_coords": [
-      1020,
-      973,
-      1040,
-      993
-    ]
-  }
+  "id": 12668,
+  "title": [
+    "[Teras Isle, Underwater]"
+  ],
+  "description": [
+    "The water swirls slowly and calms slightly as a current eddies gently upward.  It lasts only for a brief moment, however, as the tranquility is quickly obliterated by the brutal renewal of the vortex."
+  ],
+  "paths": [
+    "Obvious paths: north, northeast",
+    ""
+  ],
+  "location": "the Ruined Temple",
+  "wayto": {
+    "12662": "/rooms/12668/wayto/stringproc-12662.rb",
+    "12677": "/rooms/12668/wayto/stringproc-12677.rb",
+    "20786": "/rooms/12668/wayto/stringproc-20786.rb"
+  },
+  "timeto": {
+    "12662": 45,
+    "12677": 45,
+    "20786": 45
+  },
+  "image": "ti-nelemar-1262373036.png",
+  "image_coords": [
+    1020,
+    973,
+    1040,
+    993
+  ],
+  "tags": [
+    "meta:map:ignore-blanks",
+    "meta:underwater"
+  ],
+  "uid": [
+    3031013
+  ]
 }

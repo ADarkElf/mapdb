@@ -1,37 +1,34 @@
 {
-  "checksum": "2f88c329c53fd2de7c9d1f490363cfd9",
-  "room": {
-    "id": 11100,
-    "title": [
-      "[Krol Ship, Officer's Cabins]"
-    ],
-    "description": [
-      "This small cabin serves as sleeping quarters for the most junior of the Krolvin officers.  The room is remarkably cramped and spartan as it is filled almost entirely by a large bunk bed."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "the Sea Caves",
-    "wayto": {
-      "11098": "go door"
-    },
-    "timeto": {
-      "11098": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      26017
-    ],
-    "image": "rr-rivers_rest-1618766733.png",
-    "image_coords": [
-      4070,
-      1368,
-      4092,
-      1390
-    ]
-  }
+  "id": 11100,
+  "title": [
+    "[Krol Ship, Officer's Cabins]"
+  ],
+  "description": [
+    "This small cabin serves as sleeping quarters for the most junior of the Krolvin officers.  The room is remarkably cramped and spartan as it is filled almost entirely by a large bunk bed."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "the Sea Caves",
+  "wayto": {
+    "11098": "go door"
+  },
+  "timeto": {
+    "11098": 0.2
+  },
+  "image": "rr-rivers_rest-1618766733.png",
+  "image_coords": [
+    4070,
+    1368,
+    4092,
+    1390
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    26017
+  ]
 }

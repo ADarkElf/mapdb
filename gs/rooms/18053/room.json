@@ -1,48 +1,45 @@
 {
-  "checksum": "8b4e59fddf53395e5f1de028498ad712",
-  "room": {
-    "id": 18053,
-    "title": [
-      "[Wizard Guild, Alchemy Wing]"
-    ],
-    "description": [
-      "Pungent, noisome odors and the soft bubbling of viscous potions fill the air.  Radiating in all direction from this central platform, stairs descend to stone workbenches strategically positioned near narrow slit windows around the room's perimeter, each equipped with various alchemical devices.  Several large training cauldrons are placed in the center of the platform."
-    ],
-    "paths": [
-      "Obvious exits: north, northeast, east, southeast, south, southwest, west"
-    ],
-    "location": "Ta'Vaalor",
-    "wayto": {
-      "18052": "go archway",
-      "18058": "west",
-      "18059": "southwest",
-      "18061": "south",
-      "18062": "southeast",
-      "18063": "east",
-      "18064": "northeast",
-      "18067": "north",
-      "18716": "go cauldrons"
-    },
-    "timeto": {
-      "18052": 0.2,
-      "18058": 0.2,
-      "18059": 0.2,
-      "18061": 0.2,
-      "18062": 0.2,
-      "18063": 0.2,
-      "18064": 0.2,
-      "18067": 0.2,
-      "18716": 0.2
-    },
-    "uid": [
-      687014
-    ],
-    "image": "en-ta_vaalor_wizard_guild-1649013056.jpg",
-    "image_coords": [
-      760,
-      602,
-      823,
-      664
-    ]
-  }
+  "id": 18053,
+  "title": [
+    "[Wizard Guild, Alchemy Wing]"
+  ],
+  "description": [
+    "Pungent, noisome odors and the soft bubbling of viscous potions fill the air.  Radiating in all direction from this central platform, stairs descend to stone workbenches strategically positioned near narrow slit windows around the room's perimeter, each equipped with various alchemical devices.  Several large training cauldrons are placed in the center of the platform."
+  ],
+  "paths": [
+    "Obvious exits: north, northeast, east, southeast, south, southwest, west"
+  ],
+  "location": "Ta'Vaalor",
+  "wayto": {
+    "18052": "go archway",
+    "18058": "west",
+    "18059": "southwest",
+    "18061": "south",
+    "18062": "southeast",
+    "18063": "east",
+    "18064": "northeast",
+    "18067": "north",
+    "18716": "go cauldrons"
+  },
+  "timeto": {
+    "18052": 0.2,
+    "18058": 0.2,
+    "18059": 0.2,
+    "18061": 0.2,
+    "18062": 0.2,
+    "18063": 0.2,
+    "18064": 0.2,
+    "18067": 0.2,
+    "18716": 0.2
+  },
+  "image": "en-ta_vaalor_wizard_guild-1649013056.jpg",
+  "image_coords": [
+    760,
+    602,
+    823,
+    664
+  ],
+  "uid": [
+    687014
+  ]
 }

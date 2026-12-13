@@ -1,47 +1,44 @@
 {
-  "checksum": "497333f9bf507c6623b6eb7cce74bd02",
-  "room": {
-    "id": 18328,
-    "title": [
-      "[Saewehna Lagoon]"
-    ],
-    "description": [
-      "Moonlight breaks through the branches of trees further north to illuminate the glass-like surface of the lagoon with glistening brilliance, while the depths dance with shadows.  Gentle breezes drifting through the area create ripples upon the water, mingling with the constant, yet languid, current brought on by the waterfall that feeds it.  An occasional screech of a nocturnal bird or rustle of a bush on the nearby shoreline pierces the quiet of the alcove."
-    ],
-    "paths": [
-      "Obvious paths: north, northeast, east, southeast"
-    ],
-    "location": "the environs of the Saewehna Lagoon",
-    "climate": "freshwater",
-    "terrain": "",
-    "wayto": {
-      "18326": "swim southeast",
-      "18327": "go shoreline",
-      "18330": "swim northeast",
-      "18331": "swim north",
-      "18333": "swim east"
-    },
-    "timeto": {
-      "18326": 5,
-      "18327": 0.2,
-      "18330": 5,
-      "18331": 5,
-      "18333": 5
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-11"
-    ],
-    "uid": [
-      3210482
-    ],
-    "image": "ifw-saewehna_lagoon-1525325794.png",
-    "image_coords": [
-      1959,
-      900,
-      1989,
-      929
-    ]
-  }
+  "id": 18328,
+  "title": [
+    "[Saewehna Lagoon]"
+  ],
+  "description": [
+    "Moonlight breaks through the branches of trees further north to illuminate the glass-like surface of the lagoon with glistening brilliance, while the depths dance with shadows.  Gentle breezes drifting through the area create ripples upon the water, mingling with the constant, yet languid, current brought on by the waterfall that feeds it.  An occasional screech of a nocturnal bird or rustle of a bush on the nearby shoreline pierces the quiet of the alcove."
+  ],
+  "paths": [
+    "Obvious paths: north, northeast, east, southeast"
+  ],
+  "location": "the environs of the Saewehna Lagoon",
+  "climate": "freshwater",
+  "terrain": "",
+  "wayto": {
+    "18326": "swim southeast",
+    "18327": "go shoreline",
+    "18330": "swim northeast",
+    "18331": "swim north",
+    "18333": "swim east"
+  },
+  "timeto": {
+    "18326": 5,
+    "18327": 0.2,
+    "18330": 5,
+    "18331": 5,
+    "18333": 5
+  },
+  "image": "ifw-saewehna_lagoon-1525325794.png",
+  "image_coords": [
+    1959,
+    900,
+    1989,
+    929
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    3210482
+  ]
 }

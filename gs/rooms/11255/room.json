@@ -1,38 +1,35 @@
 {
-  "checksum": "44d403d42a720e108aacb89b19e05842",
-  "room": {
-    "id": 11255,
-    "title": [
-      "[Dank Tunnel]"
-    ],
-    "description": [
-      "Despite a hint of light filtering in from the northwest it is too dark to distinguish anything with certainty in the tunnel.  Roots, damp and dripping, hang low from the dirt ceiling.  The footing is slick with slime and mold.  The stink of decay is formidable, as if foul beasts might use this tunnel as a place to die...or feed."
-    ],
-    "paths": [
-      "Obvious exits: northwest, up"
-    ],
-    "location": "the Citadel",
-    "wayto": {
-      "11254": "up",
-      "11256": "northwest"
-    },
-    "timeto": {
-      "11254": 0.2,
-      "11256": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      377231
-    ],
-    "image": "rr-citadel-1717856937.png",
-    "image_coords": [
-      64,
-      465,
-      74,
-      475
-    ]
-  }
+  "id": 11255,
+  "title": [
+    "[Dank Tunnel]"
+  ],
+  "description": [
+    "Despite a hint of light filtering in from the northwest it is too dark to distinguish anything with certainty in the tunnel.  Roots, damp and dripping, hang low from the dirt ceiling.  The footing is slick with slime and mold.  The stink of decay is formidable, as if foul beasts might use this tunnel as a place to die...or feed."
+  ],
+  "paths": [
+    "Obvious exits: northwest, up"
+  ],
+  "location": "the Citadel",
+  "wayto": {
+    "11254": "up",
+    "11256": "northwest"
+  },
+  "timeto": {
+    "11254": 0.2,
+    "11256": 0.2
+  },
+  "image": "rr-citadel-1717856937.png",
+  "image_coords": [
+    64,
+    465,
+    74,
+    475
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    377231
+  ]
 }

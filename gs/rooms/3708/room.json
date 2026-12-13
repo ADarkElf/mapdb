@@ -1,42 +1,39 @@
 {
-  "checksum": "390affac2e8007ef0694cad0a75a3210",
-  "room": {
-    "id": 3708,
-    "title": [
-      "[Darkstone, Dungeon]"
-    ],
-    "description": [
-      "The sound of your own footsteps echoes around you in the silent, cavernous chamber.  The silence is disturbing, and you sense that you are being watched.  Your head is filled with the pounding noise of your own heartbeat."
-    ],
-    "paths": [
-      "Obvious exits: east"
-    ],
-    "location": "Darkstone Castle",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "3707": "east",
-      "3709": "go door"
-    },
-    "timeto": {
-      "3707": 0.2,
-      "3709": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09",
-      "no forageables",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      42033
-    ],
-    "image": "wl-darkstone-1717380773.png",
-    "image_coords": [
-      310,
-      1091,
-      320,
-      1101
-    ]
-  }
+  "id": 3708,
+  "title": [
+    "[Darkstone, Dungeon]"
+  ],
+  "description": [
+    "The sound of your own footsteps echoes around you in the silent, cavernous chamber.  The silence is disturbing, and you sense that you are being watched.  Your head is filled with the pounding noise of your own heartbeat."
+  ],
+  "paths": [
+    "Obvious exits: east"
+  ],
+  "location": "Darkstone Castle",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "3707": "east",
+    "3709": "go door"
+  },
+  "timeto": {
+    "3707": 0.2,
+    "3709": 0.2
+  },
+  "image": "wl-darkstone-1717380773.png",
+  "image_coords": [
+    310,
+    1091,
+    320,
+    1101
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    42033
+  ]
 }

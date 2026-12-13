@@ -1,39 +1,36 @@
 {
-  "checksum": "2bc4ec5b6be41c48b5f6d107bd7e3cd7",
-  "room": {
-    "id": 7703,
-    "title": [
-      "[Underground, Hidden Wing]"
-    ],
-    "description": [
-      "This appears to be a small shrine of some sort.  Against the east wall is an altar with tarnished religious symbols on it.  The covering is tattered and the three pews here are dry and rotted.  For the first time you notice that the thick dust on the floor is punctuated by shallow footprints, leading you to think that this place is not as abandoned as you first imagined."
-    ],
-    "paths": [
-      "Obvious exits: west"
-    ],
-    "location": "the Coastal Cliffs",
-    "wayto": {
-      "7702": "west",
-      "7704": "/rooms/7703/wayto/stringproc-7704.rb"
-    },
-    "timeto": {
-      "7702": 0.2,
-      "7704": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      68033
-    ],
-    "image": "wl-coastal_cliffs-1264234799.png",
-    "image_coords": [
-      430,
-      1057,
-      440,
-      1067
-    ]
-  }
+  "id": 7703,
+  "title": [
+    "[Underground, Hidden Wing]"
+  ],
+  "description": [
+    "This appears to be a small shrine of some sort.  Against the east wall is an altar with tarnished religious symbols on it.  The covering is tattered and the three pews here are dry and rotted.  For the first time you notice that the thick dust on the floor is punctuated by shallow footprints, leading you to think that this place is not as abandoned as you first imagined."
+  ],
+  "paths": [
+    "Obvious exits: west"
+  ],
+  "location": "the Coastal Cliffs",
+  "wayto": {
+    "7702": "west",
+    "7704": "/rooms/7703/wayto/stringproc-7704.rb"
+  },
+  "timeto": {
+    "7702": 0.2,
+    "7704": 0.2
+  },
+  "image": "wl-coastal_cliffs-1264234799.png",
+  "image_coords": [
+    430,
+    1057,
+    440,
+    1067
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    68033
+  ]
 }

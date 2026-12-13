@@ -1,44 +1,41 @@
 {
-  "checksum": "d9d0bb4ea45b833eedb6a9706ead410d",
-  "room": {
-    "id": 16408,
-    "title": [
-      "[Ta'Illistim, Mzaarine Bazaar]"
-    ],
-    "description": [
-      "Amidst the crowded storefronts, a small niche of precious space has been reserved for a stone statue, its face turned to silver in the starlight.  The base of the carving is hidden amidst a riot of green leaves and large white roses, the foliage carefully manicured to not intrude on the cobblestone byway.",
-      "Amongst the crowded storefronts, a small niche of precious space has been reserved for a stone statue.  The base of the carving is hidden amidst a riot of green leaves and large white roses, the foliage carefully manicured to not intrude on the cobblestone byway."
-    ],
-    "paths": [
-      "Obvious paths: northeast, south, west"
-    ],
-    "location": "Ta'Illistim",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "16407": "west",
-      "16409": "south",
-      "16414": "northeast"
-    },
-    "timeto": {
-      "16407": 0.2,
-      "16409": 0.2,
-      "16414": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      737023
-    ],
-    "image": "en-ta_illistim-new.jpg",
-    "image_coords": [
-      1575,
-      608,
-      1594,
-      626
-    ]
-  }
+  "id": 16408,
+  "title": [
+    "[Ta'Illistim, Mzaarine Bazaar]"
+  ],
+  "description": [
+    "Amidst the crowded storefronts, a small niche of precious space has been reserved for a stone statue, its face turned to silver in the starlight.  The base of the carving is hidden amidst a riot of green leaves and large white roses, the foliage carefully manicured to not intrude on the cobblestone byway.",
+    "Amongst the crowded storefronts, a small niche of precious space has been reserved for a stone statue.  The base of the carving is hidden amidst a riot of green leaves and large white roses, the foliage carefully manicured to not intrude on the cobblestone byway."
+  ],
+  "paths": [
+    "Obvious paths: northeast, south, west"
+  ],
+  "location": "Ta'Illistim",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "16407": "west",
+    "16409": "south",
+    "16414": "northeast"
+  },
+  "timeto": {
+    "16407": 0.2,
+    "16409": 0.2,
+    "16414": 0.2
+  },
+  "image": "en-ta_illistim-new.jpg",
+  "image_coords": [
+    1575,
+    608,
+    1594,
+    626
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    737023
+  ]
 }

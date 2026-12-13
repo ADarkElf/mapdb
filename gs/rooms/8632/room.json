@@ -1,34 +1,31 @@
 {
-  "checksum": "d95f7cddffdb8c210f28b196c5ccfc44",
-  "room": {
-    "id": 8632,
-    "title": [
-      "[Wehnimer's Travel Office]"
-    ],
-    "description": [
-      "The front room consists of a few wooden benches around the perimeter and a small podium near the back.  The walls are painted white, though the scant lighting does little to help brighten the room.  Behind the clerk's podium is a narrow red curtain, leading south toward the lounge."
-    ],
-    "paths": [
-      "Obvious exits: south, out"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "284": "out",
-      "8633": "south"
-    },
-    "timeto": {
-      "284": 0.2,
-      "8633": 0.2
-    },
-    "tags": [
-      "meta:noteleport:fwi",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11",
-      "travel office"
-    ],
-    "uid": [
-      112011
-    ]
-  }
+  "id": 8632,
+  "title": [
+    "[Wehnimer's Travel Office]"
+  ],
+  "description": [
+    "The front room consists of a few wooden benches around the perimeter and a small podium near the back.  The walls are painted white, though the scant lighting does little to help brighten the room.  Behind the clerk's podium is a narrow red curtain, leading south toward the lounge."
+  ],
+  "paths": [
+    "Obvious exits: south, out"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "284": "out",
+    "8633": "south"
+  },
+  "timeto": {
+    "284": 0.2,
+    "8633": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "meta:noteleport:fwi",
+    "no forageables",
+    "travel office"
+  ],
+  "uid": [
+    112011
+  ]
 }

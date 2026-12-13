@@ -1,41 +1,38 @@
 {
-  "checksum": "6f7f8cc191e1579982665f4ff50e5bc3",
-  "room": {
-    "id": 6392,
-    "title": [
-      "[Smokey Cave, Cavern]"
-    ],
-    "description": [
-      "This large round cavern has a high, domed ceiling.  A huge stalactite descends from the ceiling at the center of the cavern, reaching down to within inches of the cavern floor.  The same black grit seems to cover everything."
-    ],
-    "paths": [
-      "Obvious exits: north, northwest"
-    ],
-    "location": "the Lysierian Hills",
-    "wayto": {
-      "6391": "northwest",
-      "6393": "north"
-    },
-    "timeto": {
-      "6391": 0.2,
-      "6393": 0.2
-    },
-    "tags": [
-      "fire rat",
-      "fire cat",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      92039
-    ],
-    "image": "wl-lysierian-1264234799.png",
-    "image_coords": [
-      527,
-      456,
-      537,
-      466
-    ]
-  }
+  "id": 6392,
+  "title": [
+    "[Smokey Cave, Cavern]"
+  ],
+  "description": [
+    "This large round cavern has a high, domed ceiling.  A huge stalactite descends from the ceiling at the center of the cavern, reaching down to within inches of the cavern floor.  The same black grit seems to cover everything."
+  ],
+  "paths": [
+    "Obvious exits: north, northwest"
+  ],
+  "location": "the Lysierian Hills",
+  "wayto": {
+    "6391": "northwest",
+    "6393": "north"
+  },
+  "timeto": {
+    "6391": 0.2,
+    "6393": 0.2
+  },
+  "image": "wl-lysierian-1264234799.png",
+  "image_coords": [
+    527,
+    456,
+    537,
+    466
+  ],
+  "tags": [
+    "fire cat",
+    "fire rat",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    92039
+  ]
 }

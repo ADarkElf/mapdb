@@ -1,34 +1,31 @@
 {
-  "checksum": "c046e6741fbefce8b01ef74e706237dc",
-  "room": {
-    "id": 17053,
-    "title": [
-      "[Temple of Ronan, Gate]"
-    ],
-    "description": [
-      "An ornate black gate stands open, welcoming Ronan's followers.  An onyx slab engraved with a large silver-edged black sword is centered on each half of the gate, and onyx flagstones form a path through the courtyard."
-    ],
-    "paths": [
-      "Obvious paths: west"
-    ],
-    "location": "the town of Solhaven",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "1504": "go gate",
-      "17054": "west"
-    },
-    "timeto": {
-      "1504": 0.2,
-      "17054": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "no forageables",
-      "meta:forage-sensed:day:2022-11"
-    ],
-    "uid": [
-      4749001
-    ]
-  }
+  "id": 17053,
+  "title": [
+    "[Temple of Ronan, Gate]"
+  ],
+  "description": [
+    "An ornate black gate stands open, welcoming Ronan's followers.  An onyx slab engraved with a large silver-edged black sword is centered on each half of the gate, and onyx flagstones form a path through the courtyard."
+  ],
+  "paths": [
+    "Obvious paths: west"
+  ],
+  "location": "the town of Solhaven",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "1504": "go gate",
+    "17054": "west"
+  },
+  "timeto": {
+    "1504": 0.2,
+    "17054": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    4749001
+  ]
 }

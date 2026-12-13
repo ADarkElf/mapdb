@@ -1,37 +1,34 @@
 {
-  "checksum": "406650f35558b3cd8cc70a5e10458c05",
-  "room": {
-    "id": 13023,
-    "title": [
-      "[Bonespear Tower, Vault]"
-    ],
-    "description": [
-      "Curiously, unlike every other area in the keep, bone was not used to build this room.  The walls and ceilings are made of thick wooden planks, and have been further fortified by wide bands of iron.  Whatever valuables that might have been stored here were plundered from this vault long ago however."
-    ],
-    "paths": [
-      "Obvious exits: south"
-    ],
-    "location": "Bonespear Tower",
-    "wayto": {
-      "13022": "south"
-    },
-    "timeto": {
-      "13022": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      319116
-    ],
-    "image": "vo-foggy_valley-1264234799.png",
-    "image_coords": [
-      1100,
-      1017,
-      1110,
-      1027
-    ]
-  }
+  "id": 13023,
+  "title": [
+    "[Bonespear Tower, Vault]"
+  ],
+  "description": [
+    "Curiously, unlike every other area in the keep, bone was not used to build this room.  The walls and ceilings are made of thick wooden planks, and have been further fortified by wide bands of iron.  Whatever valuables that might have been stored here were plundered from this vault long ago however."
+  ],
+  "paths": [
+    "Obvious exits: south"
+  ],
+  "location": "Bonespear Tower",
+  "wayto": {
+    "13022": "south"
+  },
+  "timeto": {
+    "13022": 0.2
+  },
+  "image": "vo-foggy_valley-1264234799.png",
+  "image_coords": [
+    1100,
+    1017,
+    1110,
+    1027
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    319116
+  ]
 }

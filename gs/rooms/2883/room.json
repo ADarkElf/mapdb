@@ -1,42 +1,39 @@
 {
-  "checksum": "3ba647e01cf9660d0ea05a332bbd95c4",
-  "room": {
-    "id": 2883,
-    "title": [
-      "[Northern Slopes, Narrow Chute]"
-    ],
-    "description": [
-      "The wintry winds are unable to invade this narrow chute.  Formed by a fracture in the slope, it slices vertically through the basalt, a deep scar marring the mountain.  To either side, dark rock walls constrict the narrow space available.  An outcropping looms overhead, capping the upper end of the chute."
-    ],
-    "paths": [
-      "Obvious exits: down"
-    ],
-    "location": "the Sleeping Lady Mountains",
-    "wayto": {
-      "2881": "/rooms/2883/wayto/stringproc-2881.rb",
-      "2884": "/rooms/2883/wayto/stringproc-2884.rb"
-    },
-    "timeto": {
-      "2881": 7,
-      "2884": 0.2
-    },
-    "tags": [
-      "some wingstem root",
-      "ironfern root",
-      "bolmara lichen",
-      "meta:forage-sensed",
-      "wingstem root",
-      "meta:forage-sensed:day:2022-11"
-    ],
-    "uid": [
-      4560047
-    ],
-    "image": "imt-east_west_north_gates-1668398077.png",
-    "image_coords": [
-      1321,
-      229,
-      1331,
-      239
-    ]
-  }
+  "id": 2883,
+  "title": [
+    "[Northern Slopes, Narrow Chute]"
+  ],
+  "description": [
+    "The wintry winds are unable to invade this narrow chute.  Formed by a fracture in the slope, it slices vertically through the basalt, a deep scar marring the mountain.  To either side, dark rock walls constrict the narrow space available.  An outcropping looms overhead, capping the upper end of the chute."
+  ],
+  "paths": [
+    "Obvious exits: down"
+  ],
+  "location": "the Sleeping Lady Mountains",
+  "wayto": {
+    "2881": "/rooms/2883/wayto/stringproc-2881.rb",
+    "2884": "/rooms/2883/wayto/stringproc-2884.rb"
+  },
+  "timeto": {
+    "2881": 7,
+    "2884": 0.2
+  },
+  "image": "imt-east_west_north_gates-1668398077.png",
+  "image_coords": [
+    1321,
+    229,
+    1331,
+    239
+  ],
+  "tags": [
+    "bolmara lichen",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-11",
+    "some wingstem root",
+    "wingstem root"
+  ],
+  "uid": [
+    4560047
+  ]
 }

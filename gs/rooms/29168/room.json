@@ -1,50 +1,47 @@
 {
-  "checksum": "bb586f3d9668d0862078913eb96b5cb7",
-  "room": {
-    "id": 29168,
-    "title": [
-      "[Basalt Cliff, Face]"
-    ],
-    "description": [
-      "Near the top of the cliff there are no footholds that allow progress upwards.  One may only climb the cliff face back down or perhaps try their luck and shimmy to the east across the basalt in search of a way up.  The wind here is relentless against the exposed rock and anything unlucky enough to be clinging to it."
-    ],
-    "paths": [
-      "Obvious paths: none"
-    ],
-    "location": "the volcanic flats",
-    "climate": "arid",
-    "terrain": "mountainous",
-    "wayto": {
-      "29166": "/rooms/29168/wayto/stringproc-29166.rb",
-      "29169": "/rooms/29168/wayto/stringproc-29169.rb"
-    },
-    "timeto": {
-      "29166": 0.2,
-      "29169": 0.2
-    },
-    "tags": [
-      "yellow primrose",
-      "stalk of drakefern",
-      "pepperthorn root",
-      "meta:forage-sensed",
-      "white cotton boll",
-      "spring onion",
-      "mate leaves",
-      "butterfly pea flower",
-      "sprig of rooibos",
-      "lemon balm",
-      "lemon verbena",
-      "meta:forage-sensed:day:2025-07"
-    ],
-    "uid": [
-      3023105
-    ],
-    "image": "ti-feyrie-1599500894.png",
-    "image_coords": [
-      376,
-      431,
-      403,
-      455
-    ]
-  }
+  "id": 29168,
+  "title": [
+    "[Basalt Cliff, Face]"
+  ],
+  "description": [
+    "Near the top of the cliff there are no footholds that allow progress upwards.  One may only climb the cliff face back down or perhaps try their luck and shimmy to the east across the basalt in search of a way up.  The wind here is relentless against the exposed rock and anything unlucky enough to be clinging to it."
+  ],
+  "paths": [
+    "Obvious paths: none"
+  ],
+  "location": "the volcanic flats",
+  "climate": "arid",
+  "terrain": "mountainous",
+  "wayto": {
+    "29166": "/rooms/29168/wayto/stringproc-29166.rb",
+    "29169": "/rooms/29168/wayto/stringproc-29169.rb"
+  },
+  "timeto": {
+    "29166": 0.2,
+    "29169": 0.2
+  },
+  "image": "ti-feyrie-1599500894.png",
+  "image_coords": [
+    376,
+    431,
+    403,
+    455
+  ],
+  "tags": [
+    "butterfly pea flower",
+    "lemon balm",
+    "lemon verbena",
+    "mate leaves",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-07",
+    "pepperthorn root",
+    "sprig of rooibos",
+    "spring onion",
+    "stalk of drakefern",
+    "white cotton boll",
+    "yellow primrose"
+  ],
+  "uid": [
+    3023105
+  ]
 }

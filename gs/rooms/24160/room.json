@@ -1,24 +1,21 @@
 {
-  "checksum": "07a902ad31d27abb613cfce393b1b6c6",
-  "room": {
-    "id": 24160,
-    "title": [
-      "[Necropolis, Underground Lake]"
-    ],
-    "description": [
-      "Surrounding the southern end of the dock is a graveyard of modwir gondolas, which juts out into the murky dark water of the underground lake.  Incandescent moss lines the opening of a narrow rocky fissure."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "the Feywrot Mire",
-    "wayto": {
-      "24159": "/rooms/24160/wayto/stringproc-24159.rb",
-      "24161": "crawl fissure"
-    },
-    "timeto": {
-      "24159": 0.2,
-      "24161": 0.2
-    }
+  "id": 24160,
+  "title": [
+    "[Necropolis, Underground Lake]"
+  ],
+  "description": [
+    "Surrounding the southern end of the dock is a graveyard of modwir gondolas, which juts out into the murky dark water of the underground lake.  Incandescent moss lines the opening of a narrow rocky fissure."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "the Feywrot Mire",
+  "wayto": {
+    "24159": "/rooms/24160/wayto/stringproc-24159.rb",
+    "24161": "crawl fissure"
+  },
+  "timeto": {
+    "24159": 0.2,
+    "24161": 0.2
   }
 }

@@ -1,39 +1,36 @@
 {
-  "checksum": "6e483bb800134ca19157cad637a12179",
-  "room": {
-    "id": 5724,
-    "title": [
-      "[Slim Jyhm's]"
-    ],
-    "description": [
-      "An eight-paned glaes window in the front of the shop makes this undoubtedly the best lit shop in all of Marshtown.  A leather topped counter separates the locksmith, his workbench and impressive array of lockpicking tools from the area where customers stand."
-    ],
-    "paths": [
-      "Obvious exits: north, out"
-    ],
-    "location": "the lowlands of Marshtown",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "5044": "out",
-      "5725": "north",
-      "30710": "/rooms/5724/wayto/stringproc-30710.rb"
-    },
-    "timeto": {
-      "5044": 0.2,
-      "5725": 0.2,
-      "30710": "/rooms/5724/timeto/stringproc-30710.rb"
-    },
-    "tags": [
-      "locksmith",
-      "urchin-access",
-      "urchin guide locksmith",
-      "no forageables",
-      "meta:trashcan:iron-bound driftwood wastebarrel"
-    ],
-    "uid": [
-      4740307,
-      4744307
-    ]
-  }
+  "id": 5724,
+  "title": [
+    "[Slim Jyhm's]"
+  ],
+  "description": [
+    "An eight-paned glaes window in the front of the shop makes this undoubtedly the best lit shop in all of Marshtown.  A leather topped counter separates the locksmith, his workbench and impressive array of lockpicking tools from the area where customers stand."
+  ],
+  "paths": [
+    "Obvious exits: north, out"
+  ],
+  "location": "the lowlands of Marshtown",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "5044": "out",
+    "5725": "north",
+    "30710": "/rooms/5724/wayto/stringproc-30710.rb"
+  },
+  "timeto": {
+    "5044": 0.2,
+    "5725": 0.2,
+    "30710": "/rooms/5724/timeto/stringproc-30710.rb"
+  },
+  "tags": [
+    "locksmith",
+    "meta:trashcan:iron-bound driftwood wastebarrel",
+    "no forageables",
+    "urchin guide locksmith",
+    "urchin-access"
+  ],
+  "uid": [
+    4740307,
+    4744307
+  ]
 }

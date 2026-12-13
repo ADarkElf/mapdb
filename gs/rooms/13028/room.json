@@ -1,40 +1,37 @@
 {
-  "checksum": "2e04ef3272f68c9e052dd30001b059fe",
-  "room": {
-    "id": 13028,
-    "title": [
-      "[Bonespear Tower, Pantry]"
-    ],
-    "description": [
-      "A number of wooden shelves line the walls of this tiny room, but other than a few lidless jars of some putrid, greenish substance, all of them are empty.  There is a rancid odor to this pantry, but thankfully it's quite faint."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Bonespear Tower",
-    "wayto": {
-      "13026": "go doorway"
-    },
-    "timeto": {
-      "13026": 0.2
-    },
-    "tags": [
-      "waern",
-      "dybbuk",
-      "eidolon",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      319124
-    ],
-    "image": "vo-foggy_valley-1264234799.png",
-    "image_coords": [
-      1150,
-      990,
-      1160,
-      1000
-    ]
-  }
+  "id": 13028,
+  "title": [
+    "[Bonespear Tower, Pantry]"
+  ],
+  "description": [
+    "A number of wooden shelves line the walls of this tiny room, but other than a few lidless jars of some putrid, greenish substance, all of them are empty.  There is a rancid odor to this pantry, but thankfully it's quite faint."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Bonespear Tower",
+  "wayto": {
+    "13026": "go doorway"
+  },
+  "timeto": {
+    "13026": 0.2
+  },
+  "image": "vo-foggy_valley-1264234799.png",
+  "image_coords": [
+    1150,
+    990,
+    1160,
+    1000
+  ],
+  "tags": [
+    "dybbuk",
+    "eidolon",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables",
+    "waern"
+  ],
+  "uid": [
+    319124
+  ]
 }

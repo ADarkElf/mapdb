@@ -1,40 +1,37 @@
 {
-  "checksum": "674c99970d274875e9ebdb0b36190cc9",
-  "room": {
-    "id": 12760,
-    "title": [
-      "[Ruined Temple, Second Floor]"
-    ],
-    "description": [
-      "The arched doorway along the wall has been blocked off with heavy stone slabs, preventing access to the northern portion of the hall.  The odor of the sea grows stronger here, despite the lack of windows.  Darkness stretches onward, as well as back, and is disturbed only by the occasional drip of water from the ceiling."
-    ],
-    "paths": [
-      "Obvious exits: northeast, east, west"
-    ],
-    "location": "the Ruined Temple",
-    "wayto": {
-      "12755": "west",
-      "12757": "northeast",
-      "12761": "east"
-    },
-    "timeto": {
-      "12755": 0.2,
-      "12757": 0.2,
-      "12761": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:splashy"
-    ],
-    "uid": [
-      3031095
-    ],
-    "image": "ti-nelemar-1262373036.png",
-    "image_coords": [
-      810,
-      303,
-      846,
-      339
-    ]
-  }
+  "id": 12760,
+  "title": [
+    "[Ruined Temple, Second Floor]"
+  ],
+  "description": [
+    "The arched doorway along the wall has been blocked off with heavy stone slabs, preventing access to the northern portion of the hall.  The odor of the sea grows stronger here, despite the lack of windows.  Darkness stretches onward, as well as back, and is disturbed only by the occasional drip of water from the ceiling."
+  ],
+  "paths": [
+    "Obvious exits: northeast, east, west"
+  ],
+  "location": "the Ruined Temple",
+  "wayto": {
+    "12755": "west",
+    "12757": "northeast",
+    "12761": "east"
+  },
+  "timeto": {
+    "12755": 0.2,
+    "12757": 0.2,
+    "12761": 0.2
+  },
+  "image": "ti-nelemar-1262373036.png",
+  "image_coords": [
+    810,
+    303,
+    846,
+    339
+  ],
+  "tags": [
+    "meta:splashy",
+    "no forageables"
+  ],
+  "uid": [
+    3031095
+  ]
 }

@@ -1,34 +1,31 @@
 {
-  "checksum": "b4911971a9412b4b153916e1cdebbd3b",
-  "room": {
-    "id": 31597,
-    "title": [
-      "[Quinton Manse, Study]"
-    ],
-    "description": [
-      "Occupying the entire upper level of the manse, the study is both expansively lit by candles and surrounded in scarf-wrapped polished glass windows that offer ample natural lighting.  Ebonwood bookcases line every bit of the walls that aren't occupied by a window, while dark walnut tables are arranged in the center and surrounded by oiled leather armchairs.  Smaller, more private nooks can be seen to the east and west of a flight of mahogany stairs that lead to the lower level."
-    ],
-    "paths": [
-      "Obvious exits: east, west"
-    ],
-    "location": "Evermore Hollow",
-    "wayto": {
-      "31594": "go stairs",
-      "31773": "west",
-      "31774": "east"
-    },
-    "timeto": {
-      "31594": 0.2,
-      "31773": 0.2,
-      "31774": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-10"
-    ],
-    "uid": [
-      8084684
-    ]
-  }
+  "id": 31597,
+  "title": [
+    "[Quinton Manse, Study]"
+  ],
+  "description": [
+    "Occupying the entire upper level of the manse, the study is both expansively lit by candles and surrounded in scarf-wrapped polished glass windows that offer ample natural lighting.  Ebonwood bookcases line every bit of the walls that aren't occupied by a window, while dark walnut tables are arranged in the center and surrounded by oiled leather armchairs.  Smaller, more private nooks can be seen to the east and west of a flight of mahogany stairs that lead to the lower level."
+  ],
+  "paths": [
+    "Obvious exits: east, west"
+  ],
+  "location": "Evermore Hollow",
+  "wayto": {
+    "31594": "go stairs",
+    "31773": "west",
+    "31774": "east"
+  },
+  "timeto": {
+    "31594": 0.2,
+    "31773": 0.2,
+    "31774": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-10",
+    "no forageables"
+  ],
+  "uid": [
+    8084684
+  ]
 }

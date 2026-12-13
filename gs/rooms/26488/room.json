@@ -1,28 +1,25 @@
 {
-  "checksum": "6c87132913e231360414fb453cd3eab5",
-  "room": {
-    "id": 26488,
-    "title": [
-      "[Siren's Call, Mezzanine]"
-    ],
-    "description": [
-      "Open to the tavern's interior on one side and the downward slope of the mountain on the other, the mezzanine is buffeted by cool, soft breaths of air stirred by waves breaking on the shore far below.  Half of the sheltering overhang is an outcropping of rock, while the rest is a retractable oilcloth canopy in a deep shade of blue.  Each of the canopy's supports are moored in sculpted stone planters carved out from the rocky floor.  A narrow stairway leads down to the bar."
-    ],
-    "paths": [
-      "Obvious exits: north, south"
-    ],
-    "location": "Caligos Isle",
-    "wayto": {
-      "26487": "go stairway",
-      "26489": "south",
-      "26490": "north",
-      "26746": "/rooms/26488/wayto/stringproc-26746.rb"
-    },
-    "timeto": {
-      "26487": 0.2,
-      "26489": 0.2,
-      "26490": 0.2,
-      "26746": 0.2
-    }
+  "id": 26488,
+  "title": [
+    "[Siren's Call, Mezzanine]"
+  ],
+  "description": [
+    "Open to the tavern's interior on one side and the downward slope of the mountain on the other, the mezzanine is buffeted by cool, soft breaths of air stirred by waves breaking on the shore far below.  Half of the sheltering overhang is an outcropping of rock, while the rest is a retractable oilcloth canopy in a deep shade of blue.  Each of the canopy's supports are moored in sculpted stone planters carved out from the rocky floor.  A narrow stairway leads down to the bar."
+  ],
+  "paths": [
+    "Obvious exits: north, south"
+  ],
+  "location": "Caligos Isle",
+  "wayto": {
+    "26487": "go stairway",
+    "26489": "south",
+    "26490": "north",
+    "26746": "/rooms/26488/wayto/stringproc-26746.rb"
+  },
+  "timeto": {
+    "26487": 0.2,
+    "26489": 0.2,
+    "26490": 0.2,
+    "26746": 0.2
   }
 }

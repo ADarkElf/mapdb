@@ -1,50 +1,47 @@
 {
-  "checksum": "4aaf44d1960e3ae44b3d8e68456c2a86",
-  "room": {
-    "id": 2590,
-    "title": [
-      "[The Rift]"
-    ],
-    "description": [
-      "Screaming wind tears through this area, filling the air with a dreadful howling.  Just ahead a cavern looms, offering a bit of solace from the biting wind.  As you move closer to the safehaven, you see that the cavern is actually the open mouth of a massive, long-fallen statue."
-    ],
-    "paths": [
-      "Obvious exits: east, west",
-      "Obvious paths: east, west"
-    ],
-    "location": "the Rift",
-    "wayto": {
-      "2589": "east",
-      "2591": "west",
-      "2635": "/rooms/2590/wayto/stringproc-2635.rb",
-      "12101": "/rooms/2590/wayto/stringproc-12101.rb",
-      "12208": "/rooms/2590/wayto/stringproc-12208.rb"
-    },
-    "timeto": {
-      "2589": 0.2,
-      "2591": 0.2,
-      "2635": 22,
-      "12101": 26,
-      "12208": 22
-    },
-    "tags": [
-      "mass of congealed slime",
-      "oozing fleshsore bulb",
-      "rotting bile green fleshbulb",
-      "discolored fleshbinder bud",
-      "slime-covered grave blossom",
-      "twisted black mawflower",
-      "withered deathblossom"
-    ],
-    "uid": [
-      4566014
-    ],
-    "image": "imt-rift-1554575848.png",
-    "image_coords": [
-      212,
-      696,
-      222,
-      706
-    ]
-  }
+  "id": 2590,
+  "title": [
+    "[The Rift]"
+  ],
+  "description": [
+    "Screaming wind tears through this area, filling the air with a dreadful howling.  Just ahead a cavern looms, offering a bit of solace from the biting wind.  As you move closer to the safehaven, you see that the cavern is actually the open mouth of a massive, long-fallen statue."
+  ],
+  "paths": [
+    "Obvious exits: east, west",
+    "Obvious paths: east, west"
+  ],
+  "location": "the Rift",
+  "wayto": {
+    "2589": "east",
+    "2591": "west",
+    "2635": "/rooms/2590/wayto/stringproc-2635.rb",
+    "12101": "/rooms/2590/wayto/stringproc-12101.rb",
+    "12208": "/rooms/2590/wayto/stringproc-12208.rb"
+  },
+  "timeto": {
+    "2589": 0.2,
+    "2591": 0.2,
+    "2635": 22,
+    "12101": 26,
+    "12208": 22
+  },
+  "image": "imt-rift-1554575848.png",
+  "image_coords": [
+    212,
+    696,
+    222,
+    706
+  ],
+  "tags": [
+    "discolored fleshbinder bud",
+    "mass of congealed slime",
+    "oozing fleshsore bulb",
+    "rotting bile green fleshbulb",
+    "slime-covered grave blossom",
+    "twisted black mawflower",
+    "withered deathblossom"
+  ],
+  "uid": [
+    4566014
+  ]
 }

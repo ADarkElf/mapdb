@@ -1,38 +1,35 @@
 {
-  "checksum": "05acc983dbe9beba604bfd30df059b09",
-  "room": {
-    "id": 17941,
-    "title": [
-      "[Rogue Guild, Pantry]"
-    ],
-    "description": [
-      "A large set of shelves covers one wall, filled with cobwebs and dust-covered table settings.  An ornate wrought iron lantern broods over the room, casting a sickly glow through grimy glass panes.  The floor is curiously scratched in a pattern before the shelves."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Solhaven",
-    "wayto": {
-      "17940": "go curtain",
-      "19213": "/rooms/17941/wayto/stringproc-19213.rb"
-    },
-    "timeto": {
-      "17940": 0.2,
-      "19213": 0.4
-    },
-    "tags": [
-      "rogue guild tools",
-      "rogue guild cleaning supplies"
-    ],
-    "uid": [
-      264040
-    ],
-    "image": "vo-rogue_guild-1305438533.png",
-    "image_coords": [
-      304,
-      425,
-      333,
-      449
-    ]
-  }
+  "id": 17941,
+  "title": [
+    "[Rogue Guild, Pantry]"
+  ],
+  "description": [
+    "A large set of shelves covers one wall, filled with cobwebs and dust-covered table settings.  An ornate wrought iron lantern broods over the room, casting a sickly glow through grimy glass panes.  The floor is curiously scratched in a pattern before the shelves."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Solhaven",
+  "wayto": {
+    "17940": "go curtain",
+    "19213": "/rooms/17941/wayto/stringproc-19213.rb"
+  },
+  "timeto": {
+    "17940": 0.2,
+    "19213": 0.4
+  },
+  "image": "vo-rogue_guild-1305438533.png",
+  "image_coords": [
+    304,
+    425,
+    333,
+    449
+  ],
+  "tags": [
+    "rogue guild cleaning supplies",
+    "rogue guild tools"
+  ],
+  "uid": [
+    264040
+  ]
 }

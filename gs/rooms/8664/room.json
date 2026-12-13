@@ -1,40 +1,37 @@
 {
-  "checksum": "5f35d851a2ce4ff52c1b416a801f1a01",
-  "room": {
-    "id": 8664,
-    "title": [
-      "[General Store, Salesroom]"
-    ],
-    "description": [
-      "All manner of goods are piled high on long flat tables and sturdy shelves here in the general store.  The smell of leather mixing with that of candle wax, the gleam of metal reflecting the sheen of silk and the feel of wood and ivory makes this room an interesting assault on your senses."
-    ],
-    "paths": [
-      "Obvious exits: out"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "282": "out"
-    },
-    "timeto": {
-      "282": 0.2
-    },
-    "tags": [
-      "general store",
-      "Wehnimer's Landing general store",
-      "meta:teleport:fwi",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      2010
-    ],
-    "image": "wl-wehnimers-1264234799.png",
-    "image_coords": [
-      357,
-      878,
-      393,
-      914
-    ]
-  }
+  "id": 8664,
+  "title": [
+    "[General Store, Salesroom]"
+  ],
+  "description": [
+    "All manner of goods are piled high on long flat tables and sturdy shelves here in the general store.  The smell of leather mixing with that of candle wax, the gleam of metal reflecting the sheen of silk and the feel of wood and ivory makes this room an interesting assault on your senses."
+  ],
+  "paths": [
+    "Obvious exits: out"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "282": "out"
+  },
+  "timeto": {
+    "282": 0.2
+  },
+  "image": "wl-wehnimers-1264234799.png",
+  "image_coords": [
+    357,
+    878,
+    393,
+    914
+  ],
+  "tags": [
+    "general store",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "meta:teleport:fwi",
+    "no forageables",
+    "Wehnimer's Landing general store"
+  ],
+  "uid": [
+    2010
+  ]
 }

@@ -1,77 +1,74 @@
 {
-  "checksum": "a9bc7c7e969a611e26f8e602fa79b85d",
-  "room": {
-    "id": 32537,
-    "title": [
-      "[Imperial Campsite]"
-    ],
-    "description": [
-      "A line of silk pavilions casts a colorful array of numerous Imperial flags representing the different territories of the Empire.  Craftsmen work diligently outside their shops, the aroma of hops, meat, and freshly cut lumber consuming this division."
-    ],
-    "paths": [
-      "Obvious paths: northeast, south, northwest"
-    ],
-    "location": "Wehnimer's Landing",
-    "climate": "temperate",
-    "terrain": "plain dirt",
-    "wayto": {
-      "32536": "south",
-      "32542": "northwest",
-      "32544": "northeast",
-      "32810": "go black tent"
-    },
-    "timeto": {
-      "32536": 0.2,
-      "32542": 0.2,
-      "32544": 0.2,
-      "32810": 0.2
-    },
-    "tags": [
-      "acantha leaf",
-      "calamia fruit",
-      "sovyn clove",
-      "small flower",
-      "small rose",
-      "small daisy",
-      "angelica root",
-      "withered black mushroom",
-      "stalk of chicory",
-      "sprig of alyssum",
-      "heath aster",
-      "stalk of goldenrod",
-      "yellow primrose",
-      "small wild rose",
-      "wild carrot",
-      "ginger root",
-      "wild chokecherry",
-      "motherwort",
-      "murkweed",
-      "blue whortleberry",
-      "white baneberry",
-      "pepperthorn root",
-      "murdroot",
-      "ironfern root",
-      "wingstem root",
-      "bur-clover root",
-      "pink peppercorn",
-      "black peppercorn",
-      "cardamom",
-      "vanilla bean",
-      "nutmeg",
-      "cumin seeds",
-      "star anise",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-12"
-    ],
-    "uid": [
-      171504
-    ],
-    "image": "wl-imperial_campsite-1669103279.png",
-    "image_coords": [
-      440,
-      261,
-      473,
-      296
-    ]
-  }
+  "id": 32537,
+  "title": [
+    "[Imperial Campsite]"
+  ],
+  "description": [
+    "A line of silk pavilions casts a colorful array of numerous Imperial flags representing the different territories of the Empire.  Craftsmen work diligently outside their shops, the aroma of hops, meat, and freshly cut lumber consuming this division."
+  ],
+  "paths": [
+    "Obvious paths: northeast, south, northwest"
+  ],
+  "location": "Wehnimer's Landing",
+  "climate": "temperate",
+  "terrain": "plain dirt",
+  "wayto": {
+    "32536": "south",
+    "32542": "northwest",
+    "32544": "northeast",
+    "32810": "go black tent"
+  },
+  "timeto": {
+    "32536": 0.2,
+    "32542": 0.2,
+    "32544": 0.2,
+    "32810": 0.2
+  },
+  "image": "wl-imperial_campsite-1669103279.png",
+  "image_coords": [
+    440,
+    261,
+    473,
+    296
+  ],
+  "tags": [
+    "acantha leaf",
+    "angelica root",
+    "black peppercorn",
+    "blue whortleberry",
+    "bur-clover root",
+    "calamia fruit",
+    "cardamom",
+    "cumin seeds",
+    "ginger root",
+    "heath aster",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-12",
+    "motherwort",
+    "murdroot",
+    "murkweed",
+    "nutmeg",
+    "pepperthorn root",
+    "pink peppercorn",
+    "small daisy",
+    "small flower",
+    "small rose",
+    "small wild rose",
+    "sovyn clove",
+    "sprig of alyssum",
+    "stalk of chicory",
+    "stalk of goldenrod",
+    "star anise",
+    "vanilla bean",
+    "white baneberry",
+    "wild carrot",
+    "wild chokecherry",
+    "wingstem root",
+    "withered black mushroom",
+    "yellow primrose"
+  ],
+  "uid": [
+    171504
+  ]
 }

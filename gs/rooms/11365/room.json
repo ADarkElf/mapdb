@@ -1,36 +1,33 @@
 {
-  "checksum": "8e5d6f10b9dd0f5cfda15730eebcdc4e",
-  "room": {
-    "id": 11365,
-    "title": [
-      "[Storeroom]"
-    ],
-    "description": [
-      "Shelves line this storeroom from the floor to the ceiling.  Many of them appear to be empty and a thick layer of dust covers the remaining piles of jars and rotting crates."
-    ],
-    "paths": [
-      "Obvious exits: east"
-    ],
-    "location": "the Citadel",
-    "wayto": {
-      "11364": "east"
-    },
-    "timeto": {
-      "11364": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      377008
-    ],
-    "image": "rr-citadel-1717856937.png",
-    "image_coords": [
-      149,
-      1141,
-      159,
-      1151
-    ]
-  }
+  "id": 11365,
+  "title": [
+    "[Storeroom]"
+  ],
+  "description": [
+    "Shelves line this storeroom from the floor to the ceiling.  Many of them appear to be empty and a thick layer of dust covers the remaining piles of jars and rotting crates."
+  ],
+  "paths": [
+    "Obvious exits: east"
+  ],
+  "location": "the Citadel",
+  "wayto": {
+    "11364": "east"
+  },
+  "timeto": {
+    "11364": 0.2
+  },
+  "image": "rr-citadel-1717856937.png",
+  "image_coords": [
+    149,
+    1141,
+    159,
+    1151
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    377008
+  ]
 }

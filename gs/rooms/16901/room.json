@@ -1,40 +1,37 @@
 {
-  "checksum": "dfa72a67127d7e773fcbca1fd30dc03c",
-  "room": {
-    "id": 16901,
-    "title": [
-      "[Municipal Building, Hallway]"
-    ],
-    "description": [
-      "Several nondescript pieces of stone sculpture stand between the doors that run along this corridor.  The faint smell of loam and cigar smoke lingers heavily in the air, originating from one of many offices in the area.  A threadbare curtain occupies the wall at the end of the hall."
-    ],
-    "paths": [
-      "Obvious exits: east"
-    ],
-    "location": "Zul Logoth",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "16843": "east",
-      "16902": "go curtain",
-      "16903": "go mithril door",
-      "16904": "go iron-framed door",
-      "30712": "/rooms/16901/wayto/stringproc-30712.rb"
-    },
-    "timeto": {
-      "16843": 0.2,
-      "16902": 0.2,
-      "16903": 0.2,
-      "16904": 0.2,
-      "30712": "/rooms/16901/timeto/stringproc-30712.rb"
-    },
-    "tags": [
-      "urchin-access",
-      "urchin guide weddinghall",
-      "no forageables"
-    ],
-    "uid": [
-      13014056
-    ]
-  }
+  "id": 16901,
+  "title": [
+    "[Municipal Building, Hallway]"
+  ],
+  "description": [
+    "Several nondescript pieces of stone sculpture stand between the doors that run along this corridor.  The faint smell of loam and cigar smoke lingers heavily in the air, originating from one of many offices in the area.  A threadbare curtain occupies the wall at the end of the hall."
+  ],
+  "paths": [
+    "Obvious exits: east"
+  ],
+  "location": "Zul Logoth",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "16843": "east",
+    "16902": "go curtain",
+    "16903": "go mithril door",
+    "16904": "go iron-framed door",
+    "30712": "/rooms/16901/wayto/stringproc-30712.rb"
+  },
+  "timeto": {
+    "16843": 0.2,
+    "16902": 0.2,
+    "16903": 0.2,
+    "16904": 0.2,
+    "30712": "/rooms/16901/timeto/stringproc-30712.rb"
+  },
+  "tags": [
+    "no forageables",
+    "urchin guide weddinghall",
+    "urchin-access"
+  ],
+  "uid": [
+    13014056
+  ]
 }

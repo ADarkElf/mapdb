@@ -1,40 +1,37 @@
 {
-  "checksum": "b983d24dd764a6ca1106ef3fd665fdd0",
-  "room": {
-    "id": 11734,
-    "title": [
-      "[Marsh Keep, Dungeon Vault]"
-    ],
-    "description": [
-      "Five torches burn in the center of the chamber to the east, below a large half-dome of concentric rings.  Above, the outer edge of the dome meets with the lower ceiling of a hallway which leads off to the west.  Pieces of rusting and damaged armor lie spread across the ground, many dented and splattered with dark stains, and accompanied by broken spear hafts and the splintered remains of arrows."
-    ],
-    "paths": [
-      "Obvious exits: east, southeast, west"
-    ],
-    "location": "the Marsh Keep",
-    "wayto": {
-      "11732": "west",
-      "11735": "east",
-      "11741": "southeast"
-    },
-    "timeto": {
-      "11732": 0.2,
-      "11735": 0.2,
-      "11741": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      376072
-    ],
-    "image": "rr-marsh_keep-1266356986.png",
-    "image_coords": [
-      517,
-      622,
-      527,
-      632
-    ]
-  }
+  "id": 11734,
+  "title": [
+    "[Marsh Keep, Dungeon Vault]"
+  ],
+  "description": [
+    "Five torches burn in the center of the chamber to the east, below a large half-dome of concentric rings.  Above, the outer edge of the dome meets with the lower ceiling of a hallway which leads off to the west.  Pieces of rusting and damaged armor lie spread across the ground, many dented and splattered with dark stains, and accompanied by broken spear hafts and the splintered remains of arrows."
+  ],
+  "paths": [
+    "Obvious exits: east, southeast, west"
+  ],
+  "location": "the Marsh Keep",
+  "wayto": {
+    "11732": "west",
+    "11735": "east",
+    "11741": "southeast"
+  },
+  "timeto": {
+    "11732": 0.2,
+    "11735": 0.2,
+    "11741": 0.2
+  },
+  "image": "rr-marsh_keep-1266356986.png",
+  "image_coords": [
+    517,
+    622,
+    527,
+    632
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    376072
+  ]
 }

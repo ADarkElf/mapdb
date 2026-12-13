@@ -1,40 +1,37 @@
 {
-  "checksum": "6d0865a1448cc21fb091424bfa771192",
-  "room": {
-    "id": 9108,
-    "title": [
-      "[Great Cavern, Stalagmite Forest]"
-    ],
-    "description": [
-      "The vaulted ceiling disappears above you.  Through the mist that curls about the stalactites, you almost imagine you can see a glimmer of light creeping its way down from the surface above.  Fact or fancy, the skeleton of a snake entwines itself nearby, as if basking in the sun."
-    ],
-    "paths": [
-      "Obvious exits: east, southwest, northwest"
-    ],
-    "location": "the subterranean tunnels",
-    "wayto": {
-      "9107": "northwest",
-      "9109": "east",
-      "9111": "southwest"
-    },
-    "timeto": {
-      "9107": 0.2,
-      "9109": 0.2,
-      "9111": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4045217
-    ],
-    "image": "imt-underground-1264234799.png",
-    "image_coords": [
-      171,
-      624,
-      181,
-      634
-    ]
-  }
+  "id": 9108,
+  "title": [
+    "[Great Cavern, Stalagmite Forest]"
+  ],
+  "description": [
+    "The vaulted ceiling disappears above you.  Through the mist that curls about the stalactites, you almost imagine you can see a glimmer of light creeping its way down from the surface above.  Fact or fancy, the skeleton of a snake entwines itself nearby, as if basking in the sun."
+  ],
+  "paths": [
+    "Obvious exits: east, southwest, northwest"
+  ],
+  "location": "the subterranean tunnels",
+  "wayto": {
+    "9107": "northwest",
+    "9109": "east",
+    "9111": "southwest"
+  },
+  "timeto": {
+    "9107": 0.2,
+    "9109": 0.2,
+    "9111": 0.2
+  },
+  "image": "imt-underground-1264234799.png",
+  "image_coords": [
+    171,
+    624,
+    181,
+    634
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    4045217
+  ]
 }

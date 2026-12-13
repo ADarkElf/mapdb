@@ -1,58 +1,55 @@
 {
-  "checksum": "f1bd77cd4474b57256f1190407b18b4f",
-  "room": {
-    "id": 12111,
-    "title": [
-      "[The Rift]"
-    ],
-    "description": [
-      "A long line of robed monks walks solemnly, fading off into the distance.  They seem to be traveling toward the largest mountain of a set which runs across the distant horizon.  Two bursts of flame shoot up from an opening in the mountain occasionally, illuminating a skull-shaped castle and a line of supplicants several miles long moving towards it."
-    ],
-    "paths": [
-      "Obvious paths: southwest, northwest",
-      "Obvious exits: southwest, northwest"
-    ],
-    "location": "the Rift",
-    "climate": "cold, dry",
-    "terrain": "hard, flat",
-    "wayto": {
-      "2605": "/rooms/12111/wayto/stringproc-2605.rb",
-      "2635": "/rooms/12111/wayto/stringproc-2635.rb",
-      "12093": "/rooms/12111/wayto/stringproc-12093.rb",
-      "12114": "southwest",
-      "12144": "northwest"
-    },
-    "timeto": {
-      "2605": 16,
-      "2635": 16,
-      "12093": 21.6,
-      "12114": 0.2,
-      "12144": 0.2
-    },
-    "tags": [
-      "withered deathblossom",
-      "slime-covered grave blossom",
-      "twisted black mawflower",
-      "rotting bile green fleshbulb",
-      "oozing fleshsore bulb",
-      "mass of congealed slime",
-      "discolored fleshbinder bud",
-      "fleshsore bulb",
-      "fleshbinder bud",
-      "grave blossom",
-      "black mawflower",
-      "green fleshbulb",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4567037
-    ],
-    "image": "imt-rift-1554575848.png",
-    "image_coords": [
-      895,
-      725,
-      905,
-      735
-    ]
-  }
+  "id": 12111,
+  "title": [
+    "[The Rift]"
+  ],
+  "description": [
+    "A long line of robed monks walks solemnly, fading off into the distance.  They seem to be traveling toward the largest mountain of a set which runs across the distant horizon.  Two bursts of flame shoot up from an opening in the mountain occasionally, illuminating a skull-shaped castle and a line of supplicants several miles long moving towards it."
+  ],
+  "paths": [
+    "Obvious paths: southwest, northwest",
+    "Obvious exits: southwest, northwest"
+  ],
+  "location": "the Rift",
+  "climate": "cold, dry",
+  "terrain": "hard, flat",
+  "wayto": {
+    "2605": "/rooms/12111/wayto/stringproc-2605.rb",
+    "2635": "/rooms/12111/wayto/stringproc-2635.rb",
+    "12093": "/rooms/12111/wayto/stringproc-12093.rb",
+    "12114": "southwest",
+    "12144": "northwest"
+  },
+  "timeto": {
+    "2605": 16,
+    "2635": 16,
+    "12093": 21.6,
+    "12114": 0.2,
+    "12144": 0.2
+  },
+  "image": "imt-rift-1554575848.png",
+  "image_coords": [
+    895,
+    725,
+    905,
+    735
+  ],
+  "tags": [
+    "black mawflower",
+    "discolored fleshbinder bud",
+    "fleshbinder bud",
+    "fleshsore bulb",
+    "grave blossom",
+    "green fleshbulb",
+    "mass of congealed slime",
+    "meta:forage-sensed",
+    "oozing fleshsore bulb",
+    "rotting bile green fleshbulb",
+    "slime-covered grave blossom",
+    "twisted black mawflower",
+    "withered deathblossom"
+  ],
+  "uid": [
+    4567037
+  ]
 }

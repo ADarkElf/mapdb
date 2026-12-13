@@ -1,52 +1,49 @@
 {
-  "checksum": "ef9b49903d13b03cc57d21f26f2d2e30",
-  "room": {
-    "id": 12093,
-    "title": [
-      "[The Rift]"
-    ],
-    "description": [
-      "A cold, grey mist swirls around you, making it difficult to gain any sense of what is here.  Through the haze a huge, gnarled hand stretches upward reaching grimly for something past your vision.  As you move closer, it turns out to be only a dead tree, the bent and gnarled limbs twisting toward a blood eagle hovering just out of reach."
-    ],
-    "paths": [
-      "Obvious paths: east",
-      "Obvious exits: east"
-    ],
-    "location": "the Rift",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "2635": "/rooms/12093/wayto/stringproc-2635.rb",
-      "12089": "/rooms/12093/wayto/stringproc-12089.rb",
-      "12152": "/rooms/12093/wayto/stringproc-12152.rb",
-      "12174": "east"
-    },
-    "timeto": {
-      "2635": 21.6,
-      "12089": 21.6,
-      "12152": 21.6,
-      "12174": 0.2
-    },
-    "tags": [
-      "twisted black mawflower",
-      "mass of congealed slime",
-      "slime-covered grave blossom",
-      "withered deathblossom",
-      "discolored fleshbinder bud",
-      "oozing fleshsore bulb",
-      "rotting bile green fleshbulb",
-      "congealed slime",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4568001
-    ],
-    "image": "imt-rift-1554575848.png",
-    "image_coords": [
-      131,
-      1005,
-      141,
-      1015
-    ]
-  }
+  "id": 12093,
+  "title": [
+    "[The Rift]"
+  ],
+  "description": [
+    "A cold, grey mist swirls around you, making it difficult to gain any sense of what is here.  Through the haze a huge, gnarled hand stretches upward reaching grimly for something past your vision.  As you move closer, it turns out to be only a dead tree, the bent and gnarled limbs twisting toward a blood eagle hovering just out of reach."
+  ],
+  "paths": [
+    "Obvious paths: east",
+    "Obvious exits: east"
+  ],
+  "location": "the Rift",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "2635": "/rooms/12093/wayto/stringproc-2635.rb",
+    "12089": "/rooms/12093/wayto/stringproc-12089.rb",
+    "12152": "/rooms/12093/wayto/stringproc-12152.rb",
+    "12174": "east"
+  },
+  "timeto": {
+    "2635": 21.6,
+    "12089": 21.6,
+    "12152": 21.6,
+    "12174": 0.2
+  },
+  "image": "imt-rift-1554575848.png",
+  "image_coords": [
+    131,
+    1005,
+    141,
+    1015
+  ],
+  "tags": [
+    "congealed slime",
+    "discolored fleshbinder bud",
+    "mass of congealed slime",
+    "meta:forage-sensed",
+    "oozing fleshsore bulb",
+    "rotting bile green fleshbulb",
+    "slime-covered grave blossom",
+    "twisted black mawflower",
+    "withered deathblossom"
+  ],
+  "uid": [
+    4568001
+  ]
 }

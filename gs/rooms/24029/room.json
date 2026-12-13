@@ -1,27 +1,24 @@
 {
-  "checksum": "f0d2fd82b2c2667c129dbcf9218ed310",
-  "room": {
-    "id": 24029,
-    "title": [
-      "[Coliseum, Southwest Corridor]"
-    ],
-    "description": [
-      "Polished stone walls reflect the light of a trio of steel-banded torches that has been inset into ornate brackets.  Centered over a brick-lined tunnel is a forest green banner that reads \"Arena Entrance\" embroidered in thick indigo thread.  An indigo banner over a forest green arch reads \"Viewing Chamber\" in elegant azure embroidery."
-    ],
-    "paths": [
-      "Obvious exits: northeast"
-    ],
-    "location": "Ta'Vaalor",
-    "wayto": {
-      "24016": "northeast",
-      "24030": "go arch",
-      "24038": "go tunnel"
-    },
-    "timeto": {
-      "24016": 0.2,
-      "24030": 0.2,
-      "24038": 0.2
-    },
-    "check_location": true
-  }
+  "id": 24029,
+  "title": [
+    "[Coliseum, Southwest Corridor]"
+  ],
+  "description": [
+    "Polished stone walls reflect the light of a trio of steel-banded torches that has been inset into ornate brackets.  Centered over a brick-lined tunnel is a forest green banner that reads \"Arena Entrance\" embroidered in thick indigo thread.  An indigo banner over a forest green arch reads \"Viewing Chamber\" in elegant azure embroidery."
+  ],
+  "paths": [
+    "Obvious exits: northeast"
+  ],
+  "location": "Ta'Vaalor",
+  "wayto": {
+    "24016": "northeast",
+    "24030": "go arch",
+    "24038": "go tunnel"
+  },
+  "timeto": {
+    "24016": 0.2,
+    "24030": 0.2,
+    "24038": 0.2
+  },
+  "check_location": true
 }

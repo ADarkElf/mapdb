@@ -1,34 +1,31 @@
 {
-  "checksum": "e0f79ab683a5a7eefd676264902703ea",
-  "room": {
-    "id": 31792,
-    "title": [
-      "[Evermore Hotel, Hallway]"
-    ],
-    "description": [
-      "A ticking longcase clock sits between a pair of closed doors in the middle of a short corridor leading northeast to a grand staircase.  Opposite the doors, a bronze-framed oil painting hangs above a heavy mahogany desk, a thick leather-bound tome lying open on it.  A rolling cart supplied with fresh towels and folded blankets is parked to one side of the hallway, while a maidservant pauses to dust a marble gargoyle sculpture."
-    ],
-    "paths": [
-      "Obvious exits: northeast"
-    ],
-    "location": "Naidem",
-    "wayto": {
-      "31791": "go door",
-      "31793": "go staircase",
-      "31794": "northeast"
-    },
-    "timeto": {
-      "31791": 0.2,
-      "31793": 0.2,
-      "31794": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-10"
-    ],
-    "uid": [
-      8087160
-    ]
-  }
+  "id": 31792,
+  "title": [
+    "[Evermore Hotel, Hallway]"
+  ],
+  "description": [
+    "A ticking longcase clock sits between a pair of closed doors in the middle of a short corridor leading northeast to a grand staircase.  Opposite the doors, a bronze-framed oil painting hangs above a heavy mahogany desk, a thick leather-bound tome lying open on it.  A rolling cart supplied with fresh towels and folded blankets is parked to one side of the hallway, while a maidservant pauses to dust a marble gargoyle sculpture."
+  ],
+  "paths": [
+    "Obvious exits: northeast"
+  ],
+  "location": "Naidem",
+  "wayto": {
+    "31791": "go door",
+    "31793": "go staircase",
+    "31794": "northeast"
+  },
+  "timeto": {
+    "31791": 0.2,
+    "31793": 0.2,
+    "31794": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-10",
+    "no forageables"
+  ],
+  "uid": [
+    8087160
+  ]
 }

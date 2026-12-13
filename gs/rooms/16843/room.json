@@ -1,43 +1,40 @@
 {
-  "checksum": "04c2bd04164d9deffc718d5042d5b173",
-  "room": {
-    "id": 16843,
-    "title": [
-      "[Municipal Building, Lobby]"
-    ],
-    "description": [
-      "Dusty, grey stone tiles surround a slightly tarnished silver pick-and-shovel seal inlaid on the floor.  A handful of green-speckled yellow giant toadstools gather dust along the walls, set into polished brass pots.  Dwarves of all shapes and sizes go about their business in one of the building's numerous offices.  A prominent faux-oak door resides in the north wall, while some stone steps rise to the east."
-    ],
-    "paths": [
-      "Obvious exits: east, west, out"
-    ],
-    "location": "Zul Logoth",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "9413": "out",
-      "16844": "climb steps",
-      "16846": "go door",
-      "16901": "west",
-      "16905": "east",
-      "30712": "/rooms/16843/wayto/stringproc-30712.rb"
-    },
-    "timeto": {
-      "9413": 0.2,
-      "16844": 0.2,
-      "16846": 0.2,
-      "16901": 0.2,
-      "16905": 0.2,
-      "30712": "/rooms/16843/timeto/stringproc-30712.rb"
-    },
-    "tags": [
-      "urchin-access",
-      "urchin guide townhall",
-      "townhall",
-      "no forageables"
-    ],
-    "uid": [
-      13014054
-    ]
-  }
+  "id": 16843,
+  "title": [
+    "[Municipal Building, Lobby]"
+  ],
+  "description": [
+    "Dusty, grey stone tiles surround a slightly tarnished silver pick-and-shovel seal inlaid on the floor.  A handful of green-speckled yellow giant toadstools gather dust along the walls, set into polished brass pots.  Dwarves of all shapes and sizes go about their business in one of the building's numerous offices.  A prominent faux-oak door resides in the north wall, while some stone steps rise to the east."
+  ],
+  "paths": [
+    "Obvious exits: east, west, out"
+  ],
+  "location": "Zul Logoth",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "9413": "out",
+    "16844": "climb steps",
+    "16846": "go door",
+    "16901": "west",
+    "16905": "east",
+    "30712": "/rooms/16843/wayto/stringproc-30712.rb"
+  },
+  "timeto": {
+    "9413": 0.2,
+    "16844": 0.2,
+    "16846": 0.2,
+    "16901": 0.2,
+    "16905": 0.2,
+    "30712": "/rooms/16843/timeto/stringproc-30712.rb"
+  },
+  "tags": [
+    "no forageables",
+    "townhall",
+    "urchin guide townhall",
+    "urchin-access"
+  ],
+  "uid": [
+    13014054
+  ]
 }

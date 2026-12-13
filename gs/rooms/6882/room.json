@@ -1,38 +1,35 @@
 {
-  "checksum": "8d565955f8610c9a8360976ea42bd0a5",
-  "room": {
-    "id": 6882,
-    "title": [
-      "[Abandoned Inn, Magical Workshop]",
-      "[Abandoned Inn, Ruined Workshop]"
-    ],
-    "description": [
-      "Mortars and pestles, unlit braziers, jars and bowls and other tools of the wizard's art are strewn chaotically about the perimeter of this room, as if by an explosion.  Walls, floor and ceiling are spattered with random patterns of powders, liquids and blobs, most of which are probably better left unidentified."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "the Abandoned Inn",
-    "wayto": {
-      "6880": "/rooms/6882/wayto/stringproc-6880.rb"
-    },
-    "timeto": {
-      "6880": 0.2
-    },
-    "tags": [
-      "node",
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      21129
-    ],
-    "image": "wl-gates-1264234799.png",
-    "image_coords": [
-      914,
-      1164,
-      924,
-      1174
-    ]
-  }
+  "id": 6882,
+  "title": [
+    "[Abandoned Inn, Magical Workshop]",
+    "[Abandoned Inn, Ruined Workshop]"
+  ],
+  "description": [
+    "Mortars and pestles, unlit braziers, jars and bowls and other tools of the wizard's art are strewn chaotically about the perimeter of this room, as if by an explosion.  Walls, floor and ceiling are spattered with random patterns of powders, liquids and blobs, most of which are probably better left unidentified."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "the Abandoned Inn",
+  "wayto": {
+    "6880": "/rooms/6882/wayto/stringproc-6880.rb"
+  },
+  "timeto": {
+    "6880": 0.2
+  },
+  "image": "wl-gates-1264234799.png",
+  "image_coords": [
+    914,
+    1164,
+    924,
+    1174
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables",
+    "node"
+  ],
+  "uid": [
+    21129
+  ]
 }

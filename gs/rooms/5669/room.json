@@ -1,46 +1,43 @@
 {
-  "checksum": "f636d414e5e72ba2e918d84c0ff812c5",
-  "room": {
-    "id": 5669,
-    "title": [
-      "[Warrens]"
-    ],
-    "description": [
-      "It appears that the inhabitants of the warren were attempting to create another tunnel, but a huge chunk of stone clearly ended any attempts to dig further.  The surface of the partially buried boulder glitters in the dim light from numerous crystalline growths covering its surface."
-    ],
-    "paths": [
-      "Obvious exits: northeast, south"
-    ],
-    "location": "the Vornavian Coast",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "5668": "northeast",
-      "5670": "south"
-    },
-    "timeto": {
-      "5668": 0.2,
-      "5670": 0.2
-    },
-    "tags": [
-      "withered black mushroom",
-      "pepperthorn root",
-      "murdroot",
-      "ironfern root",
-      "wingstem root",
-      "meta:forage-sensed",
-      "bur-clover root",
-      "meta:forage-sensed:day:2023-02"
-    ],
-    "uid": [
-      4006031
-    ],
-    "image": "vo-foggy_valley-1264234799.png",
-    "image_coords": [
-      549,
-      607,
-      559,
-      617
-    ]
-  }
+  "id": 5669,
+  "title": [
+    "[Warrens]"
+  ],
+  "description": [
+    "It appears that the inhabitants of the warren were attempting to create another tunnel, but a huge chunk of stone clearly ended any attempts to dig further.  The surface of the partially buried boulder glitters in the dim light from numerous crystalline growths covering its surface."
+  ],
+  "paths": [
+    "Obvious exits: northeast, south"
+  ],
+  "location": "the Vornavian Coast",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "5668": "northeast",
+    "5670": "south"
+  },
+  "timeto": {
+    "5668": 0.2,
+    "5670": 0.2
+  },
+  "image": "vo-foggy_valley-1264234799.png",
+  "image_coords": [
+    549,
+    607,
+    559,
+    617
+  ],
+  "tags": [
+    "bur-clover root",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "murdroot",
+    "pepperthorn root",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    4006031
+  ]
 }

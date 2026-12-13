@@ -1,46 +1,43 @@
 {
-  "checksum": "7f4765ec4805411420e32ee117c1885e",
-  "room": {
-    "id": 6186,
-    "title": [
-      "[Hidden Plateau, Ruins]"
-    ],
-    "description": [
-      "Several small holes, and one large one, have been dug into various portions of the chipped and scratched floor.  Makeshift torch-holders have been attached to the walls, several still supporting torches.  A broken, primitive pick-axe with a leather-wrapped hilt rests near the base of the wall."
-    ],
-    "paths": [
-      "Obvious paths: north, east, south, west"
-    ],
-    "location": "The Hidden Plateau",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "6179": "north",
-      "6185": "west",
-      "6187": "east",
-      "17794": "south"
-    },
-    "timeto": {
-      "6179": 0.2,
-      "6185": 0.2,
-      "6187": 0.2,
-      "17794": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "agave heart",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      2167030
-    ],
-    "image": "wl-wehntoph-1310775397.png",
-    "image_coords": [
-      343,
-      526,
-      379,
-      562
-    ]
-  }
+  "id": 6186,
+  "title": [
+    "[Hidden Plateau, Ruins]"
+  ],
+  "description": [
+    "Several small holes, and one large one, have been dug into various portions of the chipped and scratched floor.  Makeshift torch-holders have been attached to the walls, several still supporting torches.  A broken, primitive pick-axe with a leather-wrapped hilt rests near the base of the wall."
+  ],
+  "paths": [
+    "Obvious paths: north, east, south, west"
+  ],
+  "location": "The Hidden Plateau",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "6179": "north",
+    "6185": "west",
+    "6187": "east",
+    "17794": "south"
+  },
+  "timeto": {
+    "6179": 0.2,
+    "6185": 0.2,
+    "6187": 0.2,
+    "17794": 0.2
+  },
+  "image": "wl-wehntoph-1310775397.png",
+  "image_coords": [
+    343,
+    526,
+    379,
+    562
+  ],
+  "tags": [
+    "agave heart",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    2167030
+  ]
 }

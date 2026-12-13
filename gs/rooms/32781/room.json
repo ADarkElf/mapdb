@@ -1,41 +1,38 @@
 {
-  "checksum": "61a040ab0fff242d32b27dade75d030a",
-  "room": {
-    "id": 32781,
-    "title": [
-      "[Abandoned Sewer]"
-    ],
-    "description": [
-      "There is a small bit of sludgy water pouring out of one of the many small pipes.  It has collected into a dark slimy looking pool here, with a small trickle of filth oozing on down the tunnel.  There is just enough room to pick your way around it as you continue on deeper into the earth."
-    ],
-    "paths": [
-      "Obvious exits: east, west"
-    ],
-    "location": "the catacombs",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "3969": "west",
-      "32780": "east"
-    },
-    "timeto": {
-      "3969": 0.2,
-      "32780": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2023-01"
-    ],
-    "uid": [
-      2135205
-    ],
-    "image": "wl-catacombs-1264234799.png",
-    "image_coords": [
-      425,
-      490,
-      433,
-      498
-    ]
-  }
+  "id": 32781,
+  "title": [
+    "[Abandoned Sewer]"
+  ],
+  "description": [
+    "There is a small bit of sludgy water pouring out of one of the many small pipes.  It has collected into a dark slimy looking pool here, with a small trickle of filth oozing on down the tunnel.  There is just enough room to pick your way around it as you continue on deeper into the earth."
+  ],
+  "paths": [
+    "Obvious exits: east, west"
+  ],
+  "location": "the catacombs",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "3969": "west",
+    "32780": "east"
+  },
+  "timeto": {
+    "3969": 0.2,
+    "32780": 0.2
+  },
+  "image": "wl-catacombs-1264234799.png",
+  "image_coords": [
+    425,
+    490,
+    433,
+    498
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    2135205
+  ]
 }

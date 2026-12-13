@@ -1,64 +1,61 @@
 {
-  "checksum": "7dc72ee6968f616fc44c370c5589c196",
-  "room": {
-    "id": 6216,
-    "title": [
-      "[Labyrinth, The Unending Path]"
-    ],
-    "description": [
-      "The tunnel comes to a sudden stop at a spike-covered wall, a single set of remains still attached to its jagged, rusted metal spikes."
-    ],
-    "paths": [
-      "Obvious exits: north, northeast, east, southeast, south, southwest, west, northwest"
-    ],
-    "location": "The Hidden Plateau",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "6212": "/rooms/6216/wayto/stringproc-6212.rb",
-      "6213": "/rooms/6216/wayto/stringproc-6213.rb",
-      "6214": "/rooms/6216/wayto/stringproc-6214.rb",
-      "6215": "/rooms/6216/wayto/stringproc-6215.rb",
-      "6217": "/rooms/6216/wayto/stringproc-6217.rb",
-      "6218": "/rooms/6216/wayto/stringproc-6218.rb",
-      "6219": "/rooms/6216/wayto/stringproc-6219.rb",
-      "6220": "/rooms/6216/wayto/stringproc-6220.rb"
-    },
-    "timeto": {
-      "6212": 0.5,
-      "6213": 0.5,
-      "6214": 0.5,
-      "6215": 0.5,
-      "6217": 0.5,
-      "6218": 0.5,
-      "6219": 0.5,
-      "6220": 0.5
-    },
-    "tags": [
-      "withered black mushroom",
-      "black hook mushroom",
-      "soft white mushroom",
-      "white hook mushroom",
-      "blue trafel mushroom",
-      "cave moss",
-      "murdroot",
-      "ironfern root",
-      "bolmara lichen",
-      "meta:forage-sensed",
-      "red trafel mushroom",
-      "wingstem root",
-      "meta:forage-sensed:day:2025-02",
-      "meta:forage-sensed:night:2025-06"
-    ],
-    "uid": [
-      2167093
-    ],
-    "image": "wl-wehntoph-1310775397.png",
-    "image_coords": [
-      677,
-      602,
-      695,
-      620
-    ]
-  }
+  "id": 6216,
+  "title": [
+    "[Labyrinth, The Unending Path]"
+  ],
+  "description": [
+    "The tunnel comes to a sudden stop at a spike-covered wall, a single set of remains still attached to its jagged, rusted metal spikes."
+  ],
+  "paths": [
+    "Obvious exits: north, northeast, east, southeast, south, southwest, west, northwest"
+  ],
+  "location": "The Hidden Plateau",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "6212": "/rooms/6216/wayto/stringproc-6212.rb",
+    "6213": "/rooms/6216/wayto/stringproc-6213.rb",
+    "6214": "/rooms/6216/wayto/stringproc-6214.rb",
+    "6215": "/rooms/6216/wayto/stringproc-6215.rb",
+    "6217": "/rooms/6216/wayto/stringproc-6217.rb",
+    "6218": "/rooms/6216/wayto/stringproc-6218.rb",
+    "6219": "/rooms/6216/wayto/stringproc-6219.rb",
+    "6220": "/rooms/6216/wayto/stringproc-6220.rb"
+  },
+  "timeto": {
+    "6212": 0.5,
+    "6213": 0.5,
+    "6214": 0.5,
+    "6215": 0.5,
+    "6217": 0.5,
+    "6218": 0.5,
+    "6219": 0.5,
+    "6220": 0.5
+  },
+  "image": "wl-wehntoph-1310775397.png",
+  "image_coords": [
+    677,
+    602,
+    695,
+    620
+  ],
+  "tags": [
+    "black hook mushroom",
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "cave moss",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "meta:forage-sensed:night:2025-06",
+    "murdroot",
+    "red trafel mushroom",
+    "soft white mushroom",
+    "white hook mushroom",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    2167093
+  ]
 }

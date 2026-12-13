@@ -1,39 +1,36 @@
 {
-  "checksum": "02f00380d53da5898d0a63342ac18b5d",
-  "room": {
-    "id": 3942,
-    "title": [
-      "[Abandoned Sewer]"
-    ],
-    "description": [
-      "You carefully pick your way around the bits and pieces of debris.  Just thinking about the nature of this debris makes you a bit nauseous.  The smell of the place is revolting, making matters even worse."
-    ],
-    "paths": [
-      "Obvious exits: southeast, northwest"
-    ],
-    "location": "the catacombs",
-    "wayto": {
-      "3941": "northwest",
-      "3975": "southeast"
-    },
-    "timeto": {
-      "3941": 0.2,
-      "3975": 0.2
-    },
-    "tags": [
-      "no-auto-map",
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      2136102
-    ],
-    "image": "wl-catacombs-1264234799.png",
-    "image_coords": [
-      664,
-      570,
-      674,
-      579
-    ]
-  }
+  "id": 3942,
+  "title": [
+    "[Abandoned Sewer]"
+  ],
+  "description": [
+    "You carefully pick your way around the bits and pieces of debris.  Just thinking about the nature of this debris makes you a bit nauseous.  The smell of the place is revolting, making matters even worse."
+  ],
+  "paths": [
+    "Obvious exits: southeast, northwest"
+  ],
+  "location": "the catacombs",
+  "wayto": {
+    "3941": "northwest",
+    "3975": "southeast"
+  },
+  "timeto": {
+    "3941": 0.2,
+    "3975": 0.2
+  },
+  "image": "wl-catacombs-1264234799.png",
+  "image_coords": [
+    664,
+    570,
+    674,
+    579
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables",
+    "no-auto-map"
+  ],
+  "uid": [
+    2136102
+  ]
 }

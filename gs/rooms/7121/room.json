@@ -1,46 +1,43 @@
 {
-  "checksum": "70d4b97c622a17e9b16b4b4435d923d4",
-  "room": {
-    "id": 7121,
-    "title": [
-      "[Darkstone, Dungeon]"
-    ],
-    "description": [
-      "The hall dead ends here, with a door on the north wall and an archway on the south wall.  A large black beetle is making its slow way across the ceiling, and is currently right over your head."
-    ],
-    "paths": [
-      "Obvious exits: east"
-    ],
-    "location": "Darkstone Castle",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "7120": "go door",
-      "7122": "go archway",
-      "7123": "east"
-    },
-    "timeto": {
-      "7120": 0.2,
-      "7122": 0.2,
-      "7123": 0.2
-    },
-    "tags": [
-      "kiramon defender",
-      "kiramon worker",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09",
-      "no forageables",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      41048
-    ],
-    "image": "wl-darkstone-1717380773.png",
-    "image_coords": [
-      974,
-      389,
-      984,
-      399
-    ]
-  }
+  "id": 7121,
+  "title": [
+    "[Darkstone, Dungeon]"
+  ],
+  "description": [
+    "The hall dead ends here, with a door on the north wall and an archway on the south wall.  A large black beetle is making its slow way across the ceiling, and is currently right over your head."
+  ],
+  "paths": [
+    "Obvious exits: east"
+  ],
+  "location": "Darkstone Castle",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "7120": "go door",
+    "7122": "go archway",
+    "7123": "east"
+  },
+  "timeto": {
+    "7120": 0.2,
+    "7122": 0.2,
+    "7123": 0.2
+  },
+  "image": "wl-darkstone-1717380773.png",
+  "image_coords": [
+    974,
+    389,
+    984,
+    399
+  ],
+  "tags": [
+    "kiramon defender",
+    "kiramon worker",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    41048
+  ]
 }

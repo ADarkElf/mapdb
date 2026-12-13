@@ -1,56 +1,53 @@
 {
-  "checksum": "2340661cd3e9152297ba20094028d964",
-  "room": {
-    "id": 1004,
-    "title": [
-      "[Zul Logoth, Crystalline Cavern]"
-    ],
-    "description": [
-      "The stone avenues give way to a mixture of humus and dirt.  Narrow, well-trod lanes wind among gigantic toadstools and spreading mushrooms.  Boulders and decaying logs, seemingly placed at random among the dense growth, provide places for lichens, mosses and fungal growth to grow abundantly.  A moist coolness pervades the area, and the reflected light from the crystalline dome is filtered and muted by the many varieties of non-luminescent toadstools that tower overhead."
-    ],
-    "paths": [
-      "Obvious exits: north, east, south, west"
-    ],
-    "location": "the tunnels and caverns of Zul Logoth",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "1003": "east",
-      "1005": "west",
-      "9410": "north",
-      "9413": "south",
-      "16847": "go multicolored mushroom"
-    },
-    "timeto": {
-      "1003": 0.2,
-      "1005": 0.2,
-      "9410": 0.2,
-      "9413": 0.2,
-      "16847": 0.2
-    },
-    "tags": [
-      "soft white mushroom",
-      "withered black mushroom",
-      "daggerstalk mushroom",
-      "flathead mushroom",
-      "genkew mushroom",
-      "blue trafel mushroom",
-      "murdroot",
-      "bolmara lichen",
-      "meta:forage-sensed",
-      "wingstem root",
-      "meta:forage-sensed:day:2023-02",
-      "meta:forage-sensed:night:2023-02"
-    ],
-    "uid": [
-      13006020
-    ],
-    "image": "en-zul_logoth-1639816187.png",
-    "image_coords": [
-      654,
-      527,
-      674,
-      547
-    ]
-  }
+  "id": 1004,
+  "title": [
+    "[Zul Logoth, Crystalline Cavern]"
+  ],
+  "description": [
+    "The stone avenues give way to a mixture of humus and dirt.  Narrow, well-trod lanes wind among gigantic toadstools and spreading mushrooms.  Boulders and decaying logs, seemingly placed at random among the dense growth, provide places for lichens, mosses and fungal growth to grow abundantly.  A moist coolness pervades the area, and the reflected light from the crystalline dome is filtered and muted by the many varieties of non-luminescent toadstools that tower overhead."
+  ],
+  "paths": [
+    "Obvious exits: north, east, south, west"
+  ],
+  "location": "the tunnels and caverns of Zul Logoth",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "1003": "east",
+    "1005": "west",
+    "9410": "north",
+    "9413": "south",
+    "16847": "go multicolored mushroom"
+  },
+  "timeto": {
+    "1003": 0.2,
+    "1005": 0.2,
+    "9410": 0.2,
+    "9413": 0.2,
+    "16847": 0.2
+  },
+  "image": "en-zul_logoth-1639816187.png",
+  "image_coords": [
+    654,
+    527,
+    674,
+    547
+  ],
+  "tags": [
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "daggerstalk mushroom",
+    "flathead mushroom",
+    "genkew mushroom",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "meta:forage-sensed:night:2023-02",
+    "murdroot",
+    "soft white mushroom",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    13006020
+  ]
 }

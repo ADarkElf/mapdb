@@ -1,40 +1,37 @@
 {
-  "checksum": "2416c3d1b0c9e4eec0f0422c4554a2f8",
-  "room": {
-    "id": 392,
-    "title": [
-      "[Moot Hall, Storage Hall]"
-    ],
-    "description": [
-      "You are in a darkly lit hallway which runs north-south.  On the east wall is a curtained opening, and to the north you can see what looks like an intersection leading out of the storage area."
-    ],
-    "paths": [
-      "Obvious exits: north, south"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "391": "north",
-      "393": "south",
-      "3855": "go opening"
-    },
-    "timeto": {
-      "391": 0.2,
-      "393": 0.2,
-      "3855": 240
-    },
-    "tags": [
-      "publiclockers",
-      "public locker"
-    ],
-    "uid": [
-      54056
-    ],
-    "image": "wl-moot_hall-1486755929.png",
-    "image_coords": [
-      1355,
-      1200,
-      1497,
-      1264
-    ]
-  }
+  "id": 392,
+  "title": [
+    "[Moot Hall, Storage Hall]"
+  ],
+  "description": [
+    "You are in a darkly lit hallway which runs north-south.  On the east wall is a curtained opening, and to the north you can see what looks like an intersection leading out of the storage area."
+  ],
+  "paths": [
+    "Obvious exits: north, south"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "391": "north",
+    "393": "south",
+    "3855": "go opening"
+  },
+  "timeto": {
+    "391": 0.2,
+    "393": 0.2,
+    "3855": 240
+  },
+  "image": "wl-moot_hall-1486755929.png",
+  "image_coords": [
+    1355,
+    1200,
+    1497,
+    1264
+  ],
+  "tags": [
+    "public locker",
+    "publiclockers"
+  ],
+  "uid": [
+    54056
+  ]
 }

@@ -1,39 +1,36 @@
 {
-  "checksum": "7655e147f52791d2633096bc8c668708",
-  "room": {
-    "id": 7315,
-    "title": [
-      "[Underground Chamber]"
-    ],
-    "description": [
-      "This underground chamber seems to be naturally formed, perhaps from some tectonic movement or similar seismic activity.  The tunnel leading away however is obviously recently dug and, it appears, somewhat hastily done.  The layout of this place is rounded, with a concave floor in the middle."
-    ],
-    "paths": [
-      "Obvious exits: west"
-    ],
-    "location": "the Graveyard",
-    "wayto": {
-      "7314": "west",
-      "7316": "/rooms/7315/wayto/stringproc-7316.rb"
-    },
-    "timeto": {
-      "7314": 0.2,
-      "7316": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      2150014
-    ],
-    "image": "wl-graveyard-1264234799.png",
-    "image_coords": [
-      966,
-      482,
-      976,
-      492
-    ]
-  }
+  "id": 7315,
+  "title": [
+    "[Underground Chamber]"
+  ],
+  "description": [
+    "This underground chamber seems to be naturally formed, perhaps from some tectonic movement or similar seismic activity.  The tunnel leading away however is obviously recently dug and, it appears, somewhat hastily done.  The layout of this place is rounded, with a concave floor in the middle."
+  ],
+  "paths": [
+    "Obvious exits: west"
+  ],
+  "location": "the Graveyard",
+  "wayto": {
+    "7314": "west",
+    "7316": "/rooms/7315/wayto/stringproc-7316.rb"
+  },
+  "timeto": {
+    "7314": 0.2,
+    "7316": 0.2
+  },
+  "image": "wl-graveyard-1264234799.png",
+  "image_coords": [
+    966,
+    482,
+    976,
+    492
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    2150014
+  ]
 }

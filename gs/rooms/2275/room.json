@@ -1,52 +1,49 @@
 {
-  "checksum": "be19e37bec7c5214d0bd342d1a1457ed",
-  "room": {
-    "id": 2275,
-    "title": [
-      "[Abandoned Mine]"
-    ],
-    "description": [
-      "A lone mining lamp illuminates this musty cavern, though not enough to see well.  What little can be made out in the murky shadows would indicate this to be a storage area.  Iron railings enter from the northeast, southeast and west to intersect in the middle of the room."
-    ],
-    "paths": [
-      "Obvious exits: northeast, southeast, west"
-    ],
-    "location": "the Abandoned Mine",
-    "wayto": {
-      "2274": "west",
-      "2276": "southeast",
-      "2282": "northeast"
-    },
-    "timeto": {
-      "2274": 0.2,
-      "2276": 0.2,
-      "2282": 0.2
-    },
-    "tags": [
-      "flathead mushroom",
-      "blue trafel mushroom",
-      "black hook mushroom",
-      "genkew mushroom",
-      "soft white mushroom",
-      "withered black mushroom",
-      "red trafel mushroom",
-      "daggerstalk mushroom",
-      "cave moss",
-      "murdroot",
-      "bolmara lichen",
-      "wingstem root",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2023-11"
-    ],
-    "uid": [
-      3005016
-    ],
-    "image": "ti-teras-1264234799.png",
-    "image_coords": [
-      640,
-      1080,
-      650,
-      1090
-    ]
-  }
+  "id": 2275,
+  "title": [
+    "[Abandoned Mine]"
+  ],
+  "description": [
+    "A lone mining lamp illuminates this musty cavern, though not enough to see well.  What little can be made out in the murky shadows would indicate this to be a storage area.  Iron railings enter from the northeast, southeast and west to intersect in the middle of the room."
+  ],
+  "paths": [
+    "Obvious exits: northeast, southeast, west"
+  ],
+  "location": "the Abandoned Mine",
+  "wayto": {
+    "2274": "west",
+    "2276": "southeast",
+    "2282": "northeast"
+  },
+  "timeto": {
+    "2274": 0.2,
+    "2276": 0.2,
+    "2282": 0.2
+  },
+  "image": "ti-teras-1264234799.png",
+  "image_coords": [
+    640,
+    1080,
+    650,
+    1090
+  ],
+  "tags": [
+    "black hook mushroom",
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "cave moss",
+    "daggerstalk mushroom",
+    "flathead mushroom",
+    "genkew mushroom",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-11",
+    "murdroot",
+    "red trafel mushroom",
+    "soft white mushroom",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    3005016
+  ]
 }

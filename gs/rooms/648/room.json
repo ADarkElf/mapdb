@@ -1,42 +1,39 @@
 {
-  "checksum": "5447f91bedcb3fcfbcdbb42e6b5866fb",
-  "room": {
-    "id": 648,
-    "title": [
-      "[Sylvarraend Road]"
-    ],
-    "description": [
-      "A large granite boulder, apparently fallen from the mountain's craggy cliffs in some distant age, lies beside the cobblestoned road.  Surrounded by a thick stand of monir trees, the boulder provides a convenient resting place for travellers, and a brief respite from the rigors of the journey."
-    ],
-    "paths": [
-      "Obvious paths: southeast, northwest"
-    ],
-    "location": "Sylvarraend Road",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "647": "northwest",
-      "649": "southeast",
-      "1836": "climb boulder"
-    },
-    "timeto": {
-      "647": 0.2,
-      "649": 0.2,
-      "1836": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      13049004
-    ],
-    "image": "en-sylvarraend-1264234799.png",
-    "image_coords": [
-      258,
-      507,
-      268,
-      517
-    ]
-  }
+  "id": 648,
+  "title": [
+    "[Sylvarraend Road]"
+  ],
+  "description": [
+    "A large granite boulder, apparently fallen from the mountain's craggy cliffs in some distant age, lies beside the cobblestoned road.  Surrounded by a thick stand of monir trees, the boulder provides a convenient resting place for travellers, and a brief respite from the rigors of the journey."
+  ],
+  "paths": [
+    "Obvious paths: southeast, northwest"
+  ],
+  "location": "Sylvarraend Road",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "647": "northwest",
+    "649": "southeast",
+    "1836": "climb boulder"
+  },
+  "timeto": {
+    "647": 0.2,
+    "649": 0.2,
+    "1836": 0.2
+  },
+  "image": "en-sylvarraend-1264234799.png",
+  "image_coords": [
+    258,
+    507,
+    268,
+    517
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    13049004
+  ]
 }

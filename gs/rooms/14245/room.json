@@ -1,34 +1,31 @@
 {
-  "checksum": "3a99beb5fc8a64c7f4ee23bb326e76bd",
-  "room": {
-    "id": 14245,
-    "title": [
-      "[Anodheles Plaza, Font of Purity]"
-    ],
-    "description": [
-      "The watchful eyes of a heroic crowned figure stare down from above, casting their gaze upon a tiered fountain fashioned in the shape of a rearing dragon.  Beyond the statue, a golden stairway marches up a steep incline to the dais.  Incised crowns adorn the ashen marble tiles of the floor."
-    ],
-    "paths": [
-      "Obvious exits: southeast, southwest"
-    ],
-    "location": "the town of Solhaven",
-    "wayto": {
-      "14117": "go stairway",
-      "14240": "southwest",
-      "14243": "southeast"
-    },
-    "timeto": {
-      "14117": 0.2,
-      "14240": 0.2,
-      "14243": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "no forageables",
-      "meta:forage-sensed:day:2022-11"
-    ],
-    "uid": [
-      4749509
-    ]
-  }
+  "id": 14245,
+  "title": [
+    "[Anodheles Plaza, Font of Purity]"
+  ],
+  "description": [
+    "The watchful eyes of a heroic crowned figure stare down from above, casting their gaze upon a tiered fountain fashioned in the shape of a rearing dragon.  Beyond the statue, a golden stairway marches up a steep incline to the dais.  Incised crowns adorn the ashen marble tiles of the floor."
+  ],
+  "paths": [
+    "Obvious exits: southeast, southwest"
+  ],
+  "location": "the town of Solhaven",
+  "wayto": {
+    "14117": "go stairway",
+    "14240": "southwest",
+    "14243": "southeast"
+  },
+  "timeto": {
+    "14117": 0.2,
+    "14240": 0.2,
+    "14243": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    4749509
+  ]
 }

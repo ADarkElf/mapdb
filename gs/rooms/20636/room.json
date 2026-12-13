@@ -1,54 +1,51 @@
 {
-  "checksum": "a68c0e74846bcc9086fda04eb03d2b7a",
-  "room": {
-    "id": 20636,
-    "title": [
-      "[Wehnimer's, Burrow Way]"
-    ],
-    "description": [
-      "The faded light of nearby sconces causes a number of cobwebs among the rafters to shimmer slightly.  Trapped among the silk, a tiny black bug squirms uselessly to try to avoid the shared fate of the insect husks next to it."
-    ],
-    "paths": [
-      "Obvious exits: east, northwest"
-    ],
-    "location": "the town of Wehnimer's Landing",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "20635": "northwest",
-      "20637": "east",
-      "20643": "/rooms/20636/wayto/stringproc-20643.rb"
-    },
-    "timeto": {
-      "20635": 0.2,
-      "20637": 0.2,
-      "20643": 0.2
-    },
-    "tags": [
-      "soft white mushroom",
-      "withered black mushroom",
-      "daggerstalk mushroom",
-      "flathead mushroom",
-      "genkew mushroom",
-      "blue trafel mushroom",
-      "cave moss",
-      "pepperthorn root",
-      "murdroot",
-      "ironfern root",
-      "bolmara lichen",
-      "wingstem root",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2025-02"
-    ],
-    "uid": [
-      336705
-    ],
-    "image": "wl-burrow_way-1616121316.png",
-    "image_coords": [
-      904,
-      448,
-      940,
-      485
-    ]
-  }
+  "id": 20636,
+  "title": [
+    "[Wehnimer's, Burrow Way]"
+  ],
+  "description": [
+    "The faded light of nearby sconces causes a number of cobwebs among the rafters to shimmer slightly.  Trapped among the silk, a tiny black bug squirms uselessly to try to avoid the shared fate of the insect husks next to it."
+  ],
+  "paths": [
+    "Obvious exits: east, northwest"
+  ],
+  "location": "the town of Wehnimer's Landing",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "20635": "northwest",
+    "20637": "east",
+    "20643": "/rooms/20636/wayto/stringproc-20643.rb"
+  },
+  "timeto": {
+    "20635": 0.2,
+    "20637": 0.2,
+    "20643": 0.2
+  },
+  "image": "wl-burrow_way-1616121316.png",
+  "image_coords": [
+    904,
+    448,
+    940,
+    485
+  ],
+  "tags": [
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "cave moss",
+    "daggerstalk mushroom",
+    "flathead mushroom",
+    "genkew mushroom",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "murdroot",
+    "pepperthorn root",
+    "soft white mushroom",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    336705
+  ]
 }

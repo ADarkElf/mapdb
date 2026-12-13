@@ -1,44 +1,41 @@
 {
-  "checksum": "3306e5aaa26af3ce734929ea71e5107f",
-  "room": {
-    "id": 21073,
-    "title": [
-      "[Alhan'naht River, Jungle Pass]"
-    ],
-    "description": [
-      "Careening into the eastern banks, the river rises high against the smooth granite wall that causes it to bend to the south.  Mangroves and banyan trees clog the western rise, their verdant leaves creating deep shadows throughout the passage."
-    ],
-    "paths": [
-      "Obvious paths: south, northwest"
-    ],
-    "location": "Mist Harbor",
-    "climate": "freshwater",
-    "terrain": "riparian",
-    "wayto": {
-      "21072": "/rooms/21073/wayto/stringproc-21072.rb",
-      "21074": "/rooms/21073/wayto/stringproc-21074.rb"
-    },
-    "timeto": {
-      "21072": 2,
-      "21074": 2
-    },
-    "tags": [
-      "stalk of cattail",
-      "murdroot",
-      "meta:forage-sensed",
-      "wavepetal blossom",
-      "sunburst blossom",
-      "meta:forage-sensed:day:2024-05"
-    ],
-    "uid": [
-      3217012
-    ],
-    "image": "ifw-wilds-1368242816.png",
-    "image_coords": [
-      1659,
-      2320,
-      1679,
-      2341
-    ]
-  }
+  "id": 21073,
+  "title": [
+    "[Alhan'naht River, Jungle Pass]"
+  ],
+  "description": [
+    "Careening into the eastern banks, the river rises high against the smooth granite wall that causes it to bend to the south.  Mangroves and banyan trees clog the western rise, their verdant leaves creating deep shadows throughout the passage."
+  ],
+  "paths": [
+    "Obvious paths: south, northwest"
+  ],
+  "location": "Mist Harbor",
+  "climate": "freshwater",
+  "terrain": "riparian",
+  "wayto": {
+    "21072": "/rooms/21073/wayto/stringproc-21072.rb",
+    "21074": "/rooms/21073/wayto/stringproc-21074.rb"
+  },
+  "timeto": {
+    "21072": 2,
+    "21074": 2
+  },
+  "image": "ifw-wilds-1368242816.png",
+  "image_coords": [
+    1659,
+    2320,
+    1679,
+    2341
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2024-05",
+    "murdroot",
+    "stalk of cattail",
+    "sunburst blossom",
+    "wavepetal blossom"
+  ],
+  "uid": [
+    3217012
+  ]
 }

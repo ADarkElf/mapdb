@@ -1,38 +1,35 @@
 {
-  "checksum": "5d2a46556bce3415fdeb64b5997b3a98",
-  "room": {
-    "id": 128,
-    "title": [
-      "[Temple Wyneb, Calvaria]"
-    ],
-    "description": [
-      "Huge blocks of stone must have been removed from the walls here to create so vast an opening.  Undoubtedly years of work went into this construction, which is now host to nothing but slumbering colonies of bats.  You cannot help but appreciate the defensive value of these dark tunnels and wonder what dangers still remain."
-    ],
-    "paths": [
-      "Obvious exits: northeast, southwest"
-    ],
-    "location": "Temple Wyneb",
-    "wayto": {
-      "127": "southwest",
-      "129": "northeast"
-    },
-    "timeto": {
-      "127": 0.2,
-      "129": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      13300014
-    ],
-    "image": "en-skull-1264234799.png",
-    "image_coords": [
-      798,
-      684,
-      808,
-      694
-    ]
-  }
+  "id": 128,
+  "title": [
+    "[Temple Wyneb, Calvaria]"
+  ],
+  "description": [
+    "Huge blocks of stone must have been removed from the walls here to create so vast an opening.  Undoubtedly years of work went into this construction, which is now host to nothing but slumbering colonies of bats.  You cannot help but appreciate the defensive value of these dark tunnels and wonder what dangers still remain."
+  ],
+  "paths": [
+    "Obvious exits: northeast, southwest"
+  ],
+  "location": "Temple Wyneb",
+  "wayto": {
+    "127": "southwest",
+    "129": "northeast"
+  },
+  "timeto": {
+    "127": 0.2,
+    "129": 0.2
+  },
+  "image": "en-skull-1264234799.png",
+  "image_coords": [
+    798,
+    684,
+    808,
+    694
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    13300014
+  ]
 }

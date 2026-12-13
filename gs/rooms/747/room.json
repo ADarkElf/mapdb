@@ -1,39 +1,36 @@
 {
-  "checksum": "b2489595041c79abace077471c5ebf67",
-  "room": {
-    "id": 747,
-    "title": [
-      "[Hall of Patrons, Alcove]"
-    ],
-    "description": [
-      "This small alcove is really just the end of the corridor, partitioned off by the silk screen panel.  Three brightly burning candles sit atop tall brass candleholders, the center one being slightly taller than those on either side.  A small shelf on the wall holds a number of tapers."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Ta'Illistim",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "746": "go panel"
-    },
-    "timeto": {
-      "746": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      13109005
-    ],
-    "image": "en-ta_illistim_buildings.png",
-    "image_coords": [
-      727,
-      2017,
-      785,
-      2068
-    ]
-  }
+  "id": 747,
+  "title": [
+    "[Hall of Patrons, Alcove]"
+  ],
+  "description": [
+    "This small alcove is really just the end of the corridor, partitioned off by the silk screen panel.  Three brightly burning candles sit atop tall brass candleholders, the center one being slightly taller than those on either side.  A small shelf on the wall holds a number of tapers."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Ta'Illistim",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "746": "go panel"
+  },
+  "timeto": {
+    "746": 0.2
+  },
+  "image": "en-ta_illistim_buildings.png",
+  "image_coords": [
+    727,
+    2017,
+    785,
+    2068
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    13109005
+  ]
 }

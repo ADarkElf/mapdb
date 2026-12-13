@@ -1,40 +1,37 @@
 {
-  "checksum": "1c1055421d9156cce6544e718ae5ab85",
-  "room": {
-    "id": 30733,
-    "title": [
-      "[Warehouse, First Floor]"
-    ],
-    "description": [
-      "Boxes bearing stamps from virtually everywhere are stacked to dangerous heights in a seemingly haphazard manner.  The boxes have been pushed aside here, making room to proceed both north and south.  To the east, a curtain occludes a small alcove."
-    ],
-    "paths": [
-      "Obvious exits: north, south"
-    ],
-    "location": "Solhaven",
-    "wayto": {
-      "5412": "north",
-      "26723": "go opening",
-      "30732": "south"
-    },
-    "timeto": {
-      "5412": 0.2,
-      "26723": 240,
-      "30732": 0.2
-    },
-    "tags": [
-      "publiclockers",
-      "public locker"
-    ],
-    "uid": [
-      4219338
-    ],
-    "image": "vo-warehouse_lockers-1485119080.png",
-    "image_coords": [
-      584,
-      1083,
-      686,
-      1134
-    ]
-  }
+  "id": 30733,
+  "title": [
+    "[Warehouse, First Floor]"
+  ],
+  "description": [
+    "Boxes bearing stamps from virtually everywhere are stacked to dangerous heights in a seemingly haphazard manner.  The boxes have been pushed aside here, making room to proceed both north and south.  To the east, a curtain occludes a small alcove."
+  ],
+  "paths": [
+    "Obvious exits: north, south"
+  ],
+  "location": "Solhaven",
+  "wayto": {
+    "5412": "north",
+    "26723": "go opening",
+    "30732": "south"
+  },
+  "timeto": {
+    "5412": 0.2,
+    "26723": 240,
+    "30732": 0.2
+  },
+  "image": "vo-warehouse_lockers-1485119080.png",
+  "image_coords": [
+    584,
+    1083,
+    686,
+    1134
+  ],
+  "tags": [
+    "public locker",
+    "publiclockers"
+  ],
+  "uid": [
+    4219338
+  ]
 }

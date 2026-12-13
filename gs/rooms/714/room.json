@@ -1,46 +1,43 @@
 {
-  "checksum": "4e22f9e5c798e87cc5fa7e36902f9066",
-  "room": {
-    "id": 714,
-    "title": [
-      "[Ta'Illistim, BriarStone Wey]",
-      "[Ta'Illistim, Vaeshean Wey]"
-    ],
-    "description": [
-      "The high city wall is unbroken save for the small postern gate.  Atop the wall, the sapphire and silver pennants of House Illistim shimmer in the moonlight.  The thick ironwork gate is closely guarded by several of the city guard, each watching viligantly the comings and goings of citizenry and travellers.",
-      "The high city wall is unbroken save for the small postern gate.  Atop the wall, the sapphire and silver pennants of House Illistim flutter in the breeze.  The thick ironwork gate is closely guarded by several of the city guard, each watching viligantly the comings and goings of citizenry and travellers.",
-      "The high city wall is unbroken save for the postern gate, an arch of heavy blocks with a marble keystone and latticework portcullis.  Atop the wall, the sapphire and silver pennants of House Illistim stand out against the night sky.  The cobblestones around the passage are worn smooth and slick.",
-      "The high city wall is unbroken save for the postern gate, an arch of heavy blocks with a marble keystone and latticework portcullis.  Atop the wall, the sapphire and silver pennants of House Illistim flutter in the breeze.  The cobblestones around the passage are worn smooth and slick."
-    ],
-    "paths": [
-      "Obvious paths: east"
-    ],
-    "location": "Ta'Illistim",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "161": "east",
-      "751": "go gate"
-    },
-    "timeto": {
-      "161": 0.2,
-      "751": 0.2
-    },
-    "tags": [
-      "advguard",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      13101009
-    ],
-    "image": "en-ta_illistim-new.jpg",
-    "image_coords": [
-      193,
-      545,
-      217,
-      566
-    ]
-  }
+  "id": 714,
+  "title": [
+    "[Ta'Illistim, BriarStone Wey]",
+    "[Ta'Illistim, Vaeshean Wey]"
+  ],
+  "description": [
+    "The high city wall is unbroken save for the small postern gate.  Atop the wall, the sapphire and silver pennants of House Illistim shimmer in the moonlight.  The thick ironwork gate is closely guarded by several of the city guard, each watching viligantly the comings and goings of citizenry and travellers.",
+    "The high city wall is unbroken save for the small postern gate.  Atop the wall, the sapphire and silver pennants of House Illistim flutter in the breeze.  The thick ironwork gate is closely guarded by several of the city guard, each watching viligantly the comings and goings of citizenry and travellers.",
+    "The high city wall is unbroken save for the postern gate, an arch of heavy blocks with a marble keystone and latticework portcullis.  Atop the wall, the sapphire and silver pennants of House Illistim stand out against the night sky.  The cobblestones around the passage are worn smooth and slick.",
+    "The high city wall is unbroken save for the postern gate, an arch of heavy blocks with a marble keystone and latticework portcullis.  Atop the wall, the sapphire and silver pennants of House Illistim flutter in the breeze.  The cobblestones around the passage are worn smooth and slick."
+  ],
+  "paths": [
+    "Obvious paths: east"
+  ],
+  "location": "Ta'Illistim",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "161": "east",
+    "751": "go gate"
+  },
+  "timeto": {
+    "161": 0.2,
+    "751": 0.2
+  },
+  "image": "en-ta_illistim-new.jpg",
+  "image_coords": [
+    193,
+    545,
+    217,
+    566
+  ],
+  "tags": [
+    "advguard",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    13101009
+  ]
 }

@@ -1,49 +1,46 @@
 {
-  "checksum": "97d469b3d4eed614eaa3056869e184dc",
-  "room": {
-    "id": 18870,
-    "title": [
-      "[Twilight, Lower Environs]"
-    ],
-    "description": [
-      "Illuminated by eight freestanding copper fire pits, these environs are meticulously clean and dry.  Light from the pits dances about the area, providing a warm, almost cheerful, glow.  The faint sound of flowing water echoes through the cavern, although no obvious source exists.  Carved into the bedrock are numerous chambers, many carefully fitted with secure frames and doors for privacy.  In the center of the cavern, a wide column rises up to the ceiling and beyond, a spiral staircase carved into its bulk."
-    ],
-    "paths": [
-      "Obvious exits: up"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "8623": "/rooms/18870/wayto/stringproc-8623.rb",
-      "18861": "up",
-      "18871": "go polished door",
-      "18872": "go cherrywood door",
-      "18873": "go granite door",
-      "18874": "go ironwood door",
-      "24575": "go hidden opening",
-      "33226": "go cedar door"
-    },
-    "timeto": {
-      "8623": 0.2,
-      "18861": 0.2,
-      "18871": 0.2,
-      "18872": 0.2,
-      "18873": 0.2,
-      "18874": 0.2,
-      "24575": 0.2,
-      "33226": 0.2
-    },
-    "tags": [
-      "meta:che:Twilight Hall"
-    ],
-    "uid": [
-      108410
-    ],
-    "image": "wl-twilight_hall.jpg",
-    "image_coords": [
-      992,
-      441,
-      1077,
-      498
-    ]
-  }
+  "id": 18870,
+  "title": [
+    "[Twilight, Lower Environs]"
+  ],
+  "description": [
+    "Illuminated by eight freestanding copper fire pits, these environs are meticulously clean and dry.  Light from the pits dances about the area, providing a warm, almost cheerful, glow.  The faint sound of flowing water echoes through the cavern, although no obvious source exists.  Carved into the bedrock are numerous chambers, many carefully fitted with secure frames and doors for privacy.  In the center of the cavern, a wide column rises up to the ceiling and beyond, a spiral staircase carved into its bulk."
+  ],
+  "paths": [
+    "Obvious exits: up"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "8623": "/rooms/18870/wayto/stringproc-8623.rb",
+    "18861": "up",
+    "18871": "go polished door",
+    "18872": "go cherrywood door",
+    "18873": "go granite door",
+    "18874": "go ironwood door",
+    "24575": "go hidden opening",
+    "33226": "go cedar door"
+  },
+  "timeto": {
+    "8623": 0.2,
+    "18861": 0.2,
+    "18871": 0.2,
+    "18872": 0.2,
+    "18873": 0.2,
+    "18874": 0.2,
+    "24575": 0.2,
+    "33226": 0.2
+  },
+  "image": "wl-twilight_hall.jpg",
+  "image_coords": [
+    992,
+    441,
+    1077,
+    498
+  ],
+  "tags": [
+    "meta:che:Twilight Hall"
+  ],
+  "uid": [
+    108410
+  ]
 }

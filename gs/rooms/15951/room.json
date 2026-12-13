@@ -1,42 +1,39 @@
 {
-  "checksum": "112720c9302d69042e8d37a29e6cbb6c",
-  "room": {
-    "id": 15951,
-    "title": [
-      "[Paupers, Vault]"
-    ],
-    "description": [
-      "Light from several torches flickers over silver sconces fastened to the walls.  Legend has it that this heavily carpeted, soundproofed vault once successfully protected a king's ransom from an attempted siege by rampaging barbarians.  Few have attempted to breach the security of the members' steel-reinforced storage lockers in modern times, for tales of the consequences abound and are not for the faint of heart."
-    ],
-    "paths": [
-      "Obvious exits: north, east, south"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "7989": "east",
-      "15952": "south",
-      "24055": "north",
-      "26918": "go curtained opening"
-    },
-    "timeto": {
-      "7989": 0.2,
-      "15952": 0.2,
-      "24055": 0.2,
-      "26918": 0.2
-    },
-    "tags": [
-      "meta:che:House of Paupers",
-      "meta:che:paupers:entrance_locker"
-    ],
-    "uid": [
-      104405
-    ],
-    "image": "wl-house_paupers.jpg",
-    "image_coords": [
-      623,
-      662,
-      706,
-      714
-    ]
-  }
+  "id": 15951,
+  "title": [
+    "[Paupers, Vault]"
+  ],
+  "description": [
+    "Light from several torches flickers over silver sconces fastened to the walls.  Legend has it that this heavily carpeted, soundproofed vault once successfully protected a king's ransom from an attempted siege by rampaging barbarians.  Few have attempted to breach the security of the members' steel-reinforced storage lockers in modern times, for tales of the consequences abound and are not for the faint of heart."
+  ],
+  "paths": [
+    "Obvious exits: north, east, south"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "7989": "east",
+    "15952": "south",
+    "24055": "north",
+    "26918": "go curtained opening"
+  },
+  "timeto": {
+    "7989": 0.2,
+    "15952": 0.2,
+    "24055": 0.2,
+    "26918": 0.2
+  },
+  "image": "wl-house_paupers.jpg",
+  "image_coords": [
+    623,
+    662,
+    706,
+    714
+  ],
+  "tags": [
+    "meta:che:House of Paupers",
+    "meta:che:paupers:entrance_locker"
+  ],
+  "uid": [
+    104405
+  ]
 }

@@ -1,41 +1,38 @@
 {
-  "checksum": "a59d084fe14415b3657083c227c36539",
-  "room": {
-    "id": 5128,
-    "title": [
-      "[Vornavian Coast, Caverns]"
-    ],
-    "description": [
-      "A natural cavern has been worn into the cliff face by the constant pounding of the surf.  Jagged rocks surround the entrance to the cavern, but the floor inside is sandy and dry.  The crashing waves can be heard just outside, but none of the waves manage to enter the cavern."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "the Vornavian Coast",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "5127": "go path",
-      "5129": "go cavern"
-    },
-    "timeto": {
-      "5127": 0.2,
-      "5129": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "murdroot",
-      "meta:forage-sensed:day:2023-02"
-    ],
-    "uid": [
-      4202161
-    ],
-    "image": "vo-north_beach-1264234799.png",
-    "image_coords": [
-      102,
-      1023,
-      112,
-      1033
-    ]
-  }
+  "id": 5128,
+  "title": [
+    "[Vornavian Coast, Caverns]"
+  ],
+  "description": [
+    "A natural cavern has been worn into the cliff face by the constant pounding of the surf.  Jagged rocks surround the entrance to the cavern, but the floor inside is sandy and dry.  The crashing waves can be heard just outside, but none of the waves manage to enter the cavern."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "the Vornavian Coast",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "5127": "go path",
+    "5129": "go cavern"
+  },
+  "timeto": {
+    "5127": 0.2,
+    "5129": 0.2
+  },
+  "image": "vo-north_beach-1264234799.png",
+  "image_coords": [
+    102,
+    1023,
+    112,
+    1033
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "murdroot"
+  ],
+  "uid": [
+    4202161
+  ]
 }

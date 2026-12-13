@@ -1,34 +1,31 @@
 {
-  "checksum": "7442a205592d24aaf3f1a688c6700f80",
-  "room": {
-    "id": 27634,
-    "title": [
-      "[Annex, Silvergate Inn Lobby]"
-    ],
-    "description": [
-      "Simple, but elegant, the teakwood flooring of this room is polished to a lustrous sheen.  A silver velvet pennant edged with green hangs near a heavy, white muslin curtain."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Mist Harbor",
-    "wayto": {
-      "12296": "/rooms/27634/wayto/stringproc-12296.rb",
-      "29573": "go emerald curtain",
-      "36010": "go white curtain"
-    },
-    "timeto": {
-      "12296": 0.2,
-      "29573": 0.2,
-      "36010": 0.2
-    },
-    "tags": [
-      "meta:locker annex:Silvergate Inn",
-      "meta:che:silvergate_inn:entrance_locker",
-      "meta:che:silvergate_inn:entrance_annex"
-    ],
-    "uid": [
-      3215111
-    ]
-  }
+  "id": 27634,
+  "title": [
+    "[Annex, Silvergate Inn Lobby]"
+  ],
+  "description": [
+    "Simple, but elegant, the teakwood flooring of this room is polished to a lustrous sheen.  A silver velvet pennant edged with green hangs near a heavy, white muslin curtain."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Mist Harbor",
+  "wayto": {
+    "12296": "/rooms/27634/wayto/stringproc-12296.rb",
+    "29573": "go emerald curtain",
+    "36010": "go white curtain"
+  },
+  "timeto": {
+    "12296": 0.2,
+    "29573": 0.2,
+    "36010": 0.2
+  },
+  "tags": [
+    "meta:che:silvergate_inn:entrance_annex",
+    "meta:che:silvergate_inn:entrance_locker",
+    "meta:locker annex:Silvergate Inn"
+  ],
+  "uid": [
+    3215111
+  ]
 }

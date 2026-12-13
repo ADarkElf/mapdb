@@ -1,44 +1,41 @@
 {
-  "checksum": "88b674e8a77dffb9ab97d57227e0c97a",
-  "room": {
-    "id": 12690,
-    "title": [
-      "[Ruined Temple, Second Floor]"
-    ],
-    "description": [
-      "The remains of a large mosaic remain inset into sections of the wall, including portions that have deteriorated and fallen to the north, blocking access.  An elaborately carved stone causeway descends to the west, forming a stable path to the balcony below."
-    ],
-    "paths": [
-      "Obvious exits: northeast, east, south"
-    ],
-    "location": "the Ruined Temple",
-    "wayto": {
-      "12684": "east",
-      "12685": "northeast",
-      "12689": "south",
-      "12701": "go causeway"
-    },
-    "timeto": {
-      "12684": 0.2,
-      "12685": 0.2,
-      "12689": 0.2,
-      "12701": 0.2
-    },
-    "tags": [
-      "fire lily",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2026-01",
-      "meta:splashy"
-    ],
-    "uid": [
-      3031104
-    ],
-    "image": "ti-nelemar-1262373036.png",
-    "image_coords": [
-      878,
-      438,
-      914,
-      474
-    ]
-  }
+  "id": 12690,
+  "title": [
+    "[Ruined Temple, Second Floor]"
+  ],
+  "description": [
+    "The remains of a large mosaic remain inset into sections of the wall, including portions that have deteriorated and fallen to the north, blocking access.  An elaborately carved stone causeway descends to the west, forming a stable path to the balcony below."
+  ],
+  "paths": [
+    "Obvious exits: northeast, east, south"
+  ],
+  "location": "the Ruined Temple",
+  "wayto": {
+    "12684": "east",
+    "12685": "northeast",
+    "12689": "south",
+    "12701": "go causeway"
+  },
+  "timeto": {
+    "12684": 0.2,
+    "12685": 0.2,
+    "12689": 0.2,
+    "12701": 0.2
+  },
+  "image": "ti-nelemar-1262373036.png",
+  "image_coords": [
+    878,
+    438,
+    914,
+    474
+  ],
+  "tags": [
+    "fire lily",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2026-01",
+    "meta:splashy"
+  ],
+  "uid": [
+    3031104
+  ]
 }

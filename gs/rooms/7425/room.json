@@ -1,44 +1,41 @@
 {
-  "checksum": "a6d9268912ee7f7cbddd25bcba55053d",
-  "room": {
-    "id": 7425,
-    "title": [
-      "[Mine Tunnels]"
-    ],
-    "description": [
-      "Dust, dirt, and mud... the tunnel grows more and more monotonous with every step.  The only saving grace of this unremarkable tunnel is that it continues both north and south."
-    ],
-    "paths": [
-      "Obvious exits: north, south"
-    ],
-    "location": "the Shadow Valley",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "7424": "north",
-      "7426": "south"
-    },
-    "timeto": {
-      "7424": 0.2,
-      "7426": 0.2
-    },
-    "tags": [
-      "cave moss",
-      "blackgrove root",
-      "shadowlace moss",
-      "meta:forage-sensed",
-      "blue moss",
-      "meta:forage-sensed:day:2023-02"
-    ],
-    "uid": [
-      2158021
-    ],
-    "image": "wl-graveyard-1264234799.png",
-    "image_coords": [
-      1178,
-      136,
-      1186,
-      144
-    ]
-  }
+  "id": 7425,
+  "title": [
+    "[Mine Tunnels]"
+  ],
+  "description": [
+    "Dust, dirt, and mud... the tunnel grows more and more monotonous with every step.  The only saving grace of this unremarkable tunnel is that it continues both north and south."
+  ],
+  "paths": [
+    "Obvious exits: north, south"
+  ],
+  "location": "the Shadow Valley",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "7424": "north",
+    "7426": "south"
+  },
+  "timeto": {
+    "7424": 0.2,
+    "7426": 0.2
+  },
+  "image": "wl-graveyard-1264234799.png",
+  "image_coords": [
+    1178,
+    136,
+    1186,
+    144
+  ],
+  "tags": [
+    "blackgrove root",
+    "blue moss",
+    "cave moss",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "shadowlace moss"
+  ],
+  "uid": [
+    2158021
+  ]
 }

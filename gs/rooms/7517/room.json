@@ -1,41 +1,38 @@
 {
-  "checksum": "372117c39bcb197dc27881f3095adcbd",
-  "room": {
-    "id": 7517,
-    "title": [
-      "[Catacombs, Dank Cellar]"
-    ],
-    "description": [
-      "A few brown sewer rats dart across the floor and scurry north, in the direction of the odor of spoiled food and ancient cooking grease.  In a far bleak corner stands a filthy cot, a heap of dirty laundry piled high at its foot.  Anchored into the southern wall is a ladder, which disappears into the total darkness that obscures the vaulted ceiling."
-    ],
-    "paths": [
-      "Obvious exits: north"
-    ],
-    "location": "the catacombs",
-    "wayto": {
-      "7516": "go hole",
-      "7518": "north",
-      "8686": "/rooms/7517/wayto/stringproc-8686.rb"
-    },
-    "timeto": {
-      "7516": 0.2,
-      "7518": 0.2,
-      "8686": 15
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      46016
-    ],
-    "image": "wl-catacombs-1264234799.png",
-    "image_coords": [
-      661,
-      989,
-      671,
-      999
-    ]
-  }
+  "id": 7517,
+  "title": [
+    "[Catacombs, Dank Cellar]"
+  ],
+  "description": [
+    "A few brown sewer rats dart across the floor and scurry north, in the direction of the odor of spoiled food and ancient cooking grease.  In a far bleak corner stands a filthy cot, a heap of dirty laundry piled high at its foot.  Anchored into the southern wall is a ladder, which disappears into the total darkness that obscures the vaulted ceiling."
+  ],
+  "paths": [
+    "Obvious exits: north"
+  ],
+  "location": "the catacombs",
+  "wayto": {
+    "7516": "go hole",
+    "7518": "north",
+    "8686": "/rooms/7517/wayto/stringproc-8686.rb"
+  },
+  "timeto": {
+    "7516": 0.2,
+    "7518": 0.2,
+    "8686": 15
+  },
+  "image": "wl-catacombs-1264234799.png",
+  "image_coords": [
+    661,
+    989,
+    671,
+    999
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    46016
+  ]
 }

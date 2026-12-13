@@ -1,38 +1,35 @@
 {
-  "checksum": "593b76c4bd1f06156c849567c3340858",
-  "room": {
-    "id": 2549,
-    "title": [
-      "[Glatoph, Icy Passage]"
-    ],
-    "description": [
-      "The passage opens up into a large cavernous area with the stream running through the middle.  Icy stalactites hang all around you as you carefully walk through this forest of ice."
-    ],
-    "paths": [
-      "Obvious exits: north, south"
-    ],
-    "location": "the Icemule Trail",
-    "wayto": {
-      "2548": "north",
-      "2550": "south"
-    },
-    "timeto": {
-      "2548": 0.2,
-      "2550": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4044009
-    ],
-    "image": "imt-trail-1264234799.png",
-    "image_coords": [
-      729,
-      750,
-      739,
-      760
-    ]
-  }
+  "id": 2549,
+  "title": [
+    "[Glatoph, Icy Passage]"
+  ],
+  "description": [
+    "The passage opens up into a large cavernous area with the stream running through the middle.  Icy stalactites hang all around you as you carefully walk through this forest of ice."
+  ],
+  "paths": [
+    "Obvious exits: north, south"
+  ],
+  "location": "the Icemule Trail",
+  "wayto": {
+    "2548": "north",
+    "2550": "south"
+  },
+  "timeto": {
+    "2548": 0.2,
+    "2550": 0.2
+  },
+  "image": "imt-trail-1264234799.png",
+  "image_coords": [
+    729,
+    750,
+    739,
+    760
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    4044009
+  ]
 }

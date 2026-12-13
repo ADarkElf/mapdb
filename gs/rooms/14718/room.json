@@ -1,32 +1,29 @@
 {
-  "checksum": "2786fc43bb04ad36fddb0d497c46c493",
-  "room": {
-    "id": 14718,
-    "title": [
-      "[Outer Courtyard]"
-    ],
-    "description": [
-      "This raised stone plateau offers a panoramic view of the wilds of Teras Isle.  The Eye of V'Tull stands sentry over the trees of Greymist, the Fhorian Village, and the gates of the town of Kharam Dzu proper.  A round steel hatch leads down through the stone floor."
-    ],
-    "paths": [
-      "Obvious paths: none"
-    ],
-    "location": "the Guardians of Sunfist outpost",
-    "climate": "arid, temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "14711": "/rooms/14718/wayto/stringproc-14711.rb"
-    },
-    "timeto": {
-      "14711": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2023-01"
-    ],
-    "uid": [
-      563003
-    ]
-  }
+  "id": 14718,
+  "title": [
+    "[Outer Courtyard]"
+  ],
+  "description": [
+    "This raised stone plateau offers a panoramic view of the wilds of Teras Isle.  The Eye of V'Tull stands sentry over the trees of Greymist, the Fhorian Village, and the gates of the town of Kharam Dzu proper.  A round steel hatch leads down through the stone floor."
+  ],
+  "paths": [
+    "Obvious paths: none"
+  ],
+  "location": "the Guardians of Sunfist outpost",
+  "climate": "arid, temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "14711": "/rooms/14718/wayto/stringproc-14711.rb"
+  },
+  "timeto": {
+    "14711": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    563003
+  ]
 }

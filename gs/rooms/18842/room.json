@@ -1,58 +1,55 @@
 {
-  "checksum": "dcf55b9bb57a4875cf1b1139f9e35399",
-  "room": {
-    "id": 18842,
-    "title": [
-      "[Mistydeep, South of Ravelin]"
-    ],
-    "description": [
-      "Silent and inscrutable, the river stretches languorously in all directions.  A packet boat appears, its crew bustling efficiently across its decks, carrying goods and passengers along the watery causeway.  Overhead, an eagle soars with wings outstretched and eyes intent on the area below, perhaps in search of a future meal.  The current pulls gently to the southeast, but seems in no hurry to get there."
-    ],
-    "paths": [
-      "Obvious paths: north, east, southeast, south, west, northwest, down"
-    ],
-    "location": "the northern reaches of the Mistydeep River",
-    "climate": "freshwater",
-    "terrain": "riparian",
-    "wayto": {
-      "13966": "/rooms/18842/wayto/stringproc-13966.rb",
-      "18841": "/rooms/18842/wayto/stringproc-18841.rb",
-      "25617": "/rooms/18842/wayto/stringproc-25617.rb",
-      "25618": "/rooms/18842/wayto/stringproc-25618.rb",
-      "25619": "/rooms/18842/wayto/stringproc-25619.rb",
-      "25638": "/rooms/18842/wayto/stringproc-25638.rb",
-      "30507": "swim down"
-    },
-    "timeto": {
-      "13966": "/rooms/18842/timeto/stringproc-13966.rb",
-      "18841": "/rooms/18842/timeto/stringproc-18841.rb",
-      "25617": "/rooms/18842/timeto/stringproc-25617.rb",
-      "25618": "/rooms/18842/timeto/stringproc-25618.rb",
-      "25619": "/rooms/18842/timeto/stringproc-25619.rb",
-      "25638": "/rooms/18842/timeto/stringproc-25638.rb",
-      "30507": "/rooms/18842/timeto/stringproc-30507.rb"
-    },
-    "tags": [
-      "aloeas stem",
-      "wild gooseberry",
-      "water chestnut",
-      "stalk of cattail",
-      "wood violet",
-      "murdroot",
-      "wavepetal blossom",
-      "orchil lichen",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2024-05"
-    ],
-    "uid": [
-      14117012
-    ],
-    "image": "en-ravelin.png",
-    "image_coords": [
-      1162,
-      731,
-      1181,
-      750
-    ]
-  }
+  "id": 18842,
+  "title": [
+    "[Mistydeep, South of Ravelin]"
+  ],
+  "description": [
+    "Silent and inscrutable, the river stretches languorously in all directions.  A packet boat appears, its crew bustling efficiently across its decks, carrying goods and passengers along the watery causeway.  Overhead, an eagle soars with wings outstretched and eyes intent on the area below, perhaps in search of a future meal.  The current pulls gently to the southeast, but seems in no hurry to get there."
+  ],
+  "paths": [
+    "Obvious paths: north, east, southeast, south, west, northwest, down"
+  ],
+  "location": "the northern reaches of the Mistydeep River",
+  "climate": "freshwater",
+  "terrain": "riparian",
+  "wayto": {
+    "13966": "/rooms/18842/wayto/stringproc-13966.rb",
+    "18841": "/rooms/18842/wayto/stringproc-18841.rb",
+    "25617": "/rooms/18842/wayto/stringproc-25617.rb",
+    "25618": "/rooms/18842/wayto/stringproc-25618.rb",
+    "25619": "/rooms/18842/wayto/stringproc-25619.rb",
+    "25638": "/rooms/18842/wayto/stringproc-25638.rb",
+    "30507": "swim down"
+  },
+  "timeto": {
+    "13966": "/rooms/18842/timeto/stringproc-13966.rb",
+    "18841": "/rooms/18842/timeto/stringproc-18841.rb",
+    "25617": "/rooms/18842/timeto/stringproc-25617.rb",
+    "25618": "/rooms/18842/timeto/stringproc-25618.rb",
+    "25619": "/rooms/18842/timeto/stringproc-25619.rb",
+    "25638": "/rooms/18842/timeto/stringproc-25638.rb",
+    "30507": "/rooms/18842/timeto/stringproc-30507.rb"
+  },
+  "image": "en-ravelin.png",
+  "image_coords": [
+    1162,
+    731,
+    1181,
+    750
+  ],
+  "tags": [
+    "aloeas stem",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2024-05",
+    "murdroot",
+    "orchil lichen",
+    "stalk of cattail",
+    "water chestnut",
+    "wavepetal blossom",
+    "wild gooseberry",
+    "wood violet"
+  ],
+  "uid": [
+    14117012
+  ]
 }

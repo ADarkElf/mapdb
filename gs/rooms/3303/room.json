@@ -1,36 +1,33 @@
 {
-  "checksum": "04ff42d72e812e979920a2bdc13c9581",
-  "room": {
-    "id": 3303,
-    "title": [
-      "[Ice Plains, Master Quarters]"
-    ],
-    "description": [
-      "You are just inside the opening as it leads slightly downward deeper into the foothill.  Several torches set in iron sconces line the wall and make it easier to see."
-    ],
-    "paths": [
-      "Obvious exits: north"
-    ],
-    "location": "the Ice Plains",
-    "wayto": {
-      "3304": "go open"
-    },
-    "timeto": {
-      "3304": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4127042
-    ],
-    "image": "imt-east_west_north_gates-1668398077.png",
-    "image_coords": [
-      602,
-      353,
-      612,
-      363
-    ]
-  }
+  "id": 3303,
+  "title": [
+    "[Ice Plains, Master Quarters]"
+  ],
+  "description": [
+    "You are just inside the opening as it leads slightly downward deeper into the foothill.  Several torches set in iron sconces line the wall and make it easier to see."
+  ],
+  "paths": [
+    "Obvious exits: north"
+  ],
+  "location": "the Ice Plains",
+  "wayto": {
+    "3304": "go open"
+  },
+  "timeto": {
+    "3304": 0.2
+  },
+  "image": "imt-east_west_north_gates-1668398077.png",
+  "image_coords": [
+    602,
+    353,
+    612,
+    363
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    4127042
+  ]
 }
