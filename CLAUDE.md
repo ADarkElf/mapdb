@@ -1,90 +1,38 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+Guidance for Claude Code in this repository. README.md describes the layout and the workflow.
 
-## Project Overview
+## What this is
 
-This is the **mapdb** repository for Elanthia Online, containing a comprehensive database of game world locations. The repository stores room data for what appears to be a MUD (Multi-User Dungeon) or similar text-based game environment.
+Lich's GemStone IV map database, one directory per room under `gs/rooms/<id>/`. The tooling lives
+in [cartographer](https://github.com/elanthia-online/cartographer) (Ruby, standard library only),
+and its README is the reference for the format.
 
-## Repository Structure
+## Rules
 
-The repository follows a simple but extensive data structure:
+- **Never hand-format room files.** They must be byte for byte what cartographer writes (Lich's
+  own `Room#to_json` plus a final newline). After editing, run
+  `ruby <cartographer>/exe/cartographer check --fix gs`, then `check gs` must say all rooms are canonical.
+- **Never reformat StringProc code** (`gs/rooms/*/wayto|timeto/*.rb`). It runs on players' machines;
+  change it only on purpose, and expect maintainer review.
+- The repo has ~36,000 rooms. Search with `rg` and narrow by room id; don't load everything.
 
-- **`gs/rooms/{id}/room.json`** - Individual room files organized by room ID (35,224+ rooms)
-- **Root files**:
-  - `README.md` - Basic project description
-  - `.gitignore` - Contains `mapdb.json` (likely a consolidated database file)
-  - `.vscode/settings.json` - VS Code configuration with git ignore limit warning disabled
+## Commands
 
-## Data Format
-
-Each room is stored as a JSON file with the following structure:
-
-```json
-{
-  "checksum": "hash",
-  "room": {
-    "id": number,
-    "title": ["Room Title"],
-    "description": ["Room description text"],
-    "paths": ["Movement options"],
-    "location": "Area name",
-    "wayto": { "exit_id": "direction" },
-    "timeto": { "exit_id": time_value },
-    "uid": [unique_identifier]
-  }
-}
+```sh
+C="ruby ../cartographer/exe/cartographer"
+$C check gs                                  # canonical form
+$C build -i gs -o /tmp/mapdb-gs.json         # Lich's map
+$C validate -i /tmp/mapdb-gs.json            # whole-map checks (old problems are warnings)
+git diff --name-only -z main -- gs/rooms | $C validate-files --base <main checkout>/gs --files-from -
 ```
 
-## Working with the Database
+## CI
 
-### Room Data Access
-- Room files are organized numerically by ID in individual directories
-- Each room has a unique checksum for data integrity
-- Room descriptions may have multiple variants (day/night or conditional text)
-- Navigation is handled through `wayto` (directions) and `timeto` (travel time) mappings
+- `validate.yml` (pull_request, untrusted, read-only): validates the changed rooms against the
+  base branch with a pinned cartographer commit and uploads the results.
+- `validation-comment.yml` (workflow_run, trusted): posts them, treating them as untrusted text.
+  Its logic is in `.github/scripts/validation-comment.cjs`.
+- `release-please.yaml`: release PRs, and the release assets.
 
-### Large Dataset Considerations
-- The repository contains 35,224+ room files
-- VS Code git ignore limit warning is disabled due to repository size
-- Consider using specific room ID ranges when searching or modifying data
-- The `.gitignore` excludes `mapdb.json` (likely a compiled/consolidated version)
-
-## Common Operations
-
-### Finding Specific Rooms
-Use room ID to locate files: `gs/rooms/{id}/room.json`
-
-### Searching Room Content
-Use grep or similar tools to search across room descriptions, titles, or locations:
-```bash
-grep -r "specific location" gs/rooms/*/room.json
-```
-
-### Data Validation
-Each room file includes a checksum field for data integrity verification.
-
-## Build System
-
-The repository now includes a Node.js/Bun-based build system for generating releases:
-
-### Commands
-- **`bun run build`** - Reconstructs `mapdb.json` from room files using `@elanthia/cartographer`
-- **`bun run validate`** - Validates the generated `mapdb.json` file
-
-### Release Process
-- Uses **release-please** for semantic versioning and automated releases
-- GitHub Actions workflow automatically builds and publishes `mapdb.json` on releases
-- Releases are triggered by conventional commits to the main branch
-
-### Dependencies
-- **`@elanthia/cartographer`** - CLI tool for mapdb operations (reconstruct, validate)
-- **Bun** - Runtime and package manager
-
-## Development Notes
-
-- Repository contains 35,224+ individual room JSON files
-- VS Code git ignore limit warning is disabled due to repository size
-- The repository uses semantic versioning via release-please
-- Large file count may require patience when performing repository-wide operations
-- Generated `mapdb.json` is excluded from git but included in releases
+`CARTOGRAPHER_REF` is pinned in both `validate.yml` and `release-please.yaml`; change them together.

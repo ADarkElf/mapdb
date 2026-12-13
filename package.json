@@ -1,32 +1,7 @@
 {
   "name": "@elanthia/mapdb",
   "version": "0.3.0",
-  "description": "Elanthia Online map database containing room data for the game world",
-  "main": "mapdb.json",
-  "type": "module",
-  "scripts": {
-    "build": "bunx @elanthia/cartographer build --userland --input ./gs --output ./userland && cp userland/mapdb.json mapdb.json",
-    "build:userland": "bunx @elanthia/cartographer build --userland --input ./gs --output ./userland",
-    "build:standard": "bunx @elanthia/cartographer build --input ./gs --output ./mapdb-standard.json",
-    "validate": "bunx @elanthia/cartographer validate --input ./mapdb.json"
-  },
-  "files": [
-    "mapdb.json",
-    "gs/**/*"
-  ],
-  "keywords": [
-    "elanthia",
-    "mud",
-    "mapdb",
-    "gameworld",
-    "rooms"
-  ],
-  "author": "Elanthia Online",
-  "license": "MIT",
-  "devDependencies": {
-    "bun-types": "latest"
-  },
-  "engines": {
-    "bun": ">=1.0.0"
-  }
+  "private": true,
+  "description": "Elanthia Online map database: room data for Lich's map, one file per room",
+  "license": "MIT"
 }

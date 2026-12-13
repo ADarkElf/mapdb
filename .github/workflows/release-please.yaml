@@ -4,15 +4,23 @@ on:
       - main
 
 permissions:
-  contents: write
-  pull-requests: write
-  issues: write
+  contents: read
 
 name: release-please
+
+env:
+  # Keep in step with validate.yml.
+  # TODO before merging: pin the first Ruby release's tag commit. This is
+  # elanthia-online/cartographer#13's head, for testing.
+  CARTOGRAPHER_REF: 52dffc39a1334339a6ae1d7d5af939d16f209ecb
 
 jobs:
   release-please:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
     outputs:
       release_created: ${{ steps.release.outputs.release_created }}
       tag_name: ${{ steps.release.outputs.tag_name }}
@@ -23,35 +31,45 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           config-file: config/release-please.json
 
+  # Release assets:
+  #   mapdb-gs.json        Lich's native format (StringProcs inline); what Lich loads
+  #   mapdb.json           "userland" format with Cartographer.evaluate_script references,
+  #   stringprocs.tar.gz   plus their code, for clients that resolve them (VellumFE)
   build-and-upload:
     if: needs.release-please.outputs.release_created == 'true'
     needs: release-please
     runs-on: ubuntu-latest
-
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ needs.release-please.outputs.tag_name }}
-      
-      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          bun-version: latest
-      
-      - name: Build userland format with bundled StringProcs
-        run: bun run build
-      
-      - name: Create StringProc tarball
+          repository: elanthia-online/cartographer
+          ref: ${{ env.CARTOGRAPHER_REF }}
+          path: .cartographer
+          persist-credentials: false
+      - uses: ruby/setup-ruby@7eaac3fe3108dfb746bef3a3c1a21344d57923c7 # v1.348.0
+        with:
+          ruby-version: "4.0.10"
+
+      - name: Check every room is canonical
+        run: ruby .cartographer/exe/cartographer check gs
+      - name: Build Lich's map
         run: |
-          cd userland
-          tar -czf ../stringprocs.tar.gz stringprocs/
-          cd ..
-        
-      - name: Validate userland mapdb.json
-        run: bun run validate
-      
+          ruby .cartographer/exe/cartographer build -i gs -o mapdb-gs.json
+          ruby .cartographer/exe/cartographer validate -i mapdb-gs.json
+      - name: Build the userland format
+        run: |
+          ruby .cartographer/exe/cartographer build --userland -i gs -o userland
+          cp userland/mapdb.json mapdb.json
+          tar -czf stringprocs.tar.gz -C userland stringprocs
+
       - name: Upload release assets
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          gh release upload ${{ needs.release-please.outputs.tag_name }} mapdb.json --clobber
-          gh release upload ${{ needs.release-please.outputs.tag_name }} stringprocs.tar.gz --clobber
+          TAG: ${{ needs.release-please.outputs.tag_name }}
+        run: gh release upload "$TAG" mapdb-gs.json mapdb.json stringprocs.tar.gz --clobber
