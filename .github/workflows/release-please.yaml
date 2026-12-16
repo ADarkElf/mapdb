@@ -19,9 +19,8 @@ name: release-please
 
 env:
   # Keep in step with validate.yml.
-  # TODO before merging: pin the first Ruby release's tag commit. This is
-  # elanthia-online/cartographer#13's head, for testing.
-  CARTOGRAPHER_REF: 6452a5735be17a7d84d1de63bad88329aac4a6d3
+  # The commit a release tag points to; bump it to take a new release.
+  CARTOGRAPHER_REF: ae3d3bf6b86b14e6dbbf2a59a1d9f08fa283b1f3 # v1.0.0
 
 # One run at a time, in push order, so two merges in a row can't race on the
 # release PR or the tag.
