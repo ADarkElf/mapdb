@@ -75,6 +75,8 @@ jobs:
         run: |
           ruby ../cartographer/exe/cartographer build -i gs -o "$RUNNER_TEMP/mapdb-gs.json"
           ruby ../cartographer/exe/cartographer validate -i "$RUNNER_TEMP/mapdb-gs.json"
+          # cartographer builds an empty map from a missing tree; never pass one.
+          ruby -rjson -e 'abort "#{ARGV[0]} has no rooms; is gs/rooms missing?" if JSON.parse(File.read(ARGV[0])).empty?' "$RUNNER_TEMP/mapdb-gs.json"
 
       - name: Save results for the PR comment
         if: always()
@@ -84,7 +86,9 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/out"
           echo "$PR_NUMBER" > "$RUNNER_TEMP/out/pr-number"
-          echo "${COUNT:-0}" > "$RUNNER_TEMP/out/changed-count"
+          # No count file when the step that counts never ran (setup failed), so
+          # the comment can't mistake that for "nothing changed".
+          if [ -n "$COUNT" ]; then echo "$COUNT" > "$RUNNER_TEMP/out/changed-count"; fi
           if [ -f "$RUNNER_TEMP/results.json" ]; then cp "$RUNNER_TEMP/results.json" "$RUNNER_TEMP/out/"; fi
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()

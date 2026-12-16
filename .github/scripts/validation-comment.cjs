@@ -31,16 +31,23 @@ function fence (text) {
   return '`'.repeat(Math.max(3, longest + 1))
 }
 
+// @param changedCount {number|null} null when the run never counted the paths
 // @returns {string} the comment body
 function buildBody ({ conclusion, changedCount, results, runUrl }) {
   const lines = [MARKER, '## Room validation', '']
-  if (changedCount === 0) {
+  const errors = Array.isArray(results?.errors) ? results.errors : []
+  const valid = Number.isInteger(results?.validFiles) ? results.validFiles : 0
+  // Only a successful run may report a clean result: a run that failed before
+  // counting the paths, or after the changed rooms passed (the whole-map build),
+  // says so instead. Problems it did find are still listed below.
+  if (conclusion !== 'success' && errors.length === 0) {
+    const passed = results ? ` ${valid} changed room(s) passed, but a later step failed.` : ''
+    lines.push(`**Validation incomplete** (run ${clean(conclusion || 'unknown')}).${passed} See the [workflow run](${runUrl}).`)
+  } else if (changedCount === 0) {
     lines.push('No files under `gs/rooms` changed.')
   } else if (!results) {
-    lines.push(`Validation did not produce results (run ${conclusion || 'unknown'}). See the [workflow run](${runUrl}).`)
+    lines.push(`Validation did not produce results (run ${clean(conclusion || 'unknown')}). See the [workflow run](${runUrl}).`)
   } else {
-    const errors = Array.isArray(results.errors) ? results.errors : []
-    const valid = Number.isInteger(results.validFiles) ? results.validFiles : 0
     if (errors.length === 0) {
       lines.push(`Passed: ${valid} changed room(s) are valid.`)
     } else {
@@ -73,11 +80,19 @@ module.exports = async function postValidationComment ({ github, context, core, 
   if (raw) {
     try { results = JSON.parse(raw) } catch (e) { core.warning(`results.json is not JSON: ${e.message}`) }
   }
-  const changedCount = Number.parseInt(readText(dir, 'changed-count') || '0', 10) || 0
+  const countText = (readText(dir, 'changed-count') || '').trim()
+  const changedCount = /^\d+$/.test(countText) ? Number(countText) : null
   const body = buildBody({ conclusion: run.conclusion, changedCount, results, runUrl: run.html_url })
 
   const comments = await github.paginate(github.rest.issues.listComments, { owner, repo, issue_number: pr.number, per_page: 100 })
   const mine = comments.find(c => c.user?.type === 'Bot' && c.body?.startsWith(MARKER))
+  // A PR that never touched gs/rooms (docs, CI, release PRs) gets no comment.
+  // One that did keeps its comment up to date, so dropping the room changes
+  // doesn't leave a stale result behind.
+  if (!mine && changedCount === 0 && run.conclusion === 'success') {
+    core.info('No files under gs/rooms changed; not commenting.')
+    return
+  }
   if (mine) {
     await github.rest.issues.updateComment({ owner, repo, comment_id: mine.id, body })
   } else {

@@ -11,8 +11,10 @@ and its README is the reference for the format.
 ## Rules
 
 - **Never hand-format room files.** They must be byte for byte what cartographer writes (Lich's
-  own `Room#to_json` plus a final newline). After editing, run
-  `ruby <cartographer>/exe/cartographer check --fix gs`, then `check gs` must say all rooms are canonical.
+  own `Room#to_json` plus a final newline). After editing, run `check gs`. `check --fix gs`
+  rewrites what it reports, but it also **deletes every file in a room's directory that its
+  `wayto` or `timeto` doesn't refer to**, so link new StringProcs (or commit) first. Then
+  `check gs` must say all rooms are canonical.
 - **Never reformat StringProc code** (`gs/rooms/*/wayto|timeto/*.rb`). It runs on players' machines;
   change it only on purpose, and expect maintainer review.
 - The repo has ~36,000 rooms. Search with `rg` and narrow by room id; don't load everything.
@@ -20,7 +22,7 @@ and its README is the reference for the format.
 ## Commands
 
 ```sh
-C="ruby ../cartographer/exe/cartographer"
+C="ruby ../cartographer/exe/cartographer"   # cartographer at the release CI pins
 $C check gs                                  # canonical form
 $C build -i gs -o /tmp/mapdb-gs.json         # Lich's map
 $C validate -i /tmp/mapdb-gs.json            # whole-map checks (old problems are warnings)
@@ -35,4 +37,5 @@ git diff --name-only -z main -- gs/rooms | $C validate-files --base <main checko
   Its logic is in `.github/scripts/validation-comment.cjs`.
 - `release-please.yaml`: release PRs, and the release assets.
 
-`CARTOGRAPHER_REF` is pinned in both `validate.yml` and `release-please.yaml`; change them together.
+`CARTOGRAPHER_REF` is pinned in both `validate.yml` and `release-please.yaml`, and README.md's
+`git clone --branch` names the same release; change all three together.

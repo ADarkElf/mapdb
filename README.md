@@ -56,12 +56,18 @@ Each [release](https://github.com/elanthia-online/mapdb/releases) has:
 ## Changing the map
 
 1. Fork, branch, and edit files under `gs/rooms/`.
-2. Keep the files canonical. The easiest way is to let cartographer rewrite what you touched:
+2. Keep the files canonical. Check with the cartographer release CI uses (the tag below matches
+   `CARTOGRAPHER_REF` in `.github/workflows/validate.yml`):
 
    ```sh
-   git clone https://github.com/elanthia-online/cartographer ../cartographer
-   ruby ../cartographer/exe/cartographer check --fix gs
+   git clone --branch v1.0.0 --depth 1 https://github.com/elanthia-online/cartographer ../cartographer
+   ruby ../cartographer/exe/cartographer check gs
    ```
+
+   `check --fix gs` rewrites the rooms it reports in canonical form. **It also deletes any file
+   in a room's directory that the room's `wayto` or `timeto` doesn't refer to**, including a new
+   StringProc you haven't linked from `room.json` yet. Link new StringProcs first, or commit your
+   work so it can be recovered, before running it. Then run `check gs` again.
 
    Ruby 4.0 or newer; cartographer needs no gems.
 3. Open a pull request with a [Conventional Commits](https://www.conventionalcommits.org/) title,

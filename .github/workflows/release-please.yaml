@@ -79,11 +79,15 @@ jobs:
           ruby-version: "4.0.10"
 
       - name: Check every room is canonical
-        run: ruby .cartographer/exe/cartographer check gs
+        run: |
+          test -d gs/rooms || { echo "::error::gs/rooms is missing"; exit 1; }
+          ruby .cartographer/exe/cartographer check gs
       - name: Build Lich's map
         run: |
           ruby .cartographer/exe/cartographer build -i gs -o mapdb-gs.json
           ruby .cartographer/exe/cartographer validate -i mapdb-gs.json
+          # cartographer builds an empty map from a missing tree; never publish one.
+          ruby -rjson -e 'abort "#{ARGV[0]} has no rooms; is gs/rooms missing?" if JSON.parse(File.read(ARGV[0])).empty?' mapdb-gs.json
       - name: Build the userland format
         run: |
           ruby .cartographer/exe/cartographer build --userland -i gs -o userland
