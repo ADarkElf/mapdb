@@ -32,7 +32,8 @@ git diff --name-only -z main -- gs/rooms | $C validate-files --base <main checko
 ## CI
 
 - `validate.yml` (pull_request, untrusted, read-only): validates the changed rooms against the
-  base branch with a pinned cartographer commit and uploads the results.
+  base branch with a pinned cartographer commit, checks and builds the whole tree (on every PR, so
+  a `CARTOGRAPHER_REF` bump is tested), and uploads the results.
 - `validation-comment.yml` (workflow_run, trusted): posts them, treating them as untrusted text.
   Its logic is in `.github/scripts/validation-comment.cjs`.
 - `release-please.yaml`: release PRs, and the release assets.

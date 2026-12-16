@@ -73,8 +73,9 @@ Each [release](https://github.com/elanthia-online/mapdb/releases) has:
 3. Open a pull request with a [Conventional Commits](https://www.conventionalcommits.org/) title,
    e.g. `fix(rooms): correct wayto for room 12345`.
 
-Every pull request is validated, and the results are posted as a comment. The rooms you add or edit
-must be canonical and must pass every check: field types, StringProcs that parse, `wayto` and
+Every pull request is validated: the whole tree must be canonical and build into a valid map, and
+for pull requests that change files under `gs/rooms`, the bot posts the results as a comment. The
+rooms you add or edit must be canonical and must pass every check: field types, StringProcs that parse, `wayto` and
 `timeto` listing the same rooms, `wayto` leading to rooms that exist, no `uid` on two rooms.
 Deleting a room fails while another room still leads to it. Only problems your change introduces
 count; older problems in a room you edit don't block you.

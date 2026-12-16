@@ -69,10 +69,14 @@ jobs:
           ruby -rjson -e 'r = JSON.parse(File.read(ARGV[0])); puts "#{r["validFiles"]} changed rooms valid, #{r["errors"].size} errors"; r["errors"].first(50).each { |e| puts "#{e["file"]}: #{e["error"]}" }' "$RUNNER_TEMP/results.json"
           exit 0
 
-      - name: Build the whole map
-        if: steps.changes.outputs.count != '0'
+      # Every PR, not just room changes: a PR that bumps CARTOGRAPHER_REF must
+      # prove the new cartographer accepts the tree before release-please tags
+      # a release whose assets it can't build. The release job runs the same
+      # check, so main is always canonical. About 15 s.
+      - name: Check and build the whole map
         working-directory: head
         run: |
+          ruby ../cartographer/exe/cartographer check gs
           ruby ../cartographer/exe/cartographer build -i gs -o "$RUNNER_TEMP/mapdb-gs.json"
           ruby ../cartographer/exe/cartographer validate -i "$RUNNER_TEMP/mapdb-gs.json"
           # cartographer builds an empty map from a missing tree; never pass one.
