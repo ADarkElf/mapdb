@@ -1,32 +1,29 @@
 {
-  "checksum": "3aa837bae094a786caee6ca396abb3d1",
-  "room": {
-    "id": 25374,
-    "title": [
-      "[Delirium Manor, Upstairs]"
-    ],
-    "description": [
-      "A large, rectangular oil painting, framed in gold-leafed dried noodles, dominates the wall space at the top of the stairs.  Creaky floorboards sound an alert with the passing of each resident or guest.  A long, carpeted hallway extends off to the north and a shorter one leads to the south."
-    ],
-    "paths": [
-      "Obvious exits: north, south"
-    ],
-    "location": "Delirium Manor",
-    "wayto": {
-      "25361": "go staircase",
-      "25375": "south",
-      "25377": "north"
-    },
-    "timeto": {
-      "25361": 0.2,
-      "25375": 0.2,
-      "25377": 0.2
-    },
-    "tags": [
-      "no forageables"
-    ],
-    "uid": [
-      8100030
-    ]
-  }
+  "id": 25374,
+  "title": [
+    "[Delirium Manor, Upstairs]"
+  ],
+  "description": [
+    "A large, rectangular oil painting, framed in gold-leafed dried noodles, dominates the wall space at the top of the stairs.  Creaky floorboards sound an alert with the passing of each resident or guest.  A long, carpeted hallway extends off to the north and a shorter one leads to the south."
+  ],
+  "paths": [
+    "Obvious exits: north, south"
+  ],
+  "location": "Delirium Manor",
+  "wayto": {
+    "25361": "go staircase",
+    "25375": "south",
+    "25377": "north"
+  },
+  "timeto": {
+    "25361": 0.2,
+    "25375": 0.2,
+    "25377": 0.2
+  },
+  "tags": [
+    "no forageables"
+  ],
+  "uid": [
+    8100030
+  ]
 }

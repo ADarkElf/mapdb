@@ -1,41 +1,38 @@
 {
-  "checksum": "d357e744894da7cf9e83b227f63fc01f",
-  "room": {
-    "id": 25975,
-    "title": [
-      "[Siren Suite, Oils]"
-    ],
-    "description": [
-      "Moonlight from the open windows set high above filters down to the soft emerald-hued rug that covers the stone floor with its luxuriously plush surface.  A long, rose-carved table wraps around three walls of the room, its surface laden with various jars.  Strong scents waft into the air, but a gentle breeze from above keeps the fragrance from becoming overpowering."
-    ],
-    "paths": [
-      "Obvious exits: northeast"
-    ],
-    "location": "the town of Wehnimer's Landing",
-    "wayto": {
-      "25860": "/rooms/25975/wayto/stringproc-25860.rb",
-      "25976": "/rooms/25975/wayto/stringproc-25976.rb",
-      "25978": "/rooms/25975/wayto/stringproc-25978.rb"
-    },
-    "timeto": {
-      "25860": 0.2,
-      "25976": 0.2,
-      "25978": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      336009
-    ],
-    "image": "wl-stone_baths-1487292814.png",
-    "image_coords": [
-      1277,
-      880,
-      1421,
-      942
-    ]
-  }
+  "id": 25975,
+  "title": [
+    "[Siren Suite, Oils]"
+  ],
+  "description": [
+    "Moonlight from the open windows set high above filters down to the soft emerald-hued rug that covers the stone floor with its luxuriously plush surface.  A long, rose-carved table wraps around three walls of the room, its surface laden with various jars.  Strong scents waft into the air, but a gentle breeze from above keeps the fragrance from becoming overpowering."
+  ],
+  "paths": [
+    "Obvious exits: northeast"
+  ],
+  "location": "the town of Wehnimer's Landing",
+  "wayto": {
+    "25860": "/rooms/25975/wayto/stringproc-25860.rb",
+    "25976": "/rooms/25975/wayto/stringproc-25976.rb",
+    "25978": "/rooms/25975/wayto/stringproc-25978.rb"
+  },
+  "timeto": {
+    "25860": 0.2,
+    "25976": 0.2,
+    "25978": 0.2
+  },
+  "image": "wl-stone_baths-1487292814.png",
+  "image_coords": [
+    1277,
+    880,
+    1421,
+    942
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    336009
+  ]
 }

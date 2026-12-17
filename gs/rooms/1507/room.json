@@ -1,42 +1,39 @@
 {
-  "checksum": "9dc55327d80a00c1bc2f3c1f1f104b2e",
-  "room": {
-    "id": 1507,
-    "title": [
-      "[Solhaven, Esplanade Gate]"
-    ],
-    "description": [
-      "A swan of white ora sits on the green copper gates, proclaiming them an entrance into Vornavis.  Around them stands a huge granite wall, protecting the inhabitants of the city from all intruders.  Citizens move through the gates under the careful eye of the Baronial guard standing in front of the portal.",
-      "A swan of white ora sits on the green copper gates, proclaiming them an entrance into Vornavis.  Around them stands a huge granite wall, protecting the inhabitants of the city from all intruders.  Citizens move through the gates under the careful eye of the guard standing in front of the portal."
-    ],
-    "paths": [
-      "Obvious paths: west"
-    ],
-    "location": "the free port of Solhaven",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "1469": "west",
-      "33280": "go copper gates"
-    },
-    "timeto": {
-      "1469": 0.2,
-      "33280": "/rooms/1507/timeto/stringproc-33280.rb"
-    },
-    "tags": [
-      "advguard",
-      "meta:forage-sensed",
-      "no forageables"
-    ],
-    "uid": [
-      4209066
-    ],
-    "image": "vo-solhaven-1675635404.png",
-    "image_coords": [
-      1307,
-      765,
-      1331,
-      789
-    ]
-  }
+  "id": 1507,
+  "title": [
+    "[Solhaven, Esplanade Gate]"
+  ],
+  "description": [
+    "A swan of white ora sits on the green copper gates, proclaiming them an entrance into Vornavis.  Around them stands a huge granite wall, protecting the inhabitants of the city from all intruders.  Citizens move through the gates under the careful eye of the Baronial guard standing in front of the portal.",
+    "A swan of white ora sits on the green copper gates, proclaiming them an entrance into Vornavis.  Around them stands a huge granite wall, protecting the inhabitants of the city from all intruders.  Citizens move through the gates under the careful eye of the guard standing in front of the portal."
+  ],
+  "paths": [
+    "Obvious paths: west"
+  ],
+  "location": "the free port of Solhaven",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "1469": "west",
+    "33280": "go copper gates"
+  },
+  "timeto": {
+    "1469": 0.2,
+    "33280": "/rooms/1507/timeto/stringproc-33280.rb"
+  },
+  "image": "vo-solhaven-1675635404.png",
+  "image_coords": [
+    1307,
+    765,
+    1331,
+    789
+  ],
+  "tags": [
+    "advguard",
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    4209066
+  ]
 }

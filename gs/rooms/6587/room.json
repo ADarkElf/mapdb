@@ -1,40 +1,37 @@
 {
-  "checksum": "4fb6d276de4ef85949ff0f18c9a195f4",
-  "room": {
-    "id": 6587,
-    "title": [
-      "[Castle Crypt]"
-    ],
-    "description": [
-      "The biers march in stately rows into the darkness.  Between them, the stone floor is forced into a complex zigzag, meandering around the burial slabs with no thought wasted on ease of passage, since the business of the chamber has little to do with comings and goings."
-    ],
-    "paths": [
-      "Obvious exits: north, northeast, west"
-    ],
-    "location": "Castle Anwyn",
-    "wayto": {
-      "6584": "northeast",
-      "6586": "north",
-      "6588": "west"
-    },
-    "timeto": {
-      "6584": 0.2,
-      "6586": 0.2,
-      "6588": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4285102
-    ],
-    "image": "wl-lysierian-1264234799.png",
-    "image_coords": [
-      789,
-      542,
-      799,
-      552
-    ]
-  }
+  "id": 6587,
+  "title": [
+    "[Castle Crypt]"
+  ],
+  "description": [
+    "The biers march in stately rows into the darkness.  Between them, the stone floor is forced into a complex zigzag, meandering around the burial slabs with no thought wasted on ease of passage, since the business of the chamber has little to do with comings and goings."
+  ],
+  "paths": [
+    "Obvious exits: north, northeast, west"
+  ],
+  "location": "Castle Anwyn",
+  "wayto": {
+    "6584": "northeast",
+    "6586": "north",
+    "6588": "west"
+  },
+  "timeto": {
+    "6584": 0.2,
+    "6586": 0.2,
+    "6588": 0.2
+  },
+  "image": "wl-lysierian-1264234799.png",
+  "image_coords": [
+    789,
+    542,
+    799,
+    552
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    4285102
+  ]
 }

@@ -1,42 +1,39 @@
 {
-  "checksum": "6db54862f2fa1d40dd6e581b31fa35ee",
-  "room": {
-    "id": 10483,
-    "title": [
-      "[Rambling Meadows, Farmhouse]"
-    ],
-    "description": [
-      "Ragged shelving still clings to a partial wall in this open chamber, the individual planks leaning at odd angles.  Shards of pottery and other minor debris lie across the dusty floor, little reminders of a time when this now-ruined house was first ransacked and looted.  The faint scent of spices and cooking oils lingers in the chill night air.",
-      "Ragged shelving still clings to a partial wall in this open chamber, the individual planks leaning at odd angles.  Shards of pottery and other minor debris lie across the dusty floor, little reminders of a time when this now-ruined house was first ransacked and looted.  The faint scent of spices and cooking oils lingers in the air."
-    ],
-    "paths": [
-      "Obvious paths: northeast, east"
-    ],
-    "location": "the Rambling Meadows",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "10482": "northeast",
-      "10484": "east"
-    },
-    "timeto": {
-      "10482": 0.2,
-      "10484": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-09"
-    ],
-    "uid": [
-      14006058
-    ],
-    "image": "en-victory-1264234799.png",
-    "image_coords": [
-      1212,
-      1067,
-      1222,
-      1077
-    ]
-  }
+  "id": 10483,
+  "title": [
+    "[Rambling Meadows, Farmhouse]"
+  ],
+  "description": [
+    "Ragged shelving still clings to a partial wall in this open chamber, the individual planks leaning at odd angles.  Shards of pottery and other minor debris lie across the dusty floor, little reminders of a time when this now-ruined house was first ransacked and looted.  The faint scent of spices and cooking oils lingers in the chill night air.",
+    "Ragged shelving still clings to a partial wall in this open chamber, the individual planks leaning at odd angles.  Shards of pottery and other minor debris lie across the dusty floor, little reminders of a time when this now-ruined house was first ransacked and looted.  The faint scent of spices and cooking oils lingers in the air."
+  ],
+  "paths": [
+    "Obvious paths: northeast, east"
+  ],
+  "location": "the Rambling Meadows",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "10482": "northeast",
+    "10484": "east"
+  },
+  "timeto": {
+    "10482": 0.2,
+    "10484": 0.2
+  },
+  "image": "en-victory-1264234799.png",
+  "image_coords": [
+    1212,
+    1067,
+    1222,
+    1077
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    14006058
+  ]
 }

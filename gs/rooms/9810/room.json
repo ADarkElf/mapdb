@@ -1,40 +1,37 @@
 {
-  "checksum": "72ea625daf8013ab1352f535d87405d6",
-  "room": {
-    "id": 9810,
-    "title": [
-      "[Maaghara Labyrinth]"
-    ],
-    "description": [
-      "The moist earth beneath you is home to small colonies of deep red mushrooms, their tiny caps resembling small, shiny marbles.  Dank, cool air filters through the area, the only relief from the cold coming from the torchlight flickering above in unadorned sconces.  As the dim light wavers back and forth, the shadows from the tiny mushrooms swell and bulge to enormous proportions on the encroaching walls."
-    ],
-    "paths": [
-      "Obvious exits: east, southeast, west"
-    ],
-    "location": "the Maaghara Tower",
-    "wayto": {
-      "9809": "southeast",
-      "9811": "east",
-      "9813": "west"
-    },
-    "timeto": {
-      "9809": 0.2,
-      "9811": 0.2,
-      "9813": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      13022004
-    ],
-    "image": "en-tower-1264234799.png",
-    "image_coords": [
-      1230,
-      437,
-      1240,
-      447
-    ]
-  }
+  "id": 9810,
+  "title": [
+    "[Maaghara Labyrinth]"
+  ],
+  "description": [
+    "The moist earth beneath you is home to small colonies of deep red mushrooms, their tiny caps resembling small, shiny marbles.  Dank, cool air filters through the area, the only relief from the cold coming from the torchlight flickering above in unadorned sconces.  As the dim light wavers back and forth, the shadows from the tiny mushrooms swell and bulge to enormous proportions on the encroaching walls."
+  ],
+  "paths": [
+    "Obvious exits: east, southeast, west"
+  ],
+  "location": "the Maaghara Tower",
+  "wayto": {
+    "9809": "southeast",
+    "9811": "east",
+    "9813": "west"
+  },
+  "timeto": {
+    "9809": 0.2,
+    "9811": 0.2,
+    "9813": 0.2
+  },
+  "image": "en-tower-1264234799.png",
+  "image_coords": [
+    1230,
+    437,
+    1240,
+    447
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    13022004
+  ]
 }

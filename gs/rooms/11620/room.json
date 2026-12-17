@@ -1,65 +1,62 @@
 {
-  "checksum": "ea970caba267f68a8f689518c0c1445f",
-  "room": {
-    "id": 11620,
-    "title": [
-      "[Miasmal Forest, Old Road]"
-    ],
-    "description": [
-      "A gloomy layer of fog envelopes the road.  Strands of mold-blackened moss hang from the branches of the trees lining the road.  The older trees are badly scarred and show evidence of ancient magical damage.  A rusted blade is imbedded in one of the trees."
-    ],
-    "paths": [
-      "Obvious paths: east, south, southwest"
-    ],
-    "location": "the Miasmal Forest",
-    "climate": "cold, damp",
-    "terrain": "muddy wetlands",
-    "wayto": {
-      "11619": "southwest",
-      "11621": "east",
-      "11625": "south",
-      "11653": "/rooms/11620/wayto/stringproc-11653.rb",
-      "16124": "/rooms/11620/wayto/stringproc-16124.rb",
-      "22219": "/rooms/11620/wayto/stringproc-22219.rb"
-    },
-    "timeto": {
-      "11619": 0.2,
-      "11621": 0.2,
-      "11625": 0.2,
-      "11653": 1.2,
-      "16124": 0.4,
-      "22219": 1.2
-    },
-    "tags": [
-      "aloeas stem",
-      "soft white mushroom",
-      "withered black mushroom",
-      "white hook mushroom",
-      "blue trafel mushroom",
-      "wild gooseberry",
-      "stalk of cattail",
-      "small wild rose",
-      "mistweed",
-      "murdroot",
-      "wavepetal blossom",
-      "bolmara lichen",
-      "talneo root",
-      "meta:forage-sensed",
-      "sunburst blossom",
-      "wingstem root",
-      "broken twig",
-      "meta:forage-sensed:night:2026-01",
-      "meta:forage-sensed:day:2026-01"
-    ],
-    "uid": [
-      5003006
-    ],
-    "image": "rr-maelstrom-1619824696.png",
-    "image_coords": [
-      689,
-      613,
-      699,
-      623
-    ]
-  }
+  "id": 11620,
+  "title": [
+    "[Miasmal Forest, Old Road]"
+  ],
+  "description": [
+    "A gloomy layer of fog envelopes the road.  Strands of mold-blackened moss hang from the branches of the trees lining the road.  The older trees are badly scarred and show evidence of ancient magical damage.  A rusted blade is imbedded in one of the trees."
+  ],
+  "paths": [
+    "Obvious paths: east, south, southwest"
+  ],
+  "location": "the Miasmal Forest",
+  "climate": "cold, damp",
+  "terrain": "muddy wetlands",
+  "wayto": {
+    "11619": "southwest",
+    "11621": "east",
+    "11625": "south",
+    "11653": "/rooms/11620/wayto/stringproc-11653.rb",
+    "16124": "/rooms/11620/wayto/stringproc-16124.rb",
+    "22219": "/rooms/11620/wayto/stringproc-22219.rb"
+  },
+  "timeto": {
+    "11619": 0.2,
+    "11621": 0.2,
+    "11625": 0.2,
+    "11653": 1.2,
+    "16124": 0.4,
+    "22219": 1.2
+  },
+  "image": "rr-maelstrom-1619824696.png",
+  "image_coords": [
+    689,
+    613,
+    699,
+    623
+  ],
+  "tags": [
+    "aloeas stem",
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "broken twig",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2026-01",
+    "meta:forage-sensed:night:2026-01",
+    "mistweed",
+    "murdroot",
+    "small wild rose",
+    "soft white mushroom",
+    "stalk of cattail",
+    "sunburst blossom",
+    "talneo root",
+    "wavepetal blossom",
+    "white hook mushroom",
+    "wild gooseberry",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    5003006
+  ]
 }

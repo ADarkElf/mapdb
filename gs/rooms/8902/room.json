@@ -1,30 +1,27 @@
 {
-  "checksum": "eb38ec9b34674b5c8aa5f5e5122779dc",
-  "room": {
-    "id": 8902,
-    "title": [
-      "[Wrenrick's, Office]"
-    ],
-    "description": [
-      "A small desk and a crickety wooden chair almost fill this small office at the back of the warehouse.  From the half-solid white substance in it, you suspect the bowl in the corner once held milk for the cat."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "8901": "go door"
-    },
-    "timeto": {
-      "8901": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-11"
-    ],
-    "uid": [
-      3027
-    ]
-  }
+  "id": 8902,
+  "title": [
+    "[Wrenrick's, Office]"
+  ],
+  "description": [
+    "A small desk and a crickety wooden chair almost fill this small office at the back of the warehouse.  From the half-solid white substance in it, you suspect the bowl in the corner once held milk for the cat."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "8901": "go door"
+  },
+  "timeto": {
+    "8901": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    3027
+  ]
 }

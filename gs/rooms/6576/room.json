@@ -1,44 +1,41 @@
 {
-  "checksum": "feed55ebf1a6690a892a3ce657737af7",
-  "room": {
-    "id": 6576,
-    "title": [
-      "[Castle Anwyn Keep]"
-    ],
-    "description": [
-      "The cylindrical keep looks as if it's much older than the other parts of the castle, which follows a more modern, rectangular design.  The keep's ground floor stands two-stories tall.  Its old 'murder-holes' -- through which rocks or scalding oil were once thrown down on unwelcome guests -- are now filled in.  Halls lead off to the east and to the south, and a handsomely carved, arched door leads outside."
-    ],
-    "paths": [
-      "Obvious exits: east, south, up, down"
-    ],
-    "location": "Castle Anwyn",
-    "wayto": {
-      "6574": "east",
-      "6577": "up",
-      "6578": "go door",
-      "6607": "south",
-      "6609": "down"
-    },
-    "timeto": {
-      "6574": 0.2,
-      "6577": 0.2,
-      "6578": 0.2,
-      "6607": 0.2,
-      "6609": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4285042
-    ],
-    "image": "wl-lysierian-1264234799.png",
-    "image_coords": [
-      1095,
-      517,
-      1105,
-      527
-    ]
-  }
+  "id": 6576,
+  "title": [
+    "[Castle Anwyn Keep]"
+  ],
+  "description": [
+    "The cylindrical keep looks as if it's much older than the other parts of the castle, which follows a more modern, rectangular design.  The keep's ground floor stands two-stories tall.  Its old 'murder-holes' -- through which rocks or scalding oil were once thrown down on unwelcome guests -- are now filled in.  Halls lead off to the east and to the south, and a handsomely carved, arched door leads outside."
+  ],
+  "paths": [
+    "Obvious exits: east, south, up, down"
+  ],
+  "location": "Castle Anwyn",
+  "wayto": {
+    "6574": "east",
+    "6577": "up",
+    "6578": "go door",
+    "6607": "south",
+    "6609": "down"
+  },
+  "timeto": {
+    "6574": 0.2,
+    "6577": 0.2,
+    "6578": 0.2,
+    "6607": 0.2,
+    "6609": 0.2
+  },
+  "image": "wl-lysierian-1264234799.png",
+  "image_coords": [
+    1095,
+    517,
+    1105,
+    527
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    4285042
+  ]
 }

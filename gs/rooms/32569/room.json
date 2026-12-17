@@ -1,34 +1,31 @@
 {
-  "checksum": "380f93fd32a037ce816a5c629332adcd",
-  "room": {
-    "id": 32569,
-    "title": [
-      "[Darkstone Bay]"
-    ],
-    "description": [
-      "The waters of Darkstone Bay are cold, made worse by the winds pushing against you.  The rocky walls of the coastal cliffs rise up to the west, as the murky waters continue endlessly to the north, connecting to the horizon."
-    ],
-    "paths": [
-      "Obvious paths: east, southwest"
-    ],
-    "location": "the town of Wehnimer's Landing",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "32568": "/rooms/32569/wayto/stringproc-32568.rb",
-      "32570": "/rooms/32569/wayto/stringproc-32570.rb"
-    },
-    "timeto": {
-      "32568": 3.2,
-      "32570": 3.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2023-01"
-    ],
-    "uid": [
-      336813
-    ]
-  }
+  "id": 32569,
+  "title": [
+    "[Darkstone Bay]"
+  ],
+  "description": [
+    "The waters of Darkstone Bay are cold, made worse by the winds pushing against you.  The rocky walls of the coastal cliffs rise up to the west, as the murky waters continue endlessly to the north, connecting to the horizon."
+  ],
+  "paths": [
+    "Obvious paths: east, southwest"
+  ],
+  "location": "the town of Wehnimer's Landing",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "32568": "/rooms/32569/wayto/stringproc-32568.rb",
+    "32570": "/rooms/32569/wayto/stringproc-32570.rb"
+  },
+  "timeto": {
+    "32568": 3.2,
+    "32570": 3.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    336813
+  ]
 }

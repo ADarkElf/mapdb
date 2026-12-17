@@ -1,51 +1,48 @@
 {
-  "checksum": "96e42b44f0ccf984994b8a94120512c1",
-  "room": {
-    "id": 1460,
-    "title": [
-      "[Solhaven, North Market SE]"
-    ],
-    "description": [
-      "Sooty smoke belches from a chimney precariously perched atop a stone building.  An old man leans against the outer wall, slowly sharpening his blade with a coarse whetstone.  An engraved imflass sign hangs from a metal bar mounted above the entrance."
-    ],
-    "paths": [
-      "Obvious paths: north, east, southeast, west, northwest"
-    ],
-    "location": "the free port of Solhaven",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "1438": "northwest",
-      "1453": "north",
-      "1461": "east",
-      "1466": "southeast",
-      "1472": "west",
-      "12815": "go entrance",
-      "30710": "/rooms/1460/wayto/stringproc-30710.rb"
-    },
-    "timeto": {
-      "1438": 0.2,
-      "1453": 0.2,
-      "1461": 0.2,
-      "1466": 0.2,
-      "1472": 0.2,
-      "12815": 0.2,
-      "30710": "/rooms/1460/timeto/stringproc-30710.rb"
-    },
-    "tags": [
-      "urchin-access",
-      "meta:forage-sensed",
-      "no forageables"
-    ],
-    "uid": [
-      4209040
-    ],
-    "image": "vo-solhaven-1675635404.png",
-    "image_coords": [
-      1002,
-      639,
-      1026,
-      663
-    ]
-  }
+  "id": 1460,
+  "title": [
+    "[Solhaven, North Market SE]"
+  ],
+  "description": [
+    "Sooty smoke belches from a chimney precariously perched atop a stone building.  An old man leans against the outer wall, slowly sharpening his blade with a coarse whetstone.  An engraved imflass sign hangs from a metal bar mounted above the entrance."
+  ],
+  "paths": [
+    "Obvious paths: north, east, southeast, west, northwest"
+  ],
+  "location": "the free port of Solhaven",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "1438": "northwest",
+    "1453": "north",
+    "1461": "east",
+    "1466": "southeast",
+    "1472": "west",
+    "12815": "go entrance",
+    "30710": "/rooms/1460/wayto/stringproc-30710.rb"
+  },
+  "timeto": {
+    "1438": 0.2,
+    "1453": 0.2,
+    "1461": 0.2,
+    "1466": 0.2,
+    "1472": 0.2,
+    "12815": 0.2,
+    "30710": "/rooms/1460/timeto/stringproc-30710.rb"
+  },
+  "image": "vo-solhaven-1675635404.png",
+  "image_coords": [
+    1002,
+    639,
+    1026,
+    663
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables",
+    "urchin-access"
+  ],
+  "uid": [
+    4209040
+  ]
 }

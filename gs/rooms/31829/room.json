@@ -1,43 +1,40 @@
 {
-  "checksum": "82b7e3da0785a539fec5984bdfbb7921",
-  "room": {
-    "id": 31829,
-    "title": [
-      "[Gleyminn Anni River, Rock Face]"
-    ],
-    "description": [
-      "To the southwest, an expansive rock face camouflaged with an elaborate draping of vine comes into view.  Mist crawls across the surface of the dark waters at the base of the imposing cliffs, obscuring the course of the river in that direction.  A faint buzzing sound can be heard somewhere in the distance."
-    ],
-    "paths": [
-      "Obvious paths: northeast, southeast, southwest"
-    ],
-    "location": "Evermore Hollow",
-    "climate": "freshwater",
-    "terrain": "riparian",
-    "wayto": {
-      "31828": "/rooms/31829/wayto/stringproc-31828.rb",
-      "31830": "/rooms/31829/wayto/stringproc-31830.rb",
-      "31835": "/rooms/31829/wayto/stringproc-31835.rb"
-    },
-    "timeto": {
-      "31828": 3.2,
-      "31830": 0.2,
-      "31835": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-10"
-    ],
-    "uid": [
-      8083409
-    ],
-    "image": "fest-naidem-part2-1730328833.png",
-    "image_coords": [
-      1291,
-      800,
-      1312,
-      822
-    ]
-  }
+  "id": 31829,
+  "title": [
+    "[Gleyminn Anni River, Rock Face]"
+  ],
+  "description": [
+    "To the southwest, an expansive rock face camouflaged with an elaborate draping of vine comes into view.  Mist crawls across the surface of the dark waters at the base of the imposing cliffs, obscuring the course of the river in that direction.  A faint buzzing sound can be heard somewhere in the distance."
+  ],
+  "paths": [
+    "Obvious paths: northeast, southeast, southwest"
+  ],
+  "location": "Evermore Hollow",
+  "climate": "freshwater",
+  "terrain": "riparian",
+  "wayto": {
+    "31828": "/rooms/31829/wayto/stringproc-31828.rb",
+    "31830": "/rooms/31829/wayto/stringproc-31830.rb",
+    "31835": "/rooms/31829/wayto/stringproc-31835.rb"
+  },
+  "timeto": {
+    "31828": 3.2,
+    "31830": 0.2,
+    "31835": 0.2
+  },
+  "image": "fest-naidem-part2-1730328833.png",
+  "image_coords": [
+    1291,
+    800,
+    1312,
+    822
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-10",
+    "no forageables"
+  ],
+  "uid": [
+    8083409
+  ]
 }

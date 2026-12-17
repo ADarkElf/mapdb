@@ -1,35 +1,32 @@
 {
-  "checksum": "aa9287373c63ed083a57d036e37b191e",
-  "room": {
-    "id": 26453,
-    "title": [
-      "[Caligos Isle, Southern Ravine]"
-    ],
-    "description": [
-      "Rolling mist, limned with indigo and moonlight, tumbles down the shale walls of the ravine and fills the area with a blanket of dampness that slowly soaks everything it touches.  Gloom and shadows dance around a destroyed flagstone room that is partially fused with the mountain, its high walls and broken windows causing the passing wind to howl and moan.  The sound of running water filters towards a narrow water-slick tunnel in the ground that has a strange light filtering through it."
-    ],
-    "paths": [
-      "Obvious paths: north, south"
-    ],
-    "location": "Caligos Isle",
-    "wayto": {
-      "26450": "north",
-      "26454": "/rooms/26453/wayto/stringproc-26454.rb",
-      "26477": "south",
-      "29338": "go ebon wagon"
-    },
-    "timeto": {
-      "26450": 0.2,
-      "26454": 5.2,
-      "26477": 0.2,
-      "29338": 0.2
-    },
-    "image": "fest-ebon_gate-caligos_isle-1539222190.png",
-    "image_coords": [
-      230,
-      549,
-      244,
-      563
-    ]
-  }
+  "id": 26453,
+  "title": [
+    "[Caligos Isle, Southern Ravine]"
+  ],
+  "description": [
+    "Rolling mist, limned with indigo and moonlight, tumbles down the shale walls of the ravine and fills the area with a blanket of dampness that slowly soaks everything it touches.  Gloom and shadows dance around a destroyed flagstone room that is partially fused with the mountain, its high walls and broken windows causing the passing wind to howl and moan.  The sound of running water filters towards a narrow water-slick tunnel in the ground that has a strange light filtering through it."
+  ],
+  "paths": [
+    "Obvious paths: north, south"
+  ],
+  "location": "Caligos Isle",
+  "wayto": {
+    "26450": "north",
+    "26454": "/rooms/26453/wayto/stringproc-26454.rb",
+    "26477": "south",
+    "29338": "go ebon wagon"
+  },
+  "timeto": {
+    "26450": 0.2,
+    "26454": 5.2,
+    "26477": 0.2,
+    "29338": 0.2
+  },
+  "image": "fest-ebon_gate-caligos_isle-1539222190.png",
+  "image_coords": [
+    230,
+    549,
+    244,
+    563
+  ]
 }

@@ -1,59 +1,56 @@
 {
-  "checksum": "0da0c308f44465dd3ea1050df184ffee",
-  "room": {
-    "id": 6873,
-    "title": [
-      "[Abandoned Inn, Dining Room]"
-    ],
-    "description": [
-      "Tables and chairs of deeply polished wood lend a simple elegance to this comfortable room.  Waiters and waitresses float between the tables, attending to the guests sitting at them, bringing food and drink to those who order it.  Thick glass windows provide a view of the outside, keeping out even the worst winds and inclement weather.  Happy chatter and savory, homelike smells fill the room with a sense of contentment."
-    ],
-    "paths": [
-      "Obvious exits: east, south"
-    ],
-    "location": "the Abandoned Inn",
-    "wayto": {
-      "6870": "south",
-      "6874": "east",
-      "22161": "/rooms/6873/wayto/stringproc-22161.rb",
-      "22162": "/rooms/6873/wayto/stringproc-22162.rb",
-      "22163": "/rooms/6873/wayto/stringproc-22163.rb",
-      "22164": "/rooms/6873/wayto/stringproc-22164.rb",
-      "22165": "/rooms/6873/wayto/stringproc-22165.rb",
-      "22166": "/rooms/6873/wayto/stringproc-22166.rb",
-      "22167": "/rooms/6873/wayto/stringproc-22167.rb",
-      "22168": "/rooms/6873/wayto/stringproc-22168.rb",
-      "22169": "/rooms/6873/wayto/stringproc-22169.rb",
-      "22170": "/rooms/6873/wayto/stringproc-22170.rb"
-    },
-    "timeto": {
-      "6870": 0.2,
-      "6874": 0.2,
-      "22161": 0.2,
-      "22162": 0.2,
-      "22163": 0.2,
-      "22164": 0.2,
-      "22165": 0.2,
-      "22166": 0.2,
-      "22167": 0.2,
-      "22168": 0.2,
-      "22169": 0.2,
-      "22170": 0.2
-    },
-    "tags": [
-      "table",
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      21113
-    ],
-    "image": "wl-gates-1264234799.png",
-    "image_coords": [
-      799,
-      967,
-      809,
-      977
-    ]
-  }
+  "id": 6873,
+  "title": [
+    "[Abandoned Inn, Dining Room]"
+  ],
+  "description": [
+    "Tables and chairs of deeply polished wood lend a simple elegance to this comfortable room.  Waiters and waitresses float between the tables, attending to the guests sitting at them, bringing food and drink to those who order it.  Thick glass windows provide a view of the outside, keeping out even the worst winds and inclement weather.  Happy chatter and savory, homelike smells fill the room with a sense of contentment."
+  ],
+  "paths": [
+    "Obvious exits: east, south"
+  ],
+  "location": "the Abandoned Inn",
+  "wayto": {
+    "6870": "south",
+    "6874": "east",
+    "22161": "/rooms/6873/wayto/stringproc-22161.rb",
+    "22162": "/rooms/6873/wayto/stringproc-22162.rb",
+    "22163": "/rooms/6873/wayto/stringproc-22163.rb",
+    "22164": "/rooms/6873/wayto/stringproc-22164.rb",
+    "22165": "/rooms/6873/wayto/stringproc-22165.rb",
+    "22166": "/rooms/6873/wayto/stringproc-22166.rb",
+    "22167": "/rooms/6873/wayto/stringproc-22167.rb",
+    "22168": "/rooms/6873/wayto/stringproc-22168.rb",
+    "22169": "/rooms/6873/wayto/stringproc-22169.rb",
+    "22170": "/rooms/6873/wayto/stringproc-22170.rb"
+  },
+  "timeto": {
+    "6870": 0.2,
+    "6874": 0.2,
+    "22161": 0.2,
+    "22162": 0.2,
+    "22163": 0.2,
+    "22164": 0.2,
+    "22165": 0.2,
+    "22166": 0.2,
+    "22167": 0.2,
+    "22168": 0.2,
+    "22169": 0.2,
+    "22170": 0.2
+  },
+  "image": "wl-gates-1264234799.png",
+  "image_coords": [
+    799,
+    967,
+    809,
+    977
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables",
+    "table"
+  ],
+  "uid": [
+    21113
+  ]
 }

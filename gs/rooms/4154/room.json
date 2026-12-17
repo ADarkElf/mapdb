@@ -1,41 +1,38 @@
 {
-  "checksum": "9c408bce467e0f76e54016fa6848d8c6",
-  "room": {
-    "id": 4154,
-    "title": [
-      "[Hall of the Dead, Common Crypt]"
-    ],
-    "description": [
-      "As the light of the room flickers something is different, the wall carvings have become very shallow.  They are so shallow that bodies have been turned on their side to save work in carving the holes.  In fact, most are held to the wall pockets by simple restraining straps, some of which have rotted, allowing the bodies to tumble from their resting place."
-    ],
-    "paths": [
-      "Obvious exits: south, west"
-    ],
-    "location": "the Graveyard",
-    "wayto": {
-      "4153": "south",
-      "4159": "west",
-      "4168": "/rooms/4154/wayto/stringproc-4168.rb"
-    },
-    "timeto": {
-      "4153": 0.2,
-      "4159": 0.2,
-      "4168": 0.4
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      2138018
-    ],
-    "image": "wl-graveyard-1264234799.png",
-    "image_coords": [
-      940,
-      733,
-      950,
-      743
-    ]
-  }
+  "id": 4154,
+  "title": [
+    "[Hall of the Dead, Common Crypt]"
+  ],
+  "description": [
+    "As the light of the room flickers something is different, the wall carvings have become very shallow.  They are so shallow that bodies have been turned on their side to save work in carving the holes.  In fact, most are held to the wall pockets by simple restraining straps, some of which have rotted, allowing the bodies to tumble from their resting place."
+  ],
+  "paths": [
+    "Obvious exits: south, west"
+  ],
+  "location": "the Graveyard",
+  "wayto": {
+    "4153": "south",
+    "4159": "west",
+    "4168": "/rooms/4154/wayto/stringproc-4168.rb"
+  },
+  "timeto": {
+    "4153": 0.2,
+    "4159": 0.2,
+    "4168": 0.4
+  },
+  "image": "wl-graveyard-1264234799.png",
+  "image_coords": [
+    940,
+    733,
+    950,
+    743
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    2138018
+  ]
 }

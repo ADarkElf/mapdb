@@ -1,42 +1,39 @@
 {
-  "checksum": "7108e2b3b2883e14921fb6026a5b9ae4",
-  "room": {
-    "id": 19967,
-    "title": [
-      "[Hall of Knowledge, Library]"
-    ],
-    "description": [
-      "Bookshelves encompass all the remaining wall space that is not taken up by doors, and a plush pale gold rug covers the floor.  Wooden tables, flickering oil lanterns set on their surfaces, and cushioned chairs offer areas to spread out and read or study.  Scents of parchment, glue, and dust permeate the room.  The well-manicured librarian stands behind a low wooden checkout desk, its surface littered with folios, quills, and jars of ink."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "14650": "/rooms/19967/wayto/stringproc-14650.rb",
-      "19951": "go oak door",
-      "19968": "go modwir door"
-    },
-    "timeto": {
-      "14650": 0.2,
-      "19951": 0.2,
-      "19968": 0.2
-    },
-    "tags": [
-      "meta:teleport:fwi",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-11"
-    ],
-    "uid": [
-      28102
-    ],
-    "image": "wl-museum-1487435869.png",
-    "image_coords": [
-      977,
-      441,
-      1117,
-      503
-    ]
-  }
+  "id": 19967,
+  "title": [
+    "[Hall of Knowledge, Library]"
+  ],
+  "description": [
+    "Bookshelves encompass all the remaining wall space that is not taken up by doors, and a plush pale gold rug covers the floor.  Wooden tables, flickering oil lanterns set on their surfaces, and cushioned chairs offer areas to spread out and read or study.  Scents of parchment, glue, and dust permeate the room.  The well-manicured librarian stands behind a low wooden checkout desk, its surface littered with folios, quills, and jars of ink."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "14650": "/rooms/19967/wayto/stringproc-14650.rb",
+    "19951": "go oak door",
+    "19968": "go modwir door"
+  },
+  "timeto": {
+    "14650": 0.2,
+    "19951": 0.2,
+    "19968": 0.2
+  },
+  "image": "wl-museum-1487435869.png",
+  "image_coords": [
+    977,
+    441,
+    1117,
+    503
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-11",
+    "meta:teleport:fwi",
+    "no forageables"
+  ],
+  "uid": [
+    28102
+  ]
 }

@@ -1,34 +1,31 @@
 {
-  "checksum": "111d04df36fcef04a0ff2b27899aa347",
-  "room": {
-    "id": 17177,
-    "title": [
-      "[Temple of Ronan, Domed Chamber]"
-    ],
-    "description": [
-      "Curved walls of polished ebonwood support a large glass dome ceiling and form a circular room.  Thick black cushions are scattered across the floor, providing an inviting area to rest.  Telescopes are set up in three places for those who like to stargaze, and a small curtained niche to the south offers privacy for personal prayer."
-    ],
-    "paths": [
-      "Obvious exits: east, northwest"
-    ],
-    "location": "the town of Solhaven",
-    "wayto": {
-      "17075": "east",
-      "17196": "go niche",
-      "17197": "northwest"
-    },
-    "timeto": {
-      "17075": 0.2,
-      "17196": 0.2,
-      "17197": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "no forageables",
-      "meta:forage-sensed:day:2022-11"
-    ],
-    "uid": [
-      4749009
-    ]
-  }
+  "id": 17177,
+  "title": [
+    "[Temple of Ronan, Domed Chamber]"
+  ],
+  "description": [
+    "Curved walls of polished ebonwood support a large glass dome ceiling and form a circular room.  Thick black cushions are scattered across the floor, providing an inviting area to rest.  Telescopes are set up in three places for those who like to stargaze, and a small curtained niche to the south offers privacy for personal prayer."
+  ],
+  "paths": [
+    "Obvious exits: east, northwest"
+  ],
+  "location": "the town of Solhaven",
+  "wayto": {
+    "17075": "east",
+    "17196": "go niche",
+    "17197": "northwest"
+  },
+  "timeto": {
+    "17075": 0.2,
+    "17196": 0.2,
+    "17197": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    4749009
+  ]
 }

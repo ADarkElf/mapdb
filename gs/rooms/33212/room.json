@@ -1,31 +1,28 @@
 {
-  "checksum": "471af2dceb7c1b5439b820c0f1f4772e",
-  "room": {
-    "id": 33212,
-    "title": [
-      "[A Stone Chamber]"
-    ],
-    "description": [
-      "A single oil lamp hanging from the high vaulted ceiling illuminates the small oval chamber.  Smooth, dark-veined granite walls rise into the shadowed darkness.  Firmly bolted to the wall at one side of the room is a small, cast-iron ring.  At the far end of the chamber is a simple curtained opening."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "the Lost Home",
-    "wayto": {
-      "33211": "pull ring",
-      "36090": "go curtained opening"
-    },
-    "timeto": {
-      "33211": 0.2,
-      "36090": 0.2
-    },
-    "tags": [
-      "meta:locker annex:Rone Academy",
-      "meta:che:rone_academy:entrance_locker"
-    ],
-    "uid": [
-      13112213
-    ]
-  }
+  "id": 33212,
+  "title": [
+    "[A Stone Chamber]"
+  ],
+  "description": [
+    "A single oil lamp hanging from the high vaulted ceiling illuminates the small oval chamber.  Smooth, dark-veined granite walls rise into the shadowed darkness.  Firmly bolted to the wall at one side of the room is a small, cast-iron ring.  At the far end of the chamber is a simple curtained opening."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "the Lost Home",
+  "wayto": {
+    "33211": "pull ring",
+    "36090": "go curtained opening"
+  },
+  "timeto": {
+    "33211": 0.2,
+    "36090": 0.2
+  },
+  "tags": [
+    "meta:che:rone_academy:entrance_locker",
+    "meta:locker annex:Rone Academy"
+  ],
+  "uid": [
+    13112213
+  ]
 }

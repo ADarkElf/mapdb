@@ -1,42 +1,39 @@
 {
-  "checksum": "5eef01a3eb6685da28ced1634cc4389e",
-  "room": {
-    "id": 19951,
-    "title": [
-      "[Museum, Hall of Knowledge]"
-    ],
-    "description": [
-      "Mahogany-paneled walls encapsulate this small room.  Low bookshelves dot the pale gold marble floor, their dark mahogany surfaces polished to a shine and adorned with astrolabes, compasses, and various other objects.  A solid oak door with a small gold plaque resides between two tapestries depicting scholars at work studying tomes and scrolls.  On the opposite wall, an onyx arch leads to another room.  Standing between the two exits is a white metal sign on an iron stand, while on the south side wall, a mahogany arch with a bas-relief floral design leads to the second floor lobby."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "19950": "go mahogany arch",
-      "19966": "go onyx arch",
-      "19967": "go door"
-    },
-    "timeto": {
-      "19950": 0.2,
-      "19966": 0.2,
-      "19967": 0.2
-    },
-    "tags": [
-      "meta:teleport:fwi",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-11"
-    ],
-    "uid": [
-      28141
-    ],
-    "image": "wl-museum-1487435869.png",
-    "image_coords": [
-      1257,
-      627,
-      1400,
-      688
-    ]
-  }
+  "id": 19951,
+  "title": [
+    "[Museum, Hall of Knowledge]"
+  ],
+  "description": [
+    "Mahogany-paneled walls encapsulate this small room.  Low bookshelves dot the pale gold marble floor, their dark mahogany surfaces polished to a shine and adorned with astrolabes, compasses, and various other objects.  A solid oak door with a small gold plaque resides between two tapestries depicting scholars at work studying tomes and scrolls.  On the opposite wall, an onyx arch leads to another room.  Standing between the two exits is a white metal sign on an iron stand, while on the south side wall, a mahogany arch with a bas-relief floral design leads to the second floor lobby."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "19950": "go mahogany arch",
+    "19966": "go onyx arch",
+    "19967": "go door"
+  },
+  "timeto": {
+    "19950": 0.2,
+    "19966": 0.2,
+    "19967": 0.2
+  },
+  "image": "wl-museum-1487435869.png",
+  "image_coords": [
+    1257,
+    627,
+    1400,
+    688
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-11",
+    "meta:teleport:fwi",
+    "no forageables"
+  ],
+  "uid": [
+    28141
+  ]
 }

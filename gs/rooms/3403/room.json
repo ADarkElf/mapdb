@@ -1,45 +1,42 @@
 {
-  "checksum": "c28fc0ac07aa8eb8828d0043385932ea",
-  "room": {
-    "id": 3403,
-    "title": [
-      "[Flashfeet's Fine Fashions]"
-    ],
-    "description": [
-      "Stands and dummies draped with the sturdy clothing necessary for such a cold climate are arranged near the windows, while a blazing matte black iron stove glows with red coals exuding warmth.",
-      "A small sign hangs over a series of dummies and stands with several outfits on display.  A pairing of suggested outfits hang on either side of the dressing room.  Sitting beneath a narrow frosted window is a matte black iron stove, exuding warmth throughout the shop.  A painted mural of Icemule Trace hangs above a small wooden door leading deeper into the shop.",
-      "Warmed by a halfling-sized cast iron stove, this room features several mannequins in various outfits.  A small sign hangs near the dressing room, which is flanked by elegant fur coats and leather jackets.  Pristine white polar bear furs, silvery arctic wolverine pelts, and shimmering ivory snowcat skins adorn the walls.  A freshly retouched mural of Icemule Trace hangs above a small wooden door leading deeper into the shop."
-    ],
-    "paths": [
-      "Obvious exits: east, west, out"
-    ],
-    "location": "Icemule Trace",
-    "wayto": {
-      "2418": "out",
-      "3404": "west",
-      "3406": "east",
-      "15789": "go wooden door"
-    },
-    "timeto": {
-      "2418": 0.2,
-      "3404": 0.2,
-      "3406": 0.2,
-      "15789": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-09"
-    ],
-    "uid": [
-      4043855
-    ],
-    "image": "imt-icemule-1474811966.png",
-    "image_coords": [
-      760,
-      1321,
-      796,
-      1357
-    ]
-  }
+  "id": 3403,
+  "title": [
+    "[Flashfeet's Fine Fashions]"
+  ],
+  "description": [
+    "Stands and dummies draped with the sturdy clothing necessary for such a cold climate are arranged near the windows, while a blazing matte black iron stove glows with red coals exuding warmth.",
+    "A small sign hangs over a series of dummies and stands with several outfits on display.  A pairing of suggested outfits hang on either side of the dressing room.  Sitting beneath a narrow frosted window is a matte black iron stove, exuding warmth throughout the shop.  A painted mural of Icemule Trace hangs above a small wooden door leading deeper into the shop.",
+    "Warmed by a halfling-sized cast iron stove, this room features several mannequins in various outfits.  A small sign hangs near the dressing room, which is flanked by elegant fur coats and leather jackets.  Pristine white polar bear furs, silvery arctic wolverine pelts, and shimmering ivory snowcat skins adorn the walls.  A freshly retouched mural of Icemule Trace hangs above a small wooden door leading deeper into the shop."
+  ],
+  "paths": [
+    "Obvious exits: east, west, out"
+  ],
+  "location": "Icemule Trace",
+  "wayto": {
+    "2418": "out",
+    "3404": "west",
+    "3406": "east",
+    "15789": "go wooden door"
+  },
+  "timeto": {
+    "2418": 0.2,
+    "3404": 0.2,
+    "3406": 0.2,
+    "15789": 0.2
+  },
+  "image": "imt-icemule-1474811966.png",
+  "image_coords": [
+    760,
+    1321,
+    796,
+    1357
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    4043855
+  ]
 }

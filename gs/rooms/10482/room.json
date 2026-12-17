@@ -1,44 +1,41 @@
 {
-  "checksum": "32492d3495733d4b976442cc35d3344c",
-  "room": {
-    "id": 10482,
-    "title": [
-      "[Rambling Meadows, Farmhouse]"
-    ],
-    "description": [
-      "Covered with a thin crust of dirt, the wooden foundation of the ruined farmhouse is cracked and splintered in numerous places, leaving dangerous holes scattered across the flooring.  A few partially standing interior walls and burnt timbers help to separate the remaining rooms in the house, while the entirely missing roof allows for an unobstructed view of the dark night sky.  Nearby, the remnants of a woven mat have been pressed into the cracked foundation, trapping the tattered material.",
-      "Covered with a thin crust of dirt, the wooden foundation of the ruined farmhouse is cracked and splintered in numerous places, leaving dangerous holes scattered across the flooring.  A few partially standing interior walls and burnt timbers help to separate the remaining rooms in the house, while the entirely missing roof allows for an unobstructed view of the hazy sky.  Nearby, the remnants of a woven mat have been pressed into the cracked foundation, trapping the tattered material."
-    ],
-    "paths": [
-      "Obvious paths: south, southwest"
-    ],
-    "location": "the Rambling Meadows",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "5999": "go steps",
-      "10483": "southwest",
-      "10484": "south"
-    },
-    "timeto": {
-      "5999": 0.2,
-      "10483": 0.2,
-      "10484": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-09"
-    ],
-    "uid": [
-      14006056
-    ],
-    "image": "en-victory-1264234799.png",
-    "image_coords": [
-      1238,
-      1039,
-      1248,
-      1049
-    ]
-  }
+  "id": 10482,
+  "title": [
+    "[Rambling Meadows, Farmhouse]"
+  ],
+  "description": [
+    "Covered with a thin crust of dirt, the wooden foundation of the ruined farmhouse is cracked and splintered in numerous places, leaving dangerous holes scattered across the flooring.  A few partially standing interior walls and burnt timbers help to separate the remaining rooms in the house, while the entirely missing roof allows for an unobstructed view of the dark night sky.  Nearby, the remnants of a woven mat have been pressed into the cracked foundation, trapping the tattered material.",
+    "Covered with a thin crust of dirt, the wooden foundation of the ruined farmhouse is cracked and splintered in numerous places, leaving dangerous holes scattered across the flooring.  A few partially standing interior walls and burnt timbers help to separate the remaining rooms in the house, while the entirely missing roof allows for an unobstructed view of the hazy sky.  Nearby, the remnants of a woven mat have been pressed into the cracked foundation, trapping the tattered material."
+  ],
+  "paths": [
+    "Obvious paths: south, southwest"
+  ],
+  "location": "the Rambling Meadows",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "5999": "go steps",
+    "10483": "southwest",
+    "10484": "south"
+  },
+  "timeto": {
+    "5999": 0.2,
+    "10483": 0.2,
+    "10484": 0.2
+  },
+  "image": "en-victory-1264234799.png",
+  "image_coords": [
+    1238,
+    1039,
+    1248,
+    1049
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    14006056
+  ]
 }

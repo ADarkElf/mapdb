@@ -1,60 +1,57 @@
 {
-  "checksum": "0a4fdd1c3de16b514e11afd4dbf82f39",
-  "room": {
-    "id": 2610,
-    "title": [
-      "[The Rift]"
-    ],
-    "description": [
-      "A huge three-masted ship floats in midair here just above the ground, sails rippling gently in the slight breeze.  Deck hands from on board make noise as they move about, adjusting cargo and preparing for voyage.  From the crow's nest high above, you can see the ship's falconer directing large hunting hawks through aerial warm-up exercises."
-    ],
-    "paths": [
-      "Obvious paths: east, west, northwest",
-      "Obvious exits: east, west, northwest"
-    ],
-    "location": "the Rift",
-    "climate": "cold, dry",
-    "terrain": "hard, flat",
-    "wayto": {
-      "2604": "northwest",
-      "2609": "west",
-      "2611": "east",
-      "2635": "/rooms/2610/wayto/stringproc-2635.rb",
-      "12101": "/rooms/2610/wayto/stringproc-12101.rb",
-      "12208": "/rooms/2610/wayto/stringproc-12208.rb"
-    },
-    "timeto": {
-      "2604": 0.2,
-      "2609": 0.2,
-      "2611": 0.2,
-      "2635": 22,
-      "12101": 26,
-      "12208": 22
-    },
-    "tags": [
-      "mass of congealed slime",
-      "oozing fleshsore bulb",
-      "discolored fleshbinder bud",
-      "rotting bile green fleshbulb",
-      "slime-covered grave blossom",
-      "withered deathblossom",
-      "twisted black mawflower",
-      "fleshsore bulb",
-      "fleshbinder bud",
-      "grave blossom",
-      "black mawflower",
-      "green fleshbulb",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4566032
-    ],
-    "image": "imt-rift-1554575848.png",
-    "image_coords": [
-      173,
-      778,
-      183,
-      788
-    ]
-  }
+  "id": 2610,
+  "title": [
+    "[The Rift]"
+  ],
+  "description": [
+    "A huge three-masted ship floats in midair here just above the ground, sails rippling gently in the slight breeze.  Deck hands from on board make noise as they move about, adjusting cargo and preparing for voyage.  From the crow's nest high above, you can see the ship's falconer directing large hunting hawks through aerial warm-up exercises."
+  ],
+  "paths": [
+    "Obvious paths: east, west, northwest",
+    "Obvious exits: east, west, northwest"
+  ],
+  "location": "the Rift",
+  "climate": "cold, dry",
+  "terrain": "hard, flat",
+  "wayto": {
+    "2604": "northwest",
+    "2609": "west",
+    "2611": "east",
+    "2635": "/rooms/2610/wayto/stringproc-2635.rb",
+    "12101": "/rooms/2610/wayto/stringproc-12101.rb",
+    "12208": "/rooms/2610/wayto/stringproc-12208.rb"
+  },
+  "timeto": {
+    "2604": 0.2,
+    "2609": 0.2,
+    "2611": 0.2,
+    "2635": 22,
+    "12101": 26,
+    "12208": 22
+  },
+  "image": "imt-rift-1554575848.png",
+  "image_coords": [
+    173,
+    778,
+    183,
+    788
+  ],
+  "tags": [
+    "black mawflower",
+    "discolored fleshbinder bud",
+    "fleshbinder bud",
+    "fleshsore bulb",
+    "grave blossom",
+    "green fleshbulb",
+    "mass of congealed slime",
+    "meta:forage-sensed",
+    "oozing fleshsore bulb",
+    "rotting bile green fleshbulb",
+    "slime-covered grave blossom",
+    "twisted black mawflower",
+    "withered deathblossom"
+  ],
+  "uid": [
+    4566032
+  ]
 }

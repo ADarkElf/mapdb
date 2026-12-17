@@ -1,39 +1,36 @@
 {
-  "checksum": "13f5b9533dc898d22447f0b33ea42065",
-  "room": {
-    "id": 26046,
-    "title": [
-      "[Eastern Waterway]"
-    ],
-    "description": [
-      "Bright tropical blossoms paint a picturesque scene as they spread across the coastal cliffs of the island that rises to the northeast.  Strong and persistent, foam-topped waves rush against the tall slate face and explode in a fine mist that rains down upon everything within its reach."
-    ],
-    "paths": [
-      "Obvious paths: southeast, northwest"
-    ],
-    "location": "Mist Harbor",
-    "climate": "saltwater",
-    "terrain": "hard, flat",
-    "wayto": {
-      "25743": "/rooms/26046/wayto/stringproc-25743.rb",
-      "25786": "/rooms/26046/wayto/stringproc-25786.rb"
-    },
-    "timeto": {
-      "25743": 6,
-      "25786": 6
-    },
-    "tags": [
-      "no forageables"
-    ],
-    "uid": [
-      3223871
-    ],
-    "image": "ifw-eastern_waterway-1489553700.png",
-    "image_coords": [
-      2239,
-      1759,
-      2261,
-      1779
-    ]
-  }
+  "id": 26046,
+  "title": [
+    "[Eastern Waterway]"
+  ],
+  "description": [
+    "Bright tropical blossoms paint a picturesque scene as they spread across the coastal cliffs of the island that rises to the northeast.  Strong and persistent, foam-topped waves rush against the tall slate face and explode in a fine mist that rains down upon everything within its reach."
+  ],
+  "paths": [
+    "Obvious paths: southeast, northwest"
+  ],
+  "location": "Mist Harbor",
+  "climate": "saltwater",
+  "terrain": "hard, flat",
+  "wayto": {
+    "25743": "/rooms/26046/wayto/stringproc-25743.rb",
+    "25786": "/rooms/26046/wayto/stringproc-25786.rb"
+  },
+  "timeto": {
+    "25743": 6,
+    "25786": 6
+  },
+  "image": "ifw-eastern_waterway-1489553700.png",
+  "image_coords": [
+    2239,
+    1759,
+    2261,
+    1779
+  ],
+  "tags": [
+    "no forageables"
+  ],
+  "uid": [
+    3223871
+  ]
 }

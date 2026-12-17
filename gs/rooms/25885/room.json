@@ -1,33 +1,30 @@
 {
-  "checksum": "0a44a696740b98df5e3c2b35a4b37b6c",
-  "room": {
-    "id": 25885,
-    "title": [
-      "[Annex, House Sovyn Lobby]"
-    ],
-    "description": [
-      "Simple, but elegant, the teakwood flooring of this room is polished to a lustrous sheen.  A green velvet pennant edged with silver hangs near a heavy, white muslin curtain."
-    ],
-    "paths": [
-      "Obvious exits: out",
-      "Obvious exits: none"
-    ],
-    "location": "Mist Harbor",
-    "wayto": {
-      "12296": "go pointed arch",
-      "29572": "go white curtain"
-    },
-    "timeto": {
-      "12296": 0.2,
-      "29572": 0.2
-    },
-    "tags": [
-      "meta:locker annex:House Sovyn",
-      "meta:che:sovyn:entrance_locker",
-      "meta:che:sovyn:entrance_annex"
-    ],
-    "uid": [
-      3215109
-    ]
-  }
+  "id": 25885,
+  "title": [
+    "[Annex, House Sovyn Lobby]"
+  ],
+  "description": [
+    "Simple, but elegant, the teakwood flooring of this room is polished to a lustrous sheen.  A green velvet pennant edged with silver hangs near a heavy, white muslin curtain."
+  ],
+  "paths": [
+    "Obvious exits: out",
+    "Obvious exits: none"
+  ],
+  "location": "Mist Harbor",
+  "wayto": {
+    "12296": "go pointed arch",
+    "29572": "go white curtain"
+  },
+  "timeto": {
+    "12296": 0.2,
+    "29572": 0.2
+  },
+  "tags": [
+    "meta:che:sovyn:entrance_annex",
+    "meta:che:sovyn:entrance_locker",
+    "meta:locker annex:House Sovyn"
+  ],
+  "uid": [
+    3215109
+  ]
 }

@@ -1,33 +1,30 @@
 {
-  "checksum": "51e152bf333388f7b8051d175f3422d1",
-  "room": {
-    "id": 28971,
-    "title": [
-      "[Office of the Debt Collector]"
-    ],
-    "description": [
-      "Mountains of ledgers, each labeled in a tidy script, are arranged numerically in ascending order on a counter that starts just to the east of a windowed brown door and wraps completely around the room to end just west of its start.  A hurricane lantern cranked up to its highest setting emits black smoke from its top and casts brilliant white light on a tidy oak desk where a weathered old clerk sits engrossed in his records."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Kraken's Fall",
-    "wayto": {
-      "28958": "go door",
-      "30716": "/rooms/28971/wayto/stringproc-30716.rb"
-    },
-    "timeto": {
-      "28958": 0.2,
-      "30716": "/rooms/28971/timeto/stringproc-30716.rb"
-    },
-    "tags": [
-      "debt",
-      "urchin-access",
-      "urchin guide debts",
-      "debts"
-    ],
-    "uid": [
-      7121011
-    ]
-  }
+  "id": 28971,
+  "title": [
+    "[Office of the Debt Collector]"
+  ],
+  "description": [
+    "Mountains of ledgers, each labeled in a tidy script, are arranged numerically in ascending order on a counter that starts just to the east of a windowed brown door and wraps completely around the room to end just west of its start.  A hurricane lantern cranked up to its highest setting emits black smoke from its top and casts brilliant white light on a tidy oak desk where a weathered old clerk sits engrossed in his records."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Kraken's Fall",
+  "wayto": {
+    "28958": "go door",
+    "30716": "/rooms/28971/wayto/stringproc-30716.rb"
+  },
+  "timeto": {
+    "28958": 0.2,
+    "30716": "/rooms/28971/timeto/stringproc-30716.rb"
+  },
+  "tags": [
+    "debt",
+    "debts",
+    "urchin guide debts",
+    "urchin-access"
+  ],
+  "uid": [
+    7121011
+  ]
 }

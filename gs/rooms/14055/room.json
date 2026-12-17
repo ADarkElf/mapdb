@@ -1,43 +1,40 @@
 {
-  "checksum": "cbe1ea0e9cd9f8e80e449fadf7c36845",
-  "room": {
-    "id": 14055,
-    "title": [
-      "[Castle Varunar, Inner Ward]"
-    ],
-    "description": [
-      "A weathered stone building stands just south of you.  Through the open archway, you see many racks of what were once exquisite tapestries now faded with age.  Chiseled into the stone over the arch are numerous holy symbols and icons."
-    ],
-    "paths": [
-      "Obvious paths: east, west"
-    ],
-    "location": "Castle Varunar",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "14053": "east",
-      "14056": "go arch",
-      "14057": "west"
-    },
-    "timeto": {
-      "14053": 0.2,
-      "14056": 0.2,
-      "14057": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "no forageables",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      4750045
-    ],
-    "image": "vo-trail-1264234799.png",
-    "image_coords": [
-      704,
-      286,
-      714,
-      296
-    ]
-  }
+  "id": 14055,
+  "title": [
+    "[Castle Varunar, Inner Ward]"
+  ],
+  "description": [
+    "A weathered stone building stands just south of you.  Through the open archway, you see many racks of what were once exquisite tapestries now faded with age.  Chiseled into the stone over the arch are numerous holy symbols and icons."
+  ],
+  "paths": [
+    "Obvious paths: east, west"
+  ],
+  "location": "Castle Varunar",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "14053": "east",
+    "14056": "go arch",
+    "14057": "west"
+  },
+  "timeto": {
+    "14053": 0.2,
+    "14056": 0.2,
+    "14057": 0.2
+  },
+  "image": "vo-trail-1264234799.png",
+  "image_coords": [
+    704,
+    286,
+    714,
+    296
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    4750045
+  ]
 }

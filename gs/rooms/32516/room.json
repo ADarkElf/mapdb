@@ -1,34 +1,31 @@
 {
-  "checksum": "22d81ead70488cd4d115916f4bcda566",
-  "room": {
-    "id": 32516,
-    "title": [
-      "[Consortium, Assembly Hall]"
-    ],
-    "description": [
-      "The walls of the assembly hall are paneled with dark wood, and several thick blue rugs are spread about the sturdy wooden floor.  A stage rises up against the far wall, where several armchairs and a high podium stand.  The center of the chamber houses rows of cushioned chairs, and behind them hangs a crisp banner with the crest of a red lion before a crossed hammer and pick on a field of silver."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "the town of Wehnimer's Landing",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "32506": "go curtain",
-      "32517": "go door"
-    },
-    "timeto": {
-      "32506": 0.2,
-      "32517": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-11"
-    ],
-    "uid": [
-      336186
-    ]
-  }
+  "id": 32516,
+  "title": [
+    "[Consortium, Assembly Hall]"
+  ],
+  "description": [
+    "The walls of the assembly hall are paneled with dark wood, and several thick blue rugs are spread about the sturdy wooden floor.  A stage rises up against the far wall, where several armchairs and a high podium stand.  The center of the chamber houses rows of cushioned chairs, and behind them hangs a crisp banner with the crest of a red lion before a crossed hammer and pick on a field of silver."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "the town of Wehnimer's Landing",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "32506": "go curtain",
+    "32517": "go door"
+  },
+  "timeto": {
+    "32506": 0.2,
+    "32517": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    336186
+  ]
 }

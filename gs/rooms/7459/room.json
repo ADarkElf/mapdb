@@ -1,42 +1,39 @@
 {
-  "checksum": "27d8581205db338f8dfe7881a371b2b3",
-  "room": {
-    "id": 7459,
-    "title": [
-      "[Dark Grotto, Small Tunnel]"
-    ],
-    "description": [
-      "The tunnel is small and cramped.  It is wider than it is tall, and the floor, walls and ceiling are fairly smooth.  Patches of lichen dotting the area give off an eerie, dim light that casts a green hue over everything.  A subdued, slightly bitter odor nags at your senses.  Though not strong, it is pervasive and seems to irritate your eyes."
-    ],
-    "paths": [
-      "Obvious exits: southeast"
-    ],
-    "location": "the Broken Lands",
-    "wayto": {
-      "7458": "go crack",
-      "7460": "/rooms/7459/wayto/stringproc-7460.rb"
-    },
-    "timeto": {
-      "7458": 0.2,
-      "7460": 0.2
-    },
-    "tags": [
-      "sponge mushroom",
-      "some glowing green lichen",
-      "some cave moss",
-      "bone mushroom",
-      "some blackened moss",
-      "magru"
-    ],
-    "uid": [
-      94002
-    ],
-    "image": "wl-broken-1264234799.png",
-    "image_coords": [
-      780,
-      798,
-      790,
-      808
-    ]
-  }
+  "id": 7459,
+  "title": [
+    "[Dark Grotto, Small Tunnel]"
+  ],
+  "description": [
+    "The tunnel is small and cramped.  It is wider than it is tall, and the floor, walls and ceiling are fairly smooth.  Patches of lichen dotting the area give off an eerie, dim light that casts a green hue over everything.  A subdued, slightly bitter odor nags at your senses.  Though not strong, it is pervasive and seems to irritate your eyes."
+  ],
+  "paths": [
+    "Obvious exits: southeast"
+  ],
+  "location": "the Broken Lands",
+  "wayto": {
+    "7458": "go crack",
+    "7460": "/rooms/7459/wayto/stringproc-7460.rb"
+  },
+  "timeto": {
+    "7458": 0.2,
+    "7460": 0.2
+  },
+  "image": "wl-broken-1264234799.png",
+  "image_coords": [
+    780,
+    798,
+    790,
+    808
+  ],
+  "tags": [
+    "bone mushroom",
+    "magru",
+    "some blackened moss",
+    "some cave moss",
+    "some glowing green lichen",
+    "sponge mushroom"
+  ],
+  "uid": [
+    94002
+  ]
 }

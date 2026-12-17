@@ -1,44 +1,41 @@
 {
-  "checksum": "7647f4a3dedd2a3a647dcc2ac8b7f782",
-  "room": {
-    "id": 165,
-    "title": [
-      "[Ta'Illistim, Kaerinar Wey]"
-    ],
-    "description": [
-      "Several young elves move through the crowd, hawking the flowers they carry in large, woven baskets.  Others sit in small groups at the side of the way, playing soft tunes on tambor and flute and swaying in time with the music.  Many of the passersby glance over with suspicion or distaste as they hurry on their way.",
-      "The wey is all but deserted at night.  A few wilting flower petals lie scattered on the ground, their perfume mingling with a faint hint of incense in the cool night air.  Overhead, the stars bathe the quiet city in a pale silver light and the moons look down with solemn indifference.",
-      "The wey is lined with memorials, tall and short, stone and marble and bronze.  Each is marked with a different crest, some worn almost to the point of illegibility.  They crowd up against the cobblestones, forming walls of history and memory.  Amongst the commemorations, lit candles are scattered.",
-      "The wey is lined with memorials, tall and short, stone and marble and bronze.  Each is marked with a different crest, some worn almost to the point of illegibility.  They crowd up against the cobblestones, forming walls of history and memory.  Amongst the commemorations, unlit candles are scattered."
-    ],
-    "paths": [
-      "Obvious paths: southeast, northwest"
-    ],
-    "location": "Ta'Illistim",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "164": "northwest",
-      "166": "southeast"
-    },
-    "timeto": {
-      "164": 0.2,
-      "166": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      13101002
-    ],
-    "image": "en-ta_illistim-new.jpg",
-    "image_coords": [
-      290,
-      771,
-      312,
-      792
-    ]
-  }
+  "id": 165,
+  "title": [
+    "[Ta'Illistim, Kaerinar Wey]"
+  ],
+  "description": [
+    "Several young elves move through the crowd, hawking the flowers they carry in large, woven baskets.  Others sit in small groups at the side of the way, playing soft tunes on tambor and flute and swaying in time with the music.  Many of the passersby glance over with suspicion or distaste as they hurry on their way.",
+    "The wey is all but deserted at night.  A few wilting flower petals lie scattered on the ground, their perfume mingling with a faint hint of incense in the cool night air.  Overhead, the stars bathe the quiet city in a pale silver light and the moons look down with solemn indifference.",
+    "The wey is lined with memorials, tall and short, stone and marble and bronze.  Each is marked with a different crest, some worn almost to the point of illegibility.  They crowd up against the cobblestones, forming walls of history and memory.  Amongst the commemorations, lit candles are scattered.",
+    "The wey is lined with memorials, tall and short, stone and marble and bronze.  Each is marked with a different crest, some worn almost to the point of illegibility.  They crowd up against the cobblestones, forming walls of history and memory.  Amongst the commemorations, unlit candles are scattered."
+  ],
+  "paths": [
+    "Obvious paths: southeast, northwest"
+  ],
+  "location": "Ta'Illistim",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "164": "northwest",
+    "166": "southeast"
+  },
+  "timeto": {
+    "164": 0.2,
+    "166": 0.2
+  },
+  "image": "en-ta_illistim-new.jpg",
+  "image_coords": [
+    290,
+    771,
+    312,
+    792
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    13101002
+  ]
 }

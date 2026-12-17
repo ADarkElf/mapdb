@@ -1,34 +1,31 @@
 {
-  "checksum": "a1af4afd482bce5e9a2b8d069204e5d0",
-  "room": {
-    "id": 1247,
-    "title": [
-      "[River Tower East, Barracks]"
-    ],
-    "description": [
-      "You enter a square room with cots pushed back against the walls and a trunk at the foot of each bed.  Everything in the room denotes order and readiness.  In times of emergency, the extra militia sleep here.  To the north a recessed alcove is partly obscured by spare uniforms hanging from hooks."
-    ],
-    "paths": [
-      "Obvious exits: north"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "1246": "go stair",
-      "1248": "north",
-      "8912": "climb ladder"
-    },
-    "timeto": {
-      "1246": 0.2,
-      "1248": 0.2,
-      "8912": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-11"
-    ],
-    "uid": [
-      5066
-    ]
-  }
+  "id": 1247,
+  "title": [
+    "[River Tower East, Barracks]"
+  ],
+  "description": [
+    "You enter a square room with cots pushed back against the walls and a trunk at the foot of each bed.  Everything in the room denotes order and readiness.  In times of emergency, the extra militia sleep here.  To the north a recessed alcove is partly obscured by spare uniforms hanging from hooks."
+  ],
+  "paths": [
+    "Obvious exits: north"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "1246": "go stair",
+    "1248": "north",
+    "8912": "climb ladder"
+  },
+  "timeto": {
+    "1246": 0.2,
+    "1248": 0.2,
+    "8912": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    5066
+  ]
 }

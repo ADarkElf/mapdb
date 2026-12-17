@@ -1,38 +1,35 @@
 {
-  "checksum": "b5499ae32b0028aa26c07a2372b51efa",
-  "room": {
-    "id": 19692,
-    "title": [
-      "[Cavernhold, Living Quarters]"
-    ],
-    "description": [
-      "This room is filled with tables, chairs, beds and small bags of personal belongings.  Since the Gnolls prefer to live communally, it doesn't surprise you to see so much crammed into such a small chamber."
-    ],
-    "paths": [
-      "Obvious exits: southwest"
-    ],
-    "location": "the foothills of Zeltoph",
-    "wayto": {
-      "19691": "southwest"
-    },
-    "timeto": {
-      "19691": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09",
-      "meta:trap"
-    ],
-    "uid": [
-      10042
-    ],
-    "image": "wl-cavernhold-1295073688.png",
-    "image_coords": [
-      612,
-      902,
-      624,
-      914
-    ]
-  }
+  "id": 19692,
+  "title": [
+    "[Cavernhold, Living Quarters]"
+  ],
+  "description": [
+    "This room is filled with tables, chairs, beds and small bags of personal belongings.  Since the Gnolls prefer to live communally, it doesn't surprise you to see so much crammed into such a small chamber."
+  ],
+  "paths": [
+    "Obvious exits: southwest"
+  ],
+  "location": "the foothills of Zeltoph",
+  "wayto": {
+    "19691": "southwest"
+  },
+  "timeto": {
+    "19691": 0.2
+  },
+  "image": "wl-cavernhold-1295073688.png",
+  "image_coords": [
+    612,
+    902,
+    624,
+    914
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "meta:trap",
+    "no forageables"
+  ],
+  "uid": [
+    10042
+  ]
 }

@@ -1,44 +1,41 @@
 {
-  "checksum": "a44ae76406924c4e2b7b1f0a91b4a72a",
-  "room": {
-    "id": 2790,
-    "title": [
-      "[Pinefar, Second Floor Hallway]"
-    ],
-    "description": [
-      "The hall ends at the foot of an oak door, but branches to the left and right diagonals.  A second door to the right stands opposite a fine painting, depicting a strange, craggy mountain of seemingly pure ice.  The mount is surrounded by low, thick clouds, giving it a moody, introspective quality."
-    ],
-    "paths": [
-      "Obvious exits: northeast, south, northwest"
-    ],
-    "location": "the Pinefar Trading Post",
-    "wayto": {
-      "2789": "south",
-      "2791": "northwest",
-      "2792": "northeast",
-      "15601": "go oak door",
-      "25400": "go large door"
-    },
-    "timeto": {
-      "2789": 0.2,
-      "2791": 0.2,
-      "2792": 0.2,
-      "15601": 0.2,
-      "25400": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4564203
-    ],
-    "image": "imt-pinefar-1264234799.png",
-    "image_coords": [
-      211,
-      845,
-      221,
-      855
-    ]
-  }
+  "id": 2790,
+  "title": [
+    "[Pinefar, Second Floor Hallway]"
+  ],
+  "description": [
+    "The hall ends at the foot of an oak door, but branches to the left and right diagonals.  A second door to the right stands opposite a fine painting, depicting a strange, craggy mountain of seemingly pure ice.  The mount is surrounded by low, thick clouds, giving it a moody, introspective quality."
+  ],
+  "paths": [
+    "Obvious exits: northeast, south, northwest"
+  ],
+  "location": "the Pinefar Trading Post",
+  "wayto": {
+    "2789": "south",
+    "2791": "northwest",
+    "2792": "northeast",
+    "15601": "go oak door",
+    "25400": "go large door"
+  },
+  "timeto": {
+    "2789": 0.2,
+    "2791": 0.2,
+    "2792": 0.2,
+    "15601": 0.2,
+    "25400": 0.2
+  },
+  "image": "imt-pinefar-1264234799.png",
+  "image_coords": [
+    211,
+    845,
+    221,
+    855
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    4564203
+  ]
 }

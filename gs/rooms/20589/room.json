@@ -1,31 +1,28 @@
 {
-  "checksum": "76dc8515222f3efbddf070ec6f32757b",
-  "room": {
-    "id": 20589,
-    "title": [
-      "[Scribe, Press Room]"
-    ],
-    "description": [
-      "A large wooden contraption takes up most of this room.  It resembles a grape or clothes press, with a heavy chain and padlock preventing anyone from raising the upper part of the press.  Beneath a workbench are several large wood blocks carved with words and pictures.  On top of the workbench are several smaller blocks similarly carved."
-    ],
-    "paths": [
-      "Obvious exits: south"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "20588": "south"
-    },
-    "timeto": {
-      "20588": 0.2
-    },
-    "tags": [
-      "meta:teleport:fwi",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      3009
-    ]
-  }
+  "id": 20589,
+  "title": [
+    "[Scribe, Press Room]"
+  ],
+  "description": [
+    "A large wooden contraption takes up most of this room.  It resembles a grape or clothes press, with a heavy chain and padlock preventing anyone from raising the upper part of the press.  Beneath a workbench are several large wood blocks carved with words and pictures.  On top of the workbench are several smaller blocks similarly carved."
+  ],
+  "paths": [
+    "Obvious exits: south"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "20588": "south"
+  },
+  "timeto": {
+    "20588": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "meta:teleport:fwi",
+    "no forageables"
+  ],
+  "uid": [
+    3009
+  ]
 }

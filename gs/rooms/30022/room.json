@@ -1,42 +1,39 @@
 {
-  "checksum": "e0716b0afa359d2f308eadfb8ac03b44",
-  "room": {
-    "id": 30022,
-    "title": [
-      "[Eldurhaart, Blacksmith's]"
-    ],
-    "description": [
-      "Slag has burned a runnel into the frost-caked earth near the wall of an oversized blacksmith's hut.  Though cold and solidified, the acrid scent of the crude iron fills the air with its bitter bite.  Axe handles almost the thickness of a man's torso are propped up next to the open doorway."
-    ],
-    "paths": [
-      "Obvious paths: southeast"
-    ],
-    "location": "the Hinterwilds",
-    "climate": "glacial",
-    "terrain": "hard, flat",
-    "wayto": {
-      "30021": "southeast",
-      "30023": "go hut"
-    },
-    "timeto": {
-      "30021": 0.2,
-      "30023": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2023-01",
-      "meta:forage-sensed:day:2023-01"
-    ],
-    "uid": [
-      7503350
-    ],
-    "image": "imt-Hinterwilds-1651886165.jpg",
-    "image_coords": [
-      1104,
-      561,
-      1118,
-      575
-    ]
-  }
+  "id": 30022,
+  "title": [
+    "[Eldurhaart, Blacksmith's]"
+  ],
+  "description": [
+    "Slag has burned a runnel into the frost-caked earth near the wall of an oversized blacksmith's hut.  Though cold and solidified, the acrid scent of the crude iron fills the air with its bitter bite.  Axe handles almost the thickness of a man's torso are propped up next to the open doorway."
+  ],
+  "paths": [
+    "Obvious paths: southeast"
+  ],
+  "location": "the Hinterwilds",
+  "climate": "glacial",
+  "terrain": "hard, flat",
+  "wayto": {
+    "30021": "southeast",
+    "30023": "go hut"
+  },
+  "timeto": {
+    "30021": 0.2,
+    "30023": 0.2
+  },
+  "image": "imt-Hinterwilds-1651886165.jpg",
+  "image_coords": [
+    1104,
+    561,
+    1118,
+    575
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    7503350
+  ]
 }

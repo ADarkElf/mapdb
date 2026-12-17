@@ -1,48 +1,45 @@
 {
-  "checksum": "9a43473069701e3858991162e2e82fe3",
-  "room": {
-    "id": 7067,
-    "title": [
-      "[Darkstone, Dungeon]"
-    ],
-    "description": [
-      "Groundwater seeps up through the dirt, collecting in stagnant, strong-smelling puddles of filth and mud.  Sections of the walls here have collapsed, leaving piles of rubble as obstacles in your path."
-    ],
-    "paths": [
-      "Obvious exits: southeast, northwest"
-    ],
-    "location": "Darkstone Castle",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "7065": "southeast",
-      "7068": "northwest"
-    },
-    "timeto": {
-      "7065": 0.2,
-      "7068": 0.2
-    },
-    "tags": [
-      "withered black mushroom",
-      "roa'ter",
-      "wolifrew lichen",
-      "cave moss",
-      "murdroot",
-      "ironfern root",
-      "wingstem root",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2023-01",
-      "meta:forage-sensed:day:2025-02"
-    ],
-    "uid": [
-      42504
-    ],
-    "image": "wl-darkstone-1717380773.png",
-    "image_coords": [
-      163,
-      952,
-      173,
-      962
-    ]
-  }
+  "id": 7067,
+  "title": [
+    "[Darkstone, Dungeon]"
+  ],
+  "description": [
+    "Groundwater seeps up through the dirt, collecting in stagnant, strong-smelling puddles of filth and mud.  Sections of the walls here have collapsed, leaving piles of rubble as obstacles in your path."
+  ],
+  "paths": [
+    "Obvious exits: southeast, northwest"
+  ],
+  "location": "Darkstone Castle",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "7065": "southeast",
+    "7068": "northwest"
+  },
+  "timeto": {
+    "7065": 0.2,
+    "7068": 0.2
+  },
+  "image": "wl-darkstone-1717380773.png",
+  "image_coords": [
+    163,
+    952,
+    173,
+    962
+  ],
+  "tags": [
+    "cave moss",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "meta:forage-sensed:night:2023-01",
+    "murdroot",
+    "roa'ter",
+    "wingstem root",
+    "withered black mushroom",
+    "wolifrew lichen"
+  ],
+  "uid": [
+    42504
+  ]
 }

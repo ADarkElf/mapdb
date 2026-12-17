@@ -1,46 +1,43 @@
 {
-  "checksum": "e59e73aec1ca504d8536a3a9322993db",
-  "room": {
-    "id": 1195,
-    "title": [
-      "[Raging Thrak Inn, Barroom]"
-    ],
-    "description": [
-      "A long and polished wooden bar occupies the whole north wall of the tavern here in The Raging Thrak, which is named for the fiery proprietor.  Hard wooden chairs, tables and benches are spaced liberally throughout the room.  The tavern does good business, and seems to be at least half full, no matter what time of day."
-    ],
-    "paths": [
-      "Obvious exits: north, south, west, out"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "227": "out",
-      "1194": "north",
-      "1259": "west",
-      "8670": "go doorway",
-      "8671": "south",
-      "30708": "/rooms/1195/wayto/stringproc-30708.rb"
-    },
-    "timeto": {
-      "227": 0.2,
-      "1194": 0.2,
-      "1259": 0.2,
-      "8670": 0.2,
-      "8671": 0.2,
-      "30708": "/rooms/1195/timeto/stringproc-30708.rb"
-    },
-    "tags": [
-      "urchin-access",
-      "urchin guide thrak"
-    ],
-    "uid": [
-      1016
-    ],
-    "image": "wl-wehnimers-1264234799.png",
-    "image_coords": [
-      208,
-      365,
-      218,
-      375
-    ]
-  }
+  "id": 1195,
+  "title": [
+    "[Raging Thrak Inn, Barroom]"
+  ],
+  "description": [
+    "A long and polished wooden bar occupies the whole north wall of the tavern here in The Raging Thrak, which is named for the fiery proprietor.  Hard wooden chairs, tables and benches are spaced liberally throughout the room.  The tavern does good business, and seems to be at least half full, no matter what time of day."
+  ],
+  "paths": [
+    "Obvious exits: north, south, west, out"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "227": "out",
+    "1194": "north",
+    "1259": "west",
+    "8670": "go doorway",
+    "8671": "south",
+    "30708": "/rooms/1195/wayto/stringproc-30708.rb"
+  },
+  "timeto": {
+    "227": 0.2,
+    "1194": 0.2,
+    "1259": 0.2,
+    "8670": 0.2,
+    "8671": 0.2,
+    "30708": "/rooms/1195/timeto/stringproc-30708.rb"
+  },
+  "image": "wl-wehnimers-1264234799.png",
+  "image_coords": [
+    208,
+    365,
+    218,
+    375
+  ],
+  "tags": [
+    "urchin guide thrak",
+    "urchin-access"
+  ],
+  "uid": [
+    1016
+  ]
 }

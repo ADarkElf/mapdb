@@ -1,37 +1,34 @@
 {
-  "checksum": "22806fb6f6d99162eaf2cc91f5aa897a",
-  "room": {
-    "id": 1885,
-    "title": [
-      "[Company Store, Pawnbroker]"
-    ],
-    "description": [
-      "This pawnshop seems fairly prosperous and upscale.  It is clean, though somewhat cluttered, and brightly lit.  The counter is made of a local hardwood and is polished to a bright luster.  Despite the obvious efforts to protect the counter top, a few scars tell of heavy usage.  A small pile of weapons is neatly stacked to one side while one of the assistants busily records their receipt."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "the town of Kharam-Dzu",
-    "wayto": {
-      "1884": "go archway",
-      "12983": "go door",
-      "30715": "/rooms/1885/wayto/stringproc-30715.rb"
-    },
-    "timeto": {
-      "1884": 0.2,
-      "12983": 0.2,
-      "30715": "/rooms/1885/timeto/stringproc-30715.rb"
-    },
-    "tags": [
-      "pawnshop",
-      "meta:trashcan:slightly charred wooden barrel",
-      "trash",
-      "urchin guide pawn",
-      "urchin-access",
-      "pawn"
-    ],
-    "uid": [
-      3003021
-    ]
-  }
+  "id": 1885,
+  "title": [
+    "[Company Store, Pawnbroker]"
+  ],
+  "description": [
+    "This pawnshop seems fairly prosperous and upscale.  It is clean, though somewhat cluttered, and brightly lit.  The counter is made of a local hardwood and is polished to a bright luster.  Despite the obvious efforts to protect the counter top, a few scars tell of heavy usage.  A small pile of weapons is neatly stacked to one side while one of the assistants busily records their receipt."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "the town of Kharam-Dzu",
+  "wayto": {
+    "1884": "go archway",
+    "12983": "go door",
+    "30715": "/rooms/1885/wayto/stringproc-30715.rb"
+  },
+  "timeto": {
+    "1884": 0.2,
+    "12983": 0.2,
+    "30715": "/rooms/1885/timeto/stringproc-30715.rb"
+  },
+  "tags": [
+    "meta:trashcan:slightly charred wooden barrel",
+    "pawn",
+    "pawnshop",
+    "trash",
+    "urchin guide pawn",
+    "urchin-access"
+  ],
+  "uid": [
+    3003021
+  ]
 }

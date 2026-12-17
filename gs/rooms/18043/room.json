@@ -1,34 +1,31 @@
 {
-  "checksum": "9a3b3d8370f3e9dbb47488177d04d0b1",
-  "room": {
-    "id": 18043,
-    "title": [
-      "[Wizard Guild, Shaft Base]"
-    ],
-    "description": [
-      "You stand atop a platform of flame-cut granite fashioned into a perfect circle and positioned beneath a shaft, matching in shape and stone, extending far overhead.  Several guild wizards pass through the foyer below in quiet conversation."
-    ],
-    "paths": [
-      "Obvious exits: up"
-    ],
-    "location": "Ta'Vaalor",
-    "wayto": {
-      "18042": "go steps",
-      "18052": "/rooms/18043/wayto/stringproc-18052.rb"
-    },
-    "timeto": {
-      "18042": 0.2,
-      "18052": 3
-    },
-    "uid": [
-      687009
-    ],
-    "image": "en-ta_vaalor_wizard_guild-1649013056.jpg",
-    "image_coords": [
-      351,
-      670,
-      418,
-      732
-    ]
-  }
+  "id": 18043,
+  "title": [
+    "[Wizard Guild, Shaft Base]"
+  ],
+  "description": [
+    "You stand atop a platform of flame-cut granite fashioned into a perfect circle and positioned beneath a shaft, matching in shape and stone, extending far overhead.  Several guild wizards pass through the foyer below in quiet conversation."
+  ],
+  "paths": [
+    "Obvious exits: up"
+  ],
+  "location": "Ta'Vaalor",
+  "wayto": {
+    "18042": "go steps",
+    "18052": "/rooms/18043/wayto/stringproc-18052.rb"
+  },
+  "timeto": {
+    "18042": 0.2,
+    "18052": 3
+  },
+  "image": "en-ta_vaalor_wizard_guild-1649013056.jpg",
+  "image_coords": [
+    351,
+    670,
+    418,
+    732
+  ],
+  "uid": [
+    687009
+  ]
 }

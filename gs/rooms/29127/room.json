@@ -1,33 +1,30 @@
 {
-  "checksum": "bfad434f002dbafaf6a18c66a954f352",
-  "room": {
-    "id": 29127,
-    "title": [
-      "[Constable's Office]"
-    ],
-    "description": [
-      "White stucco clings to the walls of the tiny office, which is pristine and tidy despite the cramped size.  Most of the floor space is given over to an ebonwood desk, though a few chairs can be found nearby.  Dangling from the ceiling is the wheel of a ship, it's spindled appendages laden with frosted globes."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Kraken's Fall",
-    "wayto": {
-      "29009": "go archway",
-      "30716": "/rooms/29127/wayto/stringproc-30716.rb"
-    },
-    "timeto": {
-      "29009": 0.2,
-      "30716": "/rooms/29127/timeto/stringproc-30716.rb"
-    },
-    "tags": [
-      "jail",
-      "urchin-access",
-      "urchin guide justice",
-      "justice"
-    ],
-    "uid": [
-      7118403
-    ]
-  }
+  "id": 29127,
+  "title": [
+    "[Constable's Office]"
+  ],
+  "description": [
+    "White stucco clings to the walls of the tiny office, which is pristine and tidy despite the cramped size.  Most of the floor space is given over to an ebonwood desk, though a few chairs can be found nearby.  Dangling from the ceiling is the wheel of a ship, it's spindled appendages laden with frosted globes."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Kraken's Fall",
+  "wayto": {
+    "29009": "go archway",
+    "30716": "/rooms/29127/wayto/stringproc-30716.rb"
+  },
+  "timeto": {
+    "29009": 0.2,
+    "30716": "/rooms/29127/timeto/stringproc-30716.rb"
+  },
+  "tags": [
+    "jail",
+    "justice",
+    "urchin guide justice",
+    "urchin-access"
+  ],
+  "uid": [
+    7118403
+  ]
 }

@@ -1,46 +1,43 @@
 {
-  "checksum": "29bf07223e01a84773e4c111d1e1abd2",
-  "room": {
-    "id": 200,
-    "title": [
-      "[Ta'Illistim, Shorchar Wey]"
-    ],
-    "description": [
-      "Some fireflies circle around a bench to one side of the wey, their aerial ballet leaving green-gold traces against the darkened city walls nearby.  Overhead, a moonlit cloud wanders aimlessly across the otherwise crystal clear night sky.",
-      "Two young bards sit on a bench to one side of the wey, their clear elven voices mingling in perfect harmony above the muted strumming of their mandolins.  They seem to pay little attention to the passersby, though on those rare occasions when someone drops a coin into their open cases, their eyes brighten with appreciation.",
-      "A bench sits alongside the wey, placed on a little hillock of grass seemingly created for just that purpose.  The cobblestones continue past, each one set with the next in a bumpy, raised pattern of undulating silvery blue.  The unflickering light of silver-sconced lanterns illuminates the street.",
-      "A bench sits alongside the wey, placed on a little hillock of grass seemingly created for just that purpose.  The cobblestones continue past, each one set with the next in a bumpy, raised pattern of undulating silvery blue."
-    ],
-    "paths": [
-      "Obvious paths: northeast, south, west"
-    ],
-    "location": "Ta'Illistim",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "160": "south",
-      "201": "west",
-      "637": "northeast"
-    },
-    "timeto": {
-      "160": 0.2,
-      "201": 0.2,
-      "637": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      13101011
-    ],
-    "image": "en-ta_illistim-new.jpg",
-    "image_coords": [
-      290,
-      464,
-      312,
-      486
-    ]
-  }
+  "id": 200,
+  "title": [
+    "[Ta'Illistim, Shorchar Wey]"
+  ],
+  "description": [
+    "Some fireflies circle around a bench to one side of the wey, their aerial ballet leaving green-gold traces against the darkened city walls nearby.  Overhead, a moonlit cloud wanders aimlessly across the otherwise crystal clear night sky.",
+    "Two young bards sit on a bench to one side of the wey, their clear elven voices mingling in perfect harmony above the muted strumming of their mandolins.  They seem to pay little attention to the passersby, though on those rare occasions when someone drops a coin into their open cases, their eyes brighten with appreciation.",
+    "A bench sits alongside the wey, placed on a little hillock of grass seemingly created for just that purpose.  The cobblestones continue past, each one set with the next in a bumpy, raised pattern of undulating silvery blue.  The unflickering light of silver-sconced lanterns illuminates the street.",
+    "A bench sits alongside the wey, placed on a little hillock of grass seemingly created for just that purpose.  The cobblestones continue past, each one set with the next in a bumpy, raised pattern of undulating silvery blue."
+  ],
+  "paths": [
+    "Obvious paths: northeast, south, west"
+  ],
+  "location": "Ta'Illistim",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "160": "south",
+    "201": "west",
+    "637": "northeast"
+  },
+  "timeto": {
+    "160": 0.2,
+    "201": 0.2,
+    "637": 0.2
+  },
+  "image": "en-ta_illistim-new.jpg",
+  "image_coords": [
+    290,
+    464,
+    312,
+    486
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    13101011
+  ]
 }

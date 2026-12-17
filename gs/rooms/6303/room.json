@@ -1,41 +1,38 @@
 {
-  "checksum": "94fdcc0dddc5b40614e4464c7ce310a8",
-  "room": {
-    "id": 6303,
-    "title": [
-      "[Dirt Mines, Sluice]"
-    ],
-    "description": [
-      "The thirsty roots of the forest hold the old sewer in a death grip, their fingers piercing the walls and ceiling and choking the stream.  This contest of strength is slower than the ponderous wrestling matches of Stone Trolls, but while the end may be centuries away, the outcome is certain.  Kiln-fired clay and masonry are no equal to these remorseless wooden hands."
-    ],
-    "paths": [
-      "Obvious exits: northeast"
-    ],
-    "location": "the Lower Dragonsclaw",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "6302": "northeast",
-      "6304": "/rooms/6303/wayto/stringproc-6304.rb"
-    },
-    "timeto": {
-      "6302": 0.2,
-      "6304": 0.2
-    },
-    "tags": [
-      "murdroot",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2025-02"
-    ],
-    "uid": [
-      372020
-    ],
-    "image": "wl-gates-1264234799.png",
-    "image_coords": [
-      144,
-      203,
-      154,
-      213
-    ]
-  }
+  "id": 6303,
+  "title": [
+    "[Dirt Mines, Sluice]"
+  ],
+  "description": [
+    "The thirsty roots of the forest hold the old sewer in a death grip, their fingers piercing the walls and ceiling and choking the stream.  This contest of strength is slower than the ponderous wrestling matches of Stone Trolls, but while the end may be centuries away, the outcome is certain.  Kiln-fired clay and masonry are no equal to these remorseless wooden hands."
+  ],
+  "paths": [
+    "Obvious exits: northeast"
+  ],
+  "location": "the Lower Dragonsclaw",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "6302": "northeast",
+    "6304": "/rooms/6303/wayto/stringproc-6304.rb"
+  },
+  "timeto": {
+    "6302": 0.2,
+    "6304": 0.2
+  },
+  "image": "wl-gates-1264234799.png",
+  "image_coords": [
+    144,
+    203,
+    154,
+    213
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "murdroot"
+  ],
+  "uid": [
+    372020
+  ]
 }

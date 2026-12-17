@@ -1,38 +1,35 @@
 {
-  "checksum": "af2731ffaa5d13e5bdf4a68e82048e4f",
-  "room": {
-    "id": 8527,
-    "title": [
-      "[Inside Cottage]"
-    ],
-    "description": [
-      "You are in the main room of the cottage.  A stone fireplace crackles merrily on the south wall, casting a yellow-gold glow throughout the room.  All the furniture here is made of heavy wood and is simple and functional.  Scattered about the room are weapons, traps, bundles of animal skins and sacks of food.  Obviously this is the cottage of a trained woodsman."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "the Upper Trollfang",
-    "wayto": {
-      "8526": "go door"
-    },
-    "timeto": {
-      "8526": 0.2
-    },
-    "tags": [
-      "forest troll",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      16035
-    ],
-    "image": "wl-trollfang-1264234799.png",
-    "image_coords": [
-      874,
-      839,
-      884,
-      849
-    ]
-  }
+  "id": 8527,
+  "title": [
+    "[Inside Cottage]"
+  ],
+  "description": [
+    "You are in the main room of the cottage.  A stone fireplace crackles merrily on the south wall, casting a yellow-gold glow throughout the room.  All the furniture here is made of heavy wood and is simple and functional.  Scattered about the room are weapons, traps, bundles of animal skins and sacks of food.  Obviously this is the cottage of a trained woodsman."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "the Upper Trollfang",
+  "wayto": {
+    "8526": "go door"
+  },
+  "timeto": {
+    "8526": 0.2
+  },
+  "image": "wl-trollfang-1264234799.png",
+  "image_coords": [
+    874,
+    839,
+    884,
+    849
+  ],
+  "tags": [
+    "forest troll",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    16035
+  ]
 }

@@ -1,39 +1,36 @@
 {
-  "checksum": "fcc09b92111f87b69d9ce58a27ec497d",
-  "room": {
-    "id": 29963,
-    "title": [
-      "[Angargreft, Spirit Walk]"
-    ],
-    "description": [
-      "A constant, sluggish flow of thick crimson fluid cascades slowly down the eastern wall.  It drips heavily between the ill-fitted stones of the ceiling, dried black and crusty at the edges.  Primitive painted figures on the wall's surface have surrendered to the crimson flow, leaving the remaining lines looking half-formed and obscene."
-    ],
-    "paths": [
-      "Obvious exits: north, southeast"
-    ],
-    "location": "the Hinterwilds",
-    "wayto": {
-      "29962": "southeast",
-      "30073": "north"
-    },
-    "timeto": {
-      "29962": 0.2,
-      "30073": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      7503424
-    ],
-    "image": "imt-Hinterwilds-1651886165.jpg",
-    "image_coords": [
-      739,
-      509,
-      754,
-      524
-    ]
-  }
+  "id": 29963,
+  "title": [
+    "[Angargreft, Spirit Walk]"
+  ],
+  "description": [
+    "A constant, sluggish flow of thick crimson fluid cascades slowly down the eastern wall.  It drips heavily between the ill-fitted stones of the ceiling, dried black and crusty at the edges.  Primitive painted figures on the wall's surface have surrendered to the crimson flow, leaving the remaining lines looking half-formed and obscene."
+  ],
+  "paths": [
+    "Obvious exits: north, southeast"
+  ],
+  "location": "the Hinterwilds",
+  "wayto": {
+    "29962": "southeast",
+    "30073": "north"
+  },
+  "timeto": {
+    "29962": 0.2,
+    "30073": 0.2
+  },
+  "image": "imt-Hinterwilds-1651886165.jpg",
+  "image_coords": [
+    739,
+    509,
+    754,
+    524
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    7503424
+  ]
 }

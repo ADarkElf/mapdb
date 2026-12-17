@@ -1,34 +1,31 @@
 {
-  "checksum": "5ccc68e02004d67c4acd43fe62710144",
-  "room": {
-    "id": 25625,
-    "title": [
-      "[Annatto Arch, Stairway]"
-    ],
-    "description": [
-      "This cramped space is hardly big enough to allow two elves to pass each other on their way to and from the small chamber to the southwest.  A layer of black mold has imbedded itself in the limestone blocks of the walls and ceiling, adding to the dimness of the space."
-    ],
-    "paths": [
-      "Obvious exits: southwest"
-    ],
-    "location": "Ta'Vaalor",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "25624": "southwest",
-      "25626": "go staircase"
-    },
-    "timeto": {
-      "25624": 0.2,
-      "25626": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      14115021
-    ]
-  }
+  "id": 25625,
+  "title": [
+    "[Annatto Arch, Stairway]"
+  ],
+  "description": [
+    "This cramped space is hardly big enough to allow two elves to pass each other on their way to and from the small chamber to the southwest.  A layer of black mold has imbedded itself in the limestone blocks of the walls and ceiling, adding to the dimness of the space."
+  ],
+  "paths": [
+    "Obvious exits: southwest"
+  ],
+  "location": "Ta'Vaalor",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "25624": "southwest",
+    "25626": "go staircase"
+  },
+  "timeto": {
+    "25624": 0.2,
+    "25626": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    14115021
+  ]
 }

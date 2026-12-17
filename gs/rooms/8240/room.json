@@ -1,40 +1,37 @@
 {
-  "checksum": "47569e51d785548feddff109786d2ac4",
-  "room": {
-    "id": 8240,
-    "title": [
-      "[Wolves' Den, Marble Corridor]"
-    ],
-    "description": [
-      "Black and green lichens stain the once gleaming walls of this corridor, which are made of carved white marble.  A stout iron door is set in the middle of the southern wall.  To the west, the hallway intersects another at a right angle."
-    ],
-    "paths": [
-      "Obvious exits: east, west"
-    ],
-    "location": "the Wolves' Den",
-    "wayto": {
-      "8239": "west",
-      "8241": "east",
-      "8265": "go door"
-    },
-    "timeto": {
-      "8239": 0.2,
-      "8241": 0.2,
-      "8265": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      390039
-    ],
-    "image": "wl-mineroad-1264234799.png",
-    "image_coords": [
-      186,
-      484,
-      196,
-      494
-    ]
-  }
+  "id": 8240,
+  "title": [
+    "[Wolves' Den, Marble Corridor]"
+  ],
+  "description": [
+    "Black and green lichens stain the once gleaming walls of this corridor, which are made of carved white marble.  A stout iron door is set in the middle of the southern wall.  To the west, the hallway intersects another at a right angle."
+  ],
+  "paths": [
+    "Obvious exits: east, west"
+  ],
+  "location": "the Wolves' Den",
+  "wayto": {
+    "8239": "west",
+    "8241": "east",
+    "8265": "go door"
+  },
+  "timeto": {
+    "8239": 0.2,
+    "8241": 0.2,
+    "8265": 0.2
+  },
+  "image": "wl-mineroad-1264234799.png",
+  "image_coords": [
+    186,
+    484,
+    196,
+    494
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    390039
+  ]
 }

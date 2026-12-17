@@ -1,44 +1,41 @@
 {
-  "checksum": "4b5ea1575d9bc625ec9d97288b96a620",
-  "room": {
-    "id": 21066,
-    "title": [
-      "[Alhan'aht River, Southern Pass]"
-    ],
-    "description": [
-      "Tiny whirlpools form in the dark waters of the river, their creation testament to its swift passage as it courses through the jungle on its way to the north.  Small channels along the muddy banks break away from the main body of the river to create minor tributaries that wind their way into the dark green jungle, only to rejoin the river further down."
-    ],
-    "paths": [
-      "Obvious paths: southeast, northwest"
-    ],
-    "location": "Mist Harbor",
-    "climate": "freshwater",
-    "terrain": "riparian",
-    "wayto": {
-      "21065": "/rooms/21066/wayto/stringproc-21065.rb",
-      "21067": "/rooms/21066/wayto/stringproc-21067.rb"
-    },
-    "timeto": {
-      "21065": 2,
-      "21067": 2
-    },
-    "tags": [
-      "stalk of cattail",
-      "murdroot",
-      "meta:forage-sensed",
-      "wavepetal blossom",
-      "sunburst blossom",
-      "meta:forage-sensed:day:2024-05"
-    ],
-    "uid": [
-      3217004
-    ],
-    "image": "ifw-wilds-1368242816.png",
-    "image_coords": [
-      1341,
-      1760,
-      1359,
-      1780
-    ]
-  }
+  "id": 21066,
+  "title": [
+    "[Alhan'aht River, Southern Pass]"
+  ],
+  "description": [
+    "Tiny whirlpools form in the dark waters of the river, their creation testament to its swift passage as it courses through the jungle on its way to the north.  Small channels along the muddy banks break away from the main body of the river to create minor tributaries that wind their way into the dark green jungle, only to rejoin the river further down."
+  ],
+  "paths": [
+    "Obvious paths: southeast, northwest"
+  ],
+  "location": "Mist Harbor",
+  "climate": "freshwater",
+  "terrain": "riparian",
+  "wayto": {
+    "21065": "/rooms/21066/wayto/stringproc-21065.rb",
+    "21067": "/rooms/21066/wayto/stringproc-21067.rb"
+  },
+  "timeto": {
+    "21065": 2,
+    "21067": 2
+  },
+  "image": "ifw-wilds-1368242816.png",
+  "image_coords": [
+    1341,
+    1760,
+    1359,
+    1780
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2024-05",
+    "murdroot",
+    "stalk of cattail",
+    "sunburst blossom",
+    "wavepetal blossom"
+  ],
+  "uid": [
+    3217004
+  ]
 }

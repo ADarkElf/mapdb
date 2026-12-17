@@ -1,38 +1,35 @@
 {
-  "checksum": "4b37c043954700a37ed34565ee0fcc02",
-  "room": {
-    "id": 121,
-    "title": [
-      "[Temple Wyneb, Calvaria]"
-    ],
-    "description": [
-      "The unexpected touch of a soft breeze on your face draws your attention to a crack in the granite wall.  As you watch, a bat wings through the narrow opening and flits away down the dark tunnel."
-    ],
-    "paths": [
-      "Obvious exits: east, west"
-    ],
-    "location": "Temple Wyneb",
-    "wayto": {
-      "120": "west",
-      "122": "east"
-    },
-    "timeto": {
-      "120": 0.2,
-      "122": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      13300021
-    ],
-    "image": "en-skull-1264234799.png",
-    "image_coords": [
-      665,
-      790,
-      675,
-      800
-    ]
-  }
+  "id": 121,
+  "title": [
+    "[Temple Wyneb, Calvaria]"
+  ],
+  "description": [
+    "The unexpected touch of a soft breeze on your face draws your attention to a crack in the granite wall.  As you watch, a bat wings through the narrow opening and flits away down the dark tunnel."
+  ],
+  "paths": [
+    "Obvious exits: east, west"
+  ],
+  "location": "Temple Wyneb",
+  "wayto": {
+    "120": "west",
+    "122": "east"
+  },
+  "timeto": {
+    "120": 0.2,
+    "122": 0.2
+  },
+  "image": "en-skull-1264234799.png",
+  "image_coords": [
+    665,
+    790,
+    675,
+    800
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    13300021
+  ]
 }

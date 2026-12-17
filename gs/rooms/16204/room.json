@@ -1,41 +1,38 @@
 {
-  "checksum": "d37ad427f7a738d6eceadcc87e56d46d",
-  "room": {
-    "id": 16204,
-    "title": [
-      "[Beacon Hall, Waiting Room]"
-    ],
-    "description": [
-      "A panoramic mural of Maelstrom Bay covers the walls of this long hallway.  Beneath the mural sit soft leather benches dyed a deep burgundy.  Plush velvet draperies frame the north entrance to this hallway, and proudly displayed at the opposite end is a silver shield bearing the coat of arms of the Beacon Hall Archives."
-    ],
-    "paths": [
-      "Obvious exits: north"
-    ],
-    "location": "Maelstrom Bay",
-    "wayto": {
-      "16203": "north",
-      "18888": "/rooms/16204/wayto/stringproc-18888.rb"
-    },
-    "timeto": {
-      "16203": 0.2,
-      "18888": 0.2
-    },
-    "tags": [
-      "meta:che:Beacon Hall Archive",
-      "fire lily",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2026-01",
-      "no forageables"
-    ],
-    "uid": [
-      216023
-    ],
-    "image": "rr-beacon_hall-1405076623.png",
-    "image_coords": [
-      1212,
-      566,
-      1257,
-      611
-    ]
-  }
+  "id": 16204,
+  "title": [
+    "[Beacon Hall, Waiting Room]"
+  ],
+  "description": [
+    "A panoramic mural of Maelstrom Bay covers the walls of this long hallway.  Beneath the mural sit soft leather benches dyed a deep burgundy.  Plush velvet draperies frame the north entrance to this hallway, and proudly displayed at the opposite end is a silver shield bearing the coat of arms of the Beacon Hall Archives."
+  ],
+  "paths": [
+    "Obvious exits: north"
+  ],
+  "location": "Maelstrom Bay",
+  "wayto": {
+    "16203": "north",
+    "18888": "/rooms/16204/wayto/stringproc-18888.rb"
+  },
+  "timeto": {
+    "16203": 0.2,
+    "18888": 0.2
+  },
+  "image": "rr-beacon_hall-1405076623.png",
+  "image_coords": [
+    1212,
+    566,
+    1257,
+    611
+  ],
+  "tags": [
+    "fire lily",
+    "meta:che:Beacon Hall Archive",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2026-01",
+    "no forageables"
+  ],
+  "uid": [
+    216023
+  ]
 }

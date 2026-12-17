@@ -1,40 +1,37 @@
 {
-  "checksum": "0ef97ab0bdcbf1ea2c96332bd6ae1f66",
-  "room": {
-    "id": 9784,
-    "title": [
-      "[Maaghara Labyrinth]"
-    ],
-    "description": [
-      "Patches of phosphorescent red fungus grow along ceiling of this circular tunnel, the invasive confines of the room tinted a melancholy sanguine by the growth.  Vertical fissures spread across the walls like jagged crackles of energy.  A light coating of moisture edges the deep scars upon the earth, the tiny drops imparting a sparkling sheen to the otherwise dismal surroundings."
-    ],
-    "paths": [
-      "Obvious exits: northeast, southeast"
-    ],
-    "location": "the Maaghara Tower",
-    "wayto": {
-      "9734": "/rooms/9784/wayto/stringproc-9734.rb",
-      "9769": "southeast",
-      "9771": "northeast"
-    },
-    "timeto": {
-      "9734": 100,
-      "9769": 0.2,
-      "9771": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      13022045
-    ],
-    "image": "en-tower-1264234799.png",
-    "image_coords": [
-      1069,
-      705,
-      1079,
-      715
-    ]
-  }
+  "id": 9784,
+  "title": [
+    "[Maaghara Labyrinth]"
+  ],
+  "description": [
+    "Patches of phosphorescent red fungus grow along ceiling of this circular tunnel, the invasive confines of the room tinted a melancholy sanguine by the growth.  Vertical fissures spread across the walls like jagged crackles of energy.  A light coating of moisture edges the deep scars upon the earth, the tiny drops imparting a sparkling sheen to the otherwise dismal surroundings."
+  ],
+  "paths": [
+    "Obvious exits: northeast, southeast"
+  ],
+  "location": "the Maaghara Tower",
+  "wayto": {
+    "9734": "/rooms/9784/wayto/stringproc-9734.rb",
+    "9769": "southeast",
+    "9771": "northeast"
+  },
+  "timeto": {
+    "9734": 100,
+    "9769": 0.2,
+    "9771": 0.2
+  },
+  "image": "en-tower-1264234799.png",
+  "image_coords": [
+    1069,
+    705,
+    1079,
+    715
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    13022045
+  ]
 }

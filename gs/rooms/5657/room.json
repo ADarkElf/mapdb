@@ -1,48 +1,45 @@
 {
-  "checksum": "8f6b67cd1c2ccda6894667164c69ddc3",
-  "room": {
-    "id": 5657,
-    "title": [
-      "[Warrens]"
-    ],
-    "description": [
-      "There is an odd barking sound echoing along the walls, but the source of the noise is nowhere to be seen.  A look in any direction reveals nothing but identical passages, the twisting nature of the tunnels further confusing all attempts to gain a bearing."
-    ],
-    "paths": [
-      "Obvious exits: northeast, southeast, south"
-    ],
-    "location": "the Vornavian Coast",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "5656": "south",
-      "5658": "northeast",
-      "5673": "southeast"
-    },
-    "timeto": {
-      "5656": 0.2,
-      "5658": 0.2,
-      "5673": 0.2
-    },
-    "tags": [
-      "withered black mushroom",
-      "pepperthorn root",
-      "murdroot",
-      "ironfern root",
-      "wingstem root",
-      "meta:forage-sensed",
-      "bur-clover root",
-      "meta:forage-sensed:day:2023-02"
-    ],
-    "uid": [
-      4006013
-    ],
-    "image": "vo-foggy_valley-1264234799.png",
-    "image_coords": [
-      630,
-      633,
-      640,
-      643
-    ]
-  }
+  "id": 5657,
+  "title": [
+    "[Warrens]"
+  ],
+  "description": [
+    "There is an odd barking sound echoing along the walls, but the source of the noise is nowhere to be seen.  A look in any direction reveals nothing but identical passages, the twisting nature of the tunnels further confusing all attempts to gain a bearing."
+  ],
+  "paths": [
+    "Obvious exits: northeast, southeast, south"
+  ],
+  "location": "the Vornavian Coast",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "5656": "south",
+    "5658": "northeast",
+    "5673": "southeast"
+  },
+  "timeto": {
+    "5656": 0.2,
+    "5658": 0.2,
+    "5673": 0.2
+  },
+  "image": "vo-foggy_valley-1264234799.png",
+  "image_coords": [
+    630,
+    633,
+    640,
+    643
+  ],
+  "tags": [
+    "bur-clover root",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "murdroot",
+    "pepperthorn root",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    4006013
+  ]
 }

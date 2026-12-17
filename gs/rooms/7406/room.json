@@ -1,44 +1,41 @@
 {
-  "checksum": "9eb77000e53f64175de4cb929de02db9",
-  "room": {
-    "id": 7406,
-    "title": [
-      "[Mine Tunnels]"
-    ],
-    "description": [
-      "The walls are definitely closing in on you.  Dust and dirt fill the air causing your breathing to become labored and your eyes to squint.  The tunnels leading south and northeast seem much more survivable."
-    ],
-    "paths": [
-      "Obvious exits: northeast, south"
-    ],
-    "location": "the Shadow Valley",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "7405": "south",
-      "7407": "northeast"
-    },
-    "timeto": {
-      "7405": 0.2,
-      "7407": 0.2
-    },
-    "tags": [
-      "cave moss",
-      "blackgrove root",
-      "shadowlace moss",
-      "meta:forage-sensed",
-      "blue moss",
-      "meta:forage-sensed:day:2023-02"
-    ],
-    "uid": [
-      2158015
-    ],
-    "image": "wl-graveyard-1264234799.png",
-    "image_coords": [
-      1231,
-      137,
-      1241,
-      147
-    ]
-  }
+  "id": 7406,
+  "title": [
+    "[Mine Tunnels]"
+  ],
+  "description": [
+    "The walls are definitely closing in on you.  Dust and dirt fill the air causing your breathing to become labored and your eyes to squint.  The tunnels leading south and northeast seem much more survivable."
+  ],
+  "paths": [
+    "Obvious exits: northeast, south"
+  ],
+  "location": "the Shadow Valley",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "7405": "south",
+    "7407": "northeast"
+  },
+  "timeto": {
+    "7405": 0.2,
+    "7407": 0.2
+  },
+  "image": "wl-graveyard-1264234799.png",
+  "image_coords": [
+    1231,
+    137,
+    1241,
+    147
+  ],
+  "tags": [
+    "blackgrove root",
+    "blue moss",
+    "cave moss",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "shadowlace moss"
+  ],
+  "uid": [
+    2158015
+  ]
 }

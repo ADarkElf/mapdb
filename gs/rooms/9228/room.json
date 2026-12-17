@@ -1,40 +1,37 @@
 {
-  "checksum": "5375933853e860131b27e676cda4dd0f",
-  "room": {
-    "id": 9228,
-    "title": [
-      "[Thurfel's Cellar]"
-    ],
-    "description": [
-      "A gleaming pole of silvery metal reaches from ceiling to floor and allows easy access into the room beneath.  It looks to be wedged quite securely into the stone above and below, and should be able to hold the weight of even the heaviest adventurer."
-    ],
-    "paths": [
-      "Obvious exits: north, west"
-    ],
-    "location": "Thurfel's Island",
-    "wayto": {
-      "9227": "north",
-      "9229": "west",
-      "9238": "climb pole"
-    },
-    "timeto": {
-      "9227": 0.2,
-      "9229": 0.2,
-      "9238": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      7532022
-    ],
-    "image": "imt-underground-1264234799.png",
-    "image_coords": [
-      1252,
-      1005,
-      1262,
-      1015
-    ]
-  }
+  "id": 9228,
+  "title": [
+    "[Thurfel's Cellar]"
+  ],
+  "description": [
+    "A gleaming pole of silvery metal reaches from ceiling to floor and allows easy access into the room beneath.  It looks to be wedged quite securely into the stone above and below, and should be able to hold the weight of even the heaviest adventurer."
+  ],
+  "paths": [
+    "Obvious exits: north, west"
+  ],
+  "location": "Thurfel's Island",
+  "wayto": {
+    "9227": "north",
+    "9229": "west",
+    "9238": "climb pole"
+  },
+  "timeto": {
+    "9227": 0.2,
+    "9229": 0.2,
+    "9238": 0.2
+  },
+  "image": "imt-underground-1264234799.png",
+  "image_coords": [
+    1252,
+    1005,
+    1262,
+    1015
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    7532022
+  ]
 }

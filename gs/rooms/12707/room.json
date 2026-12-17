@@ -1,44 +1,41 @@
 {
-  "checksum": "90029f017584c601765614718a77ac39",
-  "room": {
-    "id": 12707,
-    "title": [
-      "[Ruined Temple, Second Floor]"
-    ],
-    "description": [
-      "Water streams down from the ceiling above in quickly paced drops, splattering before gaining momentum and running to the east through the grooves carved in the stone floor.  A short set of descending stairs, half submerged below the high water level, leads to the northeast, while to the south, a single pillar has collapsed, but does not impede travel in that direction."
-    ],
-    "paths": [
-      "Obvious exits: north, east, south"
-    ],
-    "location": "the Ruined Temple",
-    "wayto": {
-      "12706": "north",
-      "12709": "east",
-      "12715": "south",
-      "12717": "go stairs"
-    },
-    "timeto": {
-      "12706": 0.2,
-      "12709": 0.2,
-      "12715": 0.2,
-      "12717": 0.2
-    },
-    "tags": [
-      "fire lily",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2026-01",
-      "meta:splashy"
-    ],
-    "uid": [
-      3031029
-    ],
-    "image": "ti-nelemar-1262373036.png",
-    "image_coords": [
-      405,
-      709,
-      439,
-      743
-    ]
-  }
+  "id": 12707,
+  "title": [
+    "[Ruined Temple, Second Floor]"
+  ],
+  "description": [
+    "Water streams down from the ceiling above in quickly paced drops, splattering before gaining momentum and running to the east through the grooves carved in the stone floor.  A short set of descending stairs, half submerged below the high water level, leads to the northeast, while to the south, a single pillar has collapsed, but does not impede travel in that direction."
+  ],
+  "paths": [
+    "Obvious exits: north, east, south"
+  ],
+  "location": "the Ruined Temple",
+  "wayto": {
+    "12706": "north",
+    "12709": "east",
+    "12715": "south",
+    "12717": "go stairs"
+  },
+  "timeto": {
+    "12706": 0.2,
+    "12709": 0.2,
+    "12715": 0.2,
+    "12717": 0.2
+  },
+  "image": "ti-nelemar-1262373036.png",
+  "image_coords": [
+    405,
+    709,
+    439,
+    743
+  ],
+  "tags": [
+    "fire lily",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2026-01",
+    "meta:splashy"
+  ],
+  "uid": [
+    3031029
+  ]
 }

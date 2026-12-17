@@ -1,40 +1,37 @@
 {
-  "checksum": "1282e53a30a86295869fa0557fa75d4f",
-  "room": {
-    "id": 11740,
-    "title": [
-      "[Marsh Keep, Dungeon Hallway]"
-    ],
-    "description": [
-      "Flickering pitifully is a torch afixed to the wall next to an iron door.  The wall is built of two materials, smooth, black stone on the lower half and granite blocks on the upper half, leading up to the ceiling.  Discarded clothing covers the floor, creating a trail of pieces of cloth leading into the cell behind the door."
-    ],
-    "paths": [
-      "Obvious exits: north, south"
-    ],
-    "location": "the Marsh Keep",
-    "wayto": {
-      "11737": "south",
-      "11739": "north",
-      "11743": "go door"
-    },
-    "timeto": {
-      "11737": 0.2,
-      "11739": 0.2,
-      "11743": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      376078
-    ],
-    "image": "rr-marsh_keep-1266356986.png",
-    "image_coords": [
-      711,
-      587,
-      721,
-      597
-    ]
-  }
+  "id": 11740,
+  "title": [
+    "[Marsh Keep, Dungeon Hallway]"
+  ],
+  "description": [
+    "Flickering pitifully is a torch afixed to the wall next to an iron door.  The wall is built of two materials, smooth, black stone on the lower half and granite blocks on the upper half, leading up to the ceiling.  Discarded clothing covers the floor, creating a trail of pieces of cloth leading into the cell behind the door."
+  ],
+  "paths": [
+    "Obvious exits: north, south"
+  ],
+  "location": "the Marsh Keep",
+  "wayto": {
+    "11737": "south",
+    "11739": "north",
+    "11743": "go door"
+  },
+  "timeto": {
+    "11737": 0.2,
+    "11739": 0.2,
+    "11743": 0.2
+  },
+  "image": "rr-marsh_keep-1266356986.png",
+  "image_coords": [
+    711,
+    587,
+    721,
+    597
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    376078
+  ]
 }

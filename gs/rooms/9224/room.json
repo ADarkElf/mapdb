@@ -1,40 +1,37 @@
 {
-  "checksum": "dcfbf091709b2e8d70c3d70df582ef8f",
-  "room": {
-    "id": 9224,
-    "title": [
-      "[Thurfel's Cellar]"
-    ],
-    "description": [
-      "The amber globe that is inset into the wall here has burnt out, or its magic has failed.  In either case, this part of the cellar is considerably darker than the rest, and perhaps it's an illusion, but it seems colder as well."
-    ],
-    "paths": [
-      "Obvious exits: east, west"
-    ],
-    "location": "Thurfel's Island",
-    "wayto": {
-      "9223": "west",
-      "9225": "east",
-      "15930": "go hole"
-    },
-    "timeto": {
-      "9223": 0.2,
-      "9225": 0.2,
-      "15930": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      7532018
-    ],
-    "image": "imt-underground-1264234799.png",
-    "image_coords": [
-      1227,
-      924,
-      1237,
-      934
-    ]
-  }
+  "id": 9224,
+  "title": [
+    "[Thurfel's Cellar]"
+  ],
+  "description": [
+    "The amber globe that is inset into the wall here has burnt out, or its magic has failed.  In either case, this part of the cellar is considerably darker than the rest, and perhaps it's an illusion, but it seems colder as well."
+  ],
+  "paths": [
+    "Obvious exits: east, west"
+  ],
+  "location": "Thurfel's Island",
+  "wayto": {
+    "9223": "west",
+    "9225": "east",
+    "15930": "go hole"
+  },
+  "timeto": {
+    "9223": 0.2,
+    "9225": 0.2,
+    "15930": 0.2
+  },
+  "image": "imt-underground-1264234799.png",
+  "image_coords": [
+    1227,
+    924,
+    1237,
+    934
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    7532018
+  ]
 }

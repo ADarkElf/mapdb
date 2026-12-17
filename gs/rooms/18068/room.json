@@ -1,34 +1,31 @@
 {
-  "checksum": "a11c728a5ef9a7b7c298b59904359504",
-  "room": {
-    "id": 18068,
-    "title": [
-      "[Wizard Guild, Shaft Top]"
-    ],
-    "description": [
-      "The shaft reaches its highest point here, capped by a stone dome.  A narrow causeway is poised over open air, leading to a polished faenor door."
-    ],
-    "paths": [
-      "Obvious exits: down"
-    ],
-    "location": "Ta'Vaalor",
-    "wayto": {
-      "18054": "/rooms/18068/wayto/stringproc-18054.rb",
-      "18069": "go door"
-    },
-    "timeto": {
-      "18054": 3,
-      "18069": 0.2
-    },
-    "uid": [
-      687039
-    ],
-    "image": "en-ta_vaalor_wizard_guild-1649013056.jpg",
-    "image_coords": [
-      352,
-      41,
-      419,
-      106
-    ]
-  }
+  "id": 18068,
+  "title": [
+    "[Wizard Guild, Shaft Top]"
+  ],
+  "description": [
+    "The shaft reaches its highest point here, capped by a stone dome.  A narrow causeway is poised over open air, leading to a polished faenor door."
+  ],
+  "paths": [
+    "Obvious exits: down"
+  ],
+  "location": "Ta'Vaalor",
+  "wayto": {
+    "18054": "/rooms/18068/wayto/stringproc-18054.rb",
+    "18069": "go door"
+  },
+  "timeto": {
+    "18054": 3,
+    "18069": 0.2
+  },
+  "image": "en-ta_vaalor_wizard_guild-1649013056.jpg",
+  "image_coords": [
+    352,
+    41,
+    419,
+    106
+  ],
+  "uid": [
+    687039
+  ]
 }

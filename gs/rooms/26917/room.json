@@ -1,32 +1,29 @@
 {
-  "checksum": "cbdb0442e5bbb3b97a644491655d5bdb",
-  "room": {
-    "id": 26917,
-    "title": [
-      "[Paupers, Vault]"
-    ],
-    "description": [
-      "You are standing in a secluded alcove toward the rear of the vault.  One of the lockers has been removed for you and rests open on a stone counter."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "15952": "/rooms/26917/wayto/stringproc-15952.rb"
-    },
-    "timeto": {
-      "15952": 0.2
-    },
-    "tags": [
-      "peer opening =~ /^Obvious exits: north$/",
-      "meta:che:House of Paupers",
-      "meta:locker",
-      "meta:che:paupers:locker"
-    ],
-    "uid": [
-      104410
-    ],
-    "check_location": true
-  }
+  "id": 26917,
+  "title": [
+    "[Paupers, Vault]"
+  ],
+  "description": [
+    "You are standing in a secluded alcove toward the rear of the vault.  One of the lockers has been removed for you and rests open on a stone counter."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "15952": "/rooms/26917/wayto/stringproc-15952.rb"
+  },
+  "timeto": {
+    "15952": 0.2
+  },
+  "tags": [
+    "meta:che:House of Paupers",
+    "meta:che:paupers:locker",
+    "meta:locker",
+    "peer opening =~ /^Obvious exits: north$/"
+  ],
+  "check_location": true,
+  "uid": [
+    104410
+  ]
 }

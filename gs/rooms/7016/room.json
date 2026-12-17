@@ -1,40 +1,37 @@
 {
-  "checksum": "1668684397729f3c6fa9a6a2edd8957b",
-  "room": {
-    "id": 7016,
-    "title": [
-      "[Castle Darkstone, Parapet]"
-    ],
-    "description": [
-      "A large section of the wall has collapsed here, and the parapet along with it, perhaps due to enemy sabotage.  Although the wall is intact further to the west from here, further travel in that direction is quite impossible from here.  To the west lies the northwest guardtower."
-    ],
-    "paths": [
-      "Obvious paths: west"
-    ],
-    "location": "Darkstone Castle",
-    "climate": "cold, dry",
-    "terrain": "hard, flat",
-    "wayto": {
-      "7015": "west"
-    },
-    "timeto": {
-      "7015": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09",
-      "no forageables",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      45159
-    ],
-    "image": "wl-darkstone-1717380773.png",
-    "image_coords": [
-      331,
-      322,
-      341,
-      332
-    ]
-  }
+  "id": 7016,
+  "title": [
+    "[Castle Darkstone, Parapet]"
+  ],
+  "description": [
+    "A large section of the wall has collapsed here, and the parapet along with it, perhaps due to enemy sabotage.  Although the wall is intact further to the west from here, further travel in that direction is quite impossible from here.  To the west lies the northwest guardtower."
+  ],
+  "paths": [
+    "Obvious paths: west"
+  ],
+  "location": "Darkstone Castle",
+  "climate": "cold, dry",
+  "terrain": "hard, flat",
+  "wayto": {
+    "7015": "west"
+  },
+  "timeto": {
+    "7015": 0.2
+  },
+  "image": "wl-darkstone-1717380773.png",
+  "image_coords": [
+    331,
+    322,
+    341,
+    332
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    45159
+  ]
 }

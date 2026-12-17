@@ -1,38 +1,35 @@
 {
-  "checksum": "5e6236b195ba7e39b5eb8b38b1bbf151",
-  "room": {
-    "id": 24895,
-    "title": [
-      "[Reim Settlement, Wind Tunnel]"
-    ],
-    "description": [
-      "Dry leaves swirl amidst a windy vortex filled with dust and bits of straw.  The roar of the wind is deafening, all sound sucked into the whirling cyclone.  Flashes of ethereal blue light pulsate out from the center in an easternly direction, lighting a path through the wind tunnel."
-    ],
-    "paths": [
-      "Obvious paths: none"
-    ],
-    "location": "the Settlement of Reim",
-    "wayto": {
-      "24876": "/rooms/24895/wayto/stringproc-24876.rb",
-      "24888": "go mist"
-    },
-    "timeto": {
-      "24876": 0.2,
-      "24888": 0.2
-    },
-    "tags": [
-      "vortex",
-      "exit"
-    ],
-    "uid": [
-      -7105024
-    ],
-    "image": "imt-Reim-1260914759.png",
-    "image_coords": [
-      604,
-      968,
-      618,
-      981
-    ]
-  }
+  "id": 24895,
+  "title": [
+    "[Reim Settlement, Wind Tunnel]"
+  ],
+  "description": [
+    "Dry leaves swirl amidst a windy vortex filled with dust and bits of straw.  The roar of the wind is deafening, all sound sucked into the whirling cyclone.  Flashes of ethereal blue light pulsate out from the center in an easternly direction, lighting a path through the wind tunnel."
+  ],
+  "paths": [
+    "Obvious paths: none"
+  ],
+  "location": "the Settlement of Reim",
+  "wayto": {
+    "24876": "/rooms/24895/wayto/stringproc-24876.rb",
+    "24888": "go mist"
+  },
+  "timeto": {
+    "24876": 0.2,
+    "24888": 0.2
+  },
+  "image": "imt-Reim-1260914759.png",
+  "image_coords": [
+    604,
+    968,
+    618,
+    981
+  ],
+  "tags": [
+    "exit",
+    "vortex"
+  ],
+  "uid": [
+    -7105024
+  ]
 }

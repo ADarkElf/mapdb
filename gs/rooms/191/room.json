@@ -1,45 +1,42 @@
 {
-  "checksum": "4cf80f056aedde9c0164478e344db771",
-  "room": {
-    "id": 191,
-    "title": [
-      "[Ta'Illistim, Fraendel Var]"
-    ],
-    "description": [
-      "Stray sunlight gleams off the polished granite buildings as townsfolk wander about on their daily tasks.  Southward above the rooftops, the tip of a lapis-tiled spire can be seen, with a silver and sapphire pennant waving in the breeze.  On this stretch of the var, the roadway seems worn and often used.",
-      "Stray moonlight casts a muted, multicolored hue on the granite buildings as a few townsfolk complete their late night tasks along the var.  Southward above the rooftops, the tip of a lapis-tiled spire can be seen, with a silver and sapphire pennant waving in the breeze.  On this stretch of the var, the roadway seems worn and often used.",
-      "Southward above the rooftops, the tip of a lapis-tiled spire can be seen, with a silver and sapphire pennant waving in the breeze.  On this stretch of the var, the roadway seems worn and often used, as does the start of a pebbled walkway that branches off the main thoroughfare."
-    ],
-    "paths": [
-      "Obvious paths: north, southeast"
-    ],
-    "location": "Ta'Illistim",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "174": "southeast",
-      "192": "north",
-      "13047": "go walkway"
-    },
-    "timeto": {
-      "174": 0.2,
-      "192": 0.2,
-      "13047": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      13100081
-    ],
-    "image": "en-ta_illistim-new.jpg",
-    "image_coords": [
-      828,
-      808,
-      850,
-      828
-    ]
-  }
+  "id": 191,
+  "title": [
+    "[Ta'Illistim, Fraendel Var]"
+  ],
+  "description": [
+    "Stray sunlight gleams off the polished granite buildings as townsfolk wander about on their daily tasks.  Southward above the rooftops, the tip of a lapis-tiled spire can be seen, with a silver and sapphire pennant waving in the breeze.  On this stretch of the var, the roadway seems worn and often used.",
+    "Stray moonlight casts a muted, multicolored hue on the granite buildings as a few townsfolk complete their late night tasks along the var.  Southward above the rooftops, the tip of a lapis-tiled spire can be seen, with a silver and sapphire pennant waving in the breeze.  On this stretch of the var, the roadway seems worn and often used.",
+    "Southward above the rooftops, the tip of a lapis-tiled spire can be seen, with a silver and sapphire pennant waving in the breeze.  On this stretch of the var, the roadway seems worn and often used, as does the start of a pebbled walkway that branches off the main thoroughfare."
+  ],
+  "paths": [
+    "Obvious paths: north, southeast"
+  ],
+  "location": "Ta'Illistim",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "174": "southeast",
+    "192": "north",
+    "13047": "go walkway"
+  },
+  "timeto": {
+    "174": 0.2,
+    "192": 0.2,
+    "13047": 0.2
+  },
+  "image": "en-ta_illistim-new.jpg",
+  "image_coords": [
+    828,
+    808,
+    850,
+    828
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    13100081
+  ]
 }

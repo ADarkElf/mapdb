@@ -1,31 +1,28 @@
 {
-  "checksum": "c5f82bad40f16264ede41e0286553ab1",
-  "room": {
-    "id": 31947,
-    "title": [
-      "[Ironmonger's Smithy, Office]",
-      "[Ironmonger's Smith, Office]"
-    ],
-    "description": [
-      "This windowless office is cloaked in shadow except for a bright candle on a chest-high desk in the center of the room.  Illuminated by the golden flame, a nearby stand lays bare the interior of a thick tome.  Barely discernible cabinets stand around the desk, their presence hinted at by the flicker of the candle's flame.  A shadow of the desk wavers on the carpeted floor from the dancing candlelight.  Almost invisible in the darkness, a set of stairs offers a way down."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Evermore Hollow",
-    "wayto": {
-      "31946": "go stairs"
-    },
-    "timeto": {
-      "31946": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-10"
-    ],
-    "uid": [
-      8084382
-    ]
-  }
+  "id": 31947,
+  "title": [
+    "[Ironmonger's Smithy, Office]",
+    "[Ironmonger's Smith, Office]"
+  ],
+  "description": [
+    "This windowless office is cloaked in shadow except for a bright candle on a chest-high desk in the center of the room.  Illuminated by the golden flame, a nearby stand lays bare the interior of a thick tome.  Barely discernible cabinets stand around the desk, their presence hinted at by the flicker of the candle's flame.  A shadow of the desk wavers on the carpeted floor from the dancing candlelight.  Almost invisible in the darkness, a set of stairs offers a way down."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Evermore Hollow",
+  "wayto": {
+    "31946": "go stairs"
+  },
+  "timeto": {
+    "31946": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-10",
+    "no forageables"
+  ],
+  "uid": [
+    8084382
+  ]
 }

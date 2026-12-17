@@ -1,58 +1,55 @@
 {
-  "checksum": "1bd424f191381cb23059886a5c2b5221",
-  "room": {
-    "id": 12212,
-    "title": [
-      "[The Rift]"
-    ],
-    "description": [
-      "Gargoyles hover above a huge, dark pit in the ground a small distance off.  They occasionally swoop into it, then shoot out on a burst of air, screaming with excitement.  All manner of bugs and small creatures swarm around the lip of the hole, the thick ring oozing slowly outward from its point of origin."
-    ],
-    "paths": [
-      "Obvious paths: north, south",
-      "Obvious exits: north, south"
-    ],
-    "location": "the Rift",
-    "climate": "cold, dry",
-    "terrain": "hard, flat",
-    "wayto": {
-      "2635": "/rooms/12212/wayto/stringproc-2635.rb",
-      "12089": "/rooms/12212/wayto/stringproc-12089.rb",
-      "12152": "/rooms/12212/wayto/stringproc-12152.rb",
-      "12205": "north",
-      "12213": "south"
-    },
-    "timeto": {
-      "2635": 21.6,
-      "12089": 21.6,
-      "12152": 21.6,
-      "12205": 0.2,
-      "12213": 0.2
-    },
-    "tags": [
-      "twisted black mawflower",
-      "withered deathblossom",
-      "mass of congealed slime",
-      "slime-covered grave blossom",
-      "discolored fleshbinder bud",
-      "rotting bile green fleshbulb",
-      "oozing fleshsore bulb",
-      "fleshsore bulb",
-      "fleshbinder bud",
-      "grave blossom",
-      "black mawflower",
-      "green fleshbulb",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4568038
-    ],
-    "image": "imt-rift-1554575848.png",
-    "image_coords": [
-      321,
-      1149,
-      331,
-      1159
-    ]
-  }
+  "id": 12212,
+  "title": [
+    "[The Rift]"
+  ],
+  "description": [
+    "Gargoyles hover above a huge, dark pit in the ground a small distance off.  They occasionally swoop into it, then shoot out on a burst of air, screaming with excitement.  All manner of bugs and small creatures swarm around the lip of the hole, the thick ring oozing slowly outward from its point of origin."
+  ],
+  "paths": [
+    "Obvious paths: north, south",
+    "Obvious exits: north, south"
+  ],
+  "location": "the Rift",
+  "climate": "cold, dry",
+  "terrain": "hard, flat",
+  "wayto": {
+    "2635": "/rooms/12212/wayto/stringproc-2635.rb",
+    "12089": "/rooms/12212/wayto/stringproc-12089.rb",
+    "12152": "/rooms/12212/wayto/stringproc-12152.rb",
+    "12205": "north",
+    "12213": "south"
+  },
+  "timeto": {
+    "2635": 21.6,
+    "12089": 21.6,
+    "12152": 21.6,
+    "12205": 0.2,
+    "12213": 0.2
+  },
+  "image": "imt-rift-1554575848.png",
+  "image_coords": [
+    321,
+    1149,
+    331,
+    1159
+  ],
+  "tags": [
+    "black mawflower",
+    "discolored fleshbinder bud",
+    "fleshbinder bud",
+    "fleshsore bulb",
+    "grave blossom",
+    "green fleshbulb",
+    "mass of congealed slime",
+    "meta:forage-sensed",
+    "oozing fleshsore bulb",
+    "rotting bile green fleshbulb",
+    "slime-covered grave blossom",
+    "twisted black mawflower",
+    "withered deathblossom"
+  ],
+  "uid": [
+    4568038
+  ]
 }

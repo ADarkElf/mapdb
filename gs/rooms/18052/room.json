@@ -1,40 +1,37 @@
 {
-  "checksum": "5d55a42d0465adc7d1a2a831f451d6f3",
-  "room": {
-    "id": 18052,
-    "title": [
-      "[Wizard Guild, Shaft]"
-    ],
-    "description": [
-      "Vaalorn sconces cast a steady, bluish light over this circular room.  A wide walkway rings a shaft bored clean through the granite of the tower, allowing access to any of the Guild towers at this level."
-    ],
-    "paths": [
-      "Obvious exits: northeast, west, up, down"
-    ],
-    "location": "Ta'Vaalor",
-    "wayto": {
-      "18043": "/rooms/18052/wayto/stringproc-18043.rb",
-      "18048": "west",
-      "18053": "go archway",
-      "18054": "/rooms/18052/wayto/stringproc-18054.rb",
-      "18056": "northeast"
-    },
-    "timeto": {
-      "18043": 3,
-      "18048": 3,
-      "18053": 0.2,
-      "18054": 3,
-      "18056": 0.2
-    },
-    "uid": [
-      687019
-    ],
-    "image": "en-ta_vaalor_wizard_guild-1649013056.jpg",
-    "image_coords": [
-      352,
-      535,
-      418,
-      597
-    ]
-  }
+  "id": 18052,
+  "title": [
+    "[Wizard Guild, Shaft]"
+  ],
+  "description": [
+    "Vaalorn sconces cast a steady, bluish light over this circular room.  A wide walkway rings a shaft bored clean through the granite of the tower, allowing access to any of the Guild towers at this level."
+  ],
+  "paths": [
+    "Obvious exits: northeast, west, up, down"
+  ],
+  "location": "Ta'Vaalor",
+  "wayto": {
+    "18043": "/rooms/18052/wayto/stringproc-18043.rb",
+    "18048": "west",
+    "18053": "go archway",
+    "18054": "/rooms/18052/wayto/stringproc-18054.rb",
+    "18056": "northeast"
+  },
+  "timeto": {
+    "18043": 3,
+    "18048": 3,
+    "18053": 0.2,
+    "18054": 3,
+    "18056": 0.2
+  },
+  "image": "en-ta_vaalor_wizard_guild-1649013056.jpg",
+  "image_coords": [
+    352,
+    535,
+    418,
+    597
+  ],
+  "uid": [
+    687019
+  ]
 }

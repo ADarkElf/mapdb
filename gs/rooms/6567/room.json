@@ -1,40 +1,37 @@
 {
-  "checksum": "a54ec29f1e61cf7f3a14b9d6708462d3",
-  "room": {
-    "id": 6567,
-    "title": [
-      "[Castle Kitchen]"
-    ],
-    "description": [
-      "An overwhelming stink is the most noticeable feature of this chamber.  It was obviously the kitchen for the old fortification.  There's a massive stone slab in its center that offers a generous work surface and an impressive hearth on the far wall, now cold and empty.  A litter of pot shards and old implements pepper the floor, looking as if they were thrown about in a fury.  However, there is nothing that suggests what is causing the terrible stench."
-    ],
-    "paths": [
-      "Obvious exits: south, west"
-    ],
-    "location": "Castle Anwyn",
-    "wayto": {
-      "6565": "go door",
-      "6568": "south",
-      "6569": "west"
-    },
-    "timeto": {
-      "6565": 0.2,
-      "6568": 0.2,
-      "6569": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4285037
-    ],
-    "image": "wl-lysierian-1264234799.png",
-    "image_coords": [
-      1341,
-      541,
-      1351,
-      551
-    ]
-  }
+  "id": 6567,
+  "title": [
+    "[Castle Kitchen]"
+  ],
+  "description": [
+    "An overwhelming stink is the most noticeable feature of this chamber.  It was obviously the kitchen for the old fortification.  There's a massive stone slab in its center that offers a generous work surface and an impressive hearth on the far wall, now cold and empty.  A litter of pot shards and old implements pepper the floor, looking as if they were thrown about in a fury.  However, there is nothing that suggests what is causing the terrible stench."
+  ],
+  "paths": [
+    "Obvious exits: south, west"
+  ],
+  "location": "Castle Anwyn",
+  "wayto": {
+    "6565": "go door",
+    "6568": "south",
+    "6569": "west"
+  },
+  "timeto": {
+    "6565": 0.2,
+    "6568": 0.2,
+    "6569": 0.2
+  },
+  "image": "wl-lysierian-1264234799.png",
+  "image_coords": [
+    1341,
+    541,
+    1351,
+    551
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    4285037
+  ]
 }

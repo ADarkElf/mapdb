@@ -1,38 +1,35 @@
 {
-  "checksum": "8feebddc603cc9fe8562794b8c6cc0a6",
-  "room": {
-    "id": 18707,
-    "title": [
-      "[Krolvin Warship, Brig]"
-    ],
-    "description": [
-      "Floor-to-ceiling bars form a latticework of wrought iron cells along the port side.  Large, brackets bolted to the bulkhead and planks overhead hold the iron bars in place and have been covered in tar to prevent rusting.  Occasionally, an enormous rat scurries between sealed barrels marked with large black X's; some even sit lazily in open sight, unperturbed."
-    ],
-    "paths": [
-      "Obvious exits: east, southeast, south"
-    ],
-    "location": "somewhere on the Great Western Sea",
-    "wayto": {
-      "18702": "/rooms/18707/wayto/stringproc-18702.rb",
-      "18706": "south",
-      "18708": "east",
-      "24853": "southeast"
-    },
-    "timeto": {
-      "18702": 0.2,
-      "18706": 0.2,
-      "18708": 0.2,
-      "24853": 0.2
-    },
-    "uid": [
-      4031025
-    ],
-    "image": "quest-troubled_waters.png",
-    "image_coords": [
-      585,
-      353,
-      607,
-      375
-    ]
-  }
+  "id": 18707,
+  "title": [
+    "[Krolvin Warship, Brig]"
+  ],
+  "description": [
+    "Floor-to-ceiling bars form a latticework of wrought iron cells along the port side.  Large, brackets bolted to the bulkhead and planks overhead hold the iron bars in place and have been covered in tar to prevent rusting.  Occasionally, an enormous rat scurries between sealed barrels marked with large black X's; some even sit lazily in open sight, unperturbed."
+  ],
+  "paths": [
+    "Obvious exits: east, southeast, south"
+  ],
+  "location": "somewhere on the Great Western Sea",
+  "wayto": {
+    "18702": "/rooms/18707/wayto/stringproc-18702.rb",
+    "18706": "south",
+    "18708": "east",
+    "24853": "southeast"
+  },
+  "timeto": {
+    "18702": 0.2,
+    "18706": 0.2,
+    "18708": 0.2,
+    "24853": 0.2
+  },
+  "image": "quest-troubled_waters.png",
+  "image_coords": [
+    585,
+    353,
+    607,
+    375
+  ],
+  "uid": [
+    4031025
+  ]
 }

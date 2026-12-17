@@ -1,36 +1,33 @@
 {
-  "checksum": "d0be622e89a0511717b0fe6441940398",
-  "room": {
-    "id": 17579,
-    "title": [
-      "[Annex, Twilight Hall Lobby]"
-    ],
-    "description": [
-      "Simple, but elegant, the teakwood flooring of this room is polished to a lustrous sheen.  A scarlet velvet pennant edged with silver and deep blue hangs between a heavy, white muslin curtain and a scarlet linen curtain."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Mist Harbor",
-    "wayto": {
-      "12296": "go pointed arch",
-      "17580": "go scarlet curtain",
-      "31057": "go white curtain"
-    },
-    "timeto": {
-      "12296": 0.2,
-      "17580": 0.2,
-      "31057": 0.2
-    },
-    "tags": [
-      "lockerentrance:twilighthall",
-      "twilight locker",
-      "meta:locker annex:Twilight Hall",
-      "meta:che:twilight_hall:entrance_locker",
-      "meta:che:twilight_hall:entrance_annex"
-    ],
-    "uid": [
-      3215113
-    ]
-  }
+  "id": 17579,
+  "title": [
+    "[Annex, Twilight Hall Lobby]"
+  ],
+  "description": [
+    "Simple, but elegant, the teakwood flooring of this room is polished to a lustrous sheen.  A scarlet velvet pennant edged with silver and deep blue hangs between a heavy, white muslin curtain and a scarlet linen curtain."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Mist Harbor",
+  "wayto": {
+    "12296": "go pointed arch",
+    "17580": "go scarlet curtain",
+    "31057": "go white curtain"
+  },
+  "timeto": {
+    "12296": 0.2,
+    "17580": 0.2,
+    "31057": 0.2
+  },
+  "tags": [
+    "lockerentrance:twilighthall",
+    "meta:che:twilight_hall:entrance_annex",
+    "meta:che:twilight_hall:entrance_locker",
+    "meta:locker annex:Twilight Hall",
+    "twilight locker"
+  ],
+  "uid": [
+    3215113
+  ]
 }

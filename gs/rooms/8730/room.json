@@ -1,45 +1,42 @@
 {
-  "checksum": "0b8d87d10018f5c37175bf19a5ce1762",
-  "room": {
-    "id": 8730,
-    "title": [
-      "[West Bank, Dock Street]"
-    ],
-    "description": [
-      "The cobbled street extends along the riverbank, overlooking the continual traffic of merchant boats that pass to and fro.  Colorful sails and gaily painted cargo ships fill the river, and banners and flags in an equal variety of colors are hung from wooden poles along the road.  A set of weathered wooden stairs leads down to a bustling pier below."
-    ],
-    "paths": [
-      "Obvious paths: north, south"
-    ],
-    "location": "Wehnimer's Landing",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "252": "go gate",
-      "8731": "north",
-      "8735": "south",
-      "14963": "go stairs"
-    },
-    "timeto": {
-      "252": 0.2,
-      "8731": 0.2,
-      "8735": 0.2,
-      "14963": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-11"
-    ],
-    "uid": [
-      701406
-    ],
-    "image": "wl-homes-1-1264234799.png",
-    "image_coords": [
-      945,
-      801,
-      965,
-      821
-    ]
-  }
+  "id": 8730,
+  "title": [
+    "[West Bank, Dock Street]"
+  ],
+  "description": [
+    "The cobbled street extends along the riverbank, overlooking the continual traffic of merchant boats that pass to and fro.  Colorful sails and gaily painted cargo ships fill the river, and banners and flags in an equal variety of colors are hung from wooden poles along the road.  A set of weathered wooden stairs leads down to a bustling pier below."
+  ],
+  "paths": [
+    "Obvious paths: north, south"
+  ],
+  "location": "Wehnimer's Landing",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "252": "go gate",
+    "8731": "north",
+    "8735": "south",
+    "14963": "go stairs"
+  },
+  "timeto": {
+    "252": 0.2,
+    "8731": 0.2,
+    "8735": 0.2,
+    "14963": 0.2
+  },
+  "image": "wl-homes-1-1264234799.png",
+  "image_coords": [
+    945,
+    801,
+    965,
+    821
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    701406
+  ]
 }

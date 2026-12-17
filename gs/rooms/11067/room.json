@@ -1,40 +1,37 @@
 {
-  "checksum": "b697a8f69c6aa12ef80d54ece330b550",
-  "room": {
-    "id": 11067,
-    "title": [
-      "[Sea Caves]"
-    ],
-    "description": [
-      "Water pours into this room from a waist high hole in the east wall.  To the west, a half-submerged, iron grate sways slightly in the strong current flowing through the room.  The current is strong, but should be manageable."
-    ],
-    "paths": [
-      "Obvious exits: east"
-    ],
-    "location": "the Sea Caves",
-    "wayto": {
-      "11066": "go grate",
-      "11068": "east"
-    },
-    "timeto": {
-      "11066": 0.2,
-      "11068": 0.2
-    },
-    "tags": [
-      "murdroot",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2026-01",
-      "meta:forage-sensed:day:2026-01"
-    ],
-    "uid": [
-      26101
-    ],
-    "image": "rr-rivers_rest-1618766733.png",
-    "image_coords": [
-      4050,
-      777,
-      4073,
-      799
-    ]
-  }
+  "id": 11067,
+  "title": [
+    "[Sea Caves]"
+  ],
+  "description": [
+    "Water pours into this room from a waist high hole in the east wall.  To the west, a half-submerged, iron grate sways slightly in the strong current flowing through the room.  The current is strong, but should be manageable."
+  ],
+  "paths": [
+    "Obvious exits: east"
+  ],
+  "location": "the Sea Caves",
+  "wayto": {
+    "11066": "go grate",
+    "11068": "east"
+  },
+  "timeto": {
+    "11066": 0.2,
+    "11068": 0.2
+  },
+  "image": "rr-rivers_rest-1618766733.png",
+  "image_coords": [
+    4050,
+    777,
+    4073,
+    799
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2026-01",
+    "meta:forage-sensed:night:2026-01",
+    "murdroot"
+  ],
+  "uid": [
+    26101
+  ]
 }

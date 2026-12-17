@@ -1,42 +1,39 @@
 {
-  "checksum": "4e1cfa239b62f62b62dd0f668e09f960",
-  "room": {
-    "id": 5599,
-    "title": [
-      "[Mercantylers' Storage Warehouse]"
-    ],
-    "description": [
-      "Lanterns light this windowless central chamber, where carved signs resembling small, locked strongboxes point to a curtained alcove and to hallways leading east and south.   A padlocked and barred double door closes off the entire western wing of the building from prying eyes and public access.  The wooden image of a wagon stacked high with lockers hangs above a doorway set in the northwest corner of the chamber."
-    ],
-    "paths": [
-      "Obvious exits: north, east, south"
-    ],
-    "location": "Solhaven",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "5598": "north",
-      "5600": "east",
-      "5601": "go door",
-      "5602": "south",
-      "35239": "go opening"
-    },
-    "timeto": {
-      "5598": 0.2,
-      "5600": 0.2,
-      "5601": 0.2,
-      "5602": 0.2,
-      "35239": 0.2
-    },
-    "tags": [
-      "publiclockers",
-      "meta:forage-sensed",
-      "no forageables",
-      "lockers",
-      "public locker"
-    ],
-    "uid": [
-      2120202
-    ]
-  }
+  "id": 5599,
+  "title": [
+    "[Mercantylers' Storage Warehouse]"
+  ],
+  "description": [
+    "Lanterns light this windowless central chamber, where carved signs resembling small, locked strongboxes point to a curtained alcove and to hallways leading east and south.   A padlocked and barred double door closes off the entire western wing of the building from prying eyes and public access.  The wooden image of a wagon stacked high with lockers hangs above a doorway set in the northwest corner of the chamber."
+  ],
+  "paths": [
+    "Obvious exits: north, east, south"
+  ],
+  "location": "Solhaven",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "5598": "north",
+    "5600": "east",
+    "5601": "go door",
+    "5602": "south",
+    "35239": "go opening"
+  },
+  "timeto": {
+    "5598": 0.2,
+    "5600": 0.2,
+    "5601": 0.2,
+    "5602": 0.2,
+    "35239": 0.2
+  },
+  "tags": [
+    "lockers",
+    "meta:forage-sensed",
+    "no forageables",
+    "public locker",
+    "publiclockers"
+  ],
+  "uid": [
+    2120202
+  ]
 }

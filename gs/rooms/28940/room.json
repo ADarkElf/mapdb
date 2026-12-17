@@ -1,37 +1,34 @@
 {
-  "checksum": "f9a4e073286b9ec2c453ff6a4f25f9f4",
-  "room": {
-    "id": 28940,
-    "title": [
-      "[Bushybrow's Collectibles]"
-    ],
-    "description": [
-      "Despite the chaos outside, the interior of this shop is still and quiet.  The ambient noise is muffled by the stacks and stacks of misshapen crates piled high against the outer walls, and the wooden plank floor underfoot is made of sturdy beams that don't make a sound when trod upon.  A large glass-topped table stands near the center of the space, remarkably clean given the constant bite of salt in the air."
-    ],
-    "paths": [
-      "Obvious exits: out"
-    ],
-    "location": "Kraken's Fall",
-    "wayto": {
-      "28883": "out",
-      "28941": "go opening",
-      "30716": "/rooms/28940/wayto/stringproc-30716.rb"
-    },
-    "timeto": {
-      "28883": 0.2,
-      "28941": 0.2,
-      "30716": "/rooms/28940/timeto/stringproc-30716.rb"
-    },
-    "tags": [
-      "pawnshop",
-      "trash",
-      "meta:trashcan:copper-bound rough oak barrel",
-      "urchin guide pawn",
-      "urchin-access",
-      "pawn"
-    ],
-    "uid": [
-      7118398
-    ]
-  }
+  "id": 28940,
+  "title": [
+    "[Bushybrow's Collectibles]"
+  ],
+  "description": [
+    "Despite the chaos outside, the interior of this shop is still and quiet.  The ambient noise is muffled by the stacks and stacks of misshapen crates piled high against the outer walls, and the wooden plank floor underfoot is made of sturdy beams that don't make a sound when trod upon.  A large glass-topped table stands near the center of the space, remarkably clean given the constant bite of salt in the air."
+  ],
+  "paths": [
+    "Obvious exits: out"
+  ],
+  "location": "Kraken's Fall",
+  "wayto": {
+    "28883": "out",
+    "28941": "go opening",
+    "30716": "/rooms/28940/wayto/stringproc-30716.rb"
+  },
+  "timeto": {
+    "28883": 0.2,
+    "28941": 0.2,
+    "30716": "/rooms/28940/timeto/stringproc-30716.rb"
+  },
+  "tags": [
+    "meta:trashcan:copper-bound rough oak barrel",
+    "pawn",
+    "pawnshop",
+    "trash",
+    "urchin guide pawn",
+    "urchin-access"
+  ],
+  "uid": [
+    7118398
+  ]
 }

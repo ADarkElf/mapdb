@@ -1,30 +1,27 @@
 {
-  "checksum": "a169e6f91176e660ce36b36f5d5e1d93",
-  "room": {
-    "id": 25997,
-    "title": [
-      "[Annex, Booth]"
-    ],
-    "description": [
-      "You are standing in a secluded alcove facing a wall of small, locked doors.  One of the lockers has been removed for you and placed on a marble counter."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Mist Harbor",
-    "wayto": {
-      "25901": "go curtain"
-    },
-    "timeto": {
-      "25901": 0.2
-    },
-    "tags": [
-      "peer curtain =~ /^\\[Annex, Rone Academy Lobby\\]$/",
-      "meta:locker",
-      "meta:che:rone_academy:locker"
-    ],
-    "uid": [
-      3215130
-    ]
-  }
+  "id": 25997,
+  "title": [
+    "[Annex, Booth]"
+  ],
+  "description": [
+    "You are standing in a secluded alcove facing a wall of small, locked doors.  One of the lockers has been removed for you and placed on a marble counter."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Mist Harbor",
+  "wayto": {
+    "25901": "go curtain"
+  },
+  "timeto": {
+    "25901": 0.2
+  },
+  "tags": [
+    "meta:che:rone_academy:locker",
+    "meta:locker",
+    "peer curtain =~ /^\\[Annex, Rone Academy Lobby\\]$/"
+  ],
+  "uid": [
+    3215130
+  ]
 }

@@ -1,57 +1,54 @@
 {
-  "checksum": "fd561df8ad8f2c3ccd6f31a1a47766ff",
-  "room": {
-    "id": 9423,
-    "title": [
-      "[Zul Logoth, Opal Tunnel]"
-    ],
-    "description": [
-      "Evenly spaced, brightly-colored pots illuminate this well-traveled tunnel with a soft white and peach glow.  The low din of bartering and trading dwarves echo off the high ceiling, occasionally pierced by the hearty laughter of a merchant striking an opportune deal.  Carts laden with goods and wares continually pass in and out of a large invar-braced archway."
-    ],
-    "paths": [
-      "Obvious exits: northeast, southwest"
-    ],
-    "location": "Zul Logoth",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "1001": "southwest",
-      "9424": "northeast",
-      "16856": "go archway",
-      "16857": "go shaped door",
-      "16858": "go invar door"
-    },
-    "timeto": {
-      "1001": 0.2,
-      "9424": 0.2,
-      "16856": 0.2,
-      "16857": 0.2,
-      "16858": 0.2
-    },
-    "tags": [
-      "pepperthorn root",
-      "soft white mushroom",
-      "withered black mushroom",
-      "daggerstalk mushroom",
-      "flathead mushroom",
-      "genkew mushroom",
-      "blue trafel mushroom",
-      "murdroot",
-      "ironfern root",
-      "bolmara lichen",
-      "meta:forage-sensed",
-      "wingstem root",
-      "meta:forage-sensed:night:2023-02"
-    ],
-    "uid": [
-      736001
-    ],
-    "image": "en-zul_logoth-1639816187.png",
-    "image_coords": [
-      849,
-      537,
-      869,
-      557
-    ]
-  }
+  "id": 9423,
+  "title": [
+    "[Zul Logoth, Opal Tunnel]"
+  ],
+  "description": [
+    "Evenly spaced, brightly-colored pots illuminate this well-traveled tunnel with a soft white and peach glow.  The low din of bartering and trading dwarves echo off the high ceiling, occasionally pierced by the hearty laughter of a merchant striking an opportune deal.  Carts laden with goods and wares continually pass in and out of a large invar-braced archway."
+  ],
+  "paths": [
+    "Obvious exits: northeast, southwest"
+  ],
+  "location": "Zul Logoth",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "1001": "southwest",
+    "9424": "northeast",
+    "16856": "go archway",
+    "16857": "go shaped door",
+    "16858": "go invar door"
+  },
+  "timeto": {
+    "1001": 0.2,
+    "9424": 0.2,
+    "16856": 0.2,
+    "16857": 0.2,
+    "16858": 0.2
+  },
+  "image": "en-zul_logoth-1639816187.png",
+  "image_coords": [
+    849,
+    537,
+    869,
+    557
+  ],
+  "tags": [
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "daggerstalk mushroom",
+    "flathead mushroom",
+    "genkew mushroom",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-02",
+    "murdroot",
+    "pepperthorn root",
+    "soft white mushroom",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    736001
+  ]
 }

@@ -1,38 +1,35 @@
 {
-  "checksum": "d1c29efec4d9cf6b19f056cdf99a8f37",
-  "room": {
-    "id": 11249,
-    "title": [
-      "[Infirmary, Glassworks]"
-    ],
-    "description": [
-      "The moth-eaten remains of a large, decayed rug covers the floor.  A shelf-backed table stands against one wall.  Shards of reflective glass litter the floor beneath a full length mirror frame.  A brass oil lamp hangs from the ceiling."
-    ],
-    "paths": [
-      "Obvious exits: west"
-    ],
-    "location": "the Citadel",
-    "wayto": {
-      "11248": "west",
-      "11254": "go passageway"
-    },
-    "timeto": {
-      "11248": 0.2,
-      "11254": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      377221
-    ],
-    "image": "rr-citadel-1717856937.png",
-    "image_coords": [
-      63,
-      547,
-      73,
-      557
-    ]
-  }
+  "id": 11249,
+  "title": [
+    "[Infirmary, Glassworks]"
+  ],
+  "description": [
+    "The moth-eaten remains of a large, decayed rug covers the floor.  A shelf-backed table stands against one wall.  Shards of reflective glass litter the floor beneath a full length mirror frame.  A brass oil lamp hangs from the ceiling."
+  ],
+  "paths": [
+    "Obvious exits: west"
+  ],
+  "location": "the Citadel",
+  "wayto": {
+    "11248": "west",
+    "11254": "go passageway"
+  },
+  "timeto": {
+    "11248": 0.2,
+    "11254": 0.2
+  },
+  "image": "rr-citadel-1717856937.png",
+  "image_coords": [
+    63,
+    547,
+    73,
+    557
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    377221
+  ]
 }

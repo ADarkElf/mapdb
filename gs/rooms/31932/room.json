@@ -1,34 +1,31 @@
 {
-  "checksum": "dbdddece85bc9b84c6bf0296464970f0",
-  "room": {
-    "id": 31932,
-    "title": [
-      "[The Final Iteration]"
-    ],
-    "description": [
-      "The once luxurious furnishings of the store have been overtaken by a massive assortment of spare parts, bent pieces of metal, and clusters of junk.  Dozens of pots and planters house the remains of dead vegetation in various states of decay; not a single leaf bears even a hint of greenery.  A rune-carved dark ironwood door leads to the work room in the back of the shop."
-    ],
-    "paths": [
-      "Obvious exits: east, out"
-    ],
-    "location": "Evermore Hollow",
-    "wayto": {
-      "31931": "out",
-      "31944": "east",
-      "32093": "go dark door"
-    },
-    "timeto": {
-      "31931": 0.2,
-      "31944": 0.2,
-      "32093": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-10"
-    ],
-    "uid": [
-      8084401
-    ]
-  }
+  "id": 31932,
+  "title": [
+    "[The Final Iteration]"
+  ],
+  "description": [
+    "The once luxurious furnishings of the store have been overtaken by a massive assortment of spare parts, bent pieces of metal, and clusters of junk.  Dozens of pots and planters house the remains of dead vegetation in various states of decay; not a single leaf bears even a hint of greenery.  A rune-carved dark ironwood door leads to the work room in the back of the shop."
+  ],
+  "paths": [
+    "Obvious exits: east, out"
+  ],
+  "location": "Evermore Hollow",
+  "wayto": {
+    "31931": "out",
+    "31944": "east",
+    "32093": "go dark door"
+  },
+  "timeto": {
+    "31931": 0.2,
+    "31944": 0.2,
+    "32093": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-10",
+    "no forageables"
+  ],
+  "uid": [
+    8084401
+  ]
 }

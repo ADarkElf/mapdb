@@ -1,38 +1,35 @@
 {
-  "checksum": "8b7c2ffee09d25ae0fb1904ba3be9de3",
-  "room": {
-    "id": 18348,
-    "title": [
-      "[Basement]"
-    ],
-    "description": [
-      "Several elves stare at you, not terribly impressed at your entrance.  One of them drums his fingers impatiently on a small table, apparently waiting for something.  A rather solid door is just visible beyond the group, while a visible tunnel leads off into the darkness."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Ta'Vaalor",
-    "wayto": {
-      "17806": "/rooms/18348/wayto/stringproc-17806.rb",
-      "18349": "go tunnel"
-    },
-    "timeto": {
-      "17806": "/rooms/18348/timeto/stringproc-17806.rb",
-      "18349": 0.2
-    },
-    "tags": [
-      "rogue guild",
-      "rogueguild"
-    ],
-    "uid": [
-      267101
-    ],
-    "image": "en-vaalor-rogue-guild.png",
-    "image_coords": [
-      911,
-      1155,
-      949,
-      1195
-    ]
-  }
+  "id": 18348,
+  "title": [
+    "[Basement]"
+  ],
+  "description": [
+    "Several elves stare at you, not terribly impressed at your entrance.  One of them drums his fingers impatiently on a small table, apparently waiting for something.  A rather solid door is just visible beyond the group, while a visible tunnel leads off into the darkness."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Ta'Vaalor",
+  "wayto": {
+    "17806": "/rooms/18348/wayto/stringproc-17806.rb",
+    "18349": "go tunnel"
+  },
+  "timeto": {
+    "17806": "/rooms/18348/timeto/stringproc-17806.rb",
+    "18349": 0.2
+  },
+  "image": "en-vaalor-rogue-guild.png",
+  "image_coords": [
+    911,
+    1155,
+    949,
+    1195
+  ],
+  "tags": [
+    "rogue guild",
+    "rogueguild"
+  ],
+  "uid": [
+    267101
+  ]
 }

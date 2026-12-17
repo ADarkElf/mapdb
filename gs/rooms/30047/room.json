@@ -1,42 +1,39 @@
 {
-  "checksum": "a0b12f8cd5af71a29cadcce9fd26046e",
-  "room": {
-    "id": 30047,
-    "title": [
-      "[Angargreft, Hanging Gardens]"
-    ],
-    "description": [
-      "What remains of a pair of enormous stone doors lies in pitted wreckage to either side of a ragged acid-pocked gash leading deeper into the cyclopean mausoleum.  The ruddy stone of the floor is etched deep with smooth gullies formed by the same corrosive substance.  Over the doorway, a graven bar features a spray of ominous-looking runes."
-    ],
-    "paths": [
-      "Obvious paths: northeast"
-    ],
-    "location": "the Hinterwilds",
-    "climate": "snowy, arctic",
-    "terrain": "hard, flat",
-    "wayto": {
-      "30046": "northeast",
-      "30048": "go gash"
-    },
-    "timeto": {
-      "30046": 0.2,
-      "30048": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2023-01",
-      "meta:forage-sensed:day:2023-01"
-    ],
-    "uid": [
-      7503478
-    ],
-    "image": "imt-Hinterwilds-1651886165.jpg",
-    "image_coords": [
-      860,
-      227,
-      876,
-      243
-    ]
-  }
+  "id": 30047,
+  "title": [
+    "[Angargreft, Hanging Gardens]"
+  ],
+  "description": [
+    "What remains of a pair of enormous stone doors lies in pitted wreckage to either side of a ragged acid-pocked gash leading deeper into the cyclopean mausoleum.  The ruddy stone of the floor is etched deep with smooth gullies formed by the same corrosive substance.  Over the doorway, a graven bar features a spray of ominous-looking runes."
+  ],
+  "paths": [
+    "Obvious paths: northeast"
+  ],
+  "location": "the Hinterwilds",
+  "climate": "snowy, arctic",
+  "terrain": "hard, flat",
+  "wayto": {
+    "30046": "northeast",
+    "30048": "go gash"
+  },
+  "timeto": {
+    "30046": 0.2,
+    "30048": 0.2
+  },
+  "image": "imt-Hinterwilds-1651886165.jpg",
+  "image_coords": [
+    860,
+    227,
+    876,
+    243
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    7503478
+  ]
 }

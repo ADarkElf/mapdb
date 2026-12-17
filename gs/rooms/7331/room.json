@@ -1,40 +1,37 @@
 {
-  "checksum": "d1d9acb14e0aa5fbf2b122469d587965",
-  "room": {
-    "id": 7331,
-    "title": [
-      "[A Dark Crevice]"
-    ],
-    "description": [
-      "You are perched on the ledge of a dangerously steep crevice which juts out from the wall hanging over a dark abyss.  The odd mists within it glow with an ethereal light as they lash about in their chaotic dance.  From above, the sound of thundering hooves reverberate throughout the chasm, seemingly vanishing into the bottomless pit below."
-    ],
-    "paths": [
-      "Obvious exits: up"
-    ],
-    "location": "the Shadow Valley",
-    "wayto": {
-      "7315": "/rooms/7331/wayto/stringproc-7315.rb",
-      "7328": "up"
-    },
-    "timeto": {
-      "7315": 30,
-      "7328": 0.2
-    },
-    "tags": [
-      "node",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      389036
-    ],
-    "image": "wl-graveyard-1264234799.png",
-    "image_coords": [
-      1390,
-      696,
-      1398,
-      704
-    ]
-  }
+  "id": 7331,
+  "title": [
+    "[A Dark Crevice]"
+  ],
+  "description": [
+    "You are perched on the ledge of a dangerously steep crevice which juts out from the wall hanging over a dark abyss.  The odd mists within it glow with an ethereal light as they lash about in their chaotic dance.  From above, the sound of thundering hooves reverberate throughout the chasm, seemingly vanishing into the bottomless pit below."
+  ],
+  "paths": [
+    "Obvious exits: up"
+  ],
+  "location": "the Shadow Valley",
+  "wayto": {
+    "7315": "/rooms/7331/wayto/stringproc-7315.rb",
+    "7328": "up"
+  },
+  "timeto": {
+    "7315": 30,
+    "7328": 0.2
+  },
+  "image": "wl-graveyard-1264234799.png",
+  "image_coords": [
+    1390,
+    696,
+    1398,
+    704
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables",
+    "node"
+  ],
+  "uid": [
+    389036
+  ]
 }

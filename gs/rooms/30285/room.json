@@ -1,41 +1,38 @@
 {
-  "checksum": "cc3e193a94991fa20f7e13d950da9958",
-  "room": {
-    "id": 30285,
-    "title": [
-      "[Imperial Courier Office, 'Haven]"
-    ],
-    "description": [
-      "Faint light from the street outside filters into the room through the a large oak-framed window, providing scant illumination for a pair of paintings hanging upon one wall.  Numerous large sacks, packages, and crates are stacked and organized behind a long wooden counter that dominates the back and side walls.  A pair of glass hurricane lanterns hang from the ceiling, casting soft light across the room.",
-      "Sunlight fills the room as it pours in through a large oak-framed window and illuminates a pair of paintings hanging on one wall.  Numerous large sacks, packages, and crates are stacked and organized behind a long wooden counter that dominates the back and one side wall.  A pair of glass hurricane lanterns hang from the ceiling, casting additional light across the room."
-    ],
-    "paths": [
-      "Obvious exits: out"
-    ],
-    "location": "Solhaven",
-    "wayto": {
-      "1443": "out",
-      "30710": "/rooms/30285/wayto/stringproc-30710.rb"
-    },
-    "timeto": {
-      "1443": 0.2,
-      "30710": "/rooms/30285/timeto/stringproc-30710.rb"
-    },
-    "tags": [
-      "mail",
-      "postoffice",
-      "urchin-access",
-      "urchin guide postoffice"
-    ],
-    "uid": [
-      4747090
-    ],
-    "image": "vo-solhaven-1675635404.png",
-    "image_coords": [
-      1268,
-      535,
-      1268,
-      535
-    ]
-  }
+  "id": 30285,
+  "title": [
+    "[Imperial Courier Office, 'Haven]"
+  ],
+  "description": [
+    "Faint light from the street outside filters into the room through the a large oak-framed window, providing scant illumination for a pair of paintings hanging upon one wall.  Numerous large sacks, packages, and crates are stacked and organized behind a long wooden counter that dominates the back and side walls.  A pair of glass hurricane lanterns hang from the ceiling, casting soft light across the room.",
+    "Sunlight fills the room as it pours in through a large oak-framed window and illuminates a pair of paintings hanging on one wall.  Numerous large sacks, packages, and crates are stacked and organized behind a long wooden counter that dominates the back and one side wall.  A pair of glass hurricane lanterns hang from the ceiling, casting additional light across the room."
+  ],
+  "paths": [
+    "Obvious exits: out"
+  ],
+  "location": "Solhaven",
+  "wayto": {
+    "1443": "out",
+    "30710": "/rooms/30285/wayto/stringproc-30710.rb"
+  },
+  "timeto": {
+    "1443": 0.2,
+    "30710": "/rooms/30285/timeto/stringproc-30710.rb"
+  },
+  "image": "vo-solhaven-1675635404.png",
+  "image_coords": [
+    1268,
+    535,
+    1268,
+    535
+  ],
+  "tags": [
+    "mail",
+    "postoffice",
+    "urchin guide postoffice",
+    "urchin-access"
+  ],
+  "uid": [
+    4747090
+  ]
 }

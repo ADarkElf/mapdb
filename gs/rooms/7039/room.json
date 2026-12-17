@@ -1,48 +1,45 @@
 {
-  "checksum": "4deeed1017c5cfcc76540b1b29877479",
-  "room": {
-    "id": 7039,
-    "title": [
-      "[Castle Darkstone, Inner Keep]"
-    ],
-    "description": [
-      "This is the northeastern corner of the central courtyard of the inner keep.  The great hall runs along the northern wall here, and the northeast tower rises high above you.  The castle's well is conveniently located here, well defended and close to the great hall."
-    ],
-    "paths": [
-      "Obvious paths: south, southwest, west"
-    ],
-    "location": "Darkstone Castle",
-    "climate": "cold, dry",
-    "terrain": "hard, flat",
-    "wayto": {
-      "7033": "southwest",
-      "7034": "west",
-      "7038": "go hall",
-      "7040": "south",
-      "17376": "go tower"
-    },
-    "timeto": {
-      "7033": 0.2,
-      "7034": 0.2,
-      "7038": 0.2,
-      "7040": 0.2,
-      "17376": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09",
-      "no forageables",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      45124
-    ],
-    "image": "wl-darkstone-1717380773.png",
-    "image_coords": [
-      702,
-      528,
-      712,
-      538
-    ]
-  }
+  "id": 7039,
+  "title": [
+    "[Castle Darkstone, Inner Keep]"
+  ],
+  "description": [
+    "This is the northeastern corner of the central courtyard of the inner keep.  The great hall runs along the northern wall here, and the northeast tower rises high above you.  The castle's well is conveniently located here, well defended and close to the great hall."
+  ],
+  "paths": [
+    "Obvious paths: south, southwest, west"
+  ],
+  "location": "Darkstone Castle",
+  "climate": "cold, dry",
+  "terrain": "hard, flat",
+  "wayto": {
+    "7033": "southwest",
+    "7034": "west",
+    "7038": "go hall",
+    "7040": "south",
+    "17376": "go tower"
+  },
+  "timeto": {
+    "7033": 0.2,
+    "7034": 0.2,
+    "7038": 0.2,
+    "7040": 0.2,
+    "17376": 0.2
+  },
+  "image": "wl-darkstone-1717380773.png",
+  "image_coords": [
+    702,
+    528,
+    712,
+    538
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    45124
+  ]
 }

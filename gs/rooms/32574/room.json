@@ -1,34 +1,31 @@
 {
-  "checksum": "42b482d7b83853e2fab0afd931defc70",
-  "room": {
-    "id": 32574,
-    "title": [
-      "[Darkstone Bay]"
-    ],
-    "description": [
-      "A cold wind races across the surface of the bay, sending moisture and salt swirling about.  Beneath the waters, a large bed of kelp can be seen."
-    ],
-    "paths": [
-      "Obvious paths: southeast, northwest"
-    ],
-    "location": "the town of Wehnimer's Landing",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "32571": "/rooms/32574/wayto/stringproc-32571.rb",
-      "32577": "/rooms/32574/wayto/stringproc-32577.rb"
-    },
-    "timeto": {
-      "32571": 3.2,
-      "32577": 3.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2023-01"
-    ],
-    "uid": [
-      336808
-    ]
-  }
+  "id": 32574,
+  "title": [
+    "[Darkstone Bay]"
+  ],
+  "description": [
+    "A cold wind races across the surface of the bay, sending moisture and salt swirling about.  Beneath the waters, a large bed of kelp can be seen."
+  ],
+  "paths": [
+    "Obvious paths: southeast, northwest"
+  ],
+  "location": "the town of Wehnimer's Landing",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "32571": "/rooms/32574/wayto/stringproc-32571.rb",
+    "32577": "/rooms/32574/wayto/stringproc-32577.rb"
+  },
+  "timeto": {
+    "32571": 3.2,
+    "32577": 3.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    336808
+  ]
 }

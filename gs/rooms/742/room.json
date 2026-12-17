@@ -1,47 +1,44 @@
 {
-  "checksum": "17fd5e77abe849dc7ad035be0c0ff241",
-  "room": {
-    "id": 742,
-    "title": [
-      "[Ta'Illistim, Caear Var]"
-    ],
-    "description": [
-      "The var bends around the small park outside the Ta'Illistim Keep.  Kidney-shaped flower beds filled with deep purple iris line a crushed gravel walkway that leads up to the building.  Wide slate steps rise to the carved oak doors that open into the eastern entry tower.",
-      "The var bends around the small park outside of Ta'Illistim Keep.  Kidney-shaped flowerbeds, filled with white irises, line the stony sides of a staircase leading into the building.  High above, the reflective surface of one of the Keep's famously mosaicked domes bristles with sapphire and silver pennons.",
-      "The var bends around the edge of the green that borders Ta'Illistim Keep.  High above, the night-shrouded surface of one of the Keep's famously mosaicked domes bristles with sapphire and silver pennons.",
-      "The var bends around the edge of the green that borders Ta'Illistim Keep.  High above, the reflective surface of one of the Keep's famously mosaicked domes bristles with sapphire and silver pennons."
-    ],
-    "paths": [
-      "Obvious paths: northeast, southeast",
-      "Obvious paths: northeast, southeast, west"
-    ],
-    "location": "Ta'Illistim",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "741": "northeast",
-      "743": "southeast",
-      "16961": "west"
-    },
-    "timeto": {
-      "741": 0.2,
-      "743": 0.2,
-      "16961": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      13101053
-    ],
-    "image": "en-ta_illistim-new.jpg",
-    "image_coords": [
-      792,
-      296,
-      813,
-      320
-    ]
-  }
+  "id": 742,
+  "title": [
+    "[Ta'Illistim, Caear Var]"
+  ],
+  "description": [
+    "The var bends around the small park outside the Ta'Illistim Keep.  Kidney-shaped flower beds filled with deep purple iris line a crushed gravel walkway that leads up to the building.  Wide slate steps rise to the carved oak doors that open into the eastern entry tower.",
+    "The var bends around the small park outside of Ta'Illistim Keep.  Kidney-shaped flowerbeds, filled with white irises, line the stony sides of a staircase leading into the building.  High above, the reflective surface of one of the Keep's famously mosaicked domes bristles with sapphire and silver pennons.",
+    "The var bends around the edge of the green that borders Ta'Illistim Keep.  High above, the night-shrouded surface of one of the Keep's famously mosaicked domes bristles with sapphire and silver pennons.",
+    "The var bends around the edge of the green that borders Ta'Illistim Keep.  High above, the reflective surface of one of the Keep's famously mosaicked domes bristles with sapphire and silver pennons."
+  ],
+  "paths": [
+    "Obvious paths: northeast, southeast",
+    "Obvious paths: northeast, southeast, west"
+  ],
+  "location": "Ta'Illistim",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "741": "northeast",
+    "743": "southeast",
+    "16961": "west"
+  },
+  "timeto": {
+    "741": 0.2,
+    "743": 0.2,
+    "16961": 0.2
+  },
+  "image": "en-ta_illistim-new.jpg",
+  "image_coords": [
+    792,
+    296,
+    813,
+    320
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    13101053
+  ]
 }

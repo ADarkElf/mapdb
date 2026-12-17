@@ -1,0 +1,41 @@
+# Posts validate.yml's results on the pull request.
+#
+# Runs on workflow_run, so it uses this file from main and has a write token,
+# but never checks out or runs anything from the PR. The artifact it reads was
+# produced by untrusted code: the PR number in it is checked against the run's
+# head commit, and every message is treated as plain text.
+name: validation-comment
+
+on:
+  workflow_run:
+    workflows: [validate]
+    types: [completed]
+
+permissions:
+  contents: read
+
+jobs:
+  comment:
+    if: github.event.workflow_run.event == 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          sparse-checkout: .github/scripts
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: validation
+          path: ${{ runner.temp }}/validation
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ github.token }}
+      - uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        env:
+          RESULTS_DIR: ${{ runner.temp }}/validation
+        with:
+          script: |
+            const run = context.payload.workflow_run
+            await require('./.github/scripts/validation-comment.cjs')({ github, context, core, run, dir: process.env.RESULTS_DIR })

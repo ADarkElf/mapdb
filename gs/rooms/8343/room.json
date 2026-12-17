@@ -1,40 +1,37 @@
 {
-  "checksum": "3e62c502a9c12f0922741d44eaed9d63",
-  "room": {
-    "id": 8343,
-    "title": [
-      "[Spider Temple, Leg of Acolytes]"
-    ],
-    "description": [
-      "You traverse a narrow hallway, your footfalls echoing off the cold stone.  A cell door is recessed into one of the stone walls here."
-    ],
-    "paths": [
-      "Obvious exits: east, west"
-    ],
-    "location": "the Spider Temple",
-    "wayto": {
-      "8341": "east",
-      "8344": "go door",
-      "8345": "west"
-    },
-    "timeto": {
-      "8341": 0.2,
-      "8344": 0.2,
-      "8345": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      13014
-    ],
-    "image": "wl-spider_temple-1264234799.png",
-    "image_coords": [
-      406,
-      799,
-      416,
-      809
-    ]
-  }
+  "id": 8343,
+  "title": [
+    "[Spider Temple, Leg of Acolytes]"
+  ],
+  "description": [
+    "You traverse a narrow hallway, your footfalls echoing off the cold stone.  A cell door is recessed into one of the stone walls here."
+  ],
+  "paths": [
+    "Obvious exits: east, west"
+  ],
+  "location": "the Spider Temple",
+  "wayto": {
+    "8341": "east",
+    "8344": "go door",
+    "8345": "west"
+  },
+  "timeto": {
+    "8341": 0.2,
+    "8344": 0.2,
+    "8345": 0.2
+  },
+  "image": "wl-spider_temple-1264234799.png",
+  "image_coords": [
+    406,
+    799,
+    416,
+    809
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    13014
+  ]
 }

@@ -1,38 +1,35 @@
 {
-  "checksum": "b8b2e78f0bc7a2d0709823ee351d6011",
-  "room": {
-    "id": 11179,
-    "title": [
-      "[Garrison, Mess Hall]"
-    ],
-    "description": [
-      "Most of the furniture in the mess hall is broken, and the room is littered with the skeletons of men and trolls.  High along the wall, a bas relief has been broken and chipped to such an extent that you are unable to determine what it had once proudly depicted."
-    ],
-    "paths": [
-      "Obvious exits: east"
-    ],
-    "location": "the Citadel",
-    "wayto": {
-      "11178": "east",
-      "11180": "go door"
-    },
-    "timeto": {
-      "11178": 0.2,
-      "11180": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      2100015
-    ],
-    "image": "rr-citadel-1717856937.png",
-    "image_coords": [
-      489,
-      442,
-      499,
-      452
-    ]
-  }
+  "id": 11179,
+  "title": [
+    "[Garrison, Mess Hall]"
+  ],
+  "description": [
+    "Most of the furniture in the mess hall is broken, and the room is littered with the skeletons of men and trolls.  High along the wall, a bas relief has been broken and chipped to such an extent that you are unable to determine what it had once proudly depicted."
+  ],
+  "paths": [
+    "Obvious exits: east"
+  ],
+  "location": "the Citadel",
+  "wayto": {
+    "11178": "east",
+    "11180": "go door"
+  },
+  "timeto": {
+    "11178": 0.2,
+    "11180": 0.2
+  },
+  "image": "rr-citadel-1717856937.png",
+  "image_coords": [
+    489,
+    442,
+    499,
+    452
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    2100015
+  ]
 }

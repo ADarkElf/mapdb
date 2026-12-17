@@ -1,36 +1,33 @@
 {
-  "checksum": "a09aba266355f06612948df49361b0f9",
-  "room": {
-    "id": 8351,
-    "title": [
-      "[Spider Temple, Leg of Carelin]"
-    ],
-    "description": [
-      "A simple bed and nightstand are the only furniture in this room."
-    ],
-    "paths": [
-      "Obvious exits: west"
-    ],
-    "location": "the Spider Temple",
-    "wayto": {
-      "8350": "west"
-    },
-    "timeto": {
-      "8350": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      13030
-    ],
-    "image": "wl-spider_temple-1264234799.png",
-    "image_coords": [
-      724,
-      661,
-      734,
-      671
-    ]
-  }
+  "id": 8351,
+  "title": [
+    "[Spider Temple, Leg of Carelin]"
+  ],
+  "description": [
+    "A simple bed and nightstand are the only furniture in this room."
+  ],
+  "paths": [
+    "Obvious exits: west"
+  ],
+  "location": "the Spider Temple",
+  "wayto": {
+    "8350": "west"
+  },
+  "timeto": {
+    "8350": 0.2
+  },
+  "image": "wl-spider_temple-1264234799.png",
+  "image_coords": [
+    724,
+    661,
+    734,
+    671
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    13030
+  ]
 }

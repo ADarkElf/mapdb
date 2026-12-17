@@ -1,40 +1,37 @@
 {
-  "checksum": "0c2e8268c6a57a445b7aca1e19f261a5",
-  "room": {
-    "id": 18200,
-    "title": [
-      "[Path to Enlightenment]"
-    ],
-    "description": [
-      "A stiff breeze surges about you, swirling from every direction.  You can feel the undeniable presence of essence flowing along with the wind intertwined in a dance of commanding power.  Standing like a presiding presence over the powerful gusts, a statue of Koar dominates."
-    ],
-    "paths": [
-      "Obvious exits: east, west"
-    ],
-    "location": "the Graveyard",
-    "wayto": {
-      "18199": "east",
-      "18201": "west"
-    },
-    "timeto": {
-      "18199": 0.2,
-      "18201": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11",
-      "meta:society:Order of Voln"
-    ],
-    "uid": [
-      312013
-    ],
-    "image": "society-voln-1686351593.png",
-    "image_coords": [
-      204,
-      79,
-      218,
-      92
-    ]
-  }
+  "id": 18200,
+  "title": [
+    "[Path to Enlightenment]"
+  ],
+  "description": [
+    "A stiff breeze surges about you, swirling from every direction.  You can feel the undeniable presence of essence flowing along with the wind intertwined in a dance of commanding power.  Standing like a presiding presence over the powerful gusts, a statue of Koar dominates."
+  ],
+  "paths": [
+    "Obvious exits: east, west"
+  ],
+  "location": "the Graveyard",
+  "wayto": {
+    "18199": "east",
+    "18201": "west"
+  },
+  "timeto": {
+    "18199": 0.2,
+    "18201": 0.2
+  },
+  "image": "society-voln-1686351593.png",
+  "image_coords": [
+    204,
+    79,
+    218,
+    92
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "meta:society:Order of Voln",
+    "no forageables"
+  ],
+  "uid": [
+    312013
+  ]
 }

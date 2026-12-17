@@ -1,0 +1,108 @@
+# Validates the rooms a pull request changes, using elanthia-online/cartographer.
+#
+# Runs on pull_request: the PR's code, read-only token, no secrets. It writes
+# its findings to an artifact; validation-comment.yml (workflow_run, trusted)
+# posts them on the PR. Nothing from the PR ever runs with write access.
+name: validate
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+env:
+  # cartographer is checked out at a fixed commit, never resolved from the
+  # PR's tree. Keep in step with release-please.yaml.
+  # The commit a release tag points to; bump it to take a new release.
+  CARTOGRAPHER_REF: ae3d3bf6b86b14e6dbbf2a59a1d9f08fa283b1f3 # v1.0.0
+
+jobs:
+  validate:
+    name: validate
+    runs-on: ubuntu-latest
+    steps:
+      # The merge commit, plus its first parent (the base branch it merges into).
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: head
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: elanthia-online/cartographer
+          ref: ${{ env.CARTOGRAPHER_REF }}
+          path: cartographer
+          persist-credentials: false
+      - uses: ruby/setup-ruby@7eaac3fe3108dfb746bef3a3c1a21344d57923c7 # v1.348.0
+        with:
+          ruby-version: "4.0.10"
+
+      - name: List changed room files
+        id: changes
+        working-directory: head
+        run: |
+          set -euo pipefail
+          # Every added, changed or deleted path under gs/rooms, StringProc files
+          # included. NUL-separated, so no file name is ever parsed by the shell.
+          git diff --name-only -z --no-renames HEAD^1 HEAD -- gs/rooms > "$RUNNER_TEMP/changed.z"
+          count=$(tr -cd '\0' < "$RUNNER_TEMP/changed.z" | wc -c)
+          echo "count=$count" >> "$GITHUB_OUTPUT"
+          echo "$count changed paths under gs/rooms"
+          git worktree add --detach ../base HEAD^1 > /dev/null
+
+      - name: Validate changed rooms
+        id: validate
+        if: steps.changes.outputs.count != '0'
+        working-directory: head
+        run: |
+          set -uo pipefail
+          ruby ../cartographer/exe/cartographer validate-files --json --base ../base/gs \
+            --files-from "$RUNNER_TEMP/changed.z" > "$RUNNER_TEMP/results.json"
+          status=$?
+          echo "status=$status" >> "$GITHUB_OUTPUT"
+          ruby -rjson -e 'r = JSON.parse(File.read(ARGV[0])); puts "#{r["validFiles"]} changed rooms valid, #{r["errors"].size} errors"; r["errors"].first(50).each { |e| puts "#{e["file"]}: #{e["error"]}" }' "$RUNNER_TEMP/results.json"
+          exit 0
+
+      # Every PR, not just room changes: a PR that bumps CARTOGRAPHER_REF must
+      # prove the new cartographer accepts the tree before release-please tags
+      # a release whose assets it can't build. The release job runs the same
+      # check, so main is always canonical. About 15 s.
+      - name: Check and build the whole map
+        working-directory: head
+        run: |
+          ruby ../cartographer/exe/cartographer check gs
+          ruby ../cartographer/exe/cartographer build -i gs -o "$RUNNER_TEMP/mapdb-gs.json"
+          ruby ../cartographer/exe/cartographer validate -i "$RUNNER_TEMP/mapdb-gs.json"
+          # cartographer builds an empty map from a missing tree; never pass one.
+          ruby -rjson -e 'abort "#{ARGV[0]} has no rooms; is gs/rooms missing?" if JSON.parse(File.read(ARGV[0])).empty?' "$RUNNER_TEMP/mapdb-gs.json"
+
+      - name: Save results for the PR comment
+        if: always()
+        env:
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          COUNT: ${{ steps.changes.outputs.count }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/out"
+          echo "$PR_NUMBER" > "$RUNNER_TEMP/out/pr-number"
+          # No count file when the step that counts never ran (setup failed), so
+          # the comment can't mistake that for "nothing changed".
+          if [ -n "$COUNT" ]; then echo "$COUNT" > "$RUNNER_TEMP/out/changed-count"; fi
+          if [ -f "$RUNNER_TEMP/results.json" ]; then cp "$RUNNER_TEMP/results.json" "$RUNNER_TEMP/out/"; fi
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: validation
+          path: ${{ runner.temp }}/out
+          retention-days: 7
+
+      - name: Fail on validation errors
+        if: steps.validate.outputs.status != '' && steps.validate.outputs.status != '0'
+        run: |
+          echo "::error::Room validation failed; see the step above or the PR comment."
+          exit 1

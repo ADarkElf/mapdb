@@ -1,41 +1,38 @@
 {
-  "checksum": "c7493f997acde86702a04f1a6b41ad75",
-  "room": {
-    "id": 2063,
-    "title": [
-      "[Teras Isle, Old Road]"
-    ],
-    "description": [
-      "Mossy paving stones climb out of the muck and slime to the north, resuming their trek to the south.  The gallant travellers are quickly stymied again by thick undergrowth thriving at the edge of the bog.  To the south, the brambles and low trees become as thick as a wall.  The road may continue farther, but it looks as though you won't.  The river flows by lazily on the west side of the road."
-    ],
-    "paths": [
-      "Obvious paths: northwest"
-    ],
-    "location": "the old Logging Road",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "2062": "northwest",
-      "2064": "go ford"
-    },
-    "timeto": {
-      "2062": 0.2,
-      "2064": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2023-01"
-    ],
-    "uid": [
-      3009017
-    ],
-    "image": "ti-wilds-1643860469.png",
-    "image_coords": [
-      598,
-      591,
-      608,
-      601
-    ]
-  }
+  "id": 2063,
+  "title": [
+    "[Teras Isle, Old Road]"
+  ],
+  "description": [
+    "Mossy paving stones climb out of the muck and slime to the north, resuming their trek to the south.  The gallant travellers are quickly stymied again by thick undergrowth thriving at the edge of the bog.  To the south, the brambles and low trees become as thick as a wall.  The road may continue farther, but it looks as though you won't.  The river flows by lazily on the west side of the road."
+  ],
+  "paths": [
+    "Obvious paths: northwest"
+  ],
+  "location": "the old Logging Road",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "2062": "northwest",
+    "2064": "go ford"
+  },
+  "timeto": {
+    "2062": 0.2,
+    "2064": 0.2
+  },
+  "image": "ti-wilds-1643860469.png",
+  "image_coords": [
+    598,
+    591,
+    608,
+    601
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    3009017
+  ]
 }

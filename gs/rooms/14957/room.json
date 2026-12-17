@@ -1,34 +1,31 @@
 {
-  "checksum": "65b7c6bbb50972f0493530a1797df51b",
-  "room": {
-    "id": 14957,
-    "title": [
-      "[Meadowlands, Village]"
-    ],
-    "description": [
-      "The lane passes a large building which commands a circular square in front of it.  Doors ring the perimeter of the structure, revealing its interior to be a catacomb of residences.  People pass in and out of its fastness, calling out congenial greetings to one another."
-    ],
-    "paths": [
-      "Obvious paths: south, west"
-    ],
-    "location": "Wehnimer's Landing",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "14948": "west",
-      "14950": "south"
-    },
-    "timeto": {
-      "14948": 0.2,
-      "14950": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      702111
-    ]
-  }
+  "id": 14957,
+  "title": [
+    "[Meadowlands, Village]"
+  ],
+  "description": [
+    "The lane passes a large building which commands a circular square in front of it.  Doors ring the perimeter of the structure, revealing its interior to be a catacomb of residences.  People pass in and out of its fastness, calling out congenial greetings to one another."
+  ],
+  "paths": [
+    "Obvious paths: south, west"
+  ],
+  "location": "Wehnimer's Landing",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "14948": "west",
+    "14950": "south"
+  },
+  "timeto": {
+    "14948": 0.2,
+    "14950": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    702111
+  ]
 }

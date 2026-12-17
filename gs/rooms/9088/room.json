@@ -1,42 +1,39 @@
 {
-  "checksum": "a5b05a8a1e7b98181ce79c45f358e879",
-  "room": {
-    "id": 9088,
-    "title": [
-      "[Infested Tunnels, Rat's Nest]"
-    ],
-    "description": [
-      "The tunnels wind featurelessly through the earth.  For a moment you cannot recall which you entered through.  A cold sweat breaks out on your brow at the thought of being lost down here forever."
-    ],
-    "paths": [
-      "Obvious exits: northeast, west, northwest"
-    ],
-    "location": "the subterranean tunnels",
-    "wayto": {
-      "9084": "northwest",
-      "9085": "west",
-      "9092": "northeast"
-    },
-    "timeto": {
-      "9084": 0.2,
-      "9085": 0.2,
-      "9092": 0.2
-    },
-    "tags": [
-      "some wolifrew lichen",
-      "wolifrew lichen",
-      "ironfern root",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4045166
-    ],
-    "image": "imt-underground-1264234799.png",
-    "image_coords": [
-      1323,
-      305,
-      1333,
-      315
-    ]
-  }
+  "id": 9088,
+  "title": [
+    "[Infested Tunnels, Rat's Nest]"
+  ],
+  "description": [
+    "The tunnels wind featurelessly through the earth.  For a moment you cannot recall which you entered through.  A cold sweat breaks out on your brow at the thought of being lost down here forever."
+  ],
+  "paths": [
+    "Obvious exits: northeast, west, northwest"
+  ],
+  "location": "the subterranean tunnels",
+  "wayto": {
+    "9084": "northwest",
+    "9085": "west",
+    "9092": "northeast"
+  },
+  "timeto": {
+    "9084": 0.2,
+    "9085": 0.2,
+    "9092": 0.2
+  },
+  "image": "imt-underground-1264234799.png",
+  "image_coords": [
+    1323,
+    305,
+    1333,
+    315
+  ],
+  "tags": [
+    "ironfern root",
+    "meta:forage-sensed",
+    "some wolifrew lichen",
+    "wolifrew lichen"
+  ],
+  "uid": [
+    4045166
+  ]
 }

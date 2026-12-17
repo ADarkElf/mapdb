@@ -1,53 +1,50 @@
 {
-  "checksum": "84271eeaa0736aa59ae388ec05864ea6",
-  "room": {
-    "id": 8217,
-    "title": [
-      "[Sea Caverns, Spider Lair]"
-    ],
-    "description": [
-      "The cavern widens into a vast, circular chamber.  Various small skeletons are scattered about, all of them stripped clean.  Faint chitterings echo down the passages to the east and southeast.  The western wall is covered by a mass of webs."
-    ],
-    "paths": [
-      "Obvious exits: east, southeast"
-    ],
-    "location": "the sea caverns",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "8216": "go webs",
-      "8218": "east",
-      "8219": "southeast"
-    },
-    "timeto": {
-      "8216": 0.2,
-      "8218": 0.2,
-      "8219": 0.2
-    },
-    "tags": [
-      "black hook mushroom",
-      "soft white mushroom",
-      "withered black mushroom",
-      "white hook mushroom",
-      "blue trafel mushroom",
-      "cave moss",
-      "murdroot",
-      "ironfern root",
-      "bolmara lichen",
-      "meta:forage-sensed",
-      "red trafel mushroom",
-      "wingstem root",
-      "meta:forage-sensed:day:2023-02"
-    ],
-    "uid": [
-      392006
-    ],
-    "image": "wl-mineroad-1264234799.png",
-    "image_coords": [
-      435,
-      284,
-      445,
-      294
-    ]
-  }
+  "id": 8217,
+  "title": [
+    "[Sea Caverns, Spider Lair]"
+  ],
+  "description": [
+    "The cavern widens into a vast, circular chamber.  Various small skeletons are scattered about, all of them stripped clean.  Faint chitterings echo down the passages to the east and southeast.  The western wall is covered by a mass of webs."
+  ],
+  "paths": [
+    "Obvious exits: east, southeast"
+  ],
+  "location": "the sea caverns",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "8216": "go webs",
+    "8218": "east",
+    "8219": "southeast"
+  },
+  "timeto": {
+    "8216": 0.2,
+    "8218": 0.2,
+    "8219": 0.2
+  },
+  "image": "wl-mineroad-1264234799.png",
+  "image_coords": [
+    435,
+    284,
+    445,
+    294
+  ],
+  "tags": [
+    "black hook mushroom",
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "cave moss",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "murdroot",
+    "red trafel mushroom",
+    "soft white mushroom",
+    "white hook mushroom",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    392006
+  ]
 }

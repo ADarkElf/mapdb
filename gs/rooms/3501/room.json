@@ -1,47 +1,44 @@
 {
-  "checksum": "02d4313268ea0534c12dd5d245a2c71a",
-  "room": {
-    "id": 3501,
-    "title": [
-      "[Ta'Vaalor, Aethenireas Wey]"
-    ],
-    "description": [
-      "Tall privet hedges guard the front of several small buildings.  The hedges part for small stone steps that lead to barred doors.  A single glaes-paned mithglin lantern hangs above each door.",
-      "Tall privet hedges guard the front of several small buildings.  The hedges part for small stone steps that lead to barred doors.  A single glaes-paned mithglin lantern burns dimly above each door.",
-      "Several small buildings have been burned to their foundations, leaving nothing but smoldering carcasses and piles of ash and timber.  Fire has ravaged the hedges that used to line this area, and acrid smoke hangs heavy in the air.  Workers, overseen by city guardsmen, work to clear the rubble and replace the hedges with a massive limestone wall.",
-      "Several small buildings have been burned to their foundations, leaving nothing but smoldering carcasses and piles of ash and timber.  Fire has ravaged the hedges that used to line this area, and acrid smoke hangs heavy in the air.  A massive limestone wall is partially constructed, running along the length of the wey.",
-      "An imposing granite building stands tall here, atop a small hill surrounded by an massive, crenellated limestone wall.  Guards tightly line the top of the wall with their weapons at the ready, and a few stand outside the entrance, frowning at anyone who passes."
-    ],
-    "paths": [
-      "Obvious paths: north, south"
-    ],
-    "location": "the city of Ta'Vaalor",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "3498": "north",
-      "3514": "south",
-      "10419": "go building"
-    },
-    "timeto": {
-      "3498": 0.2,
-      "3514": 0.2,
-      "10419": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "no forageables",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      14100060
-    ],
-    "image": "en-tavaalor-1565907614.png",
-    "image_coords": [
-      628,
-      480,
-      660,
-      513
-    ]
-  }
+  "id": 3501,
+  "title": [
+    "[Ta'Vaalor, Aethenireas Wey]"
+  ],
+  "description": [
+    "Tall privet hedges guard the front of several small buildings.  The hedges part for small stone steps that lead to barred doors.  A single glaes-paned mithglin lantern hangs above each door.",
+    "Tall privet hedges guard the front of several small buildings.  The hedges part for small stone steps that lead to barred doors.  A single glaes-paned mithglin lantern burns dimly above each door.",
+    "Several small buildings have been burned to their foundations, leaving nothing but smoldering carcasses and piles of ash and timber.  Fire has ravaged the hedges that used to line this area, and acrid smoke hangs heavy in the air.  Workers, overseen by city guardsmen, work to clear the rubble and replace the hedges with a massive limestone wall.",
+    "Several small buildings have been burned to their foundations, leaving nothing but smoldering carcasses and piles of ash and timber.  Fire has ravaged the hedges that used to line this area, and acrid smoke hangs heavy in the air.  A massive limestone wall is partially constructed, running along the length of the wey.",
+    "An imposing granite building stands tall here, atop a small hill surrounded by an massive, crenellated limestone wall.  Guards tightly line the top of the wall with their weapons at the ready, and a few stand outside the entrance, frowning at anyone who passes."
+  ],
+  "paths": [
+    "Obvious paths: north, south"
+  ],
+  "location": "the city of Ta'Vaalor",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "3498": "north",
+    "3514": "south",
+    "10419": "go building"
+  },
+  "timeto": {
+    "3498": 0.2,
+    "3514": 0.2,
+    "10419": 0.2
+  },
+  "image": "en-tavaalor-1565907614.png",
+  "image_coords": [
+    628,
+    480,
+    660,
+    513
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    14100060
+  ]
 }

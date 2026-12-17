@@ -1,48 +1,45 @@
 {
-  "checksum": "cd44e91b82dfd611871725bf5387cba2",
-  "room": {
-    "id": 4320,
-    "title": [
-      "[Mine]"
-    ],
-    "description": [
-      "Bones lay strewn about the floor and rock tools which could be used for mining ore are piled in an area near the cavern entrance.  The floor is unusually clear of any rock debris but animal hides also litter the floor."
-    ],
-    "paths": [
-      "Obvious exits: north, east, west"
-    ],
-    "location": "the crystal caves",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "4318": "west",
-      "4319": "north",
-      "4321": "east"
-    },
-    "timeto": {
-      "4318": 0.2,
-      "4319": 0.2,
-      "4321": 0.2
-    },
-    "tags": [
-      "wolifrew lichen",
-      "withered black mushroom",
-      "cave moss",
-      "murdroot",
-      "ironfern root",
-      "meta:forage-sensed",
-      "wingstem root",
-      "meta:forage-sensed:day:2025-02"
-    ],
-    "uid": [
-      24043
-    ],
-    "image": "wl-mineroad-1264234799.png",
-    "image_coords": [
-      807,
-      445,
-      817,
-      455
-    ]
-  }
+  "id": 4320,
+  "title": [
+    "[Mine]"
+  ],
+  "description": [
+    "Bones lay strewn about the floor and rock tools which could be used for mining ore are piled in an area near the cavern entrance.  The floor is unusually clear of any rock debris but animal hides also litter the floor."
+  ],
+  "paths": [
+    "Obvious exits: north, east, west"
+  ],
+  "location": "the crystal caves",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "4318": "west",
+    "4319": "north",
+    "4321": "east"
+  },
+  "timeto": {
+    "4318": 0.2,
+    "4319": 0.2,
+    "4321": 0.2
+  },
+  "image": "wl-mineroad-1264234799.png",
+  "image_coords": [
+    807,
+    445,
+    817,
+    455
+  ],
+  "tags": [
+    "cave moss",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "murdroot",
+    "wingstem root",
+    "withered black mushroom",
+    "wolifrew lichen"
+  ],
+  "uid": [
+    24043
+  ]
 }

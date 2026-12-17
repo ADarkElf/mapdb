@@ -1,34 +1,31 @@
 {
-  "checksum": "153e44af6c6083530a764679268d78f6",
-  "room": {
-    "id": 21993,
-    "title": [
-      "[The Murkwoods]"
-    ],
-    "description": [
-      "A fur-matted, four-legged creature scurries across the path, rustling across dead leaves as it disappears into the thick undergrowth.  A faint ray of light bleeds in from overhead, but offers little more than a modicum of illumination."
-    ],
-    "paths": [
-      "Obvious paths: northeast, west"
-    ],
-    "location": "Talador",
-    "wayto": {
-      "21992": "northeast",
-      "21994": "west"
-    },
-    "timeto": {
-      "21992": 0.2,
-      "21994": 0.2
-    },
-    "tags": [
-      "set desc on; peer northeast =~ /^Moving deeper into the woodlands/"
-    ],
-    "image": "wl-talador-west-1392305660.png",
-    "image_coords": [
-      223,
-      271,
-      237,
-      285
-    ]
-  }
+  "id": 21993,
+  "title": [
+    "[The Murkwoods]"
+  ],
+  "description": [
+    "A fur-matted, four-legged creature scurries across the path, rustling across dead leaves as it disappears into the thick undergrowth.  A faint ray of light bleeds in from overhead, but offers little more than a modicum of illumination."
+  ],
+  "paths": [
+    "Obvious paths: northeast, west"
+  ],
+  "location": "Talador",
+  "wayto": {
+    "21992": "northeast",
+    "21994": "west"
+  },
+  "timeto": {
+    "21992": 0.2,
+    "21994": 0.2
+  },
+  "image": "wl-talador-west-1392305660.png",
+  "image_coords": [
+    223,
+    271,
+    237,
+    285
+  ],
+  "tags": [
+    "set desc on; peer northeast =~ /^Moving deeper into the woodlands/"
+  ]
 }

@@ -1,45 +1,42 @@
 {
-  "checksum": "056063c730716f2d3508972c5888c7c7",
-  "room": {
-    "id": 12470,
-    "title": [
-      "[Pebble Court, Granite Way]"
-    ],
-    "description": [
-      "A cart has broken down in the road here, one of its wheels collapsed.  The two giantman drovers don't seem too worried, however.  They're far more concerned that their cargo, several split and half-spilled ale casks, not go to waste.  It looks like they're going to be here a while.  To the south is an entrance to the park."
-    ],
-    "paths": [
-      "Obvious paths: southeast, south, southwest"
-    ],
-    "location": "the town of Kharam-Dzu",
-    "climate": "arid",
-    "terrain": "hard, flat",
-    "wayto": {
-      "1984": "go gate",
-      "12471": "southeast",
-      "12476": "south",
-      "12477": "southwest"
-    },
-    "timeto": {
-      "1984": 0.2,
-      "12471": 0.2,
-      "12476": 0.2,
-      "12477": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2023-01"
-    ],
-    "uid": [
-      703058
-    ],
-    "image": "ti-rr-homes-1264234799.png",
-    "image_coords": [
-      190,
-      825,
-      208,
-      843
-    ]
-  }
+  "id": 12470,
+  "title": [
+    "[Pebble Court, Granite Way]"
+  ],
+  "description": [
+    "A cart has broken down in the road here, one of its wheels collapsed.  The two giantman drovers don't seem too worried, however.  They're far more concerned that their cargo, several split and half-spilled ale casks, not go to waste.  It looks like they're going to be here a while.  To the south is an entrance to the park."
+  ],
+  "paths": [
+    "Obvious paths: southeast, south, southwest"
+  ],
+  "location": "the town of Kharam-Dzu",
+  "climate": "arid",
+  "terrain": "hard, flat",
+  "wayto": {
+    "1984": "go gate",
+    "12471": "southeast",
+    "12476": "south",
+    "12477": "southwest"
+  },
+  "timeto": {
+    "1984": 0.2,
+    "12471": 0.2,
+    "12476": 0.2,
+    "12477": 0.2
+  },
+  "image": "ti-rr-homes-1264234799.png",
+  "image_coords": [
+    190,
+    825,
+    208,
+    843
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    703058
+  ]
 }

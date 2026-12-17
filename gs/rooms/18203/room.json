@@ -1,40 +1,37 @@
 {
-  "checksum": "7cd01d49c2393f894e04d39c0c9487ab",
-  "room": {
-    "id": 18203,
-    "title": [
-      "[Path to Enlightenment]"
-    ],
-    "description": [
-      "A soft almost imperceptible glow radiates from this portion of the garden making you feel at ease with all the world.  Just to the left of the path, you catch a glimpse of a small tiered fountain hidden behind the foliage."
-    ],
-    "paths": [
-      "Obvious exits: northeast, southwest"
-    ],
-    "location": "the Graveyard",
-    "wayto": {
-      "18202": "northeast",
-      "18204": "southwest"
-    },
-    "timeto": {
-      "18202": 0.2,
-      "18204": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11",
-      "meta:society:Order of Voln"
-    ],
-    "uid": [
-      312010
-    ],
-    "image": "society-voln-1686351593.png",
-    "image_coords": [
-      74,
-      111,
-      86,
-      124
-    ]
-  }
+  "id": 18203,
+  "title": [
+    "[Path to Enlightenment]"
+  ],
+  "description": [
+    "A soft almost imperceptible glow radiates from this portion of the garden making you feel at ease with all the world.  Just to the left of the path, you catch a glimpse of a small tiered fountain hidden behind the foliage."
+  ],
+  "paths": [
+    "Obvious exits: northeast, southwest"
+  ],
+  "location": "the Graveyard",
+  "wayto": {
+    "18202": "northeast",
+    "18204": "southwest"
+  },
+  "timeto": {
+    "18202": 0.2,
+    "18204": 0.2
+  },
+  "image": "society-voln-1686351593.png",
+  "image_coords": [
+    74,
+    111,
+    86,
+    124
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "meta:society:Order of Voln",
+    "no forageables"
+  ],
+  "uid": [
+    312010
+  ]
 }

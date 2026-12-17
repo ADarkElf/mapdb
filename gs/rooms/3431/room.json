@@ -1,47 +1,44 @@
 {
-  "checksum": "510bc937b58e8517c42f0f868ba35529",
-  "room": {
-    "id": 3431,
-    "title": [
-      "[Silvermule Gaming Hall, Foyer]"
-    ],
-    "description": [
-      "The high-ceilinged foyer is paved with royal blue and white marble tiles flecked with silver.  A clerk smiles from behind a silver teller's cage and exchanges pleasantries with the guests.  Some topiary, trimmed carefully into the shapes of spades and hearts, stands on either side of the arched doorways leading east and west."
-    ],
-    "paths": [
-      "Obvious exits: east, west, out"
-    ],
-    "location": "Icemule Trace",
-    "wayto": {
-      "3430": "east",
-      "3432": "west",
-      "3433": "go door",
-      "3436": "out",
-      "8977": "go staircase",
-      "15693": "go desk"
-    },
-    "timeto": {
-      "3430": 0.2,
-      "3432": 0.2,
-      "3433": 0.2,
-      "3436": 0.2,
-      "8977": 0.2,
-      "15693": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-09"
-    ],
-    "uid": [
-      4043206
-    ],
-    "image": "imt-silvermule_gaming_hall-1484821104.png",
-    "image_coords": [
-      911,
-      1527,
-      1055,
-      1588
-    ]
-  }
+  "id": 3431,
+  "title": [
+    "[Silvermule Gaming Hall, Foyer]"
+  ],
+  "description": [
+    "The high-ceilinged foyer is paved with royal blue and white marble tiles flecked with silver.  A clerk smiles from behind a silver teller's cage and exchanges pleasantries with the guests.  Some topiary, trimmed carefully into the shapes of spades and hearts, stands on either side of the arched doorways leading east and west."
+  ],
+  "paths": [
+    "Obvious exits: east, west, out"
+  ],
+  "location": "Icemule Trace",
+  "wayto": {
+    "3430": "east",
+    "3432": "west",
+    "3433": "go door",
+    "3436": "out",
+    "8977": "go staircase",
+    "15693": "go desk"
+  },
+  "timeto": {
+    "3430": 0.2,
+    "3432": 0.2,
+    "3433": 0.2,
+    "3436": 0.2,
+    "8977": 0.2,
+    "15693": 0.2
+  },
+  "image": "imt-silvermule_gaming_hall-1484821104.png",
+  "image_coords": [
+    911,
+    1527,
+    1055,
+    1588
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    4043206
+  ]
 }

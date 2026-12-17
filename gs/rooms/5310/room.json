@@ -1,42 +1,39 @@
 {
-  "checksum": "af4e17f64d120c94bd83f03b1535f160",
-  "room": {
-    "id": 5310,
-    "title": [
-      "[Deep Woods, Ruined Temple]"
-    ],
-    "description": [
-      "The remains of a marble arch have fallen about the floor.  The ceiling sags dangerously, bereft of its support, held in place only by the interloping branches of a pine outside.  Melted wax has spilled over the walls, spattered by candles set in the mangled gold candelabras that lean there."
-    ],
-    "paths": [
-      "Obvious exits: northeast, southeast, west"
-    ],
-    "location": "the deep woods",
-    "wayto": {
-      "5309": "northeast",
-      "5311": "west",
-      "5697": "southeast"
-    },
-    "timeto": {
-      "5309": 0.2,
-      "5311": 0.2,
-      "5697": 0.2
-    },
-    "tags": [
-      "vesperti",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      4007029
-    ],
-    "image": "vo-foggy_valley-1264234799.png",
-    "image_coords": [
-      1234,
-      278,
-      1242,
-      286
-    ]
-  }
+  "id": 5310,
+  "title": [
+    "[Deep Woods, Ruined Temple]"
+  ],
+  "description": [
+    "The remains of a marble arch have fallen about the floor.  The ceiling sags dangerously, bereft of its support, held in place only by the interloping branches of a pine outside.  Melted wax has spilled over the walls, spattered by candles set in the mangled gold candelabras that lean there."
+  ],
+  "paths": [
+    "Obvious exits: northeast, southeast, west"
+  ],
+  "location": "the deep woods",
+  "wayto": {
+    "5309": "northeast",
+    "5311": "west",
+    "5697": "southeast"
+  },
+  "timeto": {
+    "5309": 0.2,
+    "5311": 0.2,
+    "5697": 0.2
+  },
+  "image": "vo-foggy_valley-1264234799.png",
+  "image_coords": [
+    1234,
+    278,
+    1242,
+    286
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables",
+    "vesperti"
+  ],
+  "uid": [
+    4007029
+  ]
 }

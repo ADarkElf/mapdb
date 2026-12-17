@@ -1,46 +1,43 @@
 {
-  "checksum": "39635620723f71cd5461def155b7c45c",
-  "room": {
-    "id": 3409,
-    "title": [
-      "[White Haven, Outside Facade]"
-    ],
-    "description": [
-      "A crystalline tower streaked with gold rises above an outer wall of white stone, radiating warmth and light against the chill surroundings.  A finely detailed ice sculpture stands guard at each side of a white modwir gate bearing the words \"White Haven\" in gold leaf."
-    ],
-    "paths": [
-      "Obvious paths: none"
-    ],
-    "location": "White Haven",
-    "climate": "snowy, arctic",
-    "terrain": "hard, flat",
-    "wayto": {
-      "2411": "go path",
-      "3410": "go modwir gate"
-    },
-    "timeto": {
-      "2411": 0.2,
-      "3410": 0.2
-    },
-    "tags": [
-      "meta:mapname:Icemule Trace - House White Haven (Map #1)",
-      "meta:mapshortname:House White Haven (Map #1)",
-      "meta:mapcategory:Icemule Trace",
-      "meta:mapcategory:CHE",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11",
-      "meta:che:white_haven:entrance_che"
-    ],
-    "uid": [
-      213001
-    ],
-    "image": "imt-WhiteHaven2.png",
-    "image_coords": [
-      201,
-      803,
-      277,
-      880
-    ]
-  }
+  "id": 3409,
+  "title": [
+    "[White Haven, Outside Facade]"
+  ],
+  "description": [
+    "A crystalline tower streaked with gold rises above an outer wall of white stone, radiating warmth and light against the chill surroundings.  A finely detailed ice sculpture stands guard at each side of a white modwir gate bearing the words \"White Haven\" in gold leaf."
+  ],
+  "paths": [
+    "Obvious paths: none"
+  ],
+  "location": "White Haven",
+  "climate": "snowy, arctic",
+  "terrain": "hard, flat",
+  "wayto": {
+    "2411": "go path",
+    "3410": "go modwir gate"
+  },
+  "timeto": {
+    "2411": 0.2,
+    "3410": 0.2
+  },
+  "image": "imt-WhiteHaven2.png",
+  "image_coords": [
+    201,
+    803,
+    277,
+    880
+  ],
+  "tags": [
+    "meta:che:white_haven:entrance_che",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "meta:mapcategory:CHE",
+    "meta:mapcategory:Icemule Trace",
+    "meta:mapname:Icemule Trace - House White Haven (Map #1)",
+    "meta:mapshortname:House White Haven (Map #1)",
+    "no forageables"
+  ],
+  "uid": [
+    213001
+  ]
 }

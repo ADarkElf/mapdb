@@ -1,40 +1,37 @@
 {
-  "checksum": "478885e348874a172d17190d4f4d0b99",
-  "room": {
-    "id": 29548,
-    "title": [
-      "[Clovertooth Hall, Lockers]"
-    ],
-    "description": [
-      "A flashy azure curtain masks the entrance to a locker booth in the north wall.  The hallway branches off to the northwest and northeast, with more locker booths visible in both directions."
-    ],
-    "paths": [
-      "Obvious exits: northeast, northwest"
-    ],
-    "location": "Icemule Trace",
-    "wayto": {
-      "29534": "northwest",
-      "29550": "northeast",
-      "30756": "go curtain"
-    },
-    "timeto": {
-      "29534": 0.2,
-      "29550": 0.2,
-      "30756": 240
-    },
-    "tags": [
-      "publiclockers",
-      "public locker"
-    ],
-    "uid": [
-      4043037
-    ],
-    "image": "imt-Clovertooth_Hall-1615305972.png",
-    "image_coords": [
-      1350,
-      1562,
-      1440,
-      1654
-    ]
-  }
+  "id": 29548,
+  "title": [
+    "[Clovertooth Hall, Lockers]"
+  ],
+  "description": [
+    "A flashy azure curtain masks the entrance to a locker booth in the north wall.  The hallway branches off to the northwest and northeast, with more locker booths visible in both directions."
+  ],
+  "paths": [
+    "Obvious exits: northeast, northwest"
+  ],
+  "location": "Icemule Trace",
+  "wayto": {
+    "29534": "northwest",
+    "29550": "northeast",
+    "30756": "go curtain"
+  },
+  "timeto": {
+    "29534": 0.2,
+    "29550": 0.2,
+    "30756": 240
+  },
+  "image": "imt-Clovertooth_Hall-1615305972.png",
+  "image_coords": [
+    1350,
+    1562,
+    1440,
+    1654
+  ],
+  "tags": [
+    "public locker",
+    "publiclockers"
+  ],
+  "uid": [
+    4043037
+  ]
 }

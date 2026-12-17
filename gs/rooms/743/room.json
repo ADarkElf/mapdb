@@ -1,44 +1,41 @@
 {
-  "checksum": "7822d3d1ded87280ebb9100235991c23",
-  "room": {
-    "id": 743,
-    "title": [
-      "[Ta'Illistim, Caear Var]"
-    ],
-    "description": [
-      "The cobblestoned var intersects from three directions, the polished granite stones gleaming in their varied hues of grey, blue and dusky rose.  Traffic flows around a small statue that stands at the center of the convergence.",
-      "The cobblestoned var intersects from three directions, the polished granite stones gleaming in their varied hues of grey, blue and silver.  Traffic flows around a small statue that stands at the center of the convergence."
-    ],
-    "paths": [
-      "Obvious paths: northeast, southeast, northwest"
-    ],
-    "location": "Ta'Illistim",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "608": "southeast",
-      "742": "northwest",
-      "744": "northeast"
-    },
-    "timeto": {
-      "608": 0.2,
-      "742": 0.2,
-      "744": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      13101054
-    ],
-    "image": "en-ta_illistim-new.jpg",
-    "image_coords": [
-      839,
-      346,
-      862,
-      367
-    ]
-  }
+  "id": 743,
+  "title": [
+    "[Ta'Illistim, Caear Var]"
+  ],
+  "description": [
+    "The cobblestoned var intersects from three directions, the polished granite stones gleaming in their varied hues of grey, blue and dusky rose.  Traffic flows around a small statue that stands at the center of the convergence.",
+    "The cobblestoned var intersects from three directions, the polished granite stones gleaming in their varied hues of grey, blue and silver.  Traffic flows around a small statue that stands at the center of the convergence."
+  ],
+  "paths": [
+    "Obvious paths: northeast, southeast, northwest"
+  ],
+  "location": "Ta'Illistim",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "608": "southeast",
+    "742": "northwest",
+    "744": "northeast"
+  },
+  "timeto": {
+    "608": 0.2,
+    "742": 0.2,
+    "744": 0.2
+  },
+  "image": "en-ta_illistim-new.jpg",
+  "image_coords": [
+    839,
+    346,
+    862,
+    367
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    13101054
+  ]
 }

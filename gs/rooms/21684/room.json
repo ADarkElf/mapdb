@@ -1,33 +1,30 @@
 {
-  "checksum": "1ac3188849f4bc96780512f467c74768",
-  "room": {
-    "id": 21684,
-    "title": [
-      "[The Wellington Home, Class Room]"
-    ],
-    "description": [
-      "Brightly lit and painted in warm cream tones, the tidy room is filled with desks, all orderly arranged in groups.  A large chalkboard dominates the far wall, which has been covered in a clutter of writing.  A light grey-robed woman sits at a wide oak desk, flipping through the pages of a thick tome."
-    ],
-    "paths": [
-      "Obvious exits: east"
-    ],
-    "location": "the town of Wehnimer's Landing",
-    "wayto": {
-      "21681": "east",
-      "21685": "go doors"
-    },
-    "timeto": {
-      "21681": 0.2,
-      "21685": 0.2
-    },
-    "tags": [
-      "meta:teleport:fwi",
-      "meta:forage-sensed",
-      "no forageables",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      336568
-    ]
-  }
+  "id": 21684,
+  "title": [
+    "[The Wellington Home, Class Room]"
+  ],
+  "description": [
+    "Brightly lit and painted in warm cream tones, the tidy room is filled with desks, all orderly arranged in groups.  A large chalkboard dominates the far wall, which has been covered in a clutter of writing.  A light grey-robed woman sits at a wide oak desk, flipping through the pages of a thick tome."
+  ],
+  "paths": [
+    "Obvious exits: east"
+  ],
+  "location": "the town of Wehnimer's Landing",
+  "wayto": {
+    "21681": "east",
+    "21685": "go doors"
+  },
+  "timeto": {
+    "21681": 0.2,
+    "21685": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "meta:teleport:fwi",
+    "no forageables"
+  ],
+  "uid": [
+    336568
+  ]
 }

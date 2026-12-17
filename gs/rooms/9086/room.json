@@ -1,42 +1,39 @@
 {
-  "checksum": "495e1918c7ec7eb355342dd70c273102",
-  "room": {
-    "id": 9086,
-    "title": [
-      "[Infested Tunnels, Rat's Nest]"
-    ],
-    "description": [
-      "Broken bones litter the floor, arranged in heaps and piled against the walls in the way straw and other debris are used in the chambers below.  Even a lich would turn up its nose at this place."
-    ],
-    "paths": [
-      "Obvious exits: southeast, southwest, west"
-    ],
-    "location": "the subterranean tunnels",
-    "wayto": {
-      "9084": "southwest",
-      "9087": "west",
-      "9091": "southeast"
-    },
-    "timeto": {
-      "9084": 0.2,
-      "9087": 0.2,
-      "9091": 0.2
-    },
-    "tags": [
-      "some wolifrew lichen",
-      "wolifrew lichen",
-      "ironfern root",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4045161
-    ],
-    "image": "imt-underground-1264234799.png",
-    "image_coords": [
-      1324,
-      226,
-      1334,
-      236
-    ]
-  }
+  "id": 9086,
+  "title": [
+    "[Infested Tunnels, Rat's Nest]"
+  ],
+  "description": [
+    "Broken bones litter the floor, arranged in heaps and piled against the walls in the way straw and other debris are used in the chambers below.  Even a lich would turn up its nose at this place."
+  ],
+  "paths": [
+    "Obvious exits: southeast, southwest, west"
+  ],
+  "location": "the subterranean tunnels",
+  "wayto": {
+    "9084": "southwest",
+    "9087": "west",
+    "9091": "southeast"
+  },
+  "timeto": {
+    "9084": 0.2,
+    "9087": 0.2,
+    "9091": 0.2
+  },
+  "image": "imt-underground-1264234799.png",
+  "image_coords": [
+    1324,
+    226,
+    1334,
+    236
+  ],
+  "tags": [
+    "ironfern root",
+    "meta:forage-sensed",
+    "some wolifrew lichen",
+    "wolifrew lichen"
+  ],
+  "uid": [
+    4045161
+  ]
 }

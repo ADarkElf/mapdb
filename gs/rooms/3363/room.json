@@ -1,41 +1,38 @@
 {
-  "checksum": "8ce86f90dc7a1e3f6dae2ac388baa8e9",
-  "room": {
-    "id": 3363,
-    "title": [
-      "[Leaftoe's Health and Bake Shop]"
-    ],
-    "description": [
-      "A brick oven radiates heat from the corner.  Flour dusts the walls and floor, almost like a light snow.  Tins of sugar and other components line shelves on the walls, and bundles of herbs hang from the ceiling.  The room is filled with happy chaos, centering on the famed baker Leaftoe, who bustles about checking on the wares."
-    ],
-    "paths": [
-      "Obvious exits: out"
-    ],
-    "location": "Icemule Trace",
-    "wayto": {
-      "2308": "out",
-      "3364": "go door",
-      "30709": "/rooms/3363/wayto/stringproc-30709.rb"
-    },
-    "timeto": {
-      "2308": 0.2,
-      "3364": 0.2,
-      "30709": "/rooms/3363/timeto/stringproc-30709.rb"
-    },
-    "tags": [
-      "herbalist",
-      "urchin-access",
-      "urchin guide herbalist"
-    ],
-    "uid": [
-      4043866
-    ],
-    "image": "imt-icemule-1474811966.png",
-    "image_coords": [
-      1027,
-      699,
-      1063,
-      735
-    ]
-  }
+  "id": 3363,
+  "title": [
+    "[Leaftoe's Health and Bake Shop]"
+  ],
+  "description": [
+    "A brick oven radiates heat from the corner.  Flour dusts the walls and floor, almost like a light snow.  Tins of sugar and other components line shelves on the walls, and bundles of herbs hang from the ceiling.  The room is filled with happy chaos, centering on the famed baker Leaftoe, who bustles about checking on the wares."
+  ],
+  "paths": [
+    "Obvious exits: out"
+  ],
+  "location": "Icemule Trace",
+  "wayto": {
+    "2308": "out",
+    "3364": "go door",
+    "30709": "/rooms/3363/wayto/stringproc-30709.rb"
+  },
+  "timeto": {
+    "2308": 0.2,
+    "3364": 0.2,
+    "30709": "/rooms/3363/timeto/stringproc-30709.rb"
+  },
+  "image": "imt-icemule-1474811966.png",
+  "image_coords": [
+    1027,
+    699,
+    1063,
+    735
+  ],
+  "tags": [
+    "herbalist",
+    "urchin guide herbalist",
+    "urchin-access"
+  ],
+  "uid": [
+    4043866
+  ]
 }

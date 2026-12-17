@@ -1,46 +1,43 @@
 {
-  "checksum": "c3975165de97d65c7fb41b689a39df60",
-  "room": {
-    "id": 4326,
-    "title": [
-      "[Mine]"
-    ],
-    "description": [
-      "The passage is well shorn with timbers but the ceiling is low compared to the other passages.  You notice an odd stench that has not been present in the rest of this mine."
-    ],
-    "paths": [
-      "Obvious exits: north, south"
-    ],
-    "location": "the crystal caves",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "4325": "south",
-      "4327": "north"
-    },
-    "timeto": {
-      "4325": 0.2,
-      "4327": 0.2
-    },
-    "tags": [
-      "wolifrew lichen",
-      "withered black mushroom",
-      "cave moss",
-      "murdroot",
-      "ironfern root",
-      "meta:forage-sensed",
-      "wingstem root",
-      "meta:forage-sensed:day:2025-02"
-    ],
-    "uid": [
-      24026
-    ],
-    "image": "wl-mineroad-1264234799.png",
-    "image_coords": [
-      677,
-      472,
-      687,
-      482
-    ]
-  }
+  "id": 4326,
+  "title": [
+    "[Mine]"
+  ],
+  "description": [
+    "The passage is well shorn with timbers but the ceiling is low compared to the other passages.  You notice an odd stench that has not been present in the rest of this mine."
+  ],
+  "paths": [
+    "Obvious exits: north, south"
+  ],
+  "location": "the crystal caves",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "4325": "south",
+    "4327": "north"
+  },
+  "timeto": {
+    "4325": 0.2,
+    "4327": 0.2
+  },
+  "image": "wl-mineroad-1264234799.png",
+  "image_coords": [
+    677,
+    472,
+    687,
+    482
+  ],
+  "tags": [
+    "cave moss",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "murdroot",
+    "wingstem root",
+    "withered black mushroom",
+    "wolifrew lichen"
+  ],
+  "uid": [
+    24026
+  ]
 }

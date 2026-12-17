@@ -1,45 +1,42 @@
 {
-  "checksum": "4c1998ce6e3cc778370ffd59465c68c7",
-  "room": {
-    "id": 25692,
-    "title": [
-      "[Eastern Waterway]"
-    ],
-    "description": [
-      "Crowded with boats, the moonlit waterway is bustling with activity as large and small vessels vie for space near the dock.   Long rows of white buoys protect the wood from anyone that might come in too fast, while a railing on the opposite side prevents pedestrians from falling into the water."
-    ],
-    "paths": [
-      "Obvious paths: northeast, southeast, west"
-    ],
-    "location": "Mist Harbor",
-    "climate": "saltwater",
-    "terrain": "hard, flat",
-    "wayto": {
-      "25691": "/rooms/25692/wayto/stringproc-25691.rb",
-      "25693": "/rooms/25692/wayto/stringproc-25693.rb",
-      "25819": "/rooms/25692/wayto/stringproc-25819.rb"
-    },
-    "timeto": {
-      "25691": 6,
-      "25693": 6,
-      "25819": 6
-    },
-    "tags": [
-      "meta:mapname:Isle of the Four Winds - Eastern Waterway",
-      "meta:mapshortname:Eastern Waterway",
-      "meta:mapcategory:Isle of the Four Winds",
-      "meta:mapcategory:Premium",
-      "no forageables"
-    ],
-    "uid": [
-      3223819
-    ],
-    "image": "ifw-eastern_waterway-1489553700.png",
-    "image_coords": [
-      960,
-      1119,
-      980,
-      1140
-    ]
-  }
+  "id": 25692,
+  "title": [
+    "[Eastern Waterway]"
+  ],
+  "description": [
+    "Crowded with boats, the moonlit waterway is bustling with activity as large and small vessels vie for space near the dock.   Long rows of white buoys protect the wood from anyone that might come in too fast, while a railing on the opposite side prevents pedestrians from falling into the water."
+  ],
+  "paths": [
+    "Obvious paths: northeast, southeast, west"
+  ],
+  "location": "Mist Harbor",
+  "climate": "saltwater",
+  "terrain": "hard, flat",
+  "wayto": {
+    "25691": "/rooms/25692/wayto/stringproc-25691.rb",
+    "25693": "/rooms/25692/wayto/stringproc-25693.rb",
+    "25819": "/rooms/25692/wayto/stringproc-25819.rb"
+  },
+  "timeto": {
+    "25691": 6,
+    "25693": 6,
+    "25819": 6
+  },
+  "image": "ifw-eastern_waterway-1489553700.png",
+  "image_coords": [
+    960,
+    1119,
+    980,
+    1140
+  ],
+  "tags": [
+    "meta:mapcategory:Isle of the Four Winds",
+    "meta:mapcategory:Premium",
+    "meta:mapname:Isle of the Four Winds - Eastern Waterway",
+    "meta:mapshortname:Eastern Waterway",
+    "no forageables"
+  ],
+  "uid": [
+    3223819
+  ]
 }

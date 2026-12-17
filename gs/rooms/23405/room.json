@@ -1,45 +1,42 @@
 {
-  "checksum": "272028e3f275dd0349aac01282be6637",
-  "room": {
-    "id": 23405,
-    "title": [
-      "[A Dark Tunnel]"
-    ],
-    "description": [
-      "The uneven ground makes it impossible to move quickly through this dark space, and the temperature seems to drop sharply."
-    ],
-    "paths": [
-      "Obvious exits: north, southwest"
-    ],
-    "location": "Zul Logoth",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "23404": "/rooms/23405/wayto/stringproc-23404.rb",
-      "23406": "/rooms/23405/wayto/stringproc-23406.rb"
-    },
-    "timeto": {
-      "23404": 0.2,
-      "23406": 0.2
-    },
-    "tags": [
-      "white hook mushroom",
-      "glowing toadstool",
-      "ironfern root",
-      "bolmara lichen",
-      "wingstem root",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2023-02"
-    ],
-    "uid": [
-      13018019
-    ],
-    "image": "en-zul_logoth_liaerion-1703216519.png",
-    "image_coords": [
-      189,
-      580,
-      200,
-      590
-    ]
-  }
+  "id": 23405,
+  "title": [
+    "[A Dark Tunnel]"
+  ],
+  "description": [
+    "The uneven ground makes it impossible to move quickly through this dark space, and the temperature seems to drop sharply."
+  ],
+  "paths": [
+    "Obvious exits: north, southwest"
+  ],
+  "location": "Zul Logoth",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "23404": "/rooms/23405/wayto/stringproc-23404.rb",
+    "23406": "/rooms/23405/wayto/stringproc-23406.rb"
+  },
+  "timeto": {
+    "23404": 0.2,
+    "23406": 0.2
+  },
+  "image": "en-zul_logoth_liaerion-1703216519.png",
+  "image_coords": [
+    189,
+    580,
+    200,
+    590
+  ],
+  "tags": [
+    "bolmara lichen",
+    "glowing toadstool",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-02",
+    "white hook mushroom",
+    "wingstem root"
+  ],
+  "uid": [
+    13018019
+  ]
 }

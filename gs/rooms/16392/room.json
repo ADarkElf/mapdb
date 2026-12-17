@@ -1,31 +1,28 @@
 {
-  "checksum": "9951b7be70774d6f947f5176bcf08133",
-  "room": {
-    "id": 16392,
-    "title": [
-      "[Graveyard, Top of Gate]"
-    ],
-    "description": [
-      "You find yourself hanging from the ornate ironwork of this gate, the top of which consists of rows of sharp iron spikes pointing straight up.  You might be able to vault over them, but that is best left to the acrobats."
-    ],
-    "paths": [
-      "Obvious paths: down"
-    ],
-    "location": "the Graveyard",
-    "wayto": {
-      "4140": "down",
-      "4141": "/rooms/16392/wayto/stringproc-4141.rb"
-    },
-    "timeto": {
-      "4140": 0.2,
-      "4141": 3
-    },
-    "tags": [
-      "no forageables",
-      "meta:nomagic"
-    ],
-    "uid": [
-      18062
-    ]
-  }
+  "id": 16392,
+  "title": [
+    "[Graveyard, Top of Gate]"
+  ],
+  "description": [
+    "You find yourself hanging from the ornate ironwork of this gate, the top of which consists of rows of sharp iron spikes pointing straight up.  You might be able to vault over them, but that is best left to the acrobats."
+  ],
+  "paths": [
+    "Obvious paths: down"
+  ],
+  "location": "the Graveyard",
+  "wayto": {
+    "4140": "down",
+    "4141": "/rooms/16392/wayto/stringproc-4141.rb"
+  },
+  "timeto": {
+    "4140": 0.2,
+    "4141": 3
+  },
+  "tags": [
+    "meta:nomagic",
+    "no forageables"
+  ],
+  "uid": [
+    18062
+  ]
 }

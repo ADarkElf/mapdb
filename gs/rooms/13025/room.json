@@ -1,42 +1,39 @@
 {
-  "checksum": "e685f469c8f686be42fe10f8e909d673",
-  "room": {
-    "id": 13025,
-    "title": [
-      "[Bonespear Tower, Dining Hall]"
-    ],
-    "description": [
-      "This once impressive dining hall is capped by a towering arched ceiling that rises a full twenty feet overhead.  Attached to the ceiling by thin tendrils of rope are hundreds of assorted skulls that are surrounding a badly chipped crystal chandelier.  A second chandelier has fallen and smashed into the huge banquet table in the center of this room."
-    ],
-    "paths": [
-      "Obvious exits: south"
-    ],
-    "location": "Bonespear Tower",
-    "wayto": {
-      "5423": "go archway",
-      "13026": "south"
-    },
-    "timeto": {
-      "5423": 0.2,
-      "13026": 0.2
-    },
-    "tags": [
-      "waern",
-      "dybbuk",
-      "eidolon",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      319122
-    ],
-    "image": "vo-foggy_valley-1264234799.png",
-    "image_coords": [
-      1075,
-      965,
-      1083,
-      973
-    ]
-  }
+  "id": 13025,
+  "title": [
+    "[Bonespear Tower, Dining Hall]"
+  ],
+  "description": [
+    "This once impressive dining hall is capped by a towering arched ceiling that rises a full twenty feet overhead.  Attached to the ceiling by thin tendrils of rope are hundreds of assorted skulls that are surrounding a badly chipped crystal chandelier.  A second chandelier has fallen and smashed into the huge banquet table in the center of this room."
+  ],
+  "paths": [
+    "Obvious exits: south"
+  ],
+  "location": "Bonespear Tower",
+  "wayto": {
+    "5423": "go archway",
+    "13026": "south"
+  },
+  "timeto": {
+    "5423": 0.2,
+    "13026": 0.2
+  },
+  "image": "vo-foggy_valley-1264234799.png",
+  "image_coords": [
+    1075,
+    965,
+    1083,
+    973
+  ],
+  "tags": [
+    "dybbuk",
+    "eidolon",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables",
+    "waern"
+  ],
+  "uid": [
+    319122
+  ]
 }

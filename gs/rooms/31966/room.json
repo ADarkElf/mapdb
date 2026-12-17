@@ -1,32 +1,29 @@
 {
-  "checksum": "7665e41cb82e50d69c7c543ec8ad6467",
-  "room": {
-    "id": 31966,
-    "title": [
-      "[The Witching Family Vault]"
-    ],
-    "description": [
-      "Within the hallowed walls of the massive vault lie a pair of black marble tombs nestled into two shallow depressions in the floor, both carved into elven figures lying in repose.  Silver sconces set high on the walls flank the tombs, while a black iron candelabra stands lit between them."
-    ],
-    "paths": [
-      "Obvious exits: out"
-    ],
-    "location": "Evermore Hollow",
-    "wayto": {
-      "31712": "out",
-      "31967": "/rooms/31966/wayto/stringproc-31967.rb"
-    },
-    "timeto": {
-      "31712": 0.2,
-      "31967": 3.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-10"
-    ],
-    "uid": [
-      8084609
-    ]
-  }
+  "id": 31966,
+  "title": [
+    "[The Witching Family Vault]"
+  ],
+  "description": [
+    "Within the hallowed walls of the massive vault lie a pair of black marble tombs nestled into two shallow depressions in the floor, both carved into elven figures lying in repose.  Silver sconces set high on the walls flank the tombs, while a black iron candelabra stands lit between them."
+  ],
+  "paths": [
+    "Obvious exits: out"
+  ],
+  "location": "Evermore Hollow",
+  "wayto": {
+    "31712": "out",
+    "31967": "/rooms/31966/wayto/stringproc-31967.rb"
+  },
+  "timeto": {
+    "31712": 0.2,
+    "31967": 3.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-10",
+    "no forageables"
+  ],
+  "uid": [
+    8084609
+  ]
 }

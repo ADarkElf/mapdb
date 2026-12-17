@@ -1,49 +1,46 @@
 {
-  "checksum": "d738cd426c6f3a4309bed01a074ea9f6",
-  "room": {
-    "id": 19544,
-    "title": [
-      "[Dead Plateau, Interior]"
-    ],
-    "description": [
-      "Moonlight glints off the myriad particles of gemstone within the plateau's surface, promising untold riches to whoever might find the source of even larger gems in abundance.  The face of the plateau winds among the cracks, moving in a haphazard fashion and often doubling back until even the position of the stars is no help in discerning one's location.  The cold wind howls across the landscape as a chill, mocking reminder that the elements here do not suffer travelers in their domain for long.",
-      "Sunlight glints off the myriad particles of gemstone within the plateau's surface, promising untold riches to whoever might find the source of even larger gems in abundance.  The face of the plateau winds among the cracks, moving in a haphazard fashion and often doubling back until even the position of the sun is no help in discerning one's location.  The cold wind howls across the landscape as a chill, mocking reminder that the elements here do not suffer travelers in their domain for long."
-    ],
-    "paths": [
-      "Obvious paths: north, northeast, east, southeast, south, southwest, west, northwest"
-    ],
-    "location": "the Locksmehr Trail",
-    "climate": "cold, dry",
-    "terrain": "barren scrub",
-    "wayto": {
-      "1084": "/rooms/19544/wayto/stringproc-1084.rb",
-      "19546": "/rooms/19544/wayto/stringproc-19546.rb"
-    },
-    "timeto": {
-      "1084": 0.6,
-      "19546": 0.6
-    },
-    "tags": [
-      "no-auto-map",
-      "cothinar flower",
-      "wintergreen leaf",
-      "bright red teaberry",
-      "stalk of chicory",
-      "broken twig",
-      "sprig of larkspur",
-      "ironfern root",
-      "sunburst blossom",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      13001083
-    ],
-    "image": "en-trail-1264234799.png",
-    "image_coords": [
-      1333,
-      910,
-      1342,
-      918
-    ]
-  }
+  "id": 19544,
+  "title": [
+    "[Dead Plateau, Interior]"
+  ],
+  "description": [
+    "Moonlight glints off the myriad particles of gemstone within the plateau's surface, promising untold riches to whoever might find the source of even larger gems in abundance.  The face of the plateau winds among the cracks, moving in a haphazard fashion and often doubling back until even the position of the stars is no help in discerning one's location.  The cold wind howls across the landscape as a chill, mocking reminder that the elements here do not suffer travelers in their domain for long.",
+    "Sunlight glints off the myriad particles of gemstone within the plateau's surface, promising untold riches to whoever might find the source of even larger gems in abundance.  The face of the plateau winds among the cracks, moving in a haphazard fashion and often doubling back until even the position of the sun is no help in discerning one's location.  The cold wind howls across the landscape as a chill, mocking reminder that the elements here do not suffer travelers in their domain for long."
+  ],
+  "paths": [
+    "Obvious paths: north, northeast, east, southeast, south, southwest, west, northwest"
+  ],
+  "location": "the Locksmehr Trail",
+  "climate": "cold, dry",
+  "terrain": "barren scrub",
+  "wayto": {
+    "1084": "/rooms/19544/wayto/stringproc-1084.rb",
+    "19546": "/rooms/19544/wayto/stringproc-19546.rb"
+  },
+  "timeto": {
+    "1084": 0.6,
+    "19546": 0.6
+  },
+  "image": "en-trail-1264234799.png",
+  "image_coords": [
+    1333,
+    910,
+    1342,
+    918
+  ],
+  "tags": [
+    "bright red teaberry",
+    "broken twig",
+    "cothinar flower",
+    "ironfern root",
+    "meta:forage-sensed",
+    "no-auto-map",
+    "sprig of larkspur",
+    "stalk of chicory",
+    "sunburst blossom",
+    "wintergreen leaf"
+  ],
+  "uid": [
+    13001083
+  ]
 }

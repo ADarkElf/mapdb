@@ -1,34 +1,31 @@
 {
-  "checksum": "08fcb8c9c8b71dbebe44c8251e050539",
-  "room": {
-    "id": 31914,
-    "title": [
-      "[The Witching House, Foyer]"
-    ],
-    "description": [
-      "Glossy ebonwood floors stretch out from the door and across the room, with matching furniture that sits against walls with forest green, satin-sheened paper with an upper edging of onyx vines near the crown molding.  Ahead and slightly to the right is a satin cord-barred staircase, while a heavy ebonwood door has been placed beneath the railing on the side of the staircase.  To the left of the entrance is a wide ebonwood arch adorned with silver-drawn violet silk curtains that leads into a study, and another archway at the rear of the foyer offers a view of what must be a formal dining room."
-    ],
-    "paths": [
-      "Obvious exits: out"
-    ],
-    "location": "Evermore Hollow",
-    "wayto": {
-      "31613": "out",
-      "31915": "go door",
-      "32088": "go arch"
-    },
-    "timeto": {
-      "31613": 0.2,
-      "31915": 0.2,
-      "32088": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-10"
-    ],
-    "uid": [
-      8084603
-    ]
-  }
+  "id": 31914,
+  "title": [
+    "[The Witching House, Foyer]"
+  ],
+  "description": [
+    "Glossy ebonwood floors stretch out from the door and across the room, with matching furniture that sits against walls with forest green, satin-sheened paper with an upper edging of onyx vines near the crown molding.  Ahead and slightly to the right is a satin cord-barred staircase, while a heavy ebonwood door has been placed beneath the railing on the side of the staircase.  To the left of the entrance is a wide ebonwood arch adorned with silver-drawn violet silk curtains that leads into a study, and another archway at the rear of the foyer offers a view of what must be a formal dining room."
+  ],
+  "paths": [
+    "Obvious exits: out"
+  ],
+  "location": "Evermore Hollow",
+  "wayto": {
+    "31613": "out",
+    "31915": "go door",
+    "32088": "go arch"
+  },
+  "timeto": {
+    "31613": 0.2,
+    "31915": 0.2,
+    "32088": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-10",
+    "no forageables"
+  ],
+  "uid": [
+    8084603
+  ]
 }

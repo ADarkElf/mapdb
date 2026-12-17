@@ -1,49 +1,46 @@
 {
-  "checksum": "ccca25bc38e4ccf2ba8fdffca975cd6b",
-  "room": {
-    "id": 7504,
-    "title": [
-      "[Catacombs, Effluent]"
-    ],
-    "description": [
-      "Brackish water seeps in through the joints in the stone walls, and mingles with occasional gushes of black, malodorous liquid from several pipes set into the masonry.  A few of the tombs have been carved into the rock but it appears they were left unused.  Just as you move closer to examine them, one of the pipes spews out a stream of filthy sludge and deposits an oozing puddle of gunk at your feet.  It lazily flows to the northwest and vanishes into the tunnels."
-    ],
-    "paths": [
-      "Obvious exits: northwest"
-    ],
-    "location": "the catacombs",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "7503": "northwest"
-    },
-    "timeto": {
-      "7503": 0.2
-    },
-    "tags": [
-      "soft white mushroom",
-      "withered black mushroom",
-      "black hook mushroom",
-      "white hook mushroom",
-      "blue trafel mushroom",
-      "cave moss",
-      "murdroot",
-      "ironfern root",
-      "bolmara lichen",
-      "meta:forage-sensed",
-      "red trafel mushroom",
-      "wingstem root",
-      "meta:forage-sensed:day:2023-02"
-    ],
-    "uid": [
-      46040
-    ],
-    "image": "wl-catacombs-1264234799.png",
-    "image_coords": [
-      981,
-      1155,
-      991,
-      1165
-    ]
-  }
+  "id": 7504,
+  "title": [
+    "[Catacombs, Effluent]"
+  ],
+  "description": [
+    "Brackish water seeps in through the joints in the stone walls, and mingles with occasional gushes of black, malodorous liquid from several pipes set into the masonry.  A few of the tombs have been carved into the rock but it appears they were left unused.  Just as you move closer to examine them, one of the pipes spews out a stream of filthy sludge and deposits an oozing puddle of gunk at your feet.  It lazily flows to the northwest and vanishes into the tunnels."
+  ],
+  "paths": [
+    "Obvious exits: northwest"
+  ],
+  "location": "the catacombs",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "7503": "northwest"
+  },
+  "timeto": {
+    "7503": 0.2
+  },
+  "image": "wl-catacombs-1264234799.png",
+  "image_coords": [
+    981,
+    1155,
+    991,
+    1165
+  ],
+  "tags": [
+    "black hook mushroom",
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "cave moss",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "murdroot",
+    "red trafel mushroom",
+    "soft white mushroom",
+    "white hook mushroom",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    46040
+  ]
 }

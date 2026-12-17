@@ -1,42 +1,39 @@
 {
-  "checksum": "49f2a820dcd7f6b55029cd8e19b1b5e8",
-  "room": {
-    "id": 11229,
-    "title": [
-      "[Infirmary, Hallway]"
-    ],
-    "description": [
-      "Furniture has been piled in each of the hallways leading away from the entry room, forming ineffective barricades.  Each of the barricades has been breached.  Skeletons, all savagely hewn and hacked, are strewn about the area.  A sign hangs crookedly on the wall."
-    ],
-    "paths": [
-      "Obvious exits: north, east, west"
-    ],
-    "location": "the Citadel",
-    "wayto": {
-      "11228": "go door",
-      "11230": "east",
-      "11235": "north",
-      "11247": "west"
-    },
-    "timeto": {
-      "11228": 0.2,
-      "11230": 0.2,
-      "11235": 0.2,
-      "11247": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      377201
-    ],
-    "image": "rr-citadel-1717856937.png",
-    "image_coords": [
-      137,
-      574,
-      147,
-      584
-    ]
-  }
+  "id": 11229,
+  "title": [
+    "[Infirmary, Hallway]"
+  ],
+  "description": [
+    "Furniture has been piled in each of the hallways leading away from the entry room, forming ineffective barricades.  Each of the barricades has been breached.  Skeletons, all savagely hewn and hacked, are strewn about the area.  A sign hangs crookedly on the wall."
+  ],
+  "paths": [
+    "Obvious exits: north, east, west"
+  ],
+  "location": "the Citadel",
+  "wayto": {
+    "11228": "go door",
+    "11230": "east",
+    "11235": "north",
+    "11247": "west"
+  },
+  "timeto": {
+    "11228": 0.2,
+    "11230": 0.2,
+    "11235": 0.2,
+    "11247": 0.2
+  },
+  "image": "rr-citadel-1717856937.png",
+  "image_coords": [
+    137,
+    574,
+    147,
+    584
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    377201
+  ]
 }

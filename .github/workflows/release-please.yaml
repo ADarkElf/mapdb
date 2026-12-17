@@ -1,57 +1,101 @@
+# Release Please keeps a release PR open on main with the next version and its
+# CHANGELOG entry; merging it tags vX.Y.Z, and build-and-upload attaches the
+# built maps.
+#
+# The token comes from the org's GitHub App, as in lich-5 and ProfanityFE.
+# It needs the App installed on this repo and its private key in the
+# APP_PRIVATE_KEY secret. A PR opened with the built-in token starts no
+# workflows, so the release PR would never
+# get the checks a protected main requires.
 on:
   push:
     branches:
       - main
 
 permissions:
-  contents: write
-  pull-requests: write
-  issues: write
+  contents: read
 
 name: release-please
 
+env:
+  # Keep in step with validate.yml.
+  # The commit a release tag points to; bump it to take a new release.
+  CARTOGRAPHER_REF: ae3d3bf6b86b14e6dbbf2a59a1d9f08fa283b1f3 # v1.0.0
+
+# One run at a time, in push order, so two merges in a row can't race on the
+# release PR or the tag.
+concurrency:
+  group: release-please
+  cancel-in-progress: false
+
 jobs:
   release-please:
+    # Forks inherit this workflow but not the App secrets.
+    if: ${{ github.repository == 'elanthia-online/mapdb' }}
     runs-on: ubuntu-latest
     outputs:
       release_created: ${{ steps.release.outputs.release_created }}
       tag_name: ${{ steps.release.outputs.tag_name }}
     steps:
+      - uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        id: app-token
+        with:
+          # `app-id` is deprecated in create-github-app-token v3. The Client ID
+          # is public (GET /apps/eo-release-bot), so it needs no secret.
+          client-id: Iv23liwDrHUabLQrygXq # eo-release-bot
+          private-key: ${{ secrets.APP_PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
+
       - uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7 # v5.0.0
         id: release
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ steps.app-token.outputs.token }}
           config-file: config/release-please.json
 
+  # Release assets:
+  #   mapdb-gs.json        Lich's native format (StringProcs inline); what Lich loads
+  #   mapdb.json           "userland" format with Cartographer.evaluate_script references,
+  #   stringprocs.tar.gz   plus their code, for clients that resolve them (VellumFE)
   build-and-upload:
     if: needs.release-please.outputs.release_created == 'true'
     needs: release-please
     runs-on: ubuntu-latest
-
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ needs.release-please.outputs.tag_name }}
-      
-      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          bun-version: latest
-      
-      - name: Build userland format with bundled StringProcs
-        run: bun run build
-      
-      - name: Create StringProc tarball
+          repository: elanthia-online/cartographer
+          ref: ${{ env.CARTOGRAPHER_REF }}
+          path: .cartographer
+          persist-credentials: false
+      - uses: ruby/setup-ruby@7eaac3fe3108dfb746bef3a3c1a21344d57923c7 # v1.348.0
+        with:
+          ruby-version: "4.0.10"
+
+      - name: Check every room is canonical
         run: |
-          cd userland
-          tar -czf ../stringprocs.tar.gz stringprocs/
-          cd ..
-        
-      - name: Validate userland mapdb.json
-        run: bun run validate
-      
+          test -d gs/rooms || { echo "::error::gs/rooms is missing"; exit 1; }
+          ruby .cartographer/exe/cartographer check gs
+      - name: Build Lich's map
+        run: |
+          ruby .cartographer/exe/cartographer build -i gs -o mapdb-gs.json
+          ruby .cartographer/exe/cartographer validate -i mapdb-gs.json
+          # cartographer builds an empty map from a missing tree; never publish one.
+          ruby -rjson -e 'abort "#{ARGV[0]} has no rooms; is gs/rooms missing?" if JSON.parse(File.read(ARGV[0])).empty?' mapdb-gs.json
+      - name: Build the userland format
+        run: |
+          ruby .cartographer/exe/cartographer build --userland -i gs -o userland
+          cp userland/mapdb.json mapdb.json
+          tar -czf stringprocs.tar.gz -C userland stringprocs
+
       - name: Upload release assets
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          gh release upload ${{ needs.release-please.outputs.tag_name }} mapdb.json --clobber
-          gh release upload ${{ needs.release-please.outputs.tag_name }} stringprocs.tar.gz --clobber
+          TAG: ${{ needs.release-please.outputs.tag_name }}
+        run: gh release upload "$TAG" mapdb-gs.json mapdb.json stringprocs.tar.gz --clobber

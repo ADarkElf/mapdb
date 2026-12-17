@@ -1,46 +1,43 @@
 {
-  "checksum": "989a0c6e92a2aa9ff3b01f9d7edad3c1",
-  "room": {
-    "id": 8165,
-    "title": [
-      "[Mine]"
-    ],
-    "description": [
-      "The passage narrows and the floor falls away to reveal a wide crevice over a dark pit.  The passage appears to continue on the other side of the crevice that is bridged by an old, rotted plank that was once a shoring timber."
-    ],
-    "paths": [
-      "Obvious exits: west"
-    ],
-    "location": "the crystal caves",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "8164": "west",
-      "8166": "go plank"
-    },
-    "timeto": {
-      "8164": 0.2,
-      "8166": 0.2
-    },
-    "tags": [
-      "wolifrew lichen",
-      "withered black mushroom",
-      "cave moss",
-      "murdroot",
-      "ironfern root",
-      "meta:forage-sensed",
-      "wingstem root",
-      "meta:forage-sensed:day:2025-02"
-    ],
-    "uid": [
-      24013
-    ],
-    "image": "wl-mineroad-1264234799.png",
-    "image_coords": [
-      832,
-      575,
-      842,
-      585
-    ]
-  }
+  "id": 8165,
+  "title": [
+    "[Mine]"
+  ],
+  "description": [
+    "The passage narrows and the floor falls away to reveal a wide crevice over a dark pit.  The passage appears to continue on the other side of the crevice that is bridged by an old, rotted plank that was once a shoring timber."
+  ],
+  "paths": [
+    "Obvious exits: west"
+  ],
+  "location": "the crystal caves",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "8164": "west",
+    "8166": "go plank"
+  },
+  "timeto": {
+    "8164": 0.2,
+    "8166": 0.2
+  },
+  "image": "wl-mineroad-1264234799.png",
+  "image_coords": [
+    832,
+    575,
+    842,
+    585
+  ],
+  "tags": [
+    "cave moss",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "murdroot",
+    "wingstem root",
+    "withered black mushroom",
+    "wolifrew lichen"
+  ],
+  "uid": [
+    24013
+  ]
 }

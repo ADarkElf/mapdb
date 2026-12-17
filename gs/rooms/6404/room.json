@@ -1,47 +1,44 @@
 {
-  "checksum": "e5bf4fdd62b8d2f78f83e5a874cd45a9",
-  "room": {
-    "id": 6404,
-    "title": [
-      "[Blackened Cave, Cavern]"
-    ],
-    "description": [
-      "In the darkness you can barely make out an old tree trunk propped up against a ledge.  Someone has gone to great trouble to drag the trunk in here and hoist it against the ledge.  If safety awaits up there, it was bought with a lot of sweat."
-    ],
-    "paths": [
-      "Obvious exits: northwest"
-    ],
-    "location": "the Lysierian Hills",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "6403": "northwest",
-      "6405": "climb trunk"
-    },
-    "timeto": {
-      "6403": 0.2,
-      "6405": 0.2
-    },
-    "tags": [
-      "fire rat",
-      "fire cat",
-      "striped warcat",
-      "daggerstalk mushroom",
-      "black trafel mushroom",
-      "cave moss",
-      "meta:forage-sensed",
-      "pepperthorn root",
-      "meta:forage-sensed:day:2025-02"
-    ],
-    "uid": [
-      92129
-    ],
-    "image": "wl-lysierian-1264234799.png",
-    "image_coords": [
-      383,
-      458,
-      393,
-      468
-    ]
-  }
+  "id": 6404,
+  "title": [
+    "[Blackened Cave, Cavern]"
+  ],
+  "description": [
+    "In the darkness you can barely make out an old tree trunk propped up against a ledge.  Someone has gone to great trouble to drag the trunk in here and hoist it against the ledge.  If safety awaits up there, it was bought with a lot of sweat."
+  ],
+  "paths": [
+    "Obvious exits: northwest"
+  ],
+  "location": "the Lysierian Hills",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "6403": "northwest",
+    "6405": "climb trunk"
+  },
+  "timeto": {
+    "6403": 0.2,
+    "6405": 0.2
+  },
+  "image": "wl-lysierian-1264234799.png",
+  "image_coords": [
+    383,
+    458,
+    393,
+    468
+  ],
+  "tags": [
+    "black trafel mushroom",
+    "cave moss",
+    "daggerstalk mushroom",
+    "fire cat",
+    "fire rat",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "pepperthorn root",
+    "striped warcat"
+  ],
+  "uid": [
+    92129
+  ]
 }

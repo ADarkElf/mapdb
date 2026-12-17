@@ -1,36 +1,33 @@
 {
-  "checksum": "d9b84942fa0501c08f73c3d6657159a9",
-  "room": {
-    "id": 16854,
-    "title": [
-      "[Rockslinger's, Dark Hallway]"
-    ],
-    "description": [
-      "A dark hallway stretches east and west, although a fair amount of light intrudes from the eastern end.  No carpet covers the hard granite floor, and footsteps echo loudly.  Strangely, the walls on either side are constructed from sheet metal, as if the section was not originally excavated for its current purpose.  The odor of mushrooms pervades the entire area."
-    ],
-    "paths": [
-      "Obvious exits: east, west"
-    ],
-    "location": "Zul Logoth",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "13161": "west",
-      "16853": "east",
-      "24497": "go woolen curtain"
-    },
-    "timeto": {
-      "13161": 0.2,
-      "16853": 0.2,
-      "24497": 240
-    },
-    "tags": [
-      "publiclockers",
-      "no forageables",
-      "public locker"
-    ],
-    "uid": [
-      13010112
-    ]
-  }
+  "id": 16854,
+  "title": [
+    "[Rockslinger's, Dark Hallway]"
+  ],
+  "description": [
+    "A dark hallway stretches east and west, although a fair amount of light intrudes from the eastern end.  No carpet covers the hard granite floor, and footsteps echo loudly.  Strangely, the walls on either side are constructed from sheet metal, as if the section was not originally excavated for its current purpose.  The odor of mushrooms pervades the entire area."
+  ],
+  "paths": [
+    "Obvious exits: east, west"
+  ],
+  "location": "Zul Logoth",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "13161": "west",
+    "16853": "east",
+    "24497": "go woolen curtain"
+  },
+  "timeto": {
+    "13161": 0.2,
+    "16853": 0.2,
+    "24497": 240
+  },
+  "tags": [
+    "no forageables",
+    "public locker",
+    "publiclockers"
+  ],
+  "uid": [
+    13010112
+  ]
 }

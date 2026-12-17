@@ -1,34 +1,31 @@
 {
-  "checksum": "2cfc8705f0bc0f5a665964d3d2ab7a4f",
-  "room": {
-    "id": 33040,
-    "title": [
-      "[Lockers, Antechamber]"
-    ],
-    "description": [
-      "A simple wooden chair and a short square table are the only furnishings in this bare room.  The open ceiling shows the warehouse roof high above.  The sounds of workers moving crates in the warehouse below can be easily heard through the thin floors."
-    ],
-    "paths": [
-      "Obvious exits: north"
-    ],
-    "location": "Solhaven",
-    "wayto": {
-      "30746": "go pine door",
-      "33041": "go curtained opening",
-      "33042": "north"
-    },
-    "timeto": {
-      "30746": 0.2,
-      "33041": 0.2,
-      "33042": 0.2
-    },
-    "tags": [
-      "meta:locker annex:House Sovyn",
-      "meta:che:sovyn:entrance_annex",
-      "meta:che:sovyn:entrance_locker"
-    ],
-    "uid": [
-      4219407
-    ]
-  }
+  "id": 33040,
+  "title": [
+    "[Lockers, Antechamber]"
+  ],
+  "description": [
+    "A simple wooden chair and a short square table are the only furnishings in this bare room.  The open ceiling shows the warehouse roof high above.  The sounds of workers moving crates in the warehouse below can be easily heard through the thin floors."
+  ],
+  "paths": [
+    "Obvious exits: north"
+  ],
+  "location": "Solhaven",
+  "wayto": {
+    "30746": "go pine door",
+    "33041": "go curtained opening",
+    "33042": "north"
+  },
+  "timeto": {
+    "30746": 0.2,
+    "33041": 0.2,
+    "33042": 0.2
+  },
+  "tags": [
+    "meta:che:sovyn:entrance_annex",
+    "meta:che:sovyn:entrance_locker",
+    "meta:locker annex:House Sovyn"
+  ],
+  "uid": [
+    4219407
+  ]
 }

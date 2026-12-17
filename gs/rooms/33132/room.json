@@ -1,32 +1,29 @@
 {
-  "checksum": "f9fce2ac3d0dacc7fdb17fab0358d16e",
-  "room": {
-    "id": 33132,
-    "title": [
-      "[House Annex, Willow Hall]"
-    ],
-    "description": [
-      "Devoid of nearby furnishings, a black willow tree mural decorates the western wall under the light of several frosted glaesine globes that dangle from the ceiling.  Plush grass green carpeting dappled with straw yellow threads lends the otherwise austere space a coziness that is enhanced by the presence of a hunter green crushed velvet settee.  A lacquered white door leads to the hallway, while a green-edged ebon linen curtain provides access to the storage facilities."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Kraken's Fall",
-    "wayto": {
-      "29552": "go white door",
-      "33133": "go ebon curtain"
-    },
-    "timeto": {
-      "29552": 0.2,
-      "33133": 0.2
-    },
-    "tags": [
-      "meta:locker annex:Willow Hall",
-      "meta:che:willow_hall:entrance_locker",
-      "meta:che:willow_hall:entrance_annex"
-    ],
-    "uid": [
-      7121238
-    ]
-  }
+  "id": 33132,
+  "title": [
+    "[House Annex, Willow Hall]"
+  ],
+  "description": [
+    "Devoid of nearby furnishings, a black willow tree mural decorates the western wall under the light of several frosted glaesine globes that dangle from the ceiling.  Plush grass green carpeting dappled with straw yellow threads lends the otherwise austere space a coziness that is enhanced by the presence of a hunter green crushed velvet settee.  A lacquered white door leads to the hallway, while a green-edged ebon linen curtain provides access to the storage facilities."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Kraken's Fall",
+  "wayto": {
+    "29552": "go white door",
+    "33133": "go ebon curtain"
+  },
+  "timeto": {
+    "29552": 0.2,
+    "33133": 0.2
+  },
+  "tags": [
+    "meta:che:willow_hall:entrance_annex",
+    "meta:che:willow_hall:entrance_locker",
+    "meta:locker annex:Willow Hall"
+  ],
+  "uid": [
+    7121238
+  ]
 }

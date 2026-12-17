@@ -1,47 +1,44 @@
 {
-  "checksum": "086e63ad05d857079963bcab3eae3d91",
-  "room": {
-    "id": 1016,
-    "title": [
-      "[Khazar's Hold, Grotto]"
-    ],
-    "description": [
-      "Sheltered from the stiff breeze out on the ledge, a large, sturdy building stands against the stone wall created by this artificial cavern.  A hand-painted sign is nailed above the door of the structure.  The rough wall and ground are uneven, and marks from the picks used to carve the cave out of the mountainside are slightly smoothed by erosion, but still apparent.  Occasionally, dust rains down from above, loosened by the winds."
-    ],
-    "paths": [
-      "Obvious exits: southeast, southwest, northwest"
-    ],
-    "location": "Khazar's Hold",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "1015": "southeast",
-      "1017": "southwest",
-      "9610": "northwest",
-      "17377": "go building"
-    },
-    "timeto": {
-      "1015": 0.2,
-      "1017": 0.2,
-      "9610": 0.2,
-      "17377": 0.2
-    },
-    "tags": [
-      "ironfern root",
-      "bolmara lichen",
-      "meta:forage-sensed",
-      "wingstem root",
-      "meta:forage-sensed:night:2023-02"
-    ],
-    "uid": [
-      13002018
-    ],
-    "image": "en-zul_logoth-1639816187.png",
-    "image_coords": [
-      108,
-      434,
-      118,
-      444
-    ]
-  }
+  "id": 1016,
+  "title": [
+    "[Khazar's Hold, Grotto]"
+  ],
+  "description": [
+    "Sheltered from the stiff breeze out on the ledge, a large, sturdy building stands against the stone wall created by this artificial cavern.  A hand-painted sign is nailed above the door of the structure.  The rough wall and ground are uneven, and marks from the picks used to carve the cave out of the mountainside are slightly smoothed by erosion, but still apparent.  Occasionally, dust rains down from above, loosened by the winds."
+  ],
+  "paths": [
+    "Obvious exits: southeast, southwest, northwest"
+  ],
+  "location": "Khazar's Hold",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "1015": "southeast",
+    "1017": "southwest",
+    "9610": "northwest",
+    "17377": "go building"
+  },
+  "timeto": {
+    "1015": 0.2,
+    "1017": 0.2,
+    "9610": 0.2,
+    "17377": 0.2
+  },
+  "image": "en-zul_logoth-1639816187.png",
+  "image_coords": [
+    108,
+    434,
+    118,
+    444
+  ],
+  "tags": [
+    "bolmara lichen",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-02",
+    "wingstem root"
+  ],
+  "uid": [
+    13002018
+  ]
 }

@@ -1,47 +1,44 @@
 {
-  "checksum": "7c3f6a59929dc106695154328643ded3",
-  "room": {
-    "id": 23255,
-    "title": [
-      "[Twisting Tunnels]"
-    ],
-    "description": [
-      "A maze of tunnels leads away from this small chamber in all directions.  The low ceiling, poor lighting, and sudden twists and turns make it impossible to see far enough in any direction to get your bearings.  Some passageways lead only a few feet and dead end, while others twist and turn in odd directions before opening into another chamber."
-    ],
-    "paths": [
-      "Obvious exits: north, northeast, southwest, west, down"
-    ],
-    "location": "the subterranean tunnels",
-    "wayto": {
-      "15697": "down",
-      "15914": "north",
-      "15918": "northeast",
-      "15928": "southwest",
-      "15929": "west"
-    },
-    "timeto": {
-      "15697": 0.2,
-      "15914": 0.2,
-      "15918": 0.2,
-      "15928": 0.2,
-      "15929": 0.2
-    },
-    "tags": [
-      "peer northeast =~ /^Obvious exits: north, east, southwest, west, up$/",
-      "white hook mushroom",
-      "ironfern root",
-      "bolmara lichen",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4045137
-    ],
-    "image": "imt-underground-1264234799.png",
-    "image_coords": [
-      1057,
-      161,
-      1065,
-      170
-    ]
-  }
+  "id": 23255,
+  "title": [
+    "[Twisting Tunnels]"
+  ],
+  "description": [
+    "A maze of tunnels leads away from this small chamber in all directions.  The low ceiling, poor lighting, and sudden twists and turns make it impossible to see far enough in any direction to get your bearings.  Some passageways lead only a few feet and dead end, while others twist and turn in odd directions before opening into another chamber."
+  ],
+  "paths": [
+    "Obvious exits: north, northeast, southwest, west, down"
+  ],
+  "location": "the subterranean tunnels",
+  "wayto": {
+    "15697": "down",
+    "15914": "north",
+    "15918": "northeast",
+    "15928": "southwest",
+    "15929": "west"
+  },
+  "timeto": {
+    "15697": 0.2,
+    "15914": 0.2,
+    "15918": 0.2,
+    "15928": 0.2,
+    "15929": 0.2
+  },
+  "image": "imt-underground-1264234799.png",
+  "image_coords": [
+    1057,
+    161,
+    1065,
+    170
+  ],
+  "tags": [
+    "bolmara lichen",
+    "ironfern root",
+    "meta:forage-sensed",
+    "peer northeast =~ /^Obvious exits: north, east, southwest, west, up$/",
+    "white hook mushroom"
+  ],
+  "uid": [
+    4045137
+  ]
 }

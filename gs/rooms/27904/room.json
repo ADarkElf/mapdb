@@ -1,31 +1,28 @@
 {
-  "checksum": "b014e632bd8187980d77e5b5db858c21",
-  "room": {
-    "id": 27904,
-    "title": [
-      "[Silvergate Inn, Cubby]"
-    ],
-    "description": [
-      "This small antechamber to the locker area is lighted by a simple brass oil lamp.  The walls, crafted from smooth panels of yew wood, are bare of any adornment.  A plain cotton rug muffles your footsteps."
-    ],
-    "paths": [
-      "Obvious exits: east"
-    ],
-    "location": "River's Rest",
-    "wayto": {
-      "27903": "east",
-      "27905": "go beaded curtain"
-    },
-    "timeto": {
-      "27903": 0.2,
-      "27905": 0.2
-    },
-    "tags": [
-      "meta:locker annex:Silvergate Inn",
-      "meta:che:silvergate_inn:entrance_locker"
-    ],
-    "uid": [
-      5001254
-    ]
-  }
+  "id": 27904,
+  "title": [
+    "[Silvergate Inn, Cubby]"
+  ],
+  "description": [
+    "This small antechamber to the locker area is lighted by a simple brass oil lamp.  The walls, crafted from smooth panels of yew wood, are bare of any adornment.  A plain cotton rug muffles your footsteps."
+  ],
+  "paths": [
+    "Obvious exits: east"
+  ],
+  "location": "River's Rest",
+  "wayto": {
+    "27903": "east",
+    "27905": "go beaded curtain"
+  },
+  "timeto": {
+    "27903": 0.2,
+    "27905": 0.2
+  },
+  "tags": [
+    "meta:che:silvergate_inn:entrance_locker",
+    "meta:locker annex:Silvergate Inn"
+  ],
+  "uid": [
+    5001254
+  ]
 }

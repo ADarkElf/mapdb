@@ -1,52 +1,49 @@
 {
-  "checksum": "ad4bb781b365034efc6ad22bfb964e7f",
-  "room": {
-    "id": 35254,
-    "title": [
-      "[Sleeping Drake Harbor, Docks]"
-    ],
-    "description": [
-      "Supported by stark white travertine pillars, the boardwalk runs along the shores of Ornath, connecting the various piers with the mainland.  Below them, protected by the structures' elevated supports, small tide pools offer a peek at starfish and crabs in their natural environs.  Slightly acrid, the air is filled with the scent of salt and seaweed."
-    ],
-    "paths": [
-      "Obvious paths: east, southeast, southwest, west"
-    ],
-    "location": "the Isle of Ornath",
-    "wayto": {
-      "250": "/rooms/35254/wayto/stringproc-250.rb",
-      "11756": "/rooms/35254/wayto/stringproc-11756.rb",
-      "32372": "/rooms/35254/wayto/stringproc-32372.rb",
-      "35255": "east",
-      "35267": "southeast",
-      "35272": "southwest",
-      "35449": "west"
-    },
-    "timeto": {
-      "250": "/rooms/35254/timeto/stringproc-250.rb",
-      "11756": "/rooms/35254/timeto/stringproc-11756.rb",
-      "32372": "/rooms/35254/timeto/stringproc-32372.rb",
-      "35253": 0.2,
-      "35255": 0.2,
-      "35267": 0.2,
-      "35272": 0.2,
-      "35449": 0.2
-    },
-    "tags": [
-      "portmaster",
-      "silver-cost:11756:25000",
-      "silver-cost:10838:25000",
-      "silver-cost:1870:25000",
-      "silver-cost:29033:25000",
-      "silver-cost:31493:25000",
-      "silver-cost:32372:25000",
-      "silver-cost:32928:25000",
-      "urchin-access",
-      "urchin guide docks",
-      "silver-cost:11754:25000",
-      "silver-cost:250:35000"
-    ],
-    "uid": [
-      7142028
-    ]
-  }
+  "id": 35254,
+  "title": [
+    "[Sleeping Drake Harbor, Docks]"
+  ],
+  "description": [
+    "Supported by stark white travertine pillars, the boardwalk runs along the shores of Ornath, connecting the various piers with the mainland.  Below them, protected by the structures' elevated supports, small tide pools offer a peek at starfish and crabs in their natural environs.  Slightly acrid, the air is filled with the scent of salt and seaweed."
+  ],
+  "paths": [
+    "Obvious paths: east, southeast, southwest, west"
+  ],
+  "location": "the Isle of Ornath",
+  "wayto": {
+    "250": "/rooms/35254/wayto/stringproc-250.rb",
+    "11756": "/rooms/35254/wayto/stringproc-11756.rb",
+    "32372": "/rooms/35254/wayto/stringproc-32372.rb",
+    "35255": "east",
+    "35267": "southeast",
+    "35272": "southwest",
+    "35449": "west"
+  },
+  "timeto": {
+    "250": "/rooms/35254/timeto/stringproc-250.rb",
+    "11756": "/rooms/35254/timeto/stringproc-11756.rb",
+    "32372": "/rooms/35254/timeto/stringproc-32372.rb",
+    "35253": 0.2,
+    "35255": 0.2,
+    "35267": 0.2,
+    "35272": 0.2,
+    "35449": 0.2
+  },
+  "tags": [
+    "portmaster",
+    "silver-cost:10838:25000",
+    "silver-cost:11754:25000",
+    "silver-cost:11756:25000",
+    "silver-cost:1870:25000",
+    "silver-cost:250:35000",
+    "silver-cost:29033:25000",
+    "silver-cost:31493:25000",
+    "silver-cost:32372:25000",
+    "silver-cost:32928:25000",
+    "urchin guide docks",
+    "urchin-access"
+  ],
+  "uid": [
+    7142028
+  ]
 }

@@ -1,43 +1,40 @@
 {
-  "checksum": "8816b26dce004dc76771c5c948c10ddb",
-  "room": {
-    "id": 1992,
-    "title": [
-      "[Cobblestone Road, Canyon]"
-    ],
-    "description": [
-      "The road follows the river into a canyon, which narrows to the south.  The craggy, reddish-brown rock towers hundreds of feet overhead.  At the southern end of the canyon, a walled town sits at the base of the peak.  The clang of a bell and the distant bustle of the crowd drift along the canyon.  A squat barge plies the river toward the town, its deck piled high with fresh-cut timber and dozing dwarves."
-    ],
-    "paths": [
-      "Obvious paths: north, south"
-    ],
-    "location": "the town of Kharam-Dzu",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "1991": "south",
-      "1993": "north",
-      "12547": "climb trail"
-    },
-    "timeto": {
-      "1991": 0.2,
-      "1993": 0.2,
-      "12547": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2023-01"
-    ],
-    "uid": [
-      3001050
-    ],
-    "image": "ti-wilds-1643860469.png",
-    "image_coords": [
-      416,
-      480,
-      432,
-      496
-    ]
-  }
+  "id": 1992,
+  "title": [
+    "[Cobblestone Road, Canyon]"
+  ],
+  "description": [
+    "The road follows the river into a canyon, which narrows to the south.  The craggy, reddish-brown rock towers hundreds of feet overhead.  At the southern end of the canyon, a walled town sits at the base of the peak.  The clang of a bell and the distant bustle of the crowd drift along the canyon.  A squat barge plies the river toward the town, its deck piled high with fresh-cut timber and dozing dwarves."
+  ],
+  "paths": [
+    "Obvious paths: north, south"
+  ],
+  "location": "the town of Kharam-Dzu",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "1991": "south",
+    "1993": "north",
+    "12547": "climb trail"
+  },
+  "timeto": {
+    "1991": 0.2,
+    "1993": 0.2,
+    "12547": 0.2
+  },
+  "image": "ti-wilds-1643860469.png",
+  "image_coords": [
+    416,
+    480,
+    432,
+    496
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    3001050
+  ]
 }

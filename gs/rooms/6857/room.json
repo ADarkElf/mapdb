@@ -1,40 +1,37 @@
 {
-  "checksum": "a14cd1f9bdfa157e2a94668fa77e3f03",
-  "room": {
-    "id": 6857,
-    "title": [
-      "[Abandoned Inn, Suite]"
-    ],
-    "description": [
-      "An overstuffed couch done in a bright, leafy pattern sits against the wall, looking outside through the thick windows.  Upon a table by the windowsill stands a small vase, filled with fresh wildflowers likely picked this morning.  Simple open arches lead off to the north and south."
-    ],
-    "paths": [
-      "Obvious exits: north, south"
-    ],
-    "location": "the Abandoned Inn",
-    "wayto": {
-      "6856": "go door",
-      "6858": "north",
-      "6859": "south"
-    },
-    "timeto": {
-      "6856": 0.2,
-      "6858": 0.2,
-      "6859": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      21119
-    ],
-    "image": "wl-gates-1264234799.png",
-    "image_coords": [
-      725,
-      1204,
-      735,
-      1214
-    ]
-  }
+  "id": 6857,
+  "title": [
+    "[Abandoned Inn, Suite]"
+  ],
+  "description": [
+    "An overstuffed couch done in a bright, leafy pattern sits against the wall, looking outside through the thick windows.  Upon a table by the windowsill stands a small vase, filled with fresh wildflowers likely picked this morning.  Simple open arches lead off to the north and south."
+  ],
+  "paths": [
+    "Obvious exits: north, south"
+  ],
+  "location": "the Abandoned Inn",
+  "wayto": {
+    "6856": "go door",
+    "6858": "north",
+    "6859": "south"
+  },
+  "timeto": {
+    "6856": 0.2,
+    "6858": 0.2,
+    "6859": 0.2
+  },
+  "image": "wl-gates-1264234799.png",
+  "image_coords": [
+    725,
+    1204,
+    735,
+    1214
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    21119
+  ]
 }

@@ -1,41 +1,38 @@
 {
-  "checksum": "d98c1f61c60489f0171cfb627d18bce8",
-  "room": {
-    "id": 9000,
-    "title": [
-      "[Windmill Burrow, Granary Lane]"
-    ],
-    "description": [
-      "Small shops, storehouses and homes are clustered along the street here.  Icicles hang down from their eaves.  An alley leads between two of the storehouses.  It's narrow, but well-lit with oil lamps."
-    ],
-    "paths": [
-      "Obvious paths: southeast, west"
-    ],
-    "location": "Icemule Trace",
-    "climate": "cold, dry",
-    "terrain": "hard, flat",
-    "wayto": {
-      "3452": "west",
-      "8999": "southeast"
-    },
-    "timeto": {
-      "3452": 0.2,
-      "8999": 0.2
-    },
-    "tags": [
-      "calmintha flower",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      705103
-    ],
-    "image": "imt-homes-1264234799.png",
-    "image_coords": [
-      542,
-      606,
-      562,
-      626
-    ]
-  }
+  "id": 9000,
+  "title": [
+    "[Windmill Burrow, Granary Lane]"
+  ],
+  "description": [
+    "Small shops, storehouses and homes are clustered along the street here.  Icicles hang down from their eaves.  An alley leads between two of the storehouses.  It's narrow, but well-lit with oil lamps."
+  ],
+  "paths": [
+    "Obvious paths: southeast, west"
+  ],
+  "location": "Icemule Trace",
+  "climate": "cold, dry",
+  "terrain": "hard, flat",
+  "wayto": {
+    "3452": "west",
+    "8999": "southeast"
+  },
+  "timeto": {
+    "3452": 0.2,
+    "8999": 0.2
+  },
+  "image": "imt-homes-1264234799.png",
+  "image_coords": [
+    542,
+    606,
+    562,
+    626
+  ],
+  "tags": [
+    "calmintha flower",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11"
+  ],
+  "uid": [
+    705103
+  ]
 }

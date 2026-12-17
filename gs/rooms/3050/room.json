@@ -1,41 +1,38 @@
 {
-  "checksum": "71fec89c933e5eb374142e850781f996",
-  "room": {
-    "id": 3050,
-    "title": [
-      "[Icemule Trace, Exterior]"
-    ],
-    "description": [
-      "Someone has chipped away at the town wall to create a small hole.  A bundle of pure white moonflowers burst from the opening.  Their delicate petals perfectly match the pristine surrounding snow."
-    ],
-    "paths": [
-      "Obvious paths: north, south"
-    ],
-    "location": "Icemule Trace",
-    "climate": "snowy, arctic",
-    "terrain": "hard, flat",
-    "wayto": {
-      "3049": "north",
-      "3051": "south"
-    },
-    "timeto": {
-      "3049": 0.2,
-      "3051": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-09"
-    ],
-    "uid": [
-      4050318
-    ],
-    "image": "imt-south_gate-1647231707.png",
-    "image_coords": [
-      560,
-      547,
-      570,
-      557
-    ]
-  }
+  "id": 3050,
+  "title": [
+    "[Icemule Trace, Exterior]"
+  ],
+  "description": [
+    "Someone has chipped away at the town wall to create a small hole.  A bundle of pure white moonflowers burst from the opening.  Their delicate petals perfectly match the pristine surrounding snow."
+  ],
+  "paths": [
+    "Obvious paths: north, south"
+  ],
+  "location": "Icemule Trace",
+  "climate": "snowy, arctic",
+  "terrain": "hard, flat",
+  "wayto": {
+    "3049": "north",
+    "3051": "south"
+  },
+  "timeto": {
+    "3049": 0.2,
+    "3051": 0.2
+  },
+  "image": "imt-south_gate-1647231707.png",
+  "image_coords": [
+    560,
+    547,
+    570,
+    557
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    4050318
+  ]
 }

@@ -1,40 +1,37 @@
 {
-  "checksum": "dc75395a6c8ccd8352c3689b757d9391",
-  "room": {
-    "id": 14812,
-    "title": [
-      "[Bard Guild, Loggia]"
-    ],
-    "description": [
-      "Fronting the graceful exterior of the Teras Isle Bard Guild, the loggia is a long gallery open on the west to the vast oceanic panorama.  Overhead is a series of wooden arches, like ribs cloaked with dense growths of bougainvillea and jasmine.  Large terracotta planters are set along the promenade, all filled and overflowing with a riot of blossoms in red, pink and white."
-    ],
-    "paths": [
-      "Obvious paths: none"
-    ],
-    "location": "Kharam-Dzu",
-    "climate": "arid",
-    "terrain": "hard, flat",
-    "wayto": {
-      "12386": "go steps",
-      "30715": "/rooms/14812/wayto/stringproc-30715.rb",
-      "30901": "go door"
-    },
-    "timeto": {
-      "12386": 0.2,
-      "30715": "/rooms/14812/timeto/stringproc-30715.rb",
-      "30901": 0.2
-    },
-    "tags": [
-      "bardguild",
-      "urchin-access",
-      "urchin guide bardguild",
-      "bard guild",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2023-01"
-    ],
-    "uid": [
-      282204
-    ]
-  }
+  "id": 14812,
+  "title": [
+    "[Bard Guild, Loggia]"
+  ],
+  "description": [
+    "Fronting the graceful exterior of the Teras Isle Bard Guild, the loggia is a long gallery open on the west to the vast oceanic panorama.  Overhead is a series of wooden arches, like ribs cloaked with dense growths of bougainvillea and jasmine.  Large terracotta planters are set along the promenade, all filled and overflowing with a riot of blossoms in red, pink and white."
+  ],
+  "paths": [
+    "Obvious paths: none"
+  ],
+  "location": "Kharam-Dzu",
+  "climate": "arid",
+  "terrain": "hard, flat",
+  "wayto": {
+    "12386": "go steps",
+    "30715": "/rooms/14812/wayto/stringproc-30715.rb",
+    "30901": "go door"
+  },
+  "timeto": {
+    "12386": 0.2,
+    "30715": "/rooms/14812/timeto/stringproc-30715.rb",
+    "30901": 0.2
+  },
+  "tags": [
+    "bard guild",
+    "bardguild",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "no forageables",
+    "urchin guide bardguild",
+    "urchin-access"
+  ],
+  "uid": [
+    282204
+  ]
 }

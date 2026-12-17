@@ -1,31 +1,28 @@
 {
-  "checksum": "92da6288f0b69b667b39dfb1ae91b903",
-  "room": {
-    "id": 25658,
-    "title": [
-      "[Bard Guild, Corridor]"
-    ],
-    "description": [
-      "The hall stops before a large oak door, with a second almost identical door to the west.  To the east, a flight of steps descends a short distance to a landing below, where a brightly embroidered cloth banner over the doorway reads \"Guild Office.\""
-    ],
-    "paths": [
-      "Obvious exits: north"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "25657": "north",
-      "25660": "go oak door",
-      "25661": "go second door",
-      "30887": "go steps"
-    },
-    "timeto": {
-      "25657": 0.2,
-      "25660": 0.2,
-      "25661": 0.2,
-      "30887": 0.2
-    },
-    "uid": [
-      281009
-    ]
-  }
+  "id": 25658,
+  "title": [
+    "[Bard Guild, Corridor]"
+  ],
+  "description": [
+    "The hall stops before a large oak door, with a second almost identical door to the west.  To the east, a flight of steps descends a short distance to a landing below, where a brightly embroidered cloth banner over the doorway reads \"Guild Office.\""
+  ],
+  "paths": [
+    "Obvious exits: north"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "25657": "north",
+    "25660": "go oak door",
+    "25661": "go second door",
+    "30887": "go steps"
+  },
+  "timeto": {
+    "25657": 0.2,
+    "25660": 0.2,
+    "25661": 0.2,
+    "30887": 0.2
+  },
+  "uid": [
+    281009
+  ]
 }

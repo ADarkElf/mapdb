@@ -1,43 +1,40 @@
 {
-  "checksum": "ac4fee24d19300894d1ebd1ae915bb07",
-  "room": {
-    "id": 15929,
-    "title": [
-      "[Twisting Tunnels]"
-    ],
-    "description": [
-      "A maze of tunnels leads away from this small chamber in all directions.  The low ceiling, poor lighting, and sudden twists and turns make it impossible to see far enough in any direction to get your bearings.  Some passageways lead only a few feet and dead end, while others twist and turn in odd directions before opening into another chamber."
-    ],
-    "paths": [
-      "Obvious exits: northeast, east, southeast, south, west"
-    ],
-    "location": "the subterranean tunnels",
-    "wayto": {
-      "15925": "south",
-      "15927": "northeast",
-      "23255": "east"
-    },
-    "timeto": {
-      "15925": 0.2,
-      "15927": 0.2,
-      "23255": 0.2
-    },
-    "tags": [
-      "some bolmara lichen",
-      "white hook mushroom",
-      "ironfern root",
-      "bolmara lichen",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4045131
-    ],
-    "image": "imt-underground-1264234799.png",
-    "image_coords": [
-      900,
-      161,
-      910,
-      171
-    ]
-  }
+  "id": 15929,
+  "title": [
+    "[Twisting Tunnels]"
+  ],
+  "description": [
+    "A maze of tunnels leads away from this small chamber in all directions.  The low ceiling, poor lighting, and sudden twists and turns make it impossible to see far enough in any direction to get your bearings.  Some passageways lead only a few feet and dead end, while others twist and turn in odd directions before opening into another chamber."
+  ],
+  "paths": [
+    "Obvious exits: northeast, east, southeast, south, west"
+  ],
+  "location": "the subterranean tunnels",
+  "wayto": {
+    "15925": "south",
+    "15927": "northeast",
+    "23255": "east"
+  },
+  "timeto": {
+    "15925": 0.2,
+    "15927": 0.2,
+    "23255": 0.2
+  },
+  "image": "imt-underground-1264234799.png",
+  "image_coords": [
+    900,
+    161,
+    910,
+    171
+  ],
+  "tags": [
+    "bolmara lichen",
+    "ironfern root",
+    "meta:forage-sensed",
+    "some bolmara lichen",
+    "white hook mushroom"
+  ],
+  "uid": [
+    4045131
+  ]
 }

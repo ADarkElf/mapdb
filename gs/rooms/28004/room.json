@@ -1,45 +1,42 @@
 {
-  "checksum": "398a183379aea03a43f09c92cd5b6b91",
-  "room": {
-    "id": 28004,
-    "title": [
-      "[Aspen Tavern, Commons]"
-    ],
-    "description": [
-      "Pleated and heavy, voluminous canvas walls of alternating azure and plum panels are held aloft by a thick frame of welded wrought iron.  Small nooks with tables and chairs are sheltered by painted screens of rice paper and bamboo and tucked against the edges of a large teak and linden floor.  Candles burn within glass jars that are suspended from the rafters, while dozens of pot-bellied ceramic stoves fill the space with cozy warmth."
-    ],
-    "paths": [
-      "Obvious exits: west, out"
-    ],
-    "location": "Rumor Woods",
-    "wayto": {
-      "28003": "west",
-      "28005": "out",
-      "33506": "/rooms/28004/wayto/stringproc-33506.rb",
-      "33507": "/rooms/28004/wayto/stringproc-33507.rb",
-      "33508": "/rooms/28004/wayto/stringproc-33508.rb",
-      "33509": "/rooms/28004/wayto/stringproc-33509.rb",
-      "33510": "/rooms/28004/wayto/stringproc-33510.rb"
-    },
-    "timeto": {
-      "28003": 0.2,
-      "28005": 0.2,
-      "33506": 0.2,
-      "33507": 0.2,
-      "33508": 0.2,
-      "33509": 0.2,
-      "33510": 0.2
-    },
-    "tags": [
-      "table",
-      "locus",
-      "traveler",
-      "loci",
-      "tables",
-      "node"
-    ],
-    "uid": [
-      8208812
-    ]
-  }
+  "id": 28004,
+  "title": [
+    "[Aspen Tavern, Commons]"
+  ],
+  "description": [
+    "Pleated and heavy, voluminous canvas walls of alternating azure and plum panels are held aloft by a thick frame of welded wrought iron.  Small nooks with tables and chairs are sheltered by painted screens of rice paper and bamboo and tucked against the edges of a large teak and linden floor.  Candles burn within glass jars that are suspended from the rafters, while dozens of pot-bellied ceramic stoves fill the space with cozy warmth."
+  ],
+  "paths": [
+    "Obvious exits: west, out"
+  ],
+  "location": "Rumor Woods",
+  "wayto": {
+    "28003": "west",
+    "28005": "out",
+    "33506": "/rooms/28004/wayto/stringproc-33506.rb",
+    "33507": "/rooms/28004/wayto/stringproc-33507.rb",
+    "33508": "/rooms/28004/wayto/stringproc-33508.rb",
+    "33509": "/rooms/28004/wayto/stringproc-33509.rb",
+    "33510": "/rooms/28004/wayto/stringproc-33510.rb"
+  },
+  "timeto": {
+    "28003": 0.2,
+    "28005": 0.2,
+    "33506": 0.2,
+    "33507": 0.2,
+    "33508": 0.2,
+    "33509": 0.2,
+    "33510": 0.2
+  },
+  "tags": [
+    "loci",
+    "locus",
+    "node",
+    "table",
+    "tables",
+    "traveler"
+  ],
+  "uid": [
+    8208812
+  ]
 }

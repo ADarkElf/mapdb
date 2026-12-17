@@ -1,48 +1,45 @@
 {
-  "checksum": "8e2f35e4565c4cc3cd5ed0bc6a46d919",
-  "room": {
-    "id": 5374,
-    "title": [
-      "[Noman's Land, Cave]"
-    ],
-    "description": [
-      "Bugs swarm about piles of urgh hides scattered here as beds.  The fire pit in the center is cold.  The walls are covered with huge, crudely done paintings in a rust-colored dye.  They appear to depict a group of cyclopes dancing around a bonfire."
-    ],
-    "paths": [
-      "Obvious exits: northeast, west, northwest"
-    ],
-    "location": "Noman's Land",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "5371": "northwest",
-      "5373": "west",
-      "5375": "northeast"
-    },
-    "timeto": {
-      "5371": 0.2,
-      "5373": 0.2,
-      "5375": 0.2
-    },
-    "tags": [
-      "withered black mushroom",
-      "cyclops",
-      "wolifrew lichen",
-      "murdroot",
-      "ironfern root",
-      "meta:forage-sensed",
-      "wingstem root",
-      "meta:forage-sensed:day:2023-02"
-    ],
-    "uid": [
-      4600016
-    ],
-    "image": "vo-caravansary-1264234799.png",
-    "image_coords": [
-      213,
-      664,
-      223,
-      674
-    ]
-  }
+  "id": 5374,
+  "title": [
+    "[Noman's Land, Cave]"
+  ],
+  "description": [
+    "Bugs swarm about piles of urgh hides scattered here as beds.  The fire pit in the center is cold.  The walls are covered with huge, crudely done paintings in a rust-colored dye.  They appear to depict a group of cyclopes dancing around a bonfire."
+  ],
+  "paths": [
+    "Obvious exits: northeast, west, northwest"
+  ],
+  "location": "Noman's Land",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "5371": "northwest",
+    "5373": "west",
+    "5375": "northeast"
+  },
+  "timeto": {
+    "5371": 0.2,
+    "5373": 0.2,
+    "5375": 0.2
+  },
+  "image": "vo-caravansary-1264234799.png",
+  "image_coords": [
+    213,
+    664,
+    223,
+    674
+  ],
+  "tags": [
+    "cyclops",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "murdroot",
+    "wingstem root",
+    "withered black mushroom",
+    "wolifrew lichen"
+  ],
+  "uid": [
+    4600016
+  ]
 }

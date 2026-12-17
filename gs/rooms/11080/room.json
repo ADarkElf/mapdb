@@ -1,39 +1,36 @@
 {
-  "checksum": "d0f92524989586aeeff25aba9cee86d6",
-  "room": {
-    "id": 11080,
-    "title": [
-      "[Sea Caves]"
-    ],
-    "description": [
-      "A broken barrel sits against the southern wall of the cave here, with hoops nearly rusted through and wood severely warped.  A cliff face descends to the north, but should be navigable.  The cave continues to the northwest."
-    ],
-    "paths": [
-      "Obvious exits: northwest, down"
-    ],
-    "location": "the Sea Caves",
-    "wayto": {
-      "11079": "down",
-      "11081": "northwest"
-    },
-    "timeto": {
-      "11079": 0.2,
-      "11081": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      26118
-    ],
-    "image": "rr-rivers_rest-1618766733.png",
-    "image_coords": [
-      4604,
-      1092,
-      4626,
-      1113
-    ]
-  }
+  "id": 11080,
+  "title": [
+    "[Sea Caves]"
+  ],
+  "description": [
+    "A broken barrel sits against the southern wall of the cave here, with hoops nearly rusted through and wood severely warped.  A cliff face descends to the north, but should be navigable.  The cave continues to the northwest."
+  ],
+  "paths": [
+    "Obvious exits: northwest, down"
+  ],
+  "location": "the Sea Caves",
+  "wayto": {
+    "11079": "down",
+    "11081": "northwest"
+  },
+  "timeto": {
+    "11079": 0.2,
+    "11081": 0.2
+  },
+  "image": "rr-rivers_rest-1618766733.png",
+  "image_coords": [
+    4604,
+    1092,
+    4626,
+    1113
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    26118
+  ]
 }

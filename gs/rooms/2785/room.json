@@ -1,40 +1,37 @@
 {
-  "checksum": "6eab5b91474526d2fd8bf1e671039ca3",
-  "room": {
-    "id": 2785,
-    "title": [
-      "[Pinefar, Narrow Hall]"
-    ],
-    "description": [
-      "The narrow hall dead-ends at a wall hung with a painting flanked by two doorways.  Small lanterns cast a soft, golden light on the portrait and spark reflections off brass plaques attached to the doors, one reading 'Jeweler' and the other 'Depository'."
-    ],
-    "paths": [
-      "Obvious exits: southwest"
-    ],
-    "location": "the Pinefar Trading Post",
-    "wayto": {
-      "2783": "southwest",
-      "2786": "go cedar door",
-      "2787": "go maple door"
-    },
-    "timeto": {
-      "2783": 0.2,
-      "2786": 0.2,
-      "2787": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4564013
-    ],
-    "image": "imt-PinefarTradingPost-1615312810.png",
-    "image_coords": [
-      540,
-      27,
-      633,
-      84
-    ]
-  }
+  "id": 2785,
+  "title": [
+    "[Pinefar, Narrow Hall]"
+  ],
+  "description": [
+    "The narrow hall dead-ends at a wall hung with a painting flanked by two doorways.  Small lanterns cast a soft, golden light on the portrait and spark reflections off brass plaques attached to the doors, one reading 'Jeweler' and the other 'Depository'."
+  ],
+  "paths": [
+    "Obvious exits: southwest"
+  ],
+  "location": "the Pinefar Trading Post",
+  "wayto": {
+    "2783": "southwest",
+    "2786": "go cedar door",
+    "2787": "go maple door"
+  },
+  "timeto": {
+    "2783": 0.2,
+    "2786": 0.2,
+    "2787": 0.2
+  },
+  "image": "imt-PinefarTradingPost-1615312810.png",
+  "image_coords": [
+    540,
+    27,
+    633,
+    84
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    4564013
+  ]
 }

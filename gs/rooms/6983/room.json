@@ -1,42 +1,39 @@
 {
-  "checksum": "f31af03101e256569420bd8f2ac407ae",
-  "room": {
-    "id": 6983,
-    "title": [
-      "[Gorge, Stairway Top]"
-    ],
-    "description": [
-      "You stand at the top of an ancient stairway, carved into the natural rock by a long forgotten hand in another age.  Although wet and moss-covered like the canyon walls, it is quite wide and seems safe enough to travel.  The stairs lead down to a ledge of rock which juts out from the side of the cliff just above the shallow waters of the once violently raging river.  A narrow path also leads around the rocks beside you, at the rim of the gorge."
-    ],
-    "paths": [
-      "Obvious paths: down"
-    ],
-    "location": "Darkstone Castle",
-    "climate": "cold, dry",
-    "terrain": "hard, flat",
-    "wayto": {
-      "6982": "down",
-      "6984": "go narrow path"
-    },
-    "timeto": {
-      "6982": 0.2,
-      "6984": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09",
-      "no forageables",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      43014
-    ],
-    "image": "wl-darkstone-1717380773.png",
-    "image_coords": [
-      51,
-      411,
-      61,
-      421
-    ]
-  }
+  "id": 6983,
+  "title": [
+    "[Gorge, Stairway Top]"
+  ],
+  "description": [
+    "You stand at the top of an ancient stairway, carved into the natural rock by a long forgotten hand in another age.  Although wet and moss-covered like the canyon walls, it is quite wide and seems safe enough to travel.  The stairs lead down to a ledge of rock which juts out from the side of the cliff just above the shallow waters of the once violently raging river.  A narrow path also leads around the rocks beside you, at the rim of the gorge."
+  ],
+  "paths": [
+    "Obvious paths: down"
+  ],
+  "location": "Darkstone Castle",
+  "climate": "cold, dry",
+  "terrain": "hard, flat",
+  "wayto": {
+    "6982": "down",
+    "6984": "go narrow path"
+  },
+  "timeto": {
+    "6982": 0.2,
+    "6984": 0.2
+  },
+  "image": "wl-darkstone-1717380773.png",
+  "image_coords": [
+    51,
+    411,
+    61,
+    421
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    43014
+  ]
 }

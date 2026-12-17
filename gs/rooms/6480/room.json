@@ -1,43 +1,40 @@
 {
-  "checksum": "a18ce106f7a4db1ffaa2bd84d4364f7f",
-  "room": {
-    "id": 6480,
-    "title": [
-      "[Underground Lake, In The Water]"
-    ],
-    "description": [
-      "The water that you are wading through is crystal clear.  There is firm footing on the rocky bottom of the shallow lake that spreads out to fill this huge cavern."
-    ],
-    "paths": [
-      "Obvious exits: north, east, southeast, south"
-    ],
-    "location": "the Lysierian Hills",
-    "wayto": {
-      "6479": "north",
-      "6481": "south",
-      "6482": "southeast",
-      "6483": "east"
-    },
-    "timeto": {
-      "6479": 0.2,
-      "6481": 0.2,
-      "6482": 0.2,
-      "6483": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      92103
-    ],
-    "image": "wl-lysierian-1264234799.png",
-    "image_coords": [
-      640,
-      979,
-      650,
-      989
-    ]
-  }
+  "id": 6480,
+  "title": [
+    "[Underground Lake, In The Water]"
+  ],
+  "description": [
+    "The water that you are wading through is crystal clear.  There is firm footing on the rocky bottom of the shallow lake that spreads out to fill this huge cavern."
+  ],
+  "paths": [
+    "Obvious exits: north, east, southeast, south"
+  ],
+  "location": "the Lysierian Hills",
+  "wayto": {
+    "6479": "north",
+    "6481": "south",
+    "6482": "southeast",
+    "6483": "east"
+  },
+  "timeto": {
+    "6479": 0.2,
+    "6481": 0.2,
+    "6482": 0.2,
+    "6483": 0.2
+  },
+  "image": "wl-lysierian-1264234799.png",
+  "image_coords": [
+    640,
+    979,
+    650,
+    989
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    92103
+  ]
 }

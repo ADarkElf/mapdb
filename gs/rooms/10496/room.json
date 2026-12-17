@@ -1,41 +1,38 @@
 {
-  "checksum": "dbc7bdf17031e77d01574be1737da29f",
-  "room": {
-    "id": 10496,
-    "title": [
-      "[Neartofar Road]"
-    ],
-    "description": [
-      "An ancient cobblestone road leads from the Mistydeep off into the steadily thickening forest to the southeast.  Two black marble drakes, their attitude of repose belied by one half-opened eye, rest on either side of a massive limestone bridge that crosses the water in the direction of Ta'Vaalor."
-    ],
-    "paths": [
-      "Obvious paths: southeast"
-    ],
-    "location": "the Neartofar Road",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "10495": "go bridge",
-      "10497": "southeast"
-    },
-    "timeto": {
-      "10495": 0.2,
-      "10497": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-09"
-    ],
-    "uid": [
-      14017001
-    ],
-    "image": "en-cemetery-1617615116.png",
-    "image_coords": [
-      258,
-      1305,
-      269,
-      1315
-    ]
-  }
+  "id": 10496,
+  "title": [
+    "[Neartofar Road]"
+  ],
+  "description": [
+    "An ancient cobblestone road leads from the Mistydeep off into the steadily thickening forest to the southeast.  Two black marble drakes, their attitude of repose belied by one half-opened eye, rest on either side of a massive limestone bridge that crosses the water in the direction of Ta'Vaalor."
+  ],
+  "paths": [
+    "Obvious paths: southeast"
+  ],
+  "location": "the Neartofar Road",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "10495": "go bridge",
+    "10497": "southeast"
+  },
+  "timeto": {
+    "10495": 0.2,
+    "10497": 0.2
+  },
+  "image": "en-cemetery-1617615116.png",
+  "image_coords": [
+    258,
+    1305,
+    269,
+    1315
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    14017001
+  ]
 }

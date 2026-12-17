@@ -1,31 +1,28 @@
 {
-  "checksum": "3ef9b3d22c793cdc11b579bdf4fdddc7",
-  "room": {
-    "id": 13896,
-    "title": [
-      "[Dakris's Furs, Workroom]"
-    ],
-    "description": [
-      "Lifting back the leather curtain, you enter the furrier's workroom.  Scraps of pelts, untanned hides, and tools for scraping, dressing and joining skins are spread across a workbench.  Several stools with rush seats are pushed up against the wall.  A half-finished rabbitskin robe is draped across one of the stools."
-    ],
-    "paths": [
-      "Obvious exits: out"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "405": "out"
-    },
-    "timeto": {
-      "405": 0.2
-    },
-    "tags": [
-      "meta:teleport:fwi",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-11"
-    ],
-    "uid": [
-      5037
-    ]
-  }
+  "id": 13896,
+  "title": [
+    "[Dakris's Furs, Workroom]"
+  ],
+  "description": [
+    "Lifting back the leather curtain, you enter the furrier's workroom.  Scraps of pelts, untanned hides, and tools for scraping, dressing and joining skins are spread across a workbench.  Several stools with rush seats are pushed up against the wall.  A half-finished rabbitskin robe is draped across one of the stools."
+  ],
+  "paths": [
+    "Obvious exits: out"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "405": "out"
+  },
+  "timeto": {
+    "405": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-11",
+    "meta:teleport:fwi",
+    "no forageables"
+  ],
+  "uid": [
+    5037
+  ]
 }

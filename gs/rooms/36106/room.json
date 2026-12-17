@@ -1,38 +1,35 @@
 {
-  "checksum": "9dce25626d9d0966ed25a696e7bc199c",
-  "room": {
-    "id": 36106,
-    "title": [
-      "[House Arcane, Hallway]"
-    ],
-    "description": [
-      "Two oil lamps flank the mahogany door to Lady Kayla's room.  Their soft light flickers and dances over the intricate carvings in the hard wood.  Her doorknob is cut from the heart of a large shard of golden quartz and sparkles like the eye of a crystal dragon.  On the other side of the hallway is a doorway draped in black velvet which, parted, reveals a door panelled with black vultite.  Almost hidden in the shadows is an onyx door that leads to Zharahk's room."
-    ],
-    "paths": [
-      "Obvious exits: north"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "36105": "north",
-      "36109": "go mahogany door",
-      "36110": "go onyx door",
-      "36111": "go black door"
-    },
-    "timeto": {
-      "36105": 0.2,
-      "36109": 0.2,
-      "36110": 0.2,
-      "36111": 0.2
-    },
-    "uid": [
-      105302
-    ],
-    "image": "wl-house_arcane-1765480679.png",
-    "image_coords": [
-      241,
-      501,
-      320,
-      580
-    ]
-  }
+  "id": 36106,
+  "title": [
+    "[House Arcane, Hallway]"
+  ],
+  "description": [
+    "Two oil lamps flank the mahogany door to Lady Kayla's room.  Their soft light flickers and dances over the intricate carvings in the hard wood.  Her doorknob is cut from the heart of a large shard of golden quartz and sparkles like the eye of a crystal dragon.  On the other side of the hallway is a doorway draped in black velvet which, parted, reveals a door panelled with black vultite.  Almost hidden in the shadows is an onyx door that leads to Zharahk's room."
+  ],
+  "paths": [
+    "Obvious exits: north"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "36105": "north",
+    "36109": "go mahogany door",
+    "36110": "go onyx door",
+    "36111": "go black door"
+  },
+  "timeto": {
+    "36105": 0.2,
+    "36109": 0.2,
+    "36110": 0.2,
+    "36111": 0.2
+  },
+  "image": "wl-house_arcane-1765480679.png",
+  "image_coords": [
+    241,
+    501,
+    320,
+    580
+  ],
+  "uid": [
+    105302
+  ]
 }

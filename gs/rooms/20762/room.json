@@ -1,44 +1,41 @@
 {
-  "checksum": "c7de57de4b0ed3f72a82fd3d09c170aa",
-  "room": {
-    "id": 20762,
-    "title": [
-      "[Burga Hall, Lounge]"
-    ],
-    "description": [
-      "The chamber is octagonal in shape, with padded stone seats at the base of each of the floor-to-ceiling windows that peer out from the exterior walls.  Heavy tapestries edged with gold fringe hang on the darkly paneled walls between the windows.  Opposite these, a simple stone fireplace resides in one wall, flanked by ensconced torches set at the level of the mantel.  On opposing sides of the hearth, a rounded archway and a carved dark oak door lead out of the room, the light from the flames not penetrating to illuminate what lies beyond."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Icemule Trace",
-    "wayto": {
-      "20757": "go archway",
-      "20763": "go door",
-      "30709": "/rooms/20762/wayto/stringproc-30709.rb"
-    },
-    "timeto": {
-      "20757": 0.2,
-      "20763": 0.2,
-      "30709": "/rooms/20762/timeto/stringproc-30709.rb"
-    },
-    "tags": [
-      "node",
-      "supernode",
-      "meta:trashcan:tart-etched silver bin",
-      "premium supernode",
-      "urchin-access",
-      "meta:premium"
-    ],
-    "uid": [
-      4002006
-    ],
-    "image": "premium_halls-1489980086.png",
-    "image_coords": [
-      886,
-      1603,
-      1012,
-      1658
-    ]
-  }
+  "id": 20762,
+  "title": [
+    "[Burga Hall, Lounge]"
+  ],
+  "description": [
+    "The chamber is octagonal in shape, with padded stone seats at the base of each of the floor-to-ceiling windows that peer out from the exterior walls.  Heavy tapestries edged with gold fringe hang on the darkly paneled walls between the windows.  Opposite these, a simple stone fireplace resides in one wall, flanked by ensconced torches set at the level of the mantel.  On opposing sides of the hearth, a rounded archway and a carved dark oak door lead out of the room, the light from the flames not penetrating to illuminate what lies beyond."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Icemule Trace",
+  "wayto": {
+    "20757": "go archway",
+    "20763": "go door",
+    "30709": "/rooms/20762/wayto/stringproc-30709.rb"
+  },
+  "timeto": {
+    "20757": 0.2,
+    "20763": 0.2,
+    "30709": "/rooms/20762/timeto/stringproc-30709.rb"
+  },
+  "image": "premium_halls-1489980086.png",
+  "image_coords": [
+    886,
+    1603,
+    1012,
+    1658
+  ],
+  "tags": [
+    "meta:premium",
+    "meta:trashcan:tart-etched silver bin",
+    "node",
+    "premium supernode",
+    "supernode",
+    "urchin-access"
+  ],
+  "uid": [
+    4002006
+  ]
 }

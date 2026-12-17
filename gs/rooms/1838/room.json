@@ -1,36 +1,33 @@
 {
-  "checksum": "fc7b3e21ca8ec20b0ed4039bc8c4a3c0",
-  "room": {
-    "id": 1838,
-    "title": [
-      "[The Bank of Kharam-Dzu]"
-    ],
-    "description": [
-      "Surly dwarves grumble in line, clutching their coin-purses to their chests.  Opposite the doors is a high, black steel counter.  A spectacled dwarf is perched behind it, squinting at you from atop his tall chair.  All around him, bald heads and flailing hands bob up and down frantically.  The clinking of coins mixes with giggles of glee from the back."
-    ],
-    "paths": [
-      "Obvious exits: out",
-      "Obvious exits: south, out"
-    ],
-    "location": "the town of Kharam-Dzu",
-    "wayto": {
-      "1837": "out",
-      "20787": "south",
-      "30715": "/rooms/1838/wayto/stringproc-30715.rb"
-    },
-    "timeto": {
-      "1837": 0.2,
-      "20787": 0.2,
-      "30715": "/rooms/1838/timeto/stringproc-30715.rb"
-    },
-    "tags": [
-      "bank",
-      "urchin-access",
-      "urchin guide bank",
-      "meta:nomagic"
-    ],
-    "uid": [
-      3003042
-    ]
-  }
+  "id": 1838,
+  "title": [
+    "[The Bank of Kharam-Dzu]"
+  ],
+  "description": [
+    "Surly dwarves grumble in line, clutching their coin-purses to their chests.  Opposite the doors is a high, black steel counter.  A spectacled dwarf is perched behind it, squinting at you from atop his tall chair.  All around him, bald heads and flailing hands bob up and down frantically.  The clinking of coins mixes with giggles of glee from the back."
+  ],
+  "paths": [
+    "Obvious exits: out",
+    "Obvious exits: south, out"
+  ],
+  "location": "the town of Kharam-Dzu",
+  "wayto": {
+    "1837": "out",
+    "20787": "south",
+    "30715": "/rooms/1838/wayto/stringproc-30715.rb"
+  },
+  "timeto": {
+    "1837": 0.2,
+    "20787": 0.2,
+    "30715": "/rooms/1838/timeto/stringproc-30715.rb"
+  },
+  "tags": [
+    "bank",
+    "meta:nomagic",
+    "urchin guide bank",
+    "urchin-access"
+  ],
+  "uid": [
+    3003042
+  ]
 }

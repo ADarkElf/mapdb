@@ -1,44 +1,41 @@
 {
-  "checksum": "fabb4ca3e2aec227a72ae1d67be67f54",
-  "room": {
-    "id": 6190,
-    "title": [
-      "[Hidden Plateau, Ruins]"
-    ],
-    "description": [
-      "Two massive chairs rest on a small dais to the east, one splintered and shoved aside to reveal a large trapdoor behind the pair.  Large purple and gold banners hang from the ceiling and walls, moldy and torn.  A small balcony extends from the eastern wall, offering a view of the slopes of the Upper Krag."
-    ],
-    "paths": [
-      "Obvious paths: southwest, northwest"
-    ],
-    "location": "The Hidden Plateau",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "6181": "northwest",
-      "6188": "southwest",
-      "6191": "go trapdoor"
-    },
-    "timeto": {
-      "6181": 0.2,
-      "6188": 0.2,
-      "6191": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "agave heart",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      2167040
-    ],
-    "image": "wl-wehntoph-1310775397.png",
-    "image_coords": [
-      543,
-      459,
-      577,
-      493
-    ]
-  }
+  "id": 6190,
+  "title": [
+    "[Hidden Plateau, Ruins]"
+  ],
+  "description": [
+    "Two massive chairs rest on a small dais to the east, one splintered and shoved aside to reveal a large trapdoor behind the pair.  Large purple and gold banners hang from the ceiling and walls, moldy and torn.  A small balcony extends from the eastern wall, offering a view of the slopes of the Upper Krag."
+  ],
+  "paths": [
+    "Obvious paths: southwest, northwest"
+  ],
+  "location": "The Hidden Plateau",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "6181": "northwest",
+    "6188": "southwest",
+    "6191": "go trapdoor"
+  },
+  "timeto": {
+    "6181": 0.2,
+    "6188": 0.2,
+    "6191": 0.2
+  },
+  "image": "wl-wehntoph-1310775397.png",
+  "image_coords": [
+    543,
+    459,
+    577,
+    493
+  ],
+  "tags": [
+    "agave heart",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    2167040
+  ]
 }

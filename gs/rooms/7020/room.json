@@ -1,42 +1,39 @@
 {
-  "checksum": "1cf5c059b82b7a3518f27bcaf7880314",
-  "room": {
-    "id": 7020,
-    "title": [
-      "[Castle Darkstone, Parapet]"
-    ],
-    "description": [
-      "This part of the parapet has become home to a number of grasses which have come up in the cracks between the stones beneath you, evidence to the age and abandonment of the castle.  To the north of here is the gatehouse."
-    ],
-    "paths": [
-      "Obvious paths: north, south"
-    ],
-    "location": "Darkstone Castle",
-    "climate": "cold, dry",
-    "terrain": "hard, flat",
-    "wayto": {
-      "7019": "north",
-      "7021": "south"
-    },
-    "timeto": {
-      "7019": 0.2,
-      "7021": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09",
-      "no forageables",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      45154
-    ],
-    "image": "wl-darkstone-1717380773.png",
-    "image_coords": [
-      307,
-      564,
-      317,
-      574
-    ]
-  }
+  "id": 7020,
+  "title": [
+    "[Castle Darkstone, Parapet]"
+  ],
+  "description": [
+    "This part of the parapet has become home to a number of grasses which have come up in the cracks between the stones beneath you, evidence to the age and abandonment of the castle.  To the north of here is the gatehouse."
+  ],
+  "paths": [
+    "Obvious paths: north, south"
+  ],
+  "location": "Darkstone Castle",
+  "climate": "cold, dry",
+  "terrain": "hard, flat",
+  "wayto": {
+    "7019": "north",
+    "7021": "south"
+  },
+  "timeto": {
+    "7019": 0.2,
+    "7021": 0.2
+  },
+  "image": "wl-darkstone-1717380773.png",
+  "image_coords": [
+    307,
+    564,
+    317,
+    574
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    45154
+  ]
 }

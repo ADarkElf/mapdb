@@ -1,36 +1,33 @@
 {
-  "checksum": "fbcdd75f73a090035e192d1f796bbcf6",
-  "room": {
-    "id": 8812,
-    "title": [
-      "[Frith's Inn, Second Floor]"
-    ],
-    "description": [
-      "You are on the second floor of the inn.  As you lean over the polished modwir railing that surrounds the open landing, you see the front room below.  The stairway continues up and down here.  To the east is an oak door and to the west a teakwood door bearing a brass plaque."
-    ],
-    "paths": [
-      "Obvious exits: up, down"
-    ],
-    "location": "Wehnimer's Landing",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "1264": "down",
-      "8813": "go teakwood door",
-      "8814": "go oak door",
-      "8815": "up"
-    },
-    "timeto": {
-      "1264": 0.2,
-      "8813": 0.2,
-      "8814": 0.2,
-      "8815": 0.2
-    },
-    "tags": [
-      "no forageables"
-    ],
-    "uid": [
-      5041
-    ]
-  }
+  "id": 8812,
+  "title": [
+    "[Frith's Inn, Second Floor]"
+  ],
+  "description": [
+    "You are on the second floor of the inn.  As you lean over the polished modwir railing that surrounds the open landing, you see the front room below.  The stairway continues up and down here.  To the east is an oak door and to the west a teakwood door bearing a brass plaque."
+  ],
+  "paths": [
+    "Obvious exits: up, down"
+  ],
+  "location": "Wehnimer's Landing",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "1264": "down",
+    "8813": "go teakwood door",
+    "8814": "go oak door",
+    "8815": "up"
+  },
+  "timeto": {
+    "1264": 0.2,
+    "8813": 0.2,
+    "8814": 0.2,
+    "8815": 0.2
+  },
+  "tags": [
+    "no forageables"
+  ],
+  "uid": [
+    5041
+  ]
 }

@@ -1,40 +1,37 @@
 {
-  "checksum": "cf3ecf39aeaeb84049acebbf91f76996",
-  "room": {
-    "id": 7153,
-    "title": [
-      "[Darkstone, Dungeon]"
-    ],
-    "description": [
-      "This is a bare stone room.  Slimy green mold streaks the walls, filling the air with a damp smell.  There's a small grate in the ceiling, letting in a bit of dim light from above."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Darkstone Castle",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "7119": "go door"
-    },
-    "timeto": {
-      "7119": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09",
-      "no forageables",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      44009
-    ],
-    "image": "wl-darkstone-1717380773.png",
-    "image_coords": [
-      788,
-      1149,
-      798,
-      1159
-    ]
-  }
+  "id": 7153,
+  "title": [
+    "[Darkstone, Dungeon]"
+  ],
+  "description": [
+    "This is a bare stone room.  Slimy green mold streaks the walls, filling the air with a damp smell.  There's a small grate in the ceiling, letting in a bit of dim light from above."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Darkstone Castle",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "7119": "go door"
+  },
+  "timeto": {
+    "7119": 0.2
+  },
+  "image": "wl-darkstone-1717380773.png",
+  "image_coords": [
+    788,
+    1149,
+    798,
+    1159
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    44009
+  ]
 }

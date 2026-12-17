@@ -1,43 +1,40 @@
 {
-  "checksum": "e7f6bd2854b47aea6abc916044548bac",
-  "room": {
-    "id": 31823,
-    "title": [
-      "[Gleyminn Anni River, Cavern]"
-    ],
-    "description": [
-      "The cavern ceiling dips quite low, the icicle-like stalactites overhead almost skimming the surface of the river in some sections.  The air seems stale with no discernable breeze from any direction.  Spiders skitter to and fro on the rocky walls, their intricate webs glistening in the lackluster glow from the scattered lanterns."
-    ],
-    "paths": [
-      "Obvious paths: north, east, southwest"
-    ],
-    "location": "Evermore Hollow",
-    "climate": "freshwater",
-    "terrain": "riparian",
-    "wayto": {
-      "31822": "/rooms/31823/wayto/stringproc-31822.rb",
-      "31824": "/rooms/31823/wayto/stringproc-31824.rb",
-      "31825": "/rooms/31823/wayto/stringproc-31825.rb"
-    },
-    "timeto": {
-      "31822": 2.2,
-      "31824": 0.2,
-      "31825": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-10"
-    ],
-    "uid": [
-      8083403
-    ],
-    "image": "fest-naidem-part2-1730328833.png",
-    "image_coords": [
-      1136,
-      839,
-      1158,
-      860
-    ]
-  }
+  "id": 31823,
+  "title": [
+    "[Gleyminn Anni River, Cavern]"
+  ],
+  "description": [
+    "The cavern ceiling dips quite low, the icicle-like stalactites overhead almost skimming the surface of the river in some sections.  The air seems stale with no discernable breeze from any direction.  Spiders skitter to and fro on the rocky walls, their intricate webs glistening in the lackluster glow from the scattered lanterns."
+  ],
+  "paths": [
+    "Obvious paths: north, east, southwest"
+  ],
+  "location": "Evermore Hollow",
+  "climate": "freshwater",
+  "terrain": "riparian",
+  "wayto": {
+    "31822": "/rooms/31823/wayto/stringproc-31822.rb",
+    "31824": "/rooms/31823/wayto/stringproc-31824.rb",
+    "31825": "/rooms/31823/wayto/stringproc-31825.rb"
+  },
+  "timeto": {
+    "31822": 2.2,
+    "31824": 0.2,
+    "31825": 0.2
+  },
+  "image": "fest-naidem-part2-1730328833.png",
+  "image_coords": [
+    1136,
+    839,
+    1158,
+    860
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-10",
+    "no forageables"
+  ],
+  "uid": [
+    8083403
+  ]
 }

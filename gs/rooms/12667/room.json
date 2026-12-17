@@ -1,41 +1,38 @@
 {
-  "checksum": "d1bdda33eb3dd895c5f0fcb1559de994",
-  "room": {
-    "id": 12667,
-    "title": [
-      "[Teras Isle, Underwater]"
-    ],
-    "description": [
-      "The area is blanketed by darkness and silence.  Strong currents tug fiercely in a downward spiral."
-    ],
-    "paths": [
-      "Obvious paths: north, northeast, southeast, south, southwest, northwest",
-      ""
-    ],
-    "location": "the Ruined Temple",
-    "wayto": {
-      "12662": "/rooms/12667/wayto/stringproc-12662.rb",
-      "12677": "/rooms/12667/wayto/stringproc-12677.rb",
-      "20786": "/rooms/12667/wayto/stringproc-20786.rb"
-    },
-    "timeto": {
-      "12662": 45,
-      "12677": 45,
-      "20786": 45
-    },
-    "tags": [
-      "meta:map:ignore-blanks",
-      "meta:underwater"
-    ],
-    "uid": [
-      3031010
-    ],
-    "image": "ti-nelemar-1262373036.png",
-    "image_coords": [
-      1046,
-      902,
-      1066,
-      922
-    ]
-  }
+  "id": 12667,
+  "title": [
+    "[Teras Isle, Underwater]"
+  ],
+  "description": [
+    "The area is blanketed by darkness and silence.  Strong currents tug fiercely in a downward spiral."
+  ],
+  "paths": [
+    "Obvious paths: north, northeast, southeast, south, southwest, northwest",
+    ""
+  ],
+  "location": "the Ruined Temple",
+  "wayto": {
+    "12662": "/rooms/12667/wayto/stringproc-12662.rb",
+    "12677": "/rooms/12667/wayto/stringproc-12677.rb",
+    "20786": "/rooms/12667/wayto/stringproc-20786.rb"
+  },
+  "timeto": {
+    "12662": 45,
+    "12677": 45,
+    "20786": 45
+  },
+  "image": "ti-nelemar-1262373036.png",
+  "image_coords": [
+    1046,
+    902,
+    1066,
+    922
+  ],
+  "tags": [
+    "meta:map:ignore-blanks",
+    "meta:underwater"
+  ],
+  "uid": [
+    3031010
+  ]
 }

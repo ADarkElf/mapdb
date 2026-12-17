@@ -1,51 +1,48 @@
 {
-  "checksum": "7be13bc8b036b062df3c630f07078fc6",
-  "room": {
-    "id": 7498,
-    "title": [
-      "[Catacombs, Tunnel]"
-    ],
-    "description": [
-      "The trickle of water running along the floor disappears into a hole too small to wiggle through, however the tunnel itself continues onward.  As you look ahead, you see it twists in a new direction, but you cannot find an end to the long passage."
-    ],
-    "paths": [
-      "Obvious exits: east, northwest"
-    ],
-    "location": "the catacombs",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "7497": "northwest",
-      "7499": "east"
-    },
-    "timeto": {
-      "7497": 0.2,
-      "7499": 0.2
-    },
-    "tags": [
-      "red trafel mushroom",
-      "black hook mushroom",
-      "white hook mushroom",
-      "soft white mushroom",
-      "blue trafel mushroom",
-      "withered black mushroom",
-      "cave moss",
-      "murdroot",
-      "ironfern root",
-      "bolmara lichen",
-      "meta:forage-sensed",
-      "wingstem root",
-      "meta:forage-sensed:day:2023-02"
-    ],
-    "uid": [
-      46056
-    ],
-    "image": "wl-catacombs-1264234799.png",
-    "image_coords": [
-      741,
-      995,
-      751,
-      1005
-    ]
-  }
+  "id": 7498,
+  "title": [
+    "[Catacombs, Tunnel]"
+  ],
+  "description": [
+    "The trickle of water running along the floor disappears into a hole too small to wiggle through, however the tunnel itself continues onward.  As you look ahead, you see it twists in a new direction, but you cannot find an end to the long passage."
+  ],
+  "paths": [
+    "Obvious exits: east, northwest"
+  ],
+  "location": "the catacombs",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "7497": "northwest",
+    "7499": "east"
+  },
+  "timeto": {
+    "7497": 0.2,
+    "7499": 0.2
+  },
+  "image": "wl-catacombs-1264234799.png",
+  "image_coords": [
+    741,
+    995,
+    751,
+    1005
+  ],
+  "tags": [
+    "black hook mushroom",
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "cave moss",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "murdroot",
+    "red trafel mushroom",
+    "soft white mushroom",
+    "white hook mushroom",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    46056
+  ]
 }

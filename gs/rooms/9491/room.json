@@ -1,42 +1,39 @@
 {
-  "checksum": "37befd2985dc0de5672245737afb2d4a",
-  "room": {
-    "id": 9491,
-    "title": [
-      "[J.M. and Descendants, Werstel]"
-    ],
-    "description": [
-      "A long counter extends from the north wall nearly to the south wall, splitting the room neatly in half.  Two large stone pots, one on either side of the counter, house luminescent toadstools, their glowing caps providing ample light by which to conduct trade.  Behind the counter a smiling dwarf goes about the business of opening boxes, creating lockpicks, and cheerfully helping customers.  A metal work table abuts the west wall, behind the counter, and a sign resides on the counter."
-    ],
-    "paths": [
-      "Obvious exits: south"
-    ],
-    "location": "Zul Logoth",
-    "wayto": {
-      "9490": "south",
-      "30712": "/rooms/9491/wayto/stringproc-30712.rb"
-    },
-    "timeto": {
-      "9490": 0.2,
-      "30712": "/rooms/9491/timeto/stringproc-30712.rb"
-    },
-    "tags": [
-      "locksmith",
-      "no forageables",
-      "meta:forage-sensed",
-      "urchin-access",
-      "urchin guide locksmith",
-      "locksmith shop"
-    ],
-    "uid": [
-      13010017
-    ],
-    "image": "en-zul_logoth-1639816187.png",
-    "image_coords": [
-      766,
-      585,
-      776,
-      595
-    ]
-  }
+  "id": 9491,
+  "title": [
+    "[J.M. and Descendants, Werstel]"
+  ],
+  "description": [
+    "A long counter extends from the north wall nearly to the south wall, splitting the room neatly in half.  Two large stone pots, one on either side of the counter, house luminescent toadstools, their glowing caps providing ample light by which to conduct trade.  Behind the counter a smiling dwarf goes about the business of opening boxes, creating lockpicks, and cheerfully helping customers.  A metal work table abuts the west wall, behind the counter, and a sign resides on the counter."
+  ],
+  "paths": [
+    "Obvious exits: south"
+  ],
+  "location": "Zul Logoth",
+  "wayto": {
+    "9490": "south",
+    "30712": "/rooms/9491/wayto/stringproc-30712.rb"
+  },
+  "timeto": {
+    "9490": 0.2,
+    "30712": "/rooms/9491/timeto/stringproc-30712.rb"
+  },
+  "image": "en-zul_logoth-1639816187.png",
+  "image_coords": [
+    766,
+    585,
+    776,
+    595
+  ],
+  "tags": [
+    "locksmith",
+    "locksmith shop",
+    "meta:forage-sensed",
+    "no forageables",
+    "urchin guide locksmith",
+    "urchin-access"
+  ],
+  "uid": [
+    13010017
+  ]
 }

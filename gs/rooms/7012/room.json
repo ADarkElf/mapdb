@@ -1,40 +1,37 @@
 {
-  "checksum": "ce4e1486736ac5ba7a98c09d7e8d167b",
-  "room": {
-    "id": 7012,
-    "title": [
-      "[Castle Darkstone, Parapet]"
-    ],
-    "description": [
-      "A breach in the outer curtain wall has collapsed the parapet to the west of here, preventing you from crossing it.  This section looks rather unsturdy too, as great cracks have formed between the stones of the walkway."
-    ],
-    "paths": [
-      "Obvious paths: east"
-    ],
-    "location": "Darkstone Castle",
-    "climate": "cold, dry",
-    "terrain": "hard, flat",
-    "wayto": {
-      "7011": "east"
-    },
-    "timeto": {
-      "7011": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09",
-      "no forageables",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      45162
-    ],
-    "image": "wl-darkstone-1717380773.png",
-    "image_coords": [
-      693,
-      322,
-      703,
-      332
-    ]
-  }
+  "id": 7012,
+  "title": [
+    "[Castle Darkstone, Parapet]"
+  ],
+  "description": [
+    "A breach in the outer curtain wall has collapsed the parapet to the west of here, preventing you from crossing it.  This section looks rather unsturdy too, as great cracks have formed between the stones of the walkway."
+  ],
+  "paths": [
+    "Obvious paths: east"
+  ],
+  "location": "Darkstone Castle",
+  "climate": "cold, dry",
+  "terrain": "hard, flat",
+  "wayto": {
+    "7011": "east"
+  },
+  "timeto": {
+    "7011": 0.2
+  },
+  "image": "wl-darkstone-1717380773.png",
+  "image_coords": [
+    693,
+    322,
+    703,
+    332
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    45162
+  ]
 }

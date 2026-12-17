@@ -1,36 +1,33 @@
 {
-  "checksum": "f8d89934e4b4a8aa39a5a311fcedf43b",
-  "room": {
-    "id": 18744,
-    "title": [
-      "[Sorcerer Guild, Winding Passage]"
-    ],
-    "description": [
-      "The old riverbed widens here, and as the room widens, so too does the sandstone ceiling lower until the dry channel becomes far too short for anyone to follow its southward course.  A streak of milky quartz cuts through the pale orange stone, its pale whiteness glowing dimly with an unnatural light."
-    ],
-    "paths": [
-      "Obvious exits: northwest"
-    ],
-    "location": "Ta'Vaalor",
-    "wayto": {
-      "18734": "northwest",
-      "18745": "go opening",
-      "19032": "/rooms/18744/wayto/stringproc-19032.rb"
-    },
-    "timeto": {
-      "18734": 0.2,
-      "18745": 0.2,
-      "19032": 5.5
-    },
-    "uid": [
-      667007
-    ],
-    "image": "en-ta_vaalor-sorcerer_guild-1405076623.png",
-    "image_coords": [
-      766,
-      608,
-      804,
-      645
-    ]
-  }
+  "id": 18744,
+  "title": [
+    "[Sorcerer Guild, Winding Passage]"
+  ],
+  "description": [
+    "The old riverbed widens here, and as the room widens, so too does the sandstone ceiling lower until the dry channel becomes far too short for anyone to follow its southward course.  A streak of milky quartz cuts through the pale orange stone, its pale whiteness glowing dimly with an unnatural light."
+  ],
+  "paths": [
+    "Obvious exits: northwest"
+  ],
+  "location": "Ta'Vaalor",
+  "wayto": {
+    "18734": "northwest",
+    "18745": "go opening",
+    "19032": "/rooms/18744/wayto/stringproc-19032.rb"
+  },
+  "timeto": {
+    "18734": 0.2,
+    "18745": 0.2,
+    "19032": 5.5
+  },
+  "image": "en-ta_vaalor-sorcerer_guild-1405076623.png",
+  "image_coords": [
+    766,
+    608,
+    804,
+    645
+  ],
+  "uid": [
+    667007
+  ]
 }

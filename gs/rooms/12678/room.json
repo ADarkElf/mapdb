@@ -1,41 +1,38 @@
 {
-  "checksum": "65e0f5da60590542767d0c0996d9d0b2",
-  "room": {
-    "id": 12678,
-    "title": [
-      "[Ruined Temple, Second Floor]"
-    ],
-    "description": [
-      "A pair of bronze fire bowls rests near the base of the wall, one toppled and both beyond repair.  Streams of water form puddles that flow silently down to the depths below."
-    ],
-    "paths": [
-      "Obvious exits: north, east"
-    ],
-    "location": "the Ruined Temple",
-    "wayto": {
-      "12677": "go staircase",
-      "12679": "north",
-      "12688": "east"
-    },
-    "timeto": {
-      "12677": 0.2,
-      "12679": 0.2,
-      "12688": 0.2
-    },
-    "tags": [
-      "fire lily",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2026-01"
-    ],
-    "uid": [
-      3031045
-    ],
-    "image": "ti-nelemar-1262373036.png",
-    "image_coords": [
-      743,
-      776,
-      779,
-      812
-    ]
-  }
+  "id": 12678,
+  "title": [
+    "[Ruined Temple, Second Floor]"
+  ],
+  "description": [
+    "A pair of bronze fire bowls rests near the base of the wall, one toppled and both beyond repair.  Streams of water form puddles that flow silently down to the depths below."
+  ],
+  "paths": [
+    "Obvious exits: north, east"
+  ],
+  "location": "the Ruined Temple",
+  "wayto": {
+    "12677": "go staircase",
+    "12679": "north",
+    "12688": "east"
+  },
+  "timeto": {
+    "12677": 0.2,
+    "12679": 0.2,
+    "12688": 0.2
+  },
+  "image": "ti-nelemar-1262373036.png",
+  "image_coords": [
+    743,
+    776,
+    779,
+    812
+  ],
+  "tags": [
+    "fire lily",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2026-01"
+  ],
+  "uid": [
+    3031045
+  ]
 }

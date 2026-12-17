@@ -1,42 +1,39 @@
 {
-  "checksum": "d7b1023b29109631056514b6d45c4df7",
-  "room": {
-    "id": 6978,
-    "title": [
-      "[Cavern]"
-    ],
-    "description": [
-      "This passageway slopes downward slightly as it curves gently to the southeast.  A small stream flows across the cavern here, out one wall and on down a hole in the floor, near the other.  Although the stream is quite small, ominous stains on the wall left by the water in past floods reach almost to the top of the arched ceiling."
-    ],
-    "paths": [
-      "Obvious exits: southeast, west"
-    ],
-    "location": "Darkstone Castle",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "6977": "west",
-      "6979": "southeast"
-    },
-    "timeto": {
-      "6977": 0.2,
-      "6979": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09",
-      "no forageables",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      43023
-    ],
-    "image": "wl-darkstone-1717380773.png",
-    "image_coords": [
-      123,
-      595,
-      133,
-      605
-    ]
-  }
+  "id": 6978,
+  "title": [
+    "[Cavern]"
+  ],
+  "description": [
+    "This passageway slopes downward slightly as it curves gently to the southeast.  A small stream flows across the cavern here, out one wall and on down a hole in the floor, near the other.  Although the stream is quite small, ominous stains on the wall left by the water in past floods reach almost to the top of the arched ceiling."
+  ],
+  "paths": [
+    "Obvious exits: southeast, west"
+  ],
+  "location": "Darkstone Castle",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "6977": "west",
+    "6979": "southeast"
+  },
+  "timeto": {
+    "6977": 0.2,
+    "6979": 0.2
+  },
+  "image": "wl-darkstone-1717380773.png",
+  "image_coords": [
+    123,
+    595,
+    133,
+    605
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    43023
+  ]
 }

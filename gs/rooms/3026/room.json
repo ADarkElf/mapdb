@@ -1,38 +1,35 @@
 {
-  "checksum": "a5b9e39dc533405a2fefcb66b86849de",
-  "room": {
-    "id": 3026,
-    "title": [
-      "[Arctic Tundra, Under Altar]"
-    ],
-    "description": [
-      "Several lanterns light the corners of this tiny room.  Warm fur throws cover the floor, providing a sense of comfort.  Nestled in one corner is a tiny trapdoor."
-    ],
-    "paths": [
-      "Obvious exits: none",
-      "Obvious exits: out"
-    ],
-    "location": "the High Plains",
-    "wayto": {
-      "3015": "go trap"
-    },
-    "timeto": {
-      "3015": 0.2
-    },
-    "tags": [
-      "snow spectre",
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4129111
-    ],
-    "image": "imt-east_west_north_gates-1668398077.png",
-    "image_coords": [
-      451,
-      873,
-      461,
-      883
-    ]
-  }
+  "id": 3026,
+  "title": [
+    "[Arctic Tundra, Under Altar]"
+  ],
+  "description": [
+    "Several lanterns light the corners of this tiny room.  Warm fur throws cover the floor, providing a sense of comfort.  Nestled in one corner is a tiny trapdoor."
+  ],
+  "paths": [
+    "Obvious exits: none",
+    "Obvious exits: out"
+  ],
+  "location": "the High Plains",
+  "wayto": {
+    "3015": "go trap"
+  },
+  "timeto": {
+    "3015": 0.2
+  },
+  "image": "imt-east_west_north_gates-1668398077.png",
+  "image_coords": [
+    451,
+    873,
+    461,
+    883
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables",
+    "snow spectre"
+  ],
+  "uid": [
+    4129111
+  ]
 }

@@ -1,58 +1,55 @@
 {
-  "checksum": "de5892d8d9a2433aa28bbfe57a6e64b3",
-  "room": {
-    "id": 1238,
-    "title": [
-      "[Vipershroud, Brackish Stream]"
-    ],
-    "description": [
-      "The stream continues its slow progress, meandering around towering firs and creeping under razor-sharp brambles while encouraging the swarms of voracious insects.  The conditions are intensified by the smothering humidity and lack of light.  One might be able to fend off the insects if one could only see them.  A lone boot, the top and a few laces visible, protrudes up through the mud.",
-      "The stream continues its slow progress, meandering around towering firs and creeping under razor-sharp brambles while encouraging the swarms of voracious insects.  The conditions are intensified by the smothering humidity and lack of sunlight.  One might be able to fend off the insects if one could only see them.  A lone boot, the top and a few laces visible, protrudes up through the mud."
-    ],
-    "paths": [
-      "Obvious paths: northeast, south"
-    ],
-    "location": "the Vipershroud",
-    "climate": "freshwater",
-    "terrain": "muddy wetlands",
-    "wayto": {
-      "1237": "/rooms/1238/wayto/stringproc-1237.rb",
-      "1239": "/rooms/1238/wayto/stringproc-1239.rb"
-    },
-    "timeto": {
-      "1237": 5,
-      "1239": 5
-    },
-    "tags": [
-      "water chestnut",
-      "aloeas stem",
-      "wild gooseberry",
-      "stalk of cattail",
-      "reeds",
-      "white water lily",
-      "yellow water lily",
-      "blue water lily",
-      "blue whortleberry",
-      "murdroot",
-      "wavepetal blossom",
-      "sunburst blossom",
-      "bolmara lichen",
-      "wingstem root",
-      "meta:forage-sensed",
-      "strand of seaweed",
-      "bur-clover root",
-      "meta:forage-sensed:night:2023-02",
-      "meta:forage-sensed:day:2023-02"
-    ],
-    "uid": [
-      2190031
-    ],
-    "image": "en-trail-1264234799.png",
-    "image_coords": [
-      170,
-      615,
-      180,
-      625
-    ]
-  }
+  "id": 1238,
+  "title": [
+    "[Vipershroud, Brackish Stream]"
+  ],
+  "description": [
+    "The stream continues its slow progress, meandering around towering firs and creeping under razor-sharp brambles while encouraging the swarms of voracious insects.  The conditions are intensified by the smothering humidity and lack of light.  One might be able to fend off the insects if one could only see them.  A lone boot, the top and a few laces visible, protrudes up through the mud.",
+    "The stream continues its slow progress, meandering around towering firs and creeping under razor-sharp brambles while encouraging the swarms of voracious insects.  The conditions are intensified by the smothering humidity and lack of sunlight.  One might be able to fend off the insects if one could only see them.  A lone boot, the top and a few laces visible, protrudes up through the mud."
+  ],
+  "paths": [
+    "Obvious paths: northeast, south"
+  ],
+  "location": "the Vipershroud",
+  "climate": "freshwater",
+  "terrain": "muddy wetlands",
+  "wayto": {
+    "1237": "/rooms/1238/wayto/stringproc-1237.rb",
+    "1239": "/rooms/1238/wayto/stringproc-1239.rb"
+  },
+  "timeto": {
+    "1237": 5,
+    "1239": 5
+  },
+  "image": "en-trail-1264234799.png",
+  "image_coords": [
+    170,
+    615,
+    180,
+    625
+  ],
+  "tags": [
+    "aloeas stem",
+    "blue water lily",
+    "blue whortleberry",
+    "bolmara lichen",
+    "bur-clover root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "meta:forage-sensed:night:2023-02",
+    "murdroot",
+    "reeds",
+    "stalk of cattail",
+    "strand of seaweed",
+    "sunburst blossom",
+    "water chestnut",
+    "wavepetal blossom",
+    "white water lily",
+    "wild gooseberry",
+    "wingstem root",
+    "yellow water lily"
+  ],
+  "uid": [
+    2190031
+  ]
 }

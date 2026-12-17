@@ -1,41 +1,38 @@
 {
-  "checksum": "7bfeb213849a64911f6899dde4156812",
-  "room": {
-    "id": 8189,
-    "title": [
-      "[Ridge Line]"
-    ],
-    "description": [
-      "You enter a realm so splendid and bewitching that you are left speechless.  Later, when asked to describe what you saw, you are unable to do more than open your mouth and gawk at the memories."
-    ],
-    "paths": [
-      "Obvious paths: southeast, west"
-    ],
-    "location": "the old Mine Road",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "8188": "west",
-      "8190": "southeast"
-    },
-    "timeto": {
-      "8188": 0.2,
-      "8190": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      20023
-    ],
-    "image": "wl-mineroad-1264234799.png",
-    "image_coords": [
-      422,
-      564,
-      432,
-      574
-    ]
-  }
+  "id": 8189,
+  "title": [
+    "[Ridge Line]"
+  ],
+  "description": [
+    "You enter a realm so splendid and bewitching that you are left speechless.  Later, when asked to describe what you saw, you are unable to do more than open your mouth and gawk at the memories."
+  ],
+  "paths": [
+    "Obvious paths: southeast, west"
+  ],
+  "location": "the old Mine Road",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "8188": "west",
+    "8190": "southeast"
+  },
+  "timeto": {
+    "8188": 0.2,
+    "8190": 0.2
+  },
+  "image": "wl-mineroad-1264234799.png",
+  "image_coords": [
+    422,
+    564,
+    432,
+    574
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    20023
+  ]
 }

@@ -1,42 +1,39 @@
 {
-  "checksum": "e822eda9c1c483eabd5e85e13d8b1b03",
-  "room": {
-    "id": 5307,
-    "title": [
-      "[Deep Woods, Ruined Temple]"
-    ],
-    "description": [
-      "A grey marble altar sits against the wall, oddly preserved amid the other destruction in this place of worship.  An immense golden topaz sits in the center of the dais, broken only by a piece of onyx running down the center like the pupil in the eye of a cat.  Atop the altar is a huge book, pages yellowed but writing still legible even after all this time."
-    ],
-    "paths": [
-      "Obvious exits: southeast, west"
-    ],
-    "location": "the deep woods",
-    "wayto": {
-      "5306": "west",
-      "5308": "southeast"
-    },
-    "timeto": {
-      "5306": 0.2,
-      "5308": 0.2
-    },
-    "tags": [
-      "vesperti",
-      "no-magic",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09",
-      "meta:nomagic"
-    ],
-    "uid": [
-      4007028
-    ],
-    "image": "vo-foggy_valley-1264234799.png",
-    "image_coords": [
-      1233,
-      197,
-      1243,
-      207
-    ]
-  }
+  "id": 5307,
+  "title": [
+    "[Deep Woods, Ruined Temple]"
+  ],
+  "description": [
+    "A grey marble altar sits against the wall, oddly preserved amid the other destruction in this place of worship.  An immense golden topaz sits in the center of the dais, broken only by a piece of onyx running down the center like the pupil in the eye of a cat.  Atop the altar is a huge book, pages yellowed but writing still legible even after all this time."
+  ],
+  "paths": [
+    "Obvious exits: southeast, west"
+  ],
+  "location": "the deep woods",
+  "wayto": {
+    "5306": "west",
+    "5308": "southeast"
+  },
+  "timeto": {
+    "5306": 0.2,
+    "5308": 0.2
+  },
+  "image": "vo-foggy_valley-1264234799.png",
+  "image_coords": [
+    1233,
+    197,
+    1243,
+    207
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "meta:nomagic",
+    "no forageables",
+    "no-magic",
+    "vesperti"
+  ],
+  "uid": [
+    4007028
+  ]
 }

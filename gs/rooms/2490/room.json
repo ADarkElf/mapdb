@@ -1,46 +1,43 @@
 {
-  "checksum": "65a1fd74f8f97cf3e4f8b4b6c5e5ba5d",
-  "room": {
-    "id": 2490,
-    "title": [
-      "[Icemule Trace, Exterior]"
-    ],
-    "description": [
-      "Rising above the pathway which skirts the town are the blades of a windmill, which forms the southwestern corner of the town's wall.  The dark wood of the blades, as they turn to catch the wind, provides a sharp contrast to the light grey stone of the wall.",
-      "Rising above the pathway which skirts the town are the blades of a windmill, which forms the southwestern corner of the town's wall.  The dark wood of the blades, as they turn to catch the wind, provides a sharp contrast to the light grey stone of the wall.  A snow-covered path is completely blocked by a large stone barrier.",
-      "Rising above the pathway which skirts the town are the blades of a windmill, which forms the southwestern corner of the town's wall.  The dark wood of the blades, as they turn to catch the wind, provides a sharp contrast to the light grey stone of the wall.  Nearby, a snow-covered path leads toward a rustic hall, which looms above an icy courtyard."
-    ],
-    "paths": [
-      "Obvious paths: north, southeast, south"
-    ],
-    "location": "the southern snowfields",
-    "climate": "snowy, arctic",
-    "terrain": "hard, flat",
-    "wayto": {
-      "2489": "southeast",
-      "2491": "south",
-      "3218": "north",
-      "20748": "go path"
-    },
-    "timeto": {
-      "2489": 0.2,
-      "2491": 0.2,
-      "3218": 0.2,
-      "20748": "/rooms/2490/timeto/stringproc-20748.rb"
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4128004
-    ],
-    "image": "imt-south_gate-1647231707.png",
-    "image_coords": [
-      344,
-      574,
-      354,
-      584
-    ]
-  }
+  "id": 2490,
+  "title": [
+    "[Icemule Trace, Exterior]"
+  ],
+  "description": [
+    "Rising above the pathway which skirts the town are the blades of a windmill, which forms the southwestern corner of the town's wall.  The dark wood of the blades, as they turn to catch the wind, provides a sharp contrast to the light grey stone of the wall.",
+    "Rising above the pathway which skirts the town are the blades of a windmill, which forms the southwestern corner of the town's wall.  The dark wood of the blades, as they turn to catch the wind, provides a sharp contrast to the light grey stone of the wall.  A snow-covered path is completely blocked by a large stone barrier.",
+    "Rising above the pathway which skirts the town are the blades of a windmill, which forms the southwestern corner of the town's wall.  The dark wood of the blades, as they turn to catch the wind, provides a sharp contrast to the light grey stone of the wall.  Nearby, a snow-covered path leads toward a rustic hall, which looms above an icy courtyard."
+  ],
+  "paths": [
+    "Obvious paths: north, southeast, south"
+  ],
+  "location": "the southern snowfields",
+  "climate": "snowy, arctic",
+  "terrain": "hard, flat",
+  "wayto": {
+    "2489": "southeast",
+    "2491": "south",
+    "3218": "north",
+    "20748": "go path"
+  },
+  "timeto": {
+    "2489": 0.2,
+    "2491": 0.2,
+    "3218": 0.2,
+    "20748": "/rooms/2490/timeto/stringproc-20748.rb"
+  },
+  "image": "imt-south_gate-1647231707.png",
+  "image_coords": [
+    344,
+    574,
+    354,
+    584
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    4128004
+  ]
 }

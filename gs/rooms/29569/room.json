@@ -1,30 +1,27 @@
 {
-  "checksum": "3622a719ad5b2bdffbf1e88e33706569",
-  "room": {
-    "id": 29569,
-    "title": [
-      "[Annex, Booth]"
-    ],
-    "description": [
-      "You are standing in a secluded alcove facing a wall of small, locked doors.  One of the lockers has been removed for you and placed on a marble counter."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Mist Harbor",
-    "wayto": {
-      "28224": "go curtain"
-    },
-    "timeto": {
-      "28224": 0.2
-    },
-    "tags": [
-      "peer curtain =~ /^\\[Annex, House Sylvanfair Lobby\\]$/",
-      "meta:locker",
-      "meta:che:sylvanfair:locker"
-    ],
-    "uid": [
-      3215124
-    ]
-  }
+  "id": 29569,
+  "title": [
+    "[Annex, Booth]"
+  ],
+  "description": [
+    "You are standing in a secluded alcove facing a wall of small, locked doors.  One of the lockers has been removed for you and placed on a marble counter."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Mist Harbor",
+  "wayto": {
+    "28224": "go curtain"
+  },
+  "timeto": {
+    "28224": 0.2
+  },
+  "tags": [
+    "meta:che:sylvanfair:locker",
+    "meta:locker",
+    "peer curtain =~ /^\\[Annex, House Sylvanfair Lobby\\]$/"
+  ],
+  "uid": [
+    3215124
+  ]
 }

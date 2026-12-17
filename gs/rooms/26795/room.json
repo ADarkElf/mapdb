@@ -1,34 +1,31 @@
 {
-  "checksum": "78de0e2a5b36d27a99cf10f6ac88d639",
-  "room": {
-    "id": 26795,
-    "title": [
-      "[Artificer Tower]"
-    ],
-    "description": [
-      "Steps mark the middle of the chamber, spiraling both upwards to a higher floor and downwards into darkness.  The round room itself is walled in stone, its floors covered in layered sapphire carpets and its entirety lit by glass globes suspended from filamentous silver chains.  An arched door leads outwards."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Ta'Illistim",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "616": "go arched door",
-      "26796": "go staircase"
-    },
-    "timeto": {
-      "616": 0.2,
-      "26796": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      13204010
-    ]
-  }
+  "id": 26795,
+  "title": [
+    "[Artificer Tower]"
+  ],
+  "description": [
+    "Steps mark the middle of the chamber, spiraling both upwards to a higher floor and downwards into darkness.  The round room itself is walled in stone, its floors covered in layered sapphire carpets and its entirety lit by glass globes suspended from filamentous silver chains.  An arched door leads outwards."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Ta'Illistim",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "616": "go arched door",
+    "26796": "go staircase"
+  },
+  "timeto": {
+    "616": 0.2,
+    "26796": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    13204010
+  ]
 }

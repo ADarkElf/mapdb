@@ -1,38 +1,35 @@
 {
-  "checksum": "0dfbf6807f8914974377de87ea07b0d0",
-  "room": {
-    "id": 11309,
-    "title": [
-      "[Alchemist, Secret Hall]"
-    ],
-    "description": [
-      "Coal dust and dirt smudge the grey stone tiles underfoot.  Only one torch still gutters among the empty sconces, and the shadows leap and dance in counterpoint to the movement of the sputtering orange flame.  A quiet but constant dripping sound echoes down the corridor."
-    ],
-    "paths": [
-      "Obvious exits: east, northwest"
-    ],
-    "location": "the Citadel",
-    "wayto": {
-      "11304": "east",
-      "11310": "northwest"
-    },
-    "timeto": {
-      "11304": 0.2,
-      "11310": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      377122
-    ],
-    "image": "rr-citadel-1717856937.png",
-    "image_coords": [
-      792,
-      1030,
-      802,
-      1040
-    ]
-  }
+  "id": 11309,
+  "title": [
+    "[Alchemist, Secret Hall]"
+  ],
+  "description": [
+    "Coal dust and dirt smudge the grey stone tiles underfoot.  Only one torch still gutters among the empty sconces, and the shadows leap and dance in counterpoint to the movement of the sputtering orange flame.  A quiet but constant dripping sound echoes down the corridor."
+  ],
+  "paths": [
+    "Obvious exits: east, northwest"
+  ],
+  "location": "the Citadel",
+  "wayto": {
+    "11304": "east",
+    "11310": "northwest"
+  },
+  "timeto": {
+    "11304": 0.2,
+    "11310": 0.2
+  },
+  "image": "rr-citadel-1717856937.png",
+  "image_coords": [
+    792,
+    1030,
+    802,
+    1040
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    377122
+  ]
 }

@@ -1,41 +1,38 @@
 {
-  "checksum": "78efd30c85f44ebd1ced71173b4b0f33",
-  "room": {
-    "id": 3957,
-    "title": [
-      "[Abandoned Sewer]"
-    ],
-    "description": [
-      "Large blobs of some sort of slime occasionally drip from the ceiling here.  They collect on the floor, making the footing a bit more treacherous than normal.  Keeping one eye on the descending blobs, and one eye on your path, you gingerly pick your way through."
-    ],
-    "paths": [
-      "Obvious exits: northeast, southwest"
-    ],
-    "location": "the catacombs",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "3956": "southwest",
-      "3958": "northeast"
-    },
-    "timeto": {
-      "3956": 0.2,
-      "3958": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2023-01"
-    ],
-    "uid": [
-      2134102
-    ],
-    "image": "wl-catacombs-1264234799.png",
-    "image_coords": [
-      665,
-      410,
-      674,
-      419
-    ]
-  }
+  "id": 3957,
+  "title": [
+    "[Abandoned Sewer]"
+  ],
+  "description": [
+    "Large blobs of some sort of slime occasionally drip from the ceiling here.  They collect on the floor, making the footing a bit more treacherous than normal.  Keeping one eye on the descending blobs, and one eye on your path, you gingerly pick your way through."
+  ],
+  "paths": [
+    "Obvious exits: northeast, southwest"
+  ],
+  "location": "the catacombs",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "3956": "southwest",
+    "3958": "northeast"
+  },
+  "timeto": {
+    "3956": 0.2,
+    "3958": 0.2
+  },
+  "image": "wl-catacombs-1264234799.png",
+  "image_coords": [
+    665,
+    410,
+    674,
+    419
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    2134102
+  ]
 }

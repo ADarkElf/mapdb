@@ -1,34 +1,31 @@
 {
-  "checksum": "56f819fd473cc9f9890dc8833f97634d",
-  "room": {
-    "id": 21962,
-    "title": [
-      "[Talador Mines, Old Tunnel]"
-    ],
-    "description": [
-      "The walls of the tunnel are swarming with slimy, glowing white maggots that crawl along like a cascade of bright opals.  Amidst the darkness of the passage, thick cobwebs hang from the uneven ceiling."
-    ],
-    "paths": [
-      "Obvious exits: east, west"
-    ],
-    "location": "Talador",
-    "wayto": {
-      "22007": "/rooms/21962/wayto/stringproc-22007.rb",
-      "22010": "/rooms/21962/wayto/stringproc-22010.rb"
-    },
-    "timeto": {
-      "22007": 0.2,
-      "22010": 0.2
-    },
-    "tags": [
-      "peer east =~ /^Obvious exits: south, west/"
-    ],
-    "image": "wl-talador-east-1392305660.png",
-    "image_coords": [
-      867,
-      427,
-      880,
-      440
-    ]
-  }
+  "id": 21962,
+  "title": [
+    "[Talador Mines, Old Tunnel]"
+  ],
+  "description": [
+    "The walls of the tunnel are swarming with slimy, glowing white maggots that crawl along like a cascade of bright opals.  Amidst the darkness of the passage, thick cobwebs hang from the uneven ceiling."
+  ],
+  "paths": [
+    "Obvious exits: east, west"
+  ],
+  "location": "Talador",
+  "wayto": {
+    "22007": "/rooms/21962/wayto/stringproc-22007.rb",
+    "22010": "/rooms/21962/wayto/stringproc-22010.rb"
+  },
+  "timeto": {
+    "22007": 0.2,
+    "22010": 0.2
+  },
+  "image": "wl-talador-east-1392305660.png",
+  "image_coords": [
+    867,
+    427,
+    880,
+    440
+  ],
+  "tags": [
+    "peer east =~ /^Obvious exits: south, west/"
+  ]
 }

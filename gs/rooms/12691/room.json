@@ -1,40 +1,37 @@
 {
-  "checksum": "9fabcc71546b04c7de6d3e6bfddbc5e8",
-  "room": {
-    "id": 12691,
-    "title": [
-      "[Ruined Temple, Second Floor]"
-    ],
-    "description": [
-      "Aside from the water that has flooded the area, the room is plain.  A single iron sconce remains attached to the wall, and the remains of another rests below the surface of the water."
-    ],
-    "paths": [
-      "Obvious exits: northeast, east"
-    ],
-    "location": "the Ruined Temple",
-    "wayto": {
-      "12682": "go door",
-      "12692": "east",
-      "12693": "northeast"
-    },
-    "timeto": {
-      "12682": 0.2,
-      "12692": 0.2,
-      "12693": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:splashy"
-    ],
-    "uid": [
-      3031053
-    ],
-    "image": "ti-nelemar-1262373036.png",
-    "image_coords": [
-      1030,
-      573,
-      1066,
-      609
-    ]
-  }
+  "id": 12691,
+  "title": [
+    "[Ruined Temple, Second Floor]"
+  ],
+  "description": [
+    "Aside from the water that has flooded the area, the room is plain.  A single iron sconce remains attached to the wall, and the remains of another rests below the surface of the water."
+  ],
+  "paths": [
+    "Obvious exits: northeast, east"
+  ],
+  "location": "the Ruined Temple",
+  "wayto": {
+    "12682": "go door",
+    "12692": "east",
+    "12693": "northeast"
+  },
+  "timeto": {
+    "12682": 0.2,
+    "12692": 0.2,
+    "12693": 0.2
+  },
+  "image": "ti-nelemar-1262373036.png",
+  "image_coords": [
+    1030,
+    573,
+    1066,
+    609
+  ],
+  "tags": [
+    "meta:splashy",
+    "no forageables"
+  ],
+  "uid": [
+    3031053
+  ]
 }

@@ -1,43 +1,40 @@
 {
-  "checksum": "7492c42dcd14e09899dd8d6fd6dce500",
-  "room": {
-    "id": 28765,
-    "title": [
-      "[Vardar Hollow, Courtyard]"
-    ],
-    "description": [
-      "Ice sculptures depicting rampant mules guard the entrance of the courtyard, shaded by old maples with snow-heavy branches.   Across from an expansive pine-framed lodge, a genteel resort is framed by the forest beyond, its roof of blue slate aglisten with rime and graupel in the starlight.  At the center of the yard, a white marble statue of a halfling woman in a heroic pose dominates a cylindrical plinth of polished obsidian.  The contrast between the colors is striking."
-    ],
-    "paths": [
-      "Obvious paths: northwest"
-    ],
-    "location": "Icemule Trace",
-    "climate": "snowy, arctic",
-    "terrain": "hard, flat",
-    "wayto": {
-      "28764": "northwest",
-      "28766": "go resort",
-      "28771": "go lodge"
-    },
-    "timeto": {
-      "28764": 0.2,
-      "28766": 0.2,
-      "28771": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2023-01"
-    ],
-    "uid": [
-      3213102
-    ],
-    "image": "imt-Vardar_Hollow_Map-51200827a.png",
-    "image_coords": [
-      332,
-      1056,
-      399,
-      1119
-    ]
-  }
+  "id": 28765,
+  "title": [
+    "[Vardar Hollow, Courtyard]"
+  ],
+  "description": [
+    "Ice sculptures depicting rampant mules guard the entrance of the courtyard, shaded by old maples with snow-heavy branches.   Across from an expansive pine-framed lodge, a genteel resort is framed by the forest beyond, its roof of blue slate aglisten with rime and graupel in the starlight.  At the center of the yard, a white marble statue of a halfling woman in a heroic pose dominates a cylindrical plinth of polished obsidian.  The contrast between the colors is striking."
+  ],
+  "paths": [
+    "Obvious paths: northwest"
+  ],
+  "location": "Icemule Trace",
+  "climate": "snowy, arctic",
+  "terrain": "hard, flat",
+  "wayto": {
+    "28764": "northwest",
+    "28766": "go resort",
+    "28771": "go lodge"
+  },
+  "timeto": {
+    "28764": 0.2,
+    "28766": 0.2,
+    "28771": 0.2
+  },
+  "image": "imt-Vardar_Hollow_Map-51200827a.png",
+  "image_coords": [
+    332,
+    1056,
+    399,
+    1119
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    3213102
+  ]
 }

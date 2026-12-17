@@ -1,43 +1,40 @@
 {
-  "checksum": "3ef912331f0c6c2dcae193a81b4c2194",
-  "room": {
-    "id": 32422,
-    "title": [
-      "[Moonsedge, Bridge Approach]"
-    ],
-    "description": [
-      "A vast, deep ravine severs the highlands on which the city sits from the high hills dominated by the castle.  Joining them is a sinuous bridge of pale stone, a masterwork of architecture and stonecraft.  Flecks of mica in the stonework glint sharply in the moonlight, twinkling like stars against the dark silhouette of the bridge.",
-      "A vast, deep ravine severs the highlands on which the city sits from the high hills dominated by the castle.  Joining them is a sinuous bridge of pale stone, a masterwork of architecture and stonecraft.  Flecks of mica in the stonework gleam brightly in the daylight, engulfing the bridge in a nimbus of reflected light."
-    ],
-    "paths": [
-      "Obvious paths: north"
-    ],
-    "location": "Moonsedge",
-    "climate": "cold, dry",
-    "terrain": "hard, flat",
-    "wayto": {
-      "32420": "north",
-      "32423": "go bridge"
-    },
-    "timeto": {
-      "32420": 0.2,
-      "32423": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2023-01",
-      "stalk of bluebells",
-      "meta:forage-sensed:night:2025-11"
-    ],
-    "uid": [
-      4577028
-    ],
-    "image": "moonsedge.png",
-    "image_coords": [
-      382,
-      469,
-      402,
-      487
-    ]
-  }
+  "id": 32422,
+  "title": [
+    "[Moonsedge, Bridge Approach]"
+  ],
+  "description": [
+    "A vast, deep ravine severs the highlands on which the city sits from the high hills dominated by the castle.  Joining them is a sinuous bridge of pale stone, a masterwork of architecture and stonecraft.  Flecks of mica in the stonework glint sharply in the moonlight, twinkling like stars against the dark silhouette of the bridge.",
+    "A vast, deep ravine severs the highlands on which the city sits from the high hills dominated by the castle.  Joining them is a sinuous bridge of pale stone, a masterwork of architecture and stonecraft.  Flecks of mica in the stonework gleam brightly in the daylight, engulfing the bridge in a nimbus of reflected light."
+  ],
+  "paths": [
+    "Obvious paths: north"
+  ],
+  "location": "Moonsedge",
+  "climate": "cold, dry",
+  "terrain": "hard, flat",
+  "wayto": {
+    "32420": "north",
+    "32423": "go bridge"
+  },
+  "timeto": {
+    "32420": 0.2,
+    "32423": 0.2
+  },
+  "image": "moonsedge.png",
+  "image_coords": [
+    382,
+    469,
+    402,
+    487
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "meta:forage-sensed:night:2025-11",
+    "stalk of bluebells"
+  ],
+  "uid": [
+    4577028
+  ]
 }

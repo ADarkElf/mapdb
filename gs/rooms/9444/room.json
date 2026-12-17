@@ -1,38 +1,35 @@
 {
-  "checksum": "ee5c14615957295cfb69f6f346af4b38",
-  "room": {
-    "id": 9444,
-    "title": [
-      "[Zaratek Hall, Corridor]"
-    ],
-    "description": [
-      "Encased within thick panes of imported Terasian glaes, trophies from many an adventurer's journeys sit out on display.  A thick fringed runner in hues of russet and olive leads up to a pair of faux-oak doors.  Fragrant smoke drifts from the open portal, dissipating as it meets the ceiling."
-    ],
-    "paths": [
-      "Obvious exits: east"
-    ],
-    "location": "Zul Logoth",
-    "wayto": {
-      "9442": "east",
-      "16913": "go doors"
-    },
-    "timeto": {
-      "9442": 0.2,
-      "16913": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      13014107
-    ],
-    "image": "adventurers_guild-1485358936.png",
-    "image_coords": [
-      197,
-      2457,
-      262,
-      2520
-    ]
-  }
+  "id": 9444,
+  "title": [
+    "[Zaratek Hall, Corridor]"
+  ],
+  "description": [
+    "Encased within thick panes of imported Terasian glaes, trophies from many an adventurer's journeys sit out on display.  A thick fringed runner in hues of russet and olive leads up to a pair of faux-oak doors.  Fragrant smoke drifts from the open portal, dissipating as it meets the ceiling."
+  ],
+  "paths": [
+    "Obvious exits: east"
+  ],
+  "location": "Zul Logoth",
+  "wayto": {
+    "9442": "east",
+    "16913": "go doors"
+  },
+  "timeto": {
+    "9442": 0.2,
+    "16913": 0.2
+  },
+  "image": "adventurers_guild-1485358936.png",
+  "image_coords": [
+    197,
+    2457,
+    262,
+    2520
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    13014107
+  ]
 }

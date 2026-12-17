@@ -1,46 +1,43 @@
 {
-  "checksum": "dcb96dbeedf6562b4af9370243662743",
-  "room": {
-    "id": 4303,
-    "title": [
-      "[Mine]"
-    ],
-    "description": [
-      "A large boulder blocks the middle of the tunnel here.  In the ceiling above is a jagged hole where it was ripped away from the native stone of the mountain."
-    ],
-    "paths": [
-      "Obvious exits: north, south"
-    ],
-    "location": "the crystal caves",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "4302": "south",
-      "4304": "north"
-    },
-    "timeto": {
-      "4302": 0.2,
-      "4304": 0.2
-    },
-    "tags": [
-      "withered black mushroom",
-      "wolifrew lichen",
-      "cave moss",
-      "murdroot",
-      "ironfern root",
-      "meta:forage-sensed",
-      "wingstem root",
-      "meta:forage-sensed:day:2025-02"
-    ],
-    "uid": [
-      24003
-    ],
-    "image": "wl-mineroad-1264234799.png",
-    "image_coords": [
-      755,
-      629,
-      765,
-      639
-    ]
-  }
+  "id": 4303,
+  "title": [
+    "[Mine]"
+  ],
+  "description": [
+    "A large boulder blocks the middle of the tunnel here.  In the ceiling above is a jagged hole where it was ripped away from the native stone of the mountain."
+  ],
+  "paths": [
+    "Obvious exits: north, south"
+  ],
+  "location": "the crystal caves",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "4302": "south",
+    "4304": "north"
+  },
+  "timeto": {
+    "4302": 0.2,
+    "4304": 0.2
+  },
+  "image": "wl-mineroad-1264234799.png",
+  "image_coords": [
+    755,
+    629,
+    765,
+    639
+  ],
+  "tags": [
+    "cave moss",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "murdroot",
+    "wingstem root",
+    "withered black mushroom",
+    "wolifrew lichen"
+  ],
+  "uid": [
+    24003
+  ]
 }

@@ -1,41 +1,38 @@
 {
-  "checksum": "99dd05d5423b710ae417330692efc8b7",
-  "room": {
-    "id": 3595,
-    "title": [
-      "[Stronghold, South Hall]"
-    ],
-    "description": [
-      "The hallway doglegs to the south, its progress diverted at the foot of a wall covered with a dense covering of carved glyphs.  Dust is banked against this eastern bulwark, swept into deep eddies by the fitful gusts of wind snaking down the corridor.  The gloom is thick, shadows deepened by the hazy, grit-filled atmosphere."
-    ],
-    "paths": [
-      "Obvious exits: south, west"
-    ],
-    "location": "Stone Valley",
-    "wayto": {
-      "3594": "west",
-      "3596": "south",
-      "17746": "/rooms/3595/wayto/stringproc-17746.rb"
-    },
-    "timeto": {
-      "3594": 0.2,
-      "3596": 0.2,
-      "17746": 6
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      4292021
-    ],
-    "image": "wl-stronghold-1264234799.png",
-    "image_coords": [
-      597,
-      524,
-      607,
-      534
-    ]
-  }
+  "id": 3595,
+  "title": [
+    "[Stronghold, South Hall]"
+  ],
+  "description": [
+    "The hallway doglegs to the south, its progress diverted at the foot of a wall covered with a dense covering of carved glyphs.  Dust is banked against this eastern bulwark, swept into deep eddies by the fitful gusts of wind snaking down the corridor.  The gloom is thick, shadows deepened by the hazy, grit-filled atmosphere."
+  ],
+  "paths": [
+    "Obvious exits: south, west"
+  ],
+  "location": "Stone Valley",
+  "wayto": {
+    "3594": "west",
+    "3596": "south",
+    "17746": "/rooms/3595/wayto/stringproc-17746.rb"
+  },
+  "timeto": {
+    "3594": 0.2,
+    "3596": 0.2,
+    "17746": 6
+  },
+  "image": "wl-stronghold-1264234799.png",
+  "image_coords": [
+    597,
+    524,
+    607,
+    534
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    4292021
+  ]
 }

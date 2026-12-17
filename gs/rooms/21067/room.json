@@ -1,44 +1,41 @@
 {
-  "checksum": "5ed30b424645b1e6fe278c7ac8f1a9bd",
-  "room": {
-    "id": 21067,
-    "title": [
-      "[Alhan'aht River, Southern Pass]"
-    ],
-    "description": [
-      "Rocks along the southwestern banks create a barricade that directs the swiftly flowing river into a northerly direction and causes the dark waters to slightly foam as they collide with the smooth protrusions.  The banks rise on either side of the water course and grow less muddy to the east, while the western edge is riddled with heavy vines and rabbit's foot fern."
-    ],
-    "paths": [
-      "Obvious paths: east, northwest"
-    ],
-    "location": "Mist Harbor",
-    "climate": "freshwater",
-    "terrain": "riparian",
-    "wayto": {
-      "21066": "/rooms/21067/wayto/stringproc-21066.rb",
-      "21068": "/rooms/21067/wayto/stringproc-21068.rb"
-    },
-    "timeto": {
-      "21066": 2,
-      "21068": 2
-    },
-    "tags": [
-      "stalk of cattail",
-      "murdroot",
-      "meta:forage-sensed",
-      "wavepetal blossom",
-      "sunburst blossom",
-      "meta:forage-sensed:day:2024-05"
-    ],
-    "uid": [
-      3217005
-    ],
-    "image": "ifw-wilds-1368242816.png",
-    "image_coords": [
-      1420,
-      1841,
-      1440,
-      1859
-    ]
-  }
+  "id": 21067,
+  "title": [
+    "[Alhan'aht River, Southern Pass]"
+  ],
+  "description": [
+    "Rocks along the southwestern banks create a barricade that directs the swiftly flowing river into a northerly direction and causes the dark waters to slightly foam as they collide with the smooth protrusions.  The banks rise on either side of the water course and grow less muddy to the east, while the western edge is riddled with heavy vines and rabbit's foot fern."
+  ],
+  "paths": [
+    "Obvious paths: east, northwest"
+  ],
+  "location": "Mist Harbor",
+  "climate": "freshwater",
+  "terrain": "riparian",
+  "wayto": {
+    "21066": "/rooms/21067/wayto/stringproc-21066.rb",
+    "21068": "/rooms/21067/wayto/stringproc-21068.rb"
+  },
+  "timeto": {
+    "21066": 2,
+    "21068": 2
+  },
+  "image": "ifw-wilds-1368242816.png",
+  "image_coords": [
+    1420,
+    1841,
+    1440,
+    1859
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2024-05",
+    "murdroot",
+    "stalk of cattail",
+    "sunburst blossom",
+    "wavepetal blossom"
+  ],
+  "uid": [
+    3217005
+  ]
 }

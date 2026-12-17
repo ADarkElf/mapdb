@@ -1,162 +1,94 @@
 # Elanthia Online Map Database
 
 [![Release](https://img.shields.io/github/v/release/elanthia-online/mapdb)](https://github.com/elanthia-online/mapdb/releases)
-[![CI](https://img.shields.io/github/actions/workflow/status/elanthia-online/mapdb/pr-validation.yml?branch=main&label=validation)](https://github.com/elanthia-online/mapdb/actions)
-[![NPM](https://img.shields.io/npm/v/@elanthia/mapdb)](https://www.npmjs.com/package/@elanthia/mapdb)
 
-Comprehensive database of game world locations for Elanthia Online, containing detailed room data for the MUD (Multi-User Dungeon) environment.
+Lich's map database for GemStone IV, kept as one directory per room so that map fixes are ordinary
+pull requests. Tooling: [cartographer](https://github.com/elanthia-online/cartographer).
 
-## Overview
-
-This repository contains **35,224+ individual room files** organized by room ID, each providing detailed information about locations in the game world including descriptions, exits, travel times, and metadata.
-
-## Repository Structure
+## Layout
 
 ```
-gs/rooms/{id}/room.json    # Individual room files organized by room ID
-mapdb.json                 # Consolidated database (generated, see releases)
-package.json              # Build configuration
-config/                   # Release automation config
-.github/workflows/        # CI/CD automation
+gs/rooms/<id>/room.json                     one room, in Lich's own format
+gs/rooms/<id>/wayto/stringproc-<to>.rb      the Ruby for a StringProc wayto
+gs/rooms/<id>/timeto/stringproc-<to>.rb     the Ruby for a StringProc timeto
 ```
 
-## Room Data Format
-
-Each room is stored as a JSON file with the following structure:
+`room.json` is exactly what Lich's `Room#to_json` writes, plus a final newline: keys in Lich's order,
+`wayto`/`timeto` sorted by room id, `tags` sorted, empty fields dropped. A StringProc (`";e <code>"`)
+is stored as a reference to its file (room 20498):
 
 ```json
 {
-  "checksum": "hash_for_integrity",
-  "room": {
-    "id": 123,
-    "title": ["Room Title"],
-    "description": ["Detailed room description"],
-    "paths": ["Obvious exits: north, south"],
-    "location": "Area or Zone Name",
-    "climate": "temperate",
-    "terrain": "path",
-    "wayto": { "124": "north", "122": "south" },
-    "timeto": { "124": 0.2, "122": 0.2 },
-    "uid": [13107402],
-    "tags": ["indoor", "shop"],
-    "image": "room123.png",
-    "image_coords": [10, 20, 30, 40]
+  "id": 20498,
+  "title": [
+    "[Arctic Waters]"
+  ],
+  "description": [
+    "Beyond the murkiness of the tempest, the shore of an island comes into view. An electrical storm of red lightning plagues the sky above the isle."
+  ],
+  "paths": [
+    "Obvious paths: south"
+  ],
+  "location": "the Pinefar Trading Post",
+  "wayto": {
+    "20497": "/rooms/20498/wayto/stringproc-20497.rb",
+    "20499": "go shore"
+  },
+  "timeto": {
+    "20497": 2,
+    "20499": 2
   }
 }
 ```
 
-## Getting Started
+The `.rb` file holds the code exactly as Lich runs it. It is never reformatted, so reviewers read
+what players will run.
 
-### Using the Published Data
+## Using the map
 
-Download the latest `mapdb.json` from [GitHub Releases](https://github.com/elanthia-online/mapdb/releases) or install via npm:
+Each [release](https://github.com/elanthia-online/mapdb/releases) has:
 
-```bash
-npm install @elanthia/mapdb
-```
+| Asset | For |
+|---|---|
+| `mapdb-gs.json` | Lich. The whole map in Lich's native format, StringProcs inline; Lich loads it as `data/GSIV/map-<epoch>.json`. |
+| `mapdb.json` + `stringprocs.tar.gz` | Clients that resolve StringProcs themselves (VellumFE). StringProcs are `;e Cartographer.evaluate_script('wayto/room-<from>-to-<to>.rb')` references to files in the tarball. Lich can't load this format. |
 
-### Development Setup
+## Changing the map
 
-```bash
-# Clone the repository
-git clone https://github.com/elanthia-online/mapdb.git
-cd mapdb
+1. Fork, branch, and edit files under `gs/rooms/`.
+2. Keep the files canonical. Check with the cartographer release CI uses (the tag below matches
+   `CARTOGRAPHER_REF` in `.github/workflows/validate.yml`):
 
-# Install dependencies
-bun install
+   ```sh
+   git clone --branch v1.0.0 --depth 1 https://github.com/elanthia-online/cartographer ../cartographer
+   ruby ../cartographer/exe/cartographer check gs
+   ```
 
-# Build consolidated database
-bun run build
+   `check --fix gs` rewrites the rooms it reports in canonical form. **It also deletes any file
+   in a room's directory that the room's `wayto` or `timeto` doesn't refer to**, including a new
+   StringProc you haven't linked from `room.json` yet. Link new StringProcs first, or commit your
+   work so it can be recovered, before running it. Then run `check gs` again.
 
-# Validate the database
-bun run validate
-```
+   Ruby 4.0 or newer; cartographer needs no gems.
+3. Open a pull request with a [Conventional Commits](https://www.conventionalcommits.org/) title,
+   e.g. `fix(rooms): correct wayto for room 12345`.
 
-## Contributing
+Every pull request is validated: the whole tree must be canonical and build into a valid map, and
+for pull requests that change files under `gs/rooms`, the bot posts the results as a comment. The
+rooms you add or edit must be canonical and must pass every check: field types, StringProcs that parse, `wayto` and
+`timeto` listing the same rooms, `wayto` leading to rooms that exist, no `uid` on two rooms.
+Deleting a room fails while another room still leads to it. Only problems your change introduces
+count; older problems in a room you edit don't block you.
 
-### Making Changes
+StringProcs are Ruby that runs on every player's machine, so changes to them need a maintainer's
+review.
 
-1. **Fork and clone** the repository
-2. **Create a feature branch** for your changes
-3. **Modify room files** in `gs/rooms/{id}/room.json`
-4. **Submit a pull request** with descriptive commit messages
+## Releases
 
-### Automated Validation
-
-All pull requests are automatically validated:
-- **Individual file validation** - Each changed room file is validated for structure and data integrity
-- **Full build validation** - Complete database is built and validated to ensure no regressions
-- **Detailed feedback** - Validation results are posted as PR comments with specific error details
-
-### Commit Message Format
-
-Use [Conventional Commits](https://conventionalcommits.org/):
-
-```
-feat: add new room data for Crystal Caverns
-fix: correct wayto directions for room 12345
-docs: update contributing guidelines
-```
-
-## Build System
-
-The repository uses [`@elanthia/cartographer`](https://github.com/elanthia-online/cartographer) for data processing:
-
-- **`bun run build`** - Reconstructs `mapdb.json` from individual room files
-- **`bun run validate`** - Validates the generated database for consistency and correctness
-
-## Automation
-
-### CI/CD Pipeline
-
-- **PR Validation** - Validates room file changes automatically
-- **Semantic PR** - Enforces conventional commit messages
-- **Release Please** - Automated versioning and releases
-- **Asset Generation** - Built `mapdb.json` attached to GitHub releases
-
-### Release Process
-
-Releases are automated using [release-please](https://github.com/googleapis/release-please):
-
-1. **Conventional commits** to main branch trigger release preparation
-2. **Release PR** is created automatically with version bumps and changelog
-3. **When merged** - GitHub release is created with built `mapdb.json` asset
-
-## Data Quality
-
-- **35,224+ rooms** validated and maintained
-- **Checksum verification** ensures data integrity
-- **Automated testing** prevents regressions
-- **Structured validation** using Zod schemas
-- **Consistent formatting** enforced through tooling
-
-## API Reference
-
-### Room Properties
-
-| Property | Type | Description |
-|----------|------|-------------|
-| `id` | `number` | Unique room identifier |
-| `title` | `string[]` | Room title(s), may have variants |
-| `description` | `string[]` | Room description(s), may have day/night variants |
-| `paths` | `string[]` | Available movement options |
-| `location` | `string` | Area or zone name |
-| `climate` | `string` | Environmental climate type |
-| `terrain` | `string` | Ground/terrain type |
-| `wayto` | `object` | Exit mappings (room_id: direction) |
-| `timeto` | `object` | Travel times (room_id: seconds) |
-| `uid` | `number[]` | Backend unique identifiers |
-| `tags` | `string[]` | Categorical tags |
-| `image` | `string` | Associated image filename |
-| `image_coords` | `number[]` | Image coordinate bounds |
+[release-please](https://github.com/googleapis/release-please) opens a release PR from conventional
+commits on `main`. When it merges, the release assets above are built with cartographer and
+attached.
 
 ## License
 
-MIT License - see [LICENSE](LICENSE) for details.
-
-## Links
-
-- **GitHub Repository**: https://github.com/elanthia-online/mapdb
-- **NPM Package**: https://www.npmjs.com/package/@elanthia/mapdb
-- **Cartographer Tool**: https://github.com/elanthia-online/cartographer
-- **Latest Release**: https://github.com/elanthia-online/mapdb/releases/latest
+BSD 3-Clause, the same as lich-5 and cartographer. See [LICENSE](LICENSE).

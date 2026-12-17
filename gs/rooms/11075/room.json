@@ -1,41 +1,38 @@
 {
-  "checksum": "d5a162c91a005c39b42950c48c9b8052",
-  "room": {
-    "id": 11075,
-    "title": [
-      "[Sea Caves]"
-    ],
-    "description": [
-      "The cave here is of uncut stone, and appears to have been a natural cave only recently disturbed.  Moss and lichen grow on the walls and ceiling, and pools of water dot the floor.  The cave slopes upward to the northeast."
-    ],
-    "paths": [
-      "Obvious exits: northeast, south"
-    ],
-    "location": "the Sea Caves",
-    "wayto": {
-      "11074": "south",
-      "11076": "northeast",
-      "32986": "go hewn opening"
-    },
-    "timeto": {
-      "11074": 0.2,
-      "11076": 0.2,
-      "32986": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      26113
-    ],
-    "image": "rr-rivers_rest-1618766733.png",
-    "image_coords": [
-      4447,
-      853,
-      4470,
-      876
-    ]
-  }
+  "id": 11075,
+  "title": [
+    "[Sea Caves]"
+  ],
+  "description": [
+    "The cave here is of uncut stone, and appears to have been a natural cave only recently disturbed.  Moss and lichen grow on the walls and ceiling, and pools of water dot the floor.  The cave slopes upward to the northeast."
+  ],
+  "paths": [
+    "Obvious exits: northeast, south"
+  ],
+  "location": "the Sea Caves",
+  "wayto": {
+    "11074": "south",
+    "11076": "northeast",
+    "32986": "go hewn opening"
+  },
+  "timeto": {
+    "11074": 0.2,
+    "11076": 0.2,
+    "32986": 0.2
+  },
+  "image": "rr-rivers_rest-1618766733.png",
+  "image_coords": [
+    4447,
+    853,
+    4470,
+    876
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    26113
+  ]
 }

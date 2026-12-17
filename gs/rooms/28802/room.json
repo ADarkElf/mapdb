@@ -1,32 +1,29 @@
 {
-  "checksum": "b48a53a21febe23da93c23dca484e79e",
-  "room": {
-    "id": 28802,
-    "title": [
-      "[Talondown Arena, Gate]"
-    ],
-    "description": [
-      "Standing beneath the low-hanging and outstretched talons of a firebird sculpture, the wooden gate leading to the stands is a splintered confection of warped wood and rusted nails.  The deck underfoot is paneled in mismatched blond and dark wood planks."
-    ],
-    "paths": [
-      "Obvious exits: south"
-    ],
-    "location": false,
-    "wayto": {
-      "23281": "south",
-      "25509": "/rooms/28802/wayto/stringproc-25509.rb",
-      "32299": "go wooden gate"
-    },
-    "timeto": {
-      "23281": 0.2,
-      "25509": 0.4,
-      "32299": 0.2
-    },
-    "tags": [
-      "no-auto-map"
-    ],
-    "uid": [
-      4903603
-    ]
-  }
+  "id": 28802,
+  "title": [
+    "[Talondown Arena, Gate]"
+  ],
+  "description": [
+    "Standing beneath the low-hanging and outstretched talons of a firebird sculpture, the wooden gate leading to the stands is a splintered confection of warped wood and rusted nails.  The deck underfoot is paneled in mismatched blond and dark wood planks."
+  ],
+  "paths": [
+    "Obvious exits: south"
+  ],
+  "location": false,
+  "wayto": {
+    "23281": "south",
+    "25509": "/rooms/28802/wayto/stringproc-25509.rb",
+    "32299": "go wooden gate"
+  },
+  "timeto": {
+    "23281": 0.2,
+    "25509": 0.4,
+    "32299": 0.2
+  },
+  "tags": [
+    "no-auto-map"
+  ],
+  "uid": [
+    4903603
+  ]
 }

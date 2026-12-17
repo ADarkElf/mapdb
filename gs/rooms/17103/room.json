@@ -1,42 +1,39 @@
 {
-  "checksum": "3bba3a74b3201d917b34d9bc784facce",
-  "room": {
-    "id": 17103,
-    "title": [
-      "[Sorcerer Guild, Magic Workroom]"
-    ],
-    "description": [
-      "Torches mounted on brass poles hazily illuminate this testing room.  The walls, ceiling and floor are made from planks of sanded birch, but the wet floor planks are spread half an inch apart, perhaps to let something pass between them.  Several small cages line the west wall, a large cage sits next to the east wall, and an open cage resides against the north wall.  The odor of drenched wood somewhat masks the lesser stench of animal ordure."
-    ],
-    "paths": [
-      "Obvious exits: northeast, south"
-    ],
-    "location": "River's Rest",
-    "wayto": {
-      "15977": "south",
-      "18364": "go open cage",
-      "18917": "go door",
-      "18919": "northeast"
-    },
-    "timeto": {
-      "15977": 0.2,
-      "18364": 0.2,
-      "18917": 0.2,
-      "18919": 0.2
-    },
-    "tags": [
-      "workshop",
-      "sorcerer guild workshop"
-    ],
-    "uid": [
-      663009
-    ],
-    "image": "rr-sorcerer_guild-1405076623.png",
-    "image_coords": [
-      642,
-      322,
-      681,
-      358
-    ]
-  }
+  "id": 17103,
+  "title": [
+    "[Sorcerer Guild, Magic Workroom]"
+  ],
+  "description": [
+    "Torches mounted on brass poles hazily illuminate this testing room.  The walls, ceiling and floor are made from planks of sanded birch, but the wet floor planks are spread half an inch apart, perhaps to let something pass between them.  Several small cages line the west wall, a large cage sits next to the east wall, and an open cage resides against the north wall.  The odor of drenched wood somewhat masks the lesser stench of animal ordure."
+  ],
+  "paths": [
+    "Obvious exits: northeast, south"
+  ],
+  "location": "River's Rest",
+  "wayto": {
+    "15977": "south",
+    "18364": "go open cage",
+    "18917": "go door",
+    "18919": "northeast"
+  },
+  "timeto": {
+    "15977": 0.2,
+    "18364": 0.2,
+    "18917": 0.2,
+    "18919": 0.2
+  },
+  "image": "rr-sorcerer_guild-1405076623.png",
+  "image_coords": [
+    642,
+    322,
+    681,
+    358
+  ],
+  "tags": [
+    "sorcerer guild workshop",
+    "workshop"
+  ],
+  "uid": [
+    663009
+  ]
 }

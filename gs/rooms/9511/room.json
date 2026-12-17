@@ -1,54 +1,51 @@
 {
-  "checksum": "2410a6b8e2411880286541c3c9353f42",
-  "room": {
-    "id": 9511,
-    "title": [
-      "[Zul Logoth, Mine Extension]"
-    ],
-    "description": [
-      "The intersection of three tunnels forms a rough Y-shape.  Judging from the condition of the floor and the coloration of the supporting timbers, the tunnels to the northwest and south appear to be older than the tunnel to the southeast.  The steel rails also follow the northwest and south tunnels, crossing over the entrance to the southeast tunnel.  A single amber toadstool in a stone pot casts a baleful light across the tunnels' convergence."
-    ],
-    "paths": [
-      "Obvious exits: southeast, south, northwest"
-    ],
-    "location": "the tunnels and caverns of Zul Logoth",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "9510": "northwest",
-      "9512": "south",
-      "9513": "southeast"
-    },
-    "timeto": {
-      "9510": 0.2,
-      "9512": 0.2,
-      "9513": 0.2
-    },
-    "tags": [
-      "soft white mushroom",
-      "withered black mushroom",
-      "daggerstalk mushroom",
-      "flathead mushroom",
-      "genkew mushroom",
-      "blue trafel mushroom",
-      "pepperthorn root",
-      "murdroot",
-      "ironfern root",
-      "bolmara lichen",
-      "meta:forage-sensed",
-      "wingstem root",
-      "meta:forage-sensed:day:2023-02",
-      "meta:forage-sensed:night:2023-02"
-    ],
-    "uid": [
-      13006048
-    ],
-    "image": "en-zul_logoth-1639816187.png",
-    "image_coords": [
-      686,
-      963,
-      696,
-      973
-    ]
-  }
+  "id": 9511,
+  "title": [
+    "[Zul Logoth, Mine Extension]"
+  ],
+  "description": [
+    "The intersection of three tunnels forms a rough Y-shape.  Judging from the condition of the floor and the coloration of the supporting timbers, the tunnels to the northwest and south appear to be older than the tunnel to the southeast.  The steel rails also follow the northwest and south tunnels, crossing over the entrance to the southeast tunnel.  A single amber toadstool in a stone pot casts a baleful light across the tunnels' convergence."
+  ],
+  "paths": [
+    "Obvious exits: southeast, south, northwest"
+  ],
+  "location": "the tunnels and caverns of Zul Logoth",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "9510": "northwest",
+    "9512": "south",
+    "9513": "southeast"
+  },
+  "timeto": {
+    "9510": 0.2,
+    "9512": 0.2,
+    "9513": 0.2
+  },
+  "image": "en-zul_logoth-1639816187.png",
+  "image_coords": [
+    686,
+    963,
+    696,
+    973
+  ],
+  "tags": [
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "daggerstalk mushroom",
+    "flathead mushroom",
+    "genkew mushroom",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "meta:forage-sensed:night:2023-02",
+    "murdroot",
+    "pepperthorn root",
+    "soft white mushroom",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    13006048
+  ]
 }

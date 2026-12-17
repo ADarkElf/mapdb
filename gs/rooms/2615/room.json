@@ -1,58 +1,55 @@
 {
-  "checksum": "6936929466f7aebbc3a2c972561eb381",
-  "room": {
-    "id": 2615,
-    "title": [
-      "[The Rift]"
-    ],
-    "description": [
-      "Rows of cages line the walkways, bars rusting away in the damp air.  Within each is a deformed and horrible creature, stalking behind the metal grills.  The cage in the center contains a three-headed lion, frothing and drooling in snarling rage.  A woman stands within it, desperately attempting to hold the maws of the lion's heads shut, but her chances look slim at best."
-    ],
-    "paths": [
-      "Obvious paths: west, northwest",
-      "Obvious exits: west, northwest"
-    ],
-    "location": "the Rift",
-    "climate": "cold, dry",
-    "terrain": "hard, flat",
-    "wayto": {
-      "2614": "northwest",
-      "2616": "west",
-      "2635": "/rooms/2615/wayto/stringproc-2635.rb",
-      "12101": "/rooms/2615/wayto/stringproc-12101.rb",
-      "12208": "/rooms/2615/wayto/stringproc-12208.rb"
-    },
-    "timeto": {
-      "2614": 0.2,
-      "2616": 0.2,
-      "2635": 22,
-      "12101": 26,
-      "12208": 22
-    },
-    "tags": [
-      "mass of congealed slime",
-      "oozing fleshsore bulb",
-      "discolored fleshbinder bud",
-      "rotting bile green fleshbulb",
-      "slime-covered grave blossom",
-      "twisted black mawflower",
-      "withered deathblossom",
-      "fleshsore bulb",
-      "fleshbinder bud",
-      "grave blossom",
-      "black mawflower",
-      "green fleshbulb",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4566045
-    ],
-    "image": "imt-rift-1554575848.png",
-    "image_coords": [
-      293,
-      804,
-      303,
-      814
-    ]
-  }
+  "id": 2615,
+  "title": [
+    "[The Rift]"
+  ],
+  "description": [
+    "Rows of cages line the walkways, bars rusting away in the damp air.  Within each is a deformed and horrible creature, stalking behind the metal grills.  The cage in the center contains a three-headed lion, frothing and drooling in snarling rage.  A woman stands within it, desperately attempting to hold the maws of the lion's heads shut, but her chances look slim at best."
+  ],
+  "paths": [
+    "Obvious paths: west, northwest",
+    "Obvious exits: west, northwest"
+  ],
+  "location": "the Rift",
+  "climate": "cold, dry",
+  "terrain": "hard, flat",
+  "wayto": {
+    "2614": "northwest",
+    "2616": "west",
+    "2635": "/rooms/2615/wayto/stringproc-2635.rb",
+    "12101": "/rooms/2615/wayto/stringproc-12101.rb",
+    "12208": "/rooms/2615/wayto/stringproc-12208.rb"
+  },
+  "timeto": {
+    "2614": 0.2,
+    "2616": 0.2,
+    "2635": 22,
+    "12101": 26,
+    "12208": 22
+  },
+  "image": "imt-rift-1554575848.png",
+  "image_coords": [
+    293,
+    804,
+    303,
+    814
+  ],
+  "tags": [
+    "black mawflower",
+    "discolored fleshbinder bud",
+    "fleshbinder bud",
+    "fleshsore bulb",
+    "grave blossom",
+    "green fleshbulb",
+    "mass of congealed slime",
+    "meta:forage-sensed",
+    "oozing fleshsore bulb",
+    "rotting bile green fleshbulb",
+    "slime-covered grave blossom",
+    "twisted black mawflower",
+    "withered deathblossom"
+  ],
+  "uid": [
+    4566045
+  ]
 }

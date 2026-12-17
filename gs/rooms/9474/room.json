@@ -1,55 +1,52 @@
 {
-  "checksum": "03a2c472126c1c088d2573304a7c1182",
-  "room": {
-    "id": 9474,
-    "title": [
-      "[Gust's Armory]"
-    ],
-    "description": [
-      "Adding to the cacophony and overall state of disarray in this cluttered little cave is the noise of the nearby forge.  Several tallow candles placed on mismatched sconces along the walls do little to penetrate the soot and smoke lingering heavily inside the shop.  Shields and armor of all sizes and shapes hang from hooks carved from the rough stone walls."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Zul Logoth",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "9412": "go door",
-      "30712": "/rooms/9474/wayto/stringproc-30712.rb"
-    },
-    "timeto": {
-      "9412": 0.2,
-      "30712": "/rooms/9474/timeto/stringproc-30712.rb"
-    },
-    "tags": [
-      "armorshop",
-      "soft white mushroom",
-      "withered black mushroom",
-      "daggerstalk mushroom",
-      "flathead mushroom",
-      "genkew mushroom",
-      "blue trafel mushroom",
-      "pepperthorn root",
-      "murdroot",
-      "ironfern root",
-      "bolmara lichen",
-      "meta:forage-sensed",
-      "urchin-access",
-      "urchin guide armor",
-      "armor",
-      "wingstem root",
-      "meta:forage-sensed:night:2023-02"
-    ],
-    "uid": [
-      13010178
-    ],
-    "image": "en-zul_logoth-1639816187.png",
-    "image_coords": [
-      605,
-      585,
-      615,
-      595
-    ]
-  }
+  "id": 9474,
+  "title": [
+    "[Gust's Armory]"
+  ],
+  "description": [
+    "Adding to the cacophony and overall state of disarray in this cluttered little cave is the noise of the nearby forge.  Several tallow candles placed on mismatched sconces along the walls do little to penetrate the soot and smoke lingering heavily inside the shop.  Shields and armor of all sizes and shapes hang from hooks carved from the rough stone walls."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Zul Logoth",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "9412": "go door",
+    "30712": "/rooms/9474/wayto/stringproc-30712.rb"
+  },
+  "timeto": {
+    "9412": 0.2,
+    "30712": "/rooms/9474/timeto/stringproc-30712.rb"
+  },
+  "image": "en-zul_logoth-1639816187.png",
+  "image_coords": [
+    605,
+    585,
+    615,
+    595
+  ],
+  "tags": [
+    "armor",
+    "armorshop",
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "daggerstalk mushroom",
+    "flathead mushroom",
+    "genkew mushroom",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-02",
+    "murdroot",
+    "pepperthorn root",
+    "soft white mushroom",
+    "urchin guide armor",
+    "urchin-access",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    13010178
+  ]
 }

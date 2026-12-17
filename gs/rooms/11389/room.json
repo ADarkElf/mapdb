@@ -1,40 +1,37 @@
 {
-  "checksum": "5331035b1411ed5ef93d597b2a78bbd9",
-  "room": {
-    "id": 11389,
-    "title": [
-      "[Citadel, Battlement]"
-    ],
-    "description": [
-      "A single rusting gauntlet lies against a battlement, its fingers curled around a simple black iron chain attached to the stone floor for no apparent purpose.  The end of the chain ends abruptly in a broken metal link.  A series of hills and a deep vale are visible to the east surrounded by wilderness."
-    ],
-    "paths": [
-      "Obvious paths: north, south"
-    ],
-    "location": "the Citadel",
-    "climate": "arid",
-    "terrain": "hard, flat",
-    "wayto": {
-      "11388": "north",
-      "11390": "south"
-    },
-    "timeto": {
-      "11388": 0.2,
-      "11390": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      377336
-    ],
-    "image": "rr-citadel-1717856937.png",
-    "image_coords": [
-      569,
-      1376,
-      579,
-      1386
-    ]
-  }
+  "id": 11389,
+  "title": [
+    "[Citadel, Battlement]"
+  ],
+  "description": [
+    "A single rusting gauntlet lies against a battlement, its fingers curled around a simple black iron chain attached to the stone floor for no apparent purpose.  The end of the chain ends abruptly in a broken metal link.  A series of hills and a deep vale are visible to the east surrounded by wilderness."
+  ],
+  "paths": [
+    "Obvious paths: north, south"
+  ],
+  "location": "the Citadel",
+  "climate": "arid",
+  "terrain": "hard, flat",
+  "wayto": {
+    "11388": "north",
+    "11390": "south"
+  },
+  "timeto": {
+    "11388": 0.2,
+    "11390": 0.2
+  },
+  "image": "rr-citadel-1717856937.png",
+  "image_coords": [
+    569,
+    1376,
+    579,
+    1386
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    377336
+  ]
 }

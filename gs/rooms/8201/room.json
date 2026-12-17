@@ -1,51 +1,48 @@
 {
-  "checksum": "dd4fb8e00c17694b680bf1a1eae01f8f",
-  "room": {
-    "id": 8201,
-    "title": [
-      "[Sea Caverns, Low Tunnel]"
-    ],
-    "description": [
-      "The floor of this narrow tunnel is slippery with moss.  Light filters in from a passage to the north and the low opening in the wall to the southwest."
-    ],
-    "paths": [
-      "Obvious exits: north"
-    ],
-    "location": "the sea caverns",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "8198": "go opening",
-      "8200": "north"
-    },
-    "timeto": {
-      "8198": 0.2,
-      "8200": 0.2
-    },
-    "tags": [
-      "red trafel mushroom",
-      "blue trafel mushroom",
-      "soft white mushroom",
-      "withered black mushroom",
-      "black hook mushroom",
-      "white hook mushroom",
-      "cave moss",
-      "murdroot",
-      "ironfern root",
-      "bolmara lichen",
-      "meta:forage-sensed",
-      "wingstem root",
-      "meta:forage-sensed:day:2023-02"
-    ],
-    "uid": [
-      391008
-    ],
-    "image": "wl-mineroad-1264234799.png",
-    "image_coords": [
-      602,
-      104,
-      612,
-      114
-    ]
-  }
+  "id": 8201,
+  "title": [
+    "[Sea Caverns, Low Tunnel]"
+  ],
+  "description": [
+    "The floor of this narrow tunnel is slippery with moss.  Light filters in from a passage to the north and the low opening in the wall to the southwest."
+  ],
+  "paths": [
+    "Obvious exits: north"
+  ],
+  "location": "the sea caverns",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "8198": "go opening",
+    "8200": "north"
+  },
+  "timeto": {
+    "8198": 0.2,
+    "8200": 0.2
+  },
+  "image": "wl-mineroad-1264234799.png",
+  "image_coords": [
+    602,
+    104,
+    612,
+    114
+  ],
+  "tags": [
+    "black hook mushroom",
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "cave moss",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "murdroot",
+    "red trafel mushroom",
+    "soft white mushroom",
+    "white hook mushroom",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    391008
+  ]
 }

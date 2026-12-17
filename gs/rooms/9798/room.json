@@ -1,38 +1,35 @@
 {
-  "checksum": "331a2eef67d4ea2a43fd4b53c257b807",
-  "room": {
-    "id": 9798,
-    "title": [
-      "[Maaghara Labyrinth]"
-    ],
-    "description": [
-      "Patches of crimson and green moss fight for survival on one of the rooted walls.  Pockets of rancid water collect from dripping roots, giving off a stench that mixes with a suspended mist.  The sound of droplets hitting water nearby can be heard."
-    ],
-    "paths": [
-      "Obvious exits: northeast, west"
-    ],
-    "location": "the Maaghara Tower",
-    "wayto": {
-      "9775": "northeast",
-      "9797": "west"
-    },
-    "timeto": {
-      "9775": 0.2,
-      "9797": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      13022038
-    ],
-    "image": "en-tower-1264234799.png",
-    "image_coords": [
-      1202,
-      623,
-      1212,
-      633
-    ]
-  }
+  "id": 9798,
+  "title": [
+    "[Maaghara Labyrinth]"
+  ],
+  "description": [
+    "Patches of crimson and green moss fight for survival on one of the rooted walls.  Pockets of rancid water collect from dripping roots, giving off a stench that mixes with a suspended mist.  The sound of droplets hitting water nearby can be heard."
+  ],
+  "paths": [
+    "Obvious exits: northeast, west"
+  ],
+  "location": "the Maaghara Tower",
+  "wayto": {
+    "9775": "northeast",
+    "9797": "west"
+  },
+  "timeto": {
+    "9775": 0.2,
+    "9797": 0.2
+  },
+  "image": "en-tower-1264234799.png",
+  "image_coords": [
+    1202,
+    623,
+    1212,
+    633
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    13022038
+  ]
 }

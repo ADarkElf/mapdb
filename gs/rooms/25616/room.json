@@ -1,52 +1,49 @@
 {
-  "checksum": "22b77cfc226ba2f2180052ab6d63714b",
-  "room": {
-    "id": 25616,
-    "title": [
-      "[Mistydeep, Sorcerer's Isle]"
-    ],
-    "description": [
-      "Rising from a thick section of forest at the island's core, what first appeared to be a startlingly uniform rock pillar can now be seen as a colossal hexagonal tower.  Six smaller turrets, each staggered at a different height around its circumference, peer eerily outward.  The woodlands here are wild and dense, with animal signs all around, yet the air is unnaturally silent.  Even the Mistydeep seems muted, as if preserving some long-forgotten secret."
-    ],
-    "paths": [
-      "Obvious paths: north, northeast, southeast, down"
-    ],
-    "location": "the northern reaches of the Mistydeep River",
-    "climate": "freshwater",
-    "terrain": "riparian",
-    "wayto": {
-      "18841": "/rooms/25616/wayto/stringproc-18841.rb",
-      "25615": "/rooms/25616/wayto/stringproc-25615.rb",
-      "25617": "/rooms/25616/wayto/stringproc-25617.rb",
-      "30509": "swim down"
-    },
-    "timeto": {
-      "18841": "/rooms/25616/timeto/stringproc-18841.rb",
-      "25615": "/rooms/25616/timeto/stringproc-25615.rb",
-      "25617": "/rooms/25616/timeto/stringproc-25617.rb",
-      "30509": "/rooms/25616/timeto/stringproc-30509.rb"
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "aloeas stem",
-      "wild gooseberry",
-      "water chestnut",
-      "stalk of cattail",
-      "wood violet",
-      "murdroot",
-      "wavepetal blossom",
-      "orchil lichen",
-      "meta:forage-sensed:night:2024-05"
-    ],
-    "uid": [
-      14117016
-    ],
-    "image": "en-ravelin.png",
-    "image_coords": [
-      1163,
-      812,
-      1181,
-      831
-    ]
-  }
+  "id": 25616,
+  "title": [
+    "[Mistydeep, Sorcerer's Isle]"
+  ],
+  "description": [
+    "Rising from a thick section of forest at the island's core, what first appeared to be a startlingly uniform rock pillar can now be seen as a colossal hexagonal tower.  Six smaller turrets, each staggered at a different height around its circumference, peer eerily outward.  The woodlands here are wild and dense, with animal signs all around, yet the air is unnaturally silent.  Even the Mistydeep seems muted, as if preserving some long-forgotten secret."
+  ],
+  "paths": [
+    "Obvious paths: north, northeast, southeast, down"
+  ],
+  "location": "the northern reaches of the Mistydeep River",
+  "climate": "freshwater",
+  "terrain": "riparian",
+  "wayto": {
+    "18841": "/rooms/25616/wayto/stringproc-18841.rb",
+    "25615": "/rooms/25616/wayto/stringproc-25615.rb",
+    "25617": "/rooms/25616/wayto/stringproc-25617.rb",
+    "30509": "swim down"
+  },
+  "timeto": {
+    "18841": "/rooms/25616/timeto/stringproc-18841.rb",
+    "25615": "/rooms/25616/timeto/stringproc-25615.rb",
+    "25617": "/rooms/25616/timeto/stringproc-25617.rb",
+    "30509": "/rooms/25616/timeto/stringproc-30509.rb"
+  },
+  "image": "en-ravelin.png",
+  "image_coords": [
+    1163,
+    812,
+    1181,
+    831
+  ],
+  "tags": [
+    "aloeas stem",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2024-05",
+    "murdroot",
+    "orchil lichen",
+    "stalk of cattail",
+    "water chestnut",
+    "wavepetal blossom",
+    "wild gooseberry",
+    "wood violet"
+  ],
+  "uid": [
+    14117016
+  ]
 }

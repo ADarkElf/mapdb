@@ -1,50 +1,47 @@
 {
-  "checksum": "ef81f3a7b38c492954655504e00876c1",
-  "room": {
-    "id": 2622,
-    "title": [
-      "[The Rift]"
-    ],
-    "description": [
-      "Gargoyles hover above a huge, dark pit in the ground a small distance off.  They occasionally swoop into it, then shoot out on a burst of air, screaming with excitement.  All manner of bugs and small creatures swarm around the lip of the hole, the thick ring oozing slowly outward from its point of origin."
-    ],
-    "paths": [
-      "Obvious exits: east, west",
-      "Obvious paths: east, west"
-    ],
-    "location": "the Rift",
-    "wayto": {
-      "2621": "east",
-      "2623": "west",
-      "2635": "/rooms/2622/wayto/stringproc-2635.rb",
-      "12101": "/rooms/2622/wayto/stringproc-12101.rb",
-      "12208": "/rooms/2622/wayto/stringproc-12208.rb"
-    },
-    "timeto": {
-      "2621": 0.2,
-      "2623": 0.2,
-      "2635": 22,
-      "12101": 26,
-      "12208": 22
-    },
-    "tags": [
-      "mass of congealed slime",
-      "oozing fleshsore bulb",
-      "discolored fleshbinder bud",
-      "rotting bile green fleshbulb",
-      "slime-covered grave blossom",
-      "withered deathblossom",
-      "twisted black mawflower"
-    ],
-    "uid": [
-      4566038
-    ],
-    "image": "imt-rift-1554575848.png",
-    "image_coords": [
-      105,
-      805,
-      113,
-      813
-    ]
-  }
+  "id": 2622,
+  "title": [
+    "[The Rift]"
+  ],
+  "description": [
+    "Gargoyles hover above a huge, dark pit in the ground a small distance off.  They occasionally swoop into it, then shoot out on a burst of air, screaming with excitement.  All manner of bugs and small creatures swarm around the lip of the hole, the thick ring oozing slowly outward from its point of origin."
+  ],
+  "paths": [
+    "Obvious exits: east, west",
+    "Obvious paths: east, west"
+  ],
+  "location": "the Rift",
+  "wayto": {
+    "2621": "east",
+    "2623": "west",
+    "2635": "/rooms/2622/wayto/stringproc-2635.rb",
+    "12101": "/rooms/2622/wayto/stringproc-12101.rb",
+    "12208": "/rooms/2622/wayto/stringproc-12208.rb"
+  },
+  "timeto": {
+    "2621": 0.2,
+    "2623": 0.2,
+    "2635": 22,
+    "12101": 26,
+    "12208": 22
+  },
+  "image": "imt-rift-1554575848.png",
+  "image_coords": [
+    105,
+    805,
+    113,
+    813
+  ],
+  "tags": [
+    "discolored fleshbinder bud",
+    "mass of congealed slime",
+    "oozing fleshsore bulb",
+    "rotting bile green fleshbulb",
+    "slime-covered grave blossom",
+    "twisted black mawflower",
+    "withered deathblossom"
+  ],
+  "uid": [
+    4566038
+  ]
 }

@@ -1,50 +1,47 @@
 {
-  "checksum": "deedf569c05a57e18167deb690987565",
-  "room": {
-    "id": 2608,
-    "title": [
-      "[The Rift]"
-    ],
-    "description": [
-      "The immense cathedral is dark.  The candles have melted to their holders in deformed blobs, and the torches have long since burned out.  At the pulpit kneels a high man of the church.  He faces the splintered and destroyed pews, the desecrated place of worship, and weeps brokenheartedly, staff on the ground before him."
-    ],
-    "paths": [
-      "Obvious exits: east, west",
-      "Obvious paths: east, west"
-    ],
-    "location": "the Rift",
-    "wayto": {
-      "2607": "west",
-      "2609": "east",
-      "2635": "/rooms/2608/wayto/stringproc-2635.rb",
-      "12101": "/rooms/2608/wayto/stringproc-12101.rb",
-      "12208": "/rooms/2608/wayto/stringproc-12208.rb"
-    },
-    "timeto": {
-      "2607": 0.2,
-      "2609": 0.2,
-      "2635": 22,
-      "12101": 26,
-      "12208": 22
-    },
-    "tags": [
-      "mass of congealed slime",
-      "oozing fleshsore bulb",
-      "rotting bile green fleshbulb",
-      "discolored fleshbinder bud",
-      "slime-covered grave blossom",
-      "twisted black mawflower",
-      "withered deathblossom"
-    ],
-    "uid": [
-      4566030
-    ],
-    "image": "imt-rift-1554575848.png",
-    "image_coords": [
-      118,
-      778,
-      128,
-      788
-    ]
-  }
+  "id": 2608,
+  "title": [
+    "[The Rift]"
+  ],
+  "description": [
+    "The immense cathedral is dark.  The candles have melted to their holders in deformed blobs, and the torches have long since burned out.  At the pulpit kneels a high man of the church.  He faces the splintered and destroyed pews, the desecrated place of worship, and weeps brokenheartedly, staff on the ground before him."
+  ],
+  "paths": [
+    "Obvious exits: east, west",
+    "Obvious paths: east, west"
+  ],
+  "location": "the Rift",
+  "wayto": {
+    "2607": "west",
+    "2609": "east",
+    "2635": "/rooms/2608/wayto/stringproc-2635.rb",
+    "12101": "/rooms/2608/wayto/stringproc-12101.rb",
+    "12208": "/rooms/2608/wayto/stringproc-12208.rb"
+  },
+  "timeto": {
+    "2607": 0.2,
+    "2609": 0.2,
+    "2635": 22,
+    "12101": 26,
+    "12208": 22
+  },
+  "image": "imt-rift-1554575848.png",
+  "image_coords": [
+    118,
+    778,
+    128,
+    788
+  ],
+  "tags": [
+    "discolored fleshbinder bud",
+    "mass of congealed slime",
+    "oozing fleshsore bulb",
+    "rotting bile green fleshbulb",
+    "slime-covered grave blossom",
+    "twisted black mawflower",
+    "withered deathblossom"
+  ],
+  "uid": [
+    4566030
+  ]
 }

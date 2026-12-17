@@ -1,46 +1,43 @@
 {
-  "checksum": "e0a57591581823bbba2056f71dfbadd3",
-  "room": {
-    "id": 12035,
-    "title": [
-      "[Basilica Platform, First Level]"
-    ],
-    "description": [
-      "The irregular shadows of night darkened ruins spread out to the north of the pyramid.  Wide stone steps lead down to the streets below. Another set of steps lead up to the second level of the pyramid.",
-      "Positioned above all the single story buildings of the city, it is possible to see the damage that time has wrought. Roofless walls, crumbling with age, spread out for many blocks to the north.  Wide stone steps lead down to the streets below. Another set of steps lead up to the second level of the pyramid."
-    ],
-    "paths": [
-      "Obvious paths: southeast, southwest, down"
-    ],
-    "location": "Old Ta'Faendryl",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "12026": "down",
-      "12032": "southwest",
-      "12034": "southeast",
-      "12039": "climb steps"
-    },
-    "timeto": {
-      "12026": 0.2,
-      "12032": 0.2,
-      "12034": 0.2,
-      "12039": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      17004160
-    ],
-    "image": "en-old_ta_faendryl-1716923763.png",
-    "image_coords": [
-      739,
-      403,
-      749,
-      413
-    ]
-  }
+  "id": 12035,
+  "title": [
+    "[Basilica Platform, First Level]"
+  ],
+  "description": [
+    "The irregular shadows of night darkened ruins spread out to the north of the pyramid.  Wide stone steps lead down to the streets below. Another set of steps lead up to the second level of the pyramid.",
+    "Positioned above all the single story buildings of the city, it is possible to see the damage that time has wrought. Roofless walls, crumbling with age, spread out for many blocks to the north.  Wide stone steps lead down to the streets below. Another set of steps lead up to the second level of the pyramid."
+  ],
+  "paths": [
+    "Obvious paths: southeast, southwest, down"
+  ],
+  "location": "Old Ta'Faendryl",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "12026": "down",
+    "12032": "southwest",
+    "12034": "southeast",
+    "12039": "climb steps"
+  },
+  "timeto": {
+    "12026": 0.2,
+    "12032": 0.2,
+    "12034": 0.2,
+    "12039": 0.2
+  },
+  "image": "en-old_ta_faendryl-1716923763.png",
+  "image_coords": [
+    739,
+    403,
+    749,
+    413
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    17004160
+  ]
 }

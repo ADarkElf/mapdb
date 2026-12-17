@@ -1,46 +1,43 @@
 {
-  "checksum": "0853ac19a5fc18b2dc935ccca9e02d76",
-  "room": {
-    "id": 10837,
-    "title": [
-      "[Ta'Illistim, Gateyard]"
-    ],
-    "description": [
-      "A low wooden platform occupies the length of the city wall in this corner of the busy gateyard.  Atop the platform, a scaffolding of untold origin and use sits, ignored by the local populace and city guard alike.  Torches mounted in ironwork brackets upon the wall burn brightly, keeping the darkness of night at bay.",
-      "A low wooden platform occupies the length of the city wall in this corner of the busy gateyard.  Atop the platform, a scaffolding of untold origin and use sits, ignored by the local populace and city guard alike.  Torches mounted in ironwork brackets upon the wall are snuffed in deference to the day's light.",
-      "A low wooden platform occupies the length of the city wall in this chamber of the stone gateyard.  Atop the platform, a scaffolding of untold origin and use sits, ignored by the local populace and city guard alike.  Silver lanterns upon the wall burn bright blue, keeping the darkness of night at bay.  Two larger lanterns flank the entrance to a narrow passageway.",
-      "A low wooden platform occupies the length of the city wall in this corner of the stone gateyard.  Atop the platform, a scaffolding of untold origin and use sits, ignored by the local populace and city guard alike.  Silver lanterns upon the wall are dimmed in deference to the day's light.  Two larger lanterns flank the entrance to a narrow passageway."
-    ],
-    "paths": [
-      "Obvious paths: northeast, east"
-    ],
-    "location": "Ta'Illistim",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "36": "northeast",
-      "10836": "east",
-      "13169": "go passageway"
-    },
-    "timeto": {
-      "36": 0.2,
-      "10836": 0.2,
-      "13169": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      13100003
-    ],
-    "image": "en-ta_illistim-new.jpg",
-    "image_coords": [
-      1543,
-      806,
-      1565,
-      829
-    ]
-  }
+  "id": 10837,
+  "title": [
+    "[Ta'Illistim, Gateyard]"
+  ],
+  "description": [
+    "A low wooden platform occupies the length of the city wall in this corner of the busy gateyard.  Atop the platform, a scaffolding of untold origin and use sits, ignored by the local populace and city guard alike.  Torches mounted in ironwork brackets upon the wall burn brightly, keeping the darkness of night at bay.",
+    "A low wooden platform occupies the length of the city wall in this corner of the busy gateyard.  Atop the platform, a scaffolding of untold origin and use sits, ignored by the local populace and city guard alike.  Torches mounted in ironwork brackets upon the wall are snuffed in deference to the day's light.",
+    "A low wooden platform occupies the length of the city wall in this chamber of the stone gateyard.  Atop the platform, a scaffolding of untold origin and use sits, ignored by the local populace and city guard alike.  Silver lanterns upon the wall burn bright blue, keeping the darkness of night at bay.  Two larger lanterns flank the entrance to a narrow passageway.",
+    "A low wooden platform occupies the length of the city wall in this corner of the stone gateyard.  Atop the platform, a scaffolding of untold origin and use sits, ignored by the local populace and city guard alike.  Silver lanterns upon the wall are dimmed in deference to the day's light.  Two larger lanterns flank the entrance to a narrow passageway."
+  ],
+  "paths": [
+    "Obvious paths: northeast, east"
+  ],
+  "location": "Ta'Illistim",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "36": "northeast",
+    "10836": "east",
+    "13169": "go passageway"
+  },
+  "timeto": {
+    "36": 0.2,
+    "10836": 0.2,
+    "13169": 0.2
+  },
+  "image": "en-ta_illistim-new.jpg",
+  "image_coords": [
+    1543,
+    806,
+    1565,
+    829
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    13100003
+  ]
 }

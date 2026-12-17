@@ -1,46 +1,43 @@
 {
-  "checksum": "df5181b803880531184a0a8b35ecf5b2",
-  "room": {
-    "id": 3515,
-    "title": [
-      "[Ta'Vaalor, Gaeld Var]"
-    ],
-    "description": [
-      "Graceful limestone columns flank the delicate glaesine windows of a nearby shop.  Thick bougainvillea trails from the walls and roof, casting wafting clouds of pink and lavender blossoms across the wey.  A small silver sign is tacked to the establishment's front door.",
-      "The limestone columns on the front of the nearby shop have been shattered by an explosion of some kind.  Great chunks of the stone have caved in upon the shop, shattering its windows and blocking the entry.  Nothing remains of the bougainvillea but a few charred vines trapped beneath the rubble.",
-      "A fenced courtyard stands next to the var, its mithril gate open to show a neat courtyard beyond.  A group of city guardsmen congregates nearby, torches held high, their eyes scanning the night warily.",
-      "A fenced courtyard stands next to the var, its mithril gate open to show a neat courtyard beyond.  A group of city guardsmen congregates nearby, murmuring among themselves, their eyes scanning the crowd warily."
-    ],
-    "paths": [
-      "Obvious paths: south, west"
-    ],
-    "location": "the city of Ta'Vaalor",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "3511": "west",
-      "3516": "south",
-      "25583": "go mithril gate"
-    },
-    "timeto": {
-      "3511": 0.2,
-      "3516": 0.2,
-      "25583": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "no forageables",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      14100055
-    ],
-    "image": "en-tavaalor-1565907614.png",
-    "image_coords": [
-      698,
-      778,
-      735,
-      815
-    ]
-  }
+  "id": 3515,
+  "title": [
+    "[Ta'Vaalor, Gaeld Var]"
+  ],
+  "description": [
+    "Graceful limestone columns flank the delicate glaesine windows of a nearby shop.  Thick bougainvillea trails from the walls and roof, casting wafting clouds of pink and lavender blossoms across the wey.  A small silver sign is tacked to the establishment's front door.",
+    "The limestone columns on the front of the nearby shop have been shattered by an explosion of some kind.  Great chunks of the stone have caved in upon the shop, shattering its windows and blocking the entry.  Nothing remains of the bougainvillea but a few charred vines trapped beneath the rubble.",
+    "A fenced courtyard stands next to the var, its mithril gate open to show a neat courtyard beyond.  A group of city guardsmen congregates nearby, torches held high, their eyes scanning the night warily.",
+    "A fenced courtyard stands next to the var, its mithril gate open to show a neat courtyard beyond.  A group of city guardsmen congregates nearby, murmuring among themselves, their eyes scanning the crowd warily."
+  ],
+  "paths": [
+    "Obvious paths: south, west"
+  ],
+  "location": "the city of Ta'Vaalor",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "3511": "west",
+    "3516": "south",
+    "25583": "go mithril gate"
+  },
+  "timeto": {
+    "3511": 0.2,
+    "3516": 0.2,
+    "25583": 0.2
+  },
+  "image": "en-tavaalor-1565907614.png",
+  "image_coords": [
+    698,
+    778,
+    735,
+    815
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    14100055
+  ]
 }

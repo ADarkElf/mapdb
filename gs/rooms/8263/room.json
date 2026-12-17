@@ -1,36 +1,33 @@
 {
-  "checksum": "6197b7d392a4ca3439a35b73d7fd8818",
-  "room": {
-    "id": 8263,
-    "title": [
-      "[Wolves' Den, Food Stores]"
-    ],
-    "description": [
-      "This room is filled with boxes and barrels.  All are utterly empty, but for a thin layer of dust.  A small metal chair sits just inside the entrance."
-    ],
-    "paths": [
-      "Obvious exits: east"
-    ],
-    "location": "the Wolves' Den",
-    "wayto": {
-      "8261": "east"
-    },
-    "timeto": {
-      "8261": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      390017
-    ],
-    "image": "wl-mineroad-1264234799.png",
-    "image_coords": [
-      141,
-      405,
-      151,
-      415
-    ]
-  }
+  "id": 8263,
+  "title": [
+    "[Wolves' Den, Food Stores]"
+  ],
+  "description": [
+    "This room is filled with boxes and barrels.  All are utterly empty, but for a thin layer of dust.  A small metal chair sits just inside the entrance."
+  ],
+  "paths": [
+    "Obvious exits: east"
+  ],
+  "location": "the Wolves' Den",
+  "wayto": {
+    "8261": "east"
+  },
+  "timeto": {
+    "8261": 0.2
+  },
+  "image": "wl-mineroad-1264234799.png",
+  "image_coords": [
+    141,
+    405,
+    151,
+    415
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    390017
+  ]
 }

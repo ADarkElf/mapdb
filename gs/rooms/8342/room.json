@@ -1,36 +1,33 @@
 {
-  "checksum": "26b7a348572c27a3bf00046e81e0cb3f",
-  "room": {
-    "id": 8342,
-    "title": [
-      "[Spider Temple, Cell]"
-    ],
-    "description": [
-      "The murky darkness of the room cloaks its spartan contents in obscurity.  Feeling your way around the chamber, you find it devoid of furnishings save for a low, uncomfortable-looking cot and a few hooks nailed to the wall from which hang tattered and patched black robes."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "the Spider Temple",
-    "wayto": {
-      "8341": "go door"
-    },
-    "timeto": {
-      "8341": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      13013
-    ],
-    "image": "wl-spider_temple-1264234799.png",
-    "image_coords": [
-      436,
-      854,
-      446,
-      864
-    ]
-  }
+  "id": 8342,
+  "title": [
+    "[Spider Temple, Cell]"
+  ],
+  "description": [
+    "The murky darkness of the room cloaks its spartan contents in obscurity.  Feeling your way around the chamber, you find it devoid of furnishings save for a low, uncomfortable-looking cot and a few hooks nailed to the wall from which hang tattered and patched black robes."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "the Spider Temple",
+  "wayto": {
+    "8341": "go door"
+  },
+  "timeto": {
+    "8341": 0.2
+  },
+  "image": "wl-spider_temple-1264234799.png",
+  "image_coords": [
+    436,
+    854,
+    446,
+    864
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    13013
+  ]
 }

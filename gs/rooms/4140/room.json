@@ -1,58 +1,55 @@
 {
-  "checksum": "453108100962b4b14a44d1271caf8344",
-  "room": {
-    "id": 4140,
-    "title": [
-      "[Graveyard]"
-    ],
-    "description": [
-      "A massive bronze gate spans the path, blocking the way north.  On either side are high stone walls surmounted with jagged rocks.  Now green and pitted, the gate is still locked shut by a rusted chain fastened with an ancient padlock.  A cast likeness of the goddess Lorminstra, Keeper of the Gates of Oblivion, her Staff of Doom in hand, and a grotesque statue of the Empress Gosaena are the main motifs of the elaborately decorated portal."
-    ],
-    "paths": [
-      "Obvious paths: none"
-    ],
-    "location": "the Graveyard",
-    "climate": "cold, damp",
-    "terrain": "barren scrub",
-    "wayto": {
-      "4139": "go path",
-      "4141": "/rooms/4140/wayto/stringproc-4141.rb",
-      "16392": "/rooms/4140/wayto/stringproc-16392.rb"
-    },
-    "timeto": {
-      "4139": 0.2,
-      "4141": "/rooms/4140/timeto/stringproc-4141.rb",
-      "16392": "/rooms/4140/timeto/stringproc-16392.rb"
-    },
-    "tags": [
-      "wintergreen leaf",
-      "sprig of larkspur",
-      "wild chokecherry",
-      "wild strawberry",
-      "sprig of wild lilac",
-      "bright red teaberry",
-      "blue whortleberry",
-      "small wild rose",
-      "stalk of chicory",
-      "cothinar flower",
-      "blueberries",
-      "broken twig",
-      "ironfern root",
-      "wingstem root",
-      "meta:forage-sensed",
-      "sunburst blossom",
-      "meta:forage-sensed:night:2024-01",
-      "meta:forage-sensed:day:2025-02"
-    ],
-    "uid": [
-      18002
-    ],
-    "image": "wl-graveyard-1264234799.png",
-    "image_coords": [
-      227,
-      947,
-      237,
-      957
-    ]
-  }
+  "id": 4140,
+  "title": [
+    "[Graveyard]"
+  ],
+  "description": [
+    "A massive bronze gate spans the path, blocking the way north.  On either side are high stone walls surmounted with jagged rocks.  Now green and pitted, the gate is still locked shut by a rusted chain fastened with an ancient padlock.  A cast likeness of the goddess Lorminstra, Keeper of the Gates of Oblivion, her Staff of Doom in hand, and a grotesque statue of the Empress Gosaena are the main motifs of the elaborately decorated portal."
+  ],
+  "paths": [
+    "Obvious paths: none"
+  ],
+  "location": "the Graveyard",
+  "climate": "cold, damp",
+  "terrain": "barren scrub",
+  "wayto": {
+    "4139": "go path",
+    "4141": "/rooms/4140/wayto/stringproc-4141.rb",
+    "16392": "/rooms/4140/wayto/stringproc-16392.rb"
+  },
+  "timeto": {
+    "4139": 0.2,
+    "4141": "/rooms/4140/timeto/stringproc-4141.rb",
+    "16392": "/rooms/4140/timeto/stringproc-16392.rb"
+  },
+  "image": "wl-graveyard-1264234799.png",
+  "image_coords": [
+    227,
+    947,
+    237,
+    957
+  ],
+  "tags": [
+    "blue whortleberry",
+    "blueberries",
+    "bright red teaberry",
+    "broken twig",
+    "cothinar flower",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "meta:forage-sensed:night:2024-01",
+    "small wild rose",
+    "sprig of larkspur",
+    "sprig of wild lilac",
+    "stalk of chicory",
+    "sunburst blossom",
+    "wild chokecherry",
+    "wild strawberry",
+    "wingstem root",
+    "wintergreen leaf"
+  ],
+  "uid": [
+    18002
+  ]
 }

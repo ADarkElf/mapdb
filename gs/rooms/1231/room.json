@@ -1,39 +1,36 @@
 {
-  "checksum": "ef9e86ff70dc6fe80f07775879c5d367",
-  "room": {
-    "id": 1231,
-    "title": [
-      "[Vipershroud, Inside the Tree]"
-    ],
-    "description": [
-      "Pitch blackness eliminates vision, and progress must be made through the sense of touch.  The sound of small scurryings and scrapings echoes faintly in the tight confines of the log, and soft, wriggly bodies squish easily under hand and foot.  The odor of decay, rising from the damp, pressing walls adds to the discomfort from the steamy humidity.  No way forward is apparent in the darkness, although the way back out is readily remembered."
-    ],
-    "paths": [
-      "Obvious exits: out"
-    ],
-    "location": "the Vipershroud",
-    "wayto": {
-      "1230": "/rooms/1231/wayto/stringproc-1230.rb",
-      "1232": "out"
-    },
-    "timeto": {
-      "1230": 10,
-      "1232": 10
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:trap"
-    ],
-    "uid": [
-      2190014
-    ],
-    "image": "en-trail-1264234799.png",
-    "image_coords": [
-      120,
-      739,
-      130,
-      749
-    ]
-  }
+  "id": 1231,
+  "title": [
+    "[Vipershroud, Inside the Tree]"
+  ],
+  "description": [
+    "Pitch blackness eliminates vision, and progress must be made through the sense of touch.  The sound of small scurryings and scrapings echoes faintly in the tight confines of the log, and soft, wriggly bodies squish easily under hand and foot.  The odor of decay, rising from the damp, pressing walls adds to the discomfort from the steamy humidity.  No way forward is apparent in the darkness, although the way back out is readily remembered."
+  ],
+  "paths": [
+    "Obvious exits: out"
+  ],
+  "location": "the Vipershroud",
+  "wayto": {
+    "1230": "/rooms/1231/wayto/stringproc-1230.rb",
+    "1232": "out"
+  },
+  "timeto": {
+    "1230": 10,
+    "1232": 10
+  },
+  "image": "en-trail-1264234799.png",
+  "image_coords": [
+    120,
+    739,
+    130,
+    749
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:trap",
+    "no forageables"
+  ],
+  "uid": [
+    2190014
+  ]
 }

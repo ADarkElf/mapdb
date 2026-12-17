@@ -1,45 +1,42 @@
 {
-  "checksum": "3a20424704f00f3709f30cd2efa6b13c",
-  "room": {
-    "id": 5205,
-    "title": [
-      "[Vornavian Coast, North Beach]"
-    ],
-    "description": [
-      "This quiet cove is a haven from the wind and rough surf.  Some distance out at sea, waves break against a line of coral reefs.  Tall dunes of dark sand surround the cove like the eroded walls of an ancient fortress.  The cries of sea birds seem all the more plaintive in the tranquility of the cove."
-    ],
-    "paths": [
-      "Obvious paths: up"
-    ],
-    "location": "the Vornavian Coast",
-    "climate": "saltwater",
-    "terrain": "riparian",
-    "wayto": {
-      "5126": "up",
-      "24431": "go wrought gates"
-    },
-    "timeto": {
-      "5126": 0.2,
-      "24431": "/rooms/5205/timeto/stringproc-24431.rb"
-    },
-    "tags": [
-      "yabathilium fruit",
-      "strand of seaweed",
-      "BRS",
-      "murdroot",
-      "meta:forage-sensed",
-      "wavepetal blossom",
-      "meta:forage-sensed:day:2023-02"
-    ],
-    "uid": [
-      4202321
-    ],
-    "image": "vo-foggy_valley-1264234799.png",
-    "image_coords": [
-      150,
-      502,
-      160,
-      512
-    ]
-  }
+  "id": 5205,
+  "title": [
+    "[Vornavian Coast, North Beach]"
+  ],
+  "description": [
+    "This quiet cove is a haven from the wind and rough surf.  Some distance out at sea, waves break against a line of coral reefs.  Tall dunes of dark sand surround the cove like the eroded walls of an ancient fortress.  The cries of sea birds seem all the more plaintive in the tranquility of the cove."
+  ],
+  "paths": [
+    "Obvious paths: up"
+  ],
+  "location": "the Vornavian Coast",
+  "climate": "saltwater",
+  "terrain": "riparian",
+  "wayto": {
+    "5126": "up",
+    "24431": "go wrought gates"
+  },
+  "timeto": {
+    "5126": 0.2,
+    "24431": "/rooms/5205/timeto/stringproc-24431.rb"
+  },
+  "image": "vo-foggy_valley-1264234799.png",
+  "image_coords": [
+    150,
+    502,
+    160,
+    512
+  ],
+  "tags": [
+    "BRS",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "murdroot",
+    "strand of seaweed",
+    "wavepetal blossom",
+    "yabathilium fruit"
+  ],
+  "uid": [
+    4202321
+  ]
 }

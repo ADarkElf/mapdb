@@ -1,34 +1,31 @@
 {
-  "checksum": "3312e9fa9e8d0d471fc778e2c0a50d2e",
-  "room": {
-    "id": 9267,
-    "title": [
-      "[Stonebiter's Gemporium, Entry]"
-    ],
-    "description": [
-      "The log walls of this long, narrow entry, along with heavy doors at both ends and a kill-hole above the northern doorway, leave little doubt as to this room's purpose.  Split log steps are visible just outside the southern doorway."
-    ],
-    "paths": [
-      "Obvious exits: north"
-    ],
-    "location": "the Northern Caravansary",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "9244": "go steps",
-      "9268": "north"
-    },
-    "timeto": {
-      "9244": 0.2,
-      "9268": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "no forageables",
-      "meta:forage-sensed:day:2023-01"
-    ],
-    "uid": [
-      4746117
-    ]
-  }
+  "id": 9267,
+  "title": [
+    "[Stonebiter's Gemporium, Entry]"
+  ],
+  "description": [
+    "The log walls of this long, narrow entry, along with heavy doors at both ends and a kill-hole above the northern doorway, leave little doubt as to this room's purpose.  Split log steps are visible just outside the southern doorway."
+  ],
+  "paths": [
+    "Obvious exits: north"
+  ],
+  "location": "the Northern Caravansary",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "9244": "go steps",
+    "9268": "north"
+  },
+  "timeto": {
+    "9244": 0.2,
+    "9268": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    4746117
+  ]
 }

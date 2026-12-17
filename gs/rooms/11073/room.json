@@ -1,43 +1,40 @@
 {
-  "checksum": "9ad04b96961c977ca8143262c635bcb1",
-  "room": {
-    "id": 11073,
-    "title": [
-      "[Sea Caves]"
-    ],
-    "description": [
-      "Rocks about the size of chairs are gathered together to the southeast in this section of the cave, and a small, flat stone sits between them.  This may have been the location of many a game of dice.  Cold air blows through an opening high in the northeast wall."
-    ],
-    "paths": [
-      "Obvious exits: southeast, west"
-    ],
-    "location": "the Sea Caves",
-    "wayto": {
-      "11072": "west",
-      "11074": "go opening",
-      "11083": "southeast"
-    },
-    "timeto": {
-      "11072": 0.2,
-      "11074": 0.2,
-      "11083": 0.2
-    },
-    "tags": [
-      "murdroot",
-      "wingstem root",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2026-01",
-      "meta:forage-sensed:day:2026-01"
-    ],
-    "uid": [
-      26107
-    ],
-    "image": "rr-rivers_rest-1618766733.png",
-    "image_coords": [
-      4447,
-      1013,
-      4469,
-      1034
-    ]
-  }
+  "id": 11073,
+  "title": [
+    "[Sea Caves]"
+  ],
+  "description": [
+    "Rocks about the size of chairs are gathered together to the southeast in this section of the cave, and a small, flat stone sits between them.  This may have been the location of many a game of dice.  Cold air blows through an opening high in the northeast wall."
+  ],
+  "paths": [
+    "Obvious exits: southeast, west"
+  ],
+  "location": "the Sea Caves",
+  "wayto": {
+    "11072": "west",
+    "11074": "go opening",
+    "11083": "southeast"
+  },
+  "timeto": {
+    "11072": 0.2,
+    "11074": 0.2,
+    "11083": 0.2
+  },
+  "image": "rr-rivers_rest-1618766733.png",
+  "image_coords": [
+    4447,
+    1013,
+    4469,
+    1034
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2026-01",
+    "meta:forage-sensed:night:2026-01",
+    "murdroot",
+    "wingstem root"
+  ],
+  "uid": [
+    26107
+  ]
 }

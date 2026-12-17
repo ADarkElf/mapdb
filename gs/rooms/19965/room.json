@@ -1,40 +1,37 @@
 {
-  "checksum": "4f12096e92b57fbf3a1d65d82fc612ec",
-  "room": {
-    "id": 19965,
-    "title": [
-      "[Legends Wing, Physical Arts]"
-    ],
-    "description": [
-      "Painted on the walls is a dense forest scene, the trees so close together that the canopies overlap.  The ceiling is covered with a thick layer of silk leaves, as if the mural on the walls has spilled over into the room itself.  Expansive tree stumps sit in a circle on the grass-green marble floor.  Resting on the each of the tree trunks are wax figures in various poses, while a a double-sided wooden easel in the center of the ring displays several paintings.  Standing in opposite corners are a glass display case and a gilt-edged rowan pedestal."
-    ],
-    "paths": [
-      "Obvious exits: west"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "19948": "/rooms/19965/wayto/stringproc-19948.rb",
-      "19964": "west"
-    },
-    "timeto": {
-      "19948": 0.2,
-      "19964": 0.2
-    },
-    "tags": [
-      "meta:teleport:fwi",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-11"
-    ],
-    "uid": [
-      28136
-    ],
-    "image": "wl-museum-1487435869.png",
-    "image_coords": [
-      1804,
-      683,
-      1945,
-      743
-    ]
-  }
+  "id": 19965,
+  "title": [
+    "[Legends Wing, Physical Arts]"
+  ],
+  "description": [
+    "Painted on the walls is a dense forest scene, the trees so close together that the canopies overlap.  The ceiling is covered with a thick layer of silk leaves, as if the mural on the walls has spilled over into the room itself.  Expansive tree stumps sit in a circle on the grass-green marble floor.  Resting on the each of the tree trunks are wax figures in various poses, while a a double-sided wooden easel in the center of the ring displays several paintings.  Standing in opposite corners are a glass display case and a gilt-edged rowan pedestal."
+  ],
+  "paths": [
+    "Obvious exits: west"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "19948": "/rooms/19965/wayto/stringproc-19948.rb",
+    "19964": "west"
+  },
+  "timeto": {
+    "19948": 0.2,
+    "19964": 0.2
+  },
+  "image": "wl-museum-1487435869.png",
+  "image_coords": [
+    1804,
+    683,
+    1945,
+    743
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-11",
+    "meta:teleport:fwi",
+    "no forageables"
+  ],
+  "uid": [
+    28136
+  ]
 }

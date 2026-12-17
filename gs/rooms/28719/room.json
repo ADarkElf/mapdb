@@ -1,49 +1,46 @@
 {
-  "checksum": "d36f14fdfc92612ca41b752f6610ae66",
-  "room": {
-    "id": 28719,
-    "title": [
-      "[Fat Jahck's]"
-    ],
-    "description": [
-      "The dark of the alley outside gives way to soft light coming from the lamps hanging overhead.  Neatly stacked crates line the side walls, leaving clear the central area of the room.  A long oak counter runs the length of the rear wall behind which the proprietor stands minding the establishment."
-    ],
-    "paths": [
-      "Obvious exits: out"
-    ],
-    "location": "the lowlands of Marshtown",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "5728": "out",
-      "30710": "/rooms/28719/wayto/stringproc-30710.rb"
-    },
-    "timeto": {
-      "5728": 0.2,
-      "30710": "/rooms/28719/timeto/stringproc-30710.rb"
-    },
-    "tags": [
-      "meta:trashcan:battered steel-bound barrel",
-      "meta:boxpool:npc:proprietor Jahck",
-      "meta:boxpool:table:long oak counter",
-      "locksmith pool",
-      "urchin-access",
-      "urchin guide locksmithpool",
-      "locksmithpool",
-      "node",
-      "supernode",
-      "no forageables"
-    ],
-    "uid": [
-      4740306,
-      4744306
-    ],
-    "image": "vo-caravansary-1264234799.png",
-    "image_coords": [
-      821,
-      734,
-      821,
-      734
-    ]
-  }
+  "id": 28719,
+  "title": [
+    "[Fat Jahck's]"
+  ],
+  "description": [
+    "The dark of the alley outside gives way to soft light coming from the lamps hanging overhead.  Neatly stacked crates line the side walls, leaving clear the central area of the room.  A long oak counter runs the length of the rear wall behind which the proprietor stands minding the establishment."
+  ],
+  "paths": [
+    "Obvious exits: out"
+  ],
+  "location": "the lowlands of Marshtown",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "5728": "out",
+    "30710": "/rooms/28719/wayto/stringproc-30710.rb"
+  },
+  "timeto": {
+    "5728": 0.2,
+    "30710": "/rooms/28719/timeto/stringproc-30710.rb"
+  },
+  "image": "vo-caravansary-1264234799.png",
+  "image_coords": [
+    821,
+    734,
+    821,
+    734
+  ],
+  "tags": [
+    "locksmith pool",
+    "locksmithpool",
+    "meta:boxpool:npc:proprietor Jahck",
+    "meta:boxpool:table:long oak counter",
+    "meta:trashcan:battered steel-bound barrel",
+    "no forageables",
+    "node",
+    "supernode",
+    "urchin guide locksmithpool",
+    "urchin-access"
+  ],
+  "uid": [
+    4740306,
+    4744306
+  ]
 }

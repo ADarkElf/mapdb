@@ -1,43 +1,40 @@
 {
-  "checksum": "8428ed327730d938f9fb291717ad1257",
-  "room": {
-    "id": 18853,
-    "title": [
-      "[Twilight, West Tapestry Room]"
-    ],
-    "description": [
-      "This is a small antechamber that leads to the House Lockers.  An ornate tapestry takes up one entire wall, and there are several chairs scattered about the room."
-    ],
-    "paths": [
-      "Obvious exits: east"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "18852": "go arch",
-      "18880": "east",
-      "18881": "go velvet curtain",
-      "23183": "go curtained opening"
-    },
-    "timeto": {
-      "18852": 0.2,
-      "18880": 0.2,
-      "18881": 0.2,
-      "23183": 0.2
-    },
-    "tags": [
-      "twilight locker",
-      "meta:che:Twilight Hall",
-      "meta:che:twilight_hall:entrance_locker"
-    ],
-    "uid": [
-      108017
-    ],
-    "image": "wl-twilight_hall.jpg",
-    "image_coords": [
-      365,
-      833,
-      447,
-      886
-    ]
-  }
+  "id": 18853,
+  "title": [
+    "[Twilight, West Tapestry Room]"
+  ],
+  "description": [
+    "This is a small antechamber that leads to the House Lockers.  An ornate tapestry takes up one entire wall, and there are several chairs scattered about the room."
+  ],
+  "paths": [
+    "Obvious exits: east"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "18852": "go arch",
+    "18880": "east",
+    "18881": "go velvet curtain",
+    "23183": "go curtained opening"
+  },
+  "timeto": {
+    "18852": 0.2,
+    "18880": 0.2,
+    "18881": 0.2,
+    "23183": 0.2
+  },
+  "image": "wl-twilight_hall.jpg",
+  "image_coords": [
+    365,
+    833,
+    447,
+    886
+  ],
+  "tags": [
+    "meta:che:Twilight Hall",
+    "meta:che:twilight_hall:entrance_locker",
+    "twilight locker"
+  ],
+  "uid": [
+    108017
+  ]
 }

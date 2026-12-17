@@ -1,34 +1,31 @@
 {
-  "checksum": "9b817a591ae8ea8321de1f5ce5c869a8",
-  "room": {
-    "id": 31936,
-    "title": [
-      "[Rack 'Em Up, Lounge]"
-    ],
-    "description": [
-      "Layers of tanned animal hide cover all the walls and windows of this building.  The rooms are sectioned off by elk horn arches held up by whitewashed wooden beams that are covered with bloodstains.  At the center peak of the room dangles a chandelier of skulls that are decorated with a mix of horns and candles, the wax coating everything and dripping down onto a table below."
-    ],
-    "paths": [
-      "Obvious exits: northeast, southwest"
-    ],
-    "location": "Evermore Hollow",
-    "wayto": {
-      "31935": "go hide-lined door",
-      "31964": "southwest",
-      "31965": "northeast"
-    },
-    "timeto": {
-      "31935": 0.2,
-      "31964": 0.2,
-      "31965": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-10"
-    ],
-    "uid": [
-      8084620
-    ]
-  }
+  "id": 31936,
+  "title": [
+    "[Rack 'Em Up, Lounge]"
+  ],
+  "description": [
+    "Layers of tanned animal hide cover all the walls and windows of this building.  The rooms are sectioned off by elk horn arches held up by whitewashed wooden beams that are covered with bloodstains.  At the center peak of the room dangles a chandelier of skulls that are decorated with a mix of horns and candles, the wax coating everything and dripping down onto a table below."
+  ],
+  "paths": [
+    "Obvious exits: northeast, southwest"
+  ],
+  "location": "Evermore Hollow",
+  "wayto": {
+    "31935": "go hide-lined door",
+    "31964": "southwest",
+    "31965": "northeast"
+  },
+  "timeto": {
+    "31935": 0.2,
+    "31964": 0.2,
+    "31965": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-10",
+    "no forageables"
+  ],
+  "uid": [
+    8084620
+  ]
 }

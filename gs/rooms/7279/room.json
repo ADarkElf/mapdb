@@ -1,67 +1,64 @@
 {
-  "checksum": "d7aa520570d7e0b1742d8305ce8912d5",
-  "room": {
-    "id": 7279,
-    "title": [
-      "[Slither Creek, South Bank]"
-    ],
-    "description": [
-      "Strange thin tracks mark the soil here, giving you an idea of how the creek got its name.  The banks slope down into the creek, making accessing the water easy, although the vague shapes you catch moving through the cattails make you wonder if you want to."
-    ],
-    "paths": [
-      "Obvious paths: east, west"
-    ],
-    "location": "the Graveyard",
-    "climate": "cold, damp",
-    "terrain": "riparian",
-    "wayto": {
-      "7278": "west",
-      "7280": "east",
-      "7294": "go creek"
-    },
-    "timeto": {
-      "7278": 0.2,
-      "7280": 0.2,
-      "7294": 0.2
-    },
-    "tags": [
-      "stalk of bluebells",
-      "white hook mushroom",
-      "blue trafel mushroom",
-      "bright red cranberry",
-      "wild gooseberry",
-      "small wild rose",
-      "sprig of wild lilac",
-      "fiddlehead fern",
-      "wintergreen leaf",
-      "acantha leaf",
-      "ephlox moss",
-      "aloeas stem",
-      "soft white mushroom",
-      "withered black mushroom",
-      "bright red teaberry",
-      "blueberries",
-      "stalk of cattail",
-      "wild chokecherry",
-      "murdroot",
-      "wavepetal blossom",
-      "ironfern root",
-      "talneo root",
-      "meta:forage-sensed",
-      "pearly green vine",
-      "sunburst blossom",
-      "meta:forage-sensed:night:2024-01",
-      "meta:forage-sensed:day:2025-02"
-    ],
-    "uid": [
-      2156007
-    ],
-    "image": "wl-graveyard-1264234799.png",
-    "image_coords": [
-      248,
-      251,
-      256,
-      259
-    ]
-  }
+  "id": 7279,
+  "title": [
+    "[Slither Creek, South Bank]"
+  ],
+  "description": [
+    "Strange thin tracks mark the soil here, giving you an idea of how the creek got its name.  The banks slope down into the creek, making accessing the water easy, although the vague shapes you catch moving through the cattails make you wonder if you want to."
+  ],
+  "paths": [
+    "Obvious paths: east, west"
+  ],
+  "location": "the Graveyard",
+  "climate": "cold, damp",
+  "terrain": "riparian",
+  "wayto": {
+    "7278": "west",
+    "7280": "east",
+    "7294": "go creek"
+  },
+  "timeto": {
+    "7278": 0.2,
+    "7280": 0.2,
+    "7294": 0.2
+  },
+  "image": "wl-graveyard-1264234799.png",
+  "image_coords": [
+    248,
+    251,
+    256,
+    259
+  ],
+  "tags": [
+    "acantha leaf",
+    "aloeas stem",
+    "blue trafel mushroom",
+    "blueberries",
+    "bright red cranberry",
+    "bright red teaberry",
+    "ephlox moss",
+    "fiddlehead fern",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "meta:forage-sensed:night:2024-01",
+    "murdroot",
+    "pearly green vine",
+    "small wild rose",
+    "soft white mushroom",
+    "sprig of wild lilac",
+    "stalk of bluebells",
+    "stalk of cattail",
+    "sunburst blossom",
+    "talneo root",
+    "wavepetal blossom",
+    "white hook mushroom",
+    "wild chokecherry",
+    "wild gooseberry",
+    "wintergreen leaf",
+    "withered black mushroom"
+  ],
+  "uid": [
+    2156007
+  ]
 }

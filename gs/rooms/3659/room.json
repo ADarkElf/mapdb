@@ -1,41 +1,38 @@
 {
-  "checksum": "502f6a4ef0690c9c40f098c6befe881c",
-  "room": {
-    "id": 3659,
-    "title": [
-      "[Four Winds Sergeant's Office]",
-      "[Mist Harbor Sergeant's Office]"
-    ],
-    "description": [
-      "The entry area of the law of the Isle of the Four Winds has the desk of the First Sergeant pushed against the wall.  A pile of ropes and shackles spills out of an overflowing barrel near the exit, and several tripods of spears flank either side of the door to the jail.",
-      "The entry area of the law of the Isle of the Four Winds has the desk of the First Sergeant pushed against the wall.  A pile of ropes and shackles spills out of an overflowing barrel near the exit, and several tripods of spears flank either side of the ironbound door to the jail.",
-      "The entry area of the law of the Isle of the Four Winds has the desk of the First Sergeant pushed against the wall.  A pile of ropes and shackles spills out of an overflowing barrel near the exit, and several tripods of spears flank either side of the iron-barred door to the jail."
-    ],
-    "paths": [
-      "Obvious exits: east, out"
-    ],
-    "location": "the Isle of Four Winds",
-    "wayto": {
-      "3658": "out",
-      "16695": "east",
-      "30718": "/rooms/3659/wayto/stringproc-30718.rb"
-    },
-    "timeto": {
-      "3658": 0.2,
-      "16695": 0.2,
-      "30718": "/rooms/3659/timeto/stringproc-30718.rb"
-    },
-    "tags": [
-      "jail",
-      "urchin-access",
-      "urchin guide justice",
-      "justice",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-10"
-    ],
-    "uid": [
-      3201501
-    ]
-  }
+  "id": 3659,
+  "title": [
+    "[Four Winds Sergeant's Office]",
+    "[Mist Harbor Sergeant's Office]"
+  ],
+  "description": [
+    "The entry area of the law of the Isle of the Four Winds has the desk of the First Sergeant pushed against the wall.  A pile of ropes and shackles spills out of an overflowing barrel near the exit, and several tripods of spears flank either side of the door to the jail.",
+    "The entry area of the law of the Isle of the Four Winds has the desk of the First Sergeant pushed against the wall.  A pile of ropes and shackles spills out of an overflowing barrel near the exit, and several tripods of spears flank either side of the ironbound door to the jail.",
+    "The entry area of the law of the Isle of the Four Winds has the desk of the First Sergeant pushed against the wall.  A pile of ropes and shackles spills out of an overflowing barrel near the exit, and several tripods of spears flank either side of the iron-barred door to the jail."
+  ],
+  "paths": [
+    "Obvious exits: east, out"
+  ],
+  "location": "the Isle of Four Winds",
+  "wayto": {
+    "3658": "out",
+    "16695": "east",
+    "30718": "/rooms/3659/wayto/stringproc-30718.rb"
+  },
+  "timeto": {
+    "3658": 0.2,
+    "16695": 0.2,
+    "30718": "/rooms/3659/timeto/stringproc-30718.rb"
+  },
+  "tags": [
+    "jail",
+    "justice",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-10",
+    "no forageables",
+    "urchin guide justice",
+    "urchin-access"
+  ],
+  "uid": [
+    3201501
+  ]
 }

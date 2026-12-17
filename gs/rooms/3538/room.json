@@ -1,49 +1,46 @@
 {
-  "checksum": "77bcfaae42e1913c4b679ff522aed320",
-  "room": {
-    "id": 3538,
-    "title": [
-      "[Ta'Vaalor, Shimaerslin Wey]"
-    ],
-    "description": [
-      "A limestone-clad structure stands back from the wey, its pale ivory walls delicately carved with symbols of the Arkati.  Narrow windows of stained glaes frame the building's wide double doors.  A small mithril plaque is mounted on the doorpost.",
-      "Not much remains here but limestone dust and shards of crushed glass.  A few larger stones here and there indicate that a building once stood here, but nothing of any value or significance is left.",
-      "A neat path leads from the wey to a cottage sitting in the shadow of the great wall, its appearance nearly festive in a city of austere marble and limestone.  The cottage has been painted the pale blue of the sea, and several window boxes are home to a variety of tropical plants and flowers.",
-      "A neat path meanders from the wey through an open gate and leads toward a villa sitting in the shadow of the great wall.  Painted the pale blue of the sea, the building adds a splash of color to this city of austere marble and limestone.  The faint scent of flowers emanates through the fence that surrounds the property."
-    ],
-    "paths": [
-      "Obvious paths: north, south"
-    ],
-    "location": "the city of Ta'Vaalor",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "3537": "south",
-      "3539": "north",
-      "20702": "/rooms/3538/wayto/stringproc-20702.rb",
-      "30713": "/rooms/3538/wayto/stringproc-30713.rb"
-    },
-    "timeto": {
-      "3537": 0.2,
-      "3539": 0.2,
-      "20702": "/rooms/3538/timeto/stringproc-20702.rb",
-      "30713": "/rooms/3538/timeto/stringproc-30713.rb"
-    },
-    "tags": [
-      "urchin-access",
-      "meta:forage-sensed",
-      "no forageables",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      14100027
-    ],
-    "image": "en-tavaalor-1565907614.png",
-    "image_coords": [
-      1372,
-      705,
-      1409,
-      740
-    ]
-  }
+  "id": 3538,
+  "title": [
+    "[Ta'Vaalor, Shimaerslin Wey]"
+  ],
+  "description": [
+    "A limestone-clad structure stands back from the wey, its pale ivory walls delicately carved with symbols of the Arkati.  Narrow windows of stained glaes frame the building's wide double doors.  A small mithril plaque is mounted on the doorpost.",
+    "Not much remains here but limestone dust and shards of crushed glass.  A few larger stones here and there indicate that a building once stood here, but nothing of any value or significance is left.",
+    "A neat path leads from the wey to a cottage sitting in the shadow of the great wall, its appearance nearly festive in a city of austere marble and limestone.  The cottage has been painted the pale blue of the sea, and several window boxes are home to a variety of tropical plants and flowers.",
+    "A neat path meanders from the wey through an open gate and leads toward a villa sitting in the shadow of the great wall.  Painted the pale blue of the sea, the building adds a splash of color to this city of austere marble and limestone.  The faint scent of flowers emanates through the fence that surrounds the property."
+  ],
+  "paths": [
+    "Obvious paths: north, south"
+  ],
+  "location": "the city of Ta'Vaalor",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "3537": "south",
+    "3539": "north",
+    "20702": "/rooms/3538/wayto/stringproc-20702.rb",
+    "30713": "/rooms/3538/wayto/stringproc-30713.rb"
+  },
+  "timeto": {
+    "3537": 0.2,
+    "3539": 0.2,
+    "20702": "/rooms/3538/timeto/stringproc-20702.rb",
+    "30713": "/rooms/3538/timeto/stringproc-30713.rb"
+  },
+  "image": "en-tavaalor-1565907614.png",
+  "image_coords": [
+    1372,
+    705,
+    1409,
+    740
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables",
+    "urchin-access"
+  ],
+  "uid": [
+    14100027
+  ]
 }

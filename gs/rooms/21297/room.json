@@ -1,41 +1,38 @@
 {
-  "checksum": "931cd78a71629a68b6c9774121219180",
-  "room": {
-    "id": 21297,
-    "title": [
-      "[Silvergate Inn, Hallway]"
-    ],
-    "description": [
-      "Scented candles cast a faint, golden light in this long hallway.  Plush carpets and decorative rugs gathered from remote Southern marketplaces mute the sound of your footsteps.  A curtained opening dominates one wall."
-    ],
-    "paths": [
-      "Obvious exits: north, south"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "21280": "north",
-      "21295": "south",
-      "30520": "go opening"
-    },
-    "timeto": {
-      "21280": 0.2,
-      "21295": 0.2,
-      "30520": 0.2
-    },
-    "tags": [
-      "meta:che:Silvergate Inn",
-      "meta:che:Silvergate Manor",
-      "meta:che:silvergate_inn:entrance_locker"
-    ],
-    "uid": [
-      109405
-    ],
-    "image": "wl-silvergate_inn-1487242763.png",
-    "image_coords": [
-      475,
-      771,
-      564,
-      826
-    ]
-  }
+  "id": 21297,
+  "title": [
+    "[Silvergate Inn, Hallway]"
+  ],
+  "description": [
+    "Scented candles cast a faint, golden light in this long hallway.  Plush carpets and decorative rugs gathered from remote Southern marketplaces mute the sound of your footsteps.  A curtained opening dominates one wall."
+  ],
+  "paths": [
+    "Obvious exits: north, south"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "21280": "north",
+    "21295": "south",
+    "30520": "go opening"
+  },
+  "timeto": {
+    "21280": 0.2,
+    "21295": 0.2,
+    "30520": 0.2
+  },
+  "image": "wl-silvergate_inn-1487242763.png",
+  "image_coords": [
+    475,
+    771,
+    564,
+    826
+  ],
+  "tags": [
+    "meta:che:Silvergate Inn",
+    "meta:che:Silvergate Manor",
+    "meta:che:silvergate_inn:entrance_locker"
+  ],
+  "uid": [
+    109405
+  ]
 }

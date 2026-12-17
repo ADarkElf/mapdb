@@ -1,34 +1,31 @@
 {
-  "checksum": "16f85853a4b2c3d77a4d8cbb286778c1",
-  "room": {
-    "id": 31924,
-    "title": [
-      "[Moorlyn Cottage, Dining Room]"
-    ],
-    "description": [
-      "The bright white light of a low-hanging chandelier is muted some by its etched and frosted globes, the whole assemblage hanging low over a squared oak dining table.  While the glass-fronted cupboards that line the room display a collection of fine silver and porcelain, the table itself is unset, and is covered with a pile of papers and ledgers.  A swinging door leads elsewhere, a pair of glass double doors lead outside into a courtyard, and a narrow archway leads into the entryway of the cottage."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Evermore Hollow",
-    "wayto": {
-      "31923": "go archway",
-      "32103": "go glass doors",
-      "32104": "go swinging door"
-    },
-    "timeto": {
-      "31923": 0.2,
-      "32103": 0.2,
-      "32104": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-10"
-    ],
-    "uid": [
-      8084243
-    ]
-  }
+  "id": 31924,
+  "title": [
+    "[Moorlyn Cottage, Dining Room]"
+  ],
+  "description": [
+    "The bright white light of a low-hanging chandelier is muted some by its etched and frosted globes, the whole assemblage hanging low over a squared oak dining table.  While the glass-fronted cupboards that line the room display a collection of fine silver and porcelain, the table itself is unset, and is covered with a pile of papers and ledgers.  A swinging door leads elsewhere, a pair of glass double doors lead outside into a courtyard, and a narrow archway leads into the entryway of the cottage."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Evermore Hollow",
+  "wayto": {
+    "31923": "go archway",
+    "32103": "go glass doors",
+    "32104": "go swinging door"
+  },
+  "timeto": {
+    "31923": 0.2,
+    "32103": 0.2,
+    "32104": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-10",
+    "no forageables"
+  ],
+  "uid": [
+    8084243
+  ]
 }

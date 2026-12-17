@@ -1,49 +1,46 @@
 {
-  "checksum": "f28b48e95e2f53b019afd130967ac499",
-  "room": {
-    "id": 1550,
-    "title": [
-      "[Sorcerer Guild, Entrance]"
-    ],
-    "description": [
-      "A limestone wall topped with driftwood carvings supports a silver gate.  A thick layer of crunchy yellow and white brick chips covers the area between the street and the gate.  Torches affixed to the wall on either side of the gate blaze brilliantly to light the surrounding area.",
-      "Mere feet from the dark waters that tug at every shore of the small island, a silver gate gleams from the surface of a limestone wall topped with driftwood carvings.  A thick layer of blue and black stone chips forms a path that extends from the gate to a short span of carved stone to the east that links the island to the mainland.  Torches affixed to the walls to either side of the gate blaze brilliantly, throwing the shadows back to the meeting of sand and sea.",
-      "Mere feet from the lapping waves that tug at every shore of the small island, a silver gate gleams from the surface of a limestone wall topped with driftwood carvings.  A thick layer of blue and black stone chips forms a path that extends from the gate to a short span of carved stone to the east that links the island to the mainland.  Unlit torches affixed to the walls to either side of the gate await the onset of night."
-    ],
-    "paths": [
-      "Obvious paths: east"
-    ],
-    "location": "Solhaven",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "1546": "east",
-      "18928": "go gate",
-      "22350": "go portal",
-      "30710": "/rooms/1550/wayto/stringproc-30710.rb"
-    },
-    "timeto": {
-      "1546": 0.2,
-      "18928": "/rooms/1550/timeto/stringproc-18928.rb",
-      "22350": 5,
-      "30710": "/rooms/1550/timeto/stringproc-30710.rb"
-    },
-    "tags": [
-      "sorcerer guild",
-      "sorcererguild",
-      "urchin guide sorcererguild",
-      "urchin-access",
-      "no forageables"
-    ],
-    "uid": [
-      664001
-    ],
-    "image": "vo-solhaven-1675635404.png",
-    "image_coords": [
-      515,
-      1207,
-      537,
-      1229
-    ]
-  }
+  "id": 1550,
+  "title": [
+    "[Sorcerer Guild, Entrance]"
+  ],
+  "description": [
+    "A limestone wall topped with driftwood carvings supports a silver gate.  A thick layer of crunchy yellow and white brick chips covers the area between the street and the gate.  Torches affixed to the wall on either side of the gate blaze brilliantly to light the surrounding area.",
+    "Mere feet from the dark waters that tug at every shore of the small island, a silver gate gleams from the surface of a limestone wall topped with driftwood carvings.  A thick layer of blue and black stone chips forms a path that extends from the gate to a short span of carved stone to the east that links the island to the mainland.  Torches affixed to the walls to either side of the gate blaze brilliantly, throwing the shadows back to the meeting of sand and sea.",
+    "Mere feet from the lapping waves that tug at every shore of the small island, a silver gate gleams from the surface of a limestone wall topped with driftwood carvings.  A thick layer of blue and black stone chips forms a path that extends from the gate to a short span of carved stone to the east that links the island to the mainland.  Unlit torches affixed to the walls to either side of the gate await the onset of night."
+  ],
+  "paths": [
+    "Obvious paths: east"
+  ],
+  "location": "Solhaven",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "1546": "east",
+    "18928": "go gate",
+    "22350": "go portal",
+    "30710": "/rooms/1550/wayto/stringproc-30710.rb"
+  },
+  "timeto": {
+    "1546": 0.2,
+    "18928": "/rooms/1550/timeto/stringproc-18928.rb",
+    "22350": 5,
+    "30710": "/rooms/1550/timeto/stringproc-30710.rb"
+  },
+  "image": "vo-solhaven-1675635404.png",
+  "image_coords": [
+    515,
+    1207,
+    537,
+    1229
+  ],
+  "tags": [
+    "no forageables",
+    "sorcerer guild",
+    "sorcererguild",
+    "urchin guide sorcererguild",
+    "urchin-access"
+  ],
+  "uid": [
+    664001
+  ]
 }

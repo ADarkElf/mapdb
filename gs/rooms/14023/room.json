@@ -1,37 +1,34 @@
 {
-  "checksum": "3d4077c3561ecf06ec97bb16615032c0",
-  "room": {
-    "id": 14023,
-    "title": [
-      "[East Wing Corridor]"
-    ],
-    "description": [
-      "This corridor is quiet, and the decorations here are minimal.  A soft carpet woven with several hues of complementary wintry shades matches the lacquered white monir of the walls.  A soulstone-inset door stands between a pair of triple-pronged candelabrum affixed to the walls, and opposite is a rose-carved white willow door and a black ironwood door.  The hallway terminates here, where a polished mahogany arch leads further into the manor."
-    ],
-    "paths": [
-      "Obvious exits: west"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "14013": "west",
-      "14024": "go arch",
-      "14025": "go ironwood door",
-      "14026": "go white door",
-      "14027": "go soulstone-inset door"
-    },
-    "timeto": {
-      "14013": 0.2,
-      "14024": 0.2,
-      "14025": 0.2,
-      "14026": 0.2,
-      "14027": 0.2
-    },
-    "tags": [
-      "no-auto-map",
-      "meta:mentor"
-    ],
-    "uid": [
-      4384016
-    ]
-  }
+  "id": 14023,
+  "title": [
+    "[East Wing Corridor]"
+  ],
+  "description": [
+    "This corridor is quiet, and the decorations here are minimal.  A soft carpet woven with several hues of complementary wintry shades matches the lacquered white monir of the walls.  A soulstone-inset door stands between a pair of triple-pronged candelabrum affixed to the walls, and opposite is a rose-carved white willow door and a black ironwood door.  The hallway terminates here, where a polished mahogany arch leads further into the manor."
+  ],
+  "paths": [
+    "Obvious exits: west"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "14013": "west",
+    "14024": "go arch",
+    "14025": "go ironwood door",
+    "14026": "go white door",
+    "14027": "go soulstone-inset door"
+  },
+  "timeto": {
+    "14013": 0.2,
+    "14024": 0.2,
+    "14025": 0.2,
+    "14026": 0.2,
+    "14027": 0.2
+  },
+  "tags": [
+    "meta:mentor",
+    "no-auto-map"
+  ],
+  "uid": [
+    4384016
+  ]
 }

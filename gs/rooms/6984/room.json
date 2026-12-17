@@ -1,42 +1,39 @@
 {
-  "checksum": "44a64afa8ec6173b26927e3e640ec038",
-  "room": {
-    "id": 6984,
-    "title": [
-      "[Gorge, North Rim]"
-    ],
-    "description": [
-      "The trail along the top of the cliff ends abruptly here, blocked by a large wall of broken rocks which jut up from the ground at unusual angles.  A small path leads around the rocks right at the rim of the chasm, but it seems dangerously narrow considering its proximity to the sheer drop into the gorge."
-    ],
-    "paths": [
-      "Obvious paths: northeast"
-    ],
-    "location": "Darkstone Castle",
-    "climate": "cold, dry",
-    "terrain": "hard, flat",
-    "wayto": {
-      "6983": "go small path",
-      "6985": "northeast"
-    },
-    "timeto": {
-      "6983": 0.2,
-      "6985": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09",
-      "no forageables",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      43013
-    ],
-    "image": "wl-darkstone-1717380773.png",
-    "image_coords": [
-      103,
-      412,
-      113,
-      422
-    ]
-  }
+  "id": 6984,
+  "title": [
+    "[Gorge, North Rim]"
+  ],
+  "description": [
+    "The trail along the top of the cliff ends abruptly here, blocked by a large wall of broken rocks which jut up from the ground at unusual angles.  A small path leads around the rocks right at the rim of the chasm, but it seems dangerously narrow considering its proximity to the sheer drop into the gorge."
+  ],
+  "paths": [
+    "Obvious paths: northeast"
+  ],
+  "location": "Darkstone Castle",
+  "climate": "cold, dry",
+  "terrain": "hard, flat",
+  "wayto": {
+    "6983": "go small path",
+    "6985": "northeast"
+  },
+  "timeto": {
+    "6983": 0.2,
+    "6985": 0.2
+  },
+  "image": "wl-darkstone-1717380773.png",
+  "image_coords": [
+    103,
+    412,
+    113,
+    422
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    43013
+  ]
 }

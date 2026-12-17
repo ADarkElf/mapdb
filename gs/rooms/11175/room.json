@@ -1,36 +1,33 @@
 {
-  "checksum": "707e3f867bcca45f243aa37b9e3c02cf",
-  "room": {
-    "id": 11175,
-    "title": [
-      "[Garrison, Trophy Room]"
-    ],
-    "description": [
-      "This room holds shabby trophies from battles long ago.  The tattered remains of eight barbarian national flags hang on the wall, together with a seven foot high tower shield and the hilt of its matching weapon.  Hanging at a precarious angle is the claw of some huge fell beast."
-    ],
-    "paths": [
-      "Obvious exits: north"
-    ],
-    "location": "the Citadel",
-    "wayto": {
-      "11170": "north"
-    },
-    "timeto": {
-      "11170": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      2100009
-    ],
-    "image": "rr-citadel-1717856937.png",
-    "image_coords": [
-      571,
-      524,
-      581,
-      534
-    ]
-  }
+  "id": 11175,
+  "title": [
+    "[Garrison, Trophy Room]"
+  ],
+  "description": [
+    "This room holds shabby trophies from battles long ago.  The tattered remains of eight barbarian national flags hang on the wall, together with a seven foot high tower shield and the hilt of its matching weapon.  Hanging at a precarious angle is the claw of some huge fell beast."
+  ],
+  "paths": [
+    "Obvious exits: north"
+  ],
+  "location": "the Citadel",
+  "wayto": {
+    "11170": "north"
+  },
+  "timeto": {
+    "11170": 0.2
+  },
+  "image": "rr-citadel-1717856937.png",
+  "image_coords": [
+    571,
+    524,
+    581,
+    534
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    2100009
+  ]
 }

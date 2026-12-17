@@ -1,40 +1,37 @@
 {
-  "checksum": "4f500000acc761804c3243bb178dc704",
-  "room": {
-    "id": 16059,
-    "title": [
-      "[Infirmary, Hallway]"
-    ],
-    "description": [
-      "Dusty cobwebs cover the ceiling.  The wide-planked pine floor shows little wear.  Mold grows in the grouting of the pale green ceramic tiles.  A brass lantern hangs from the ceiling.  The smell of mold and dust permeates the hallway."
-    ],
-    "paths": [
-      "Obvious exits: north, south, west"
-    ],
-    "location": "the Citadel",
-    "wayto": {
-      "11240": "west",
-      "11242": "south",
-      "11243": "north"
-    },
-    "timeto": {
-      "11240": 0.2,
-      "11242": 0.2,
-      "11243": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      377227
-    ],
-    "image": "rr-citadel-1717856937.png",
-    "image_coords": [
-      246,
-      520,
-      256,
-      530
-    ]
-  }
+  "id": 16059,
+  "title": [
+    "[Infirmary, Hallway]"
+  ],
+  "description": [
+    "Dusty cobwebs cover the ceiling.  The wide-planked pine floor shows little wear.  Mold grows in the grouting of the pale green ceramic tiles.  A brass lantern hangs from the ceiling.  The smell of mold and dust permeates the hallway."
+  ],
+  "paths": [
+    "Obvious exits: north, south, west"
+  ],
+  "location": "the Citadel",
+  "wayto": {
+    "11240": "west",
+    "11242": "south",
+    "11243": "north"
+  },
+  "timeto": {
+    "11240": 0.2,
+    "11242": 0.2,
+    "11243": 0.2
+  },
+  "image": "rr-citadel-1717856937.png",
+  "image_coords": [
+    246,
+    520,
+    256,
+    530
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    377227
+  ]
 }

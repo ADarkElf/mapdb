@@ -1,44 +1,41 @@
 {
-  "checksum": "accd391c9ebf12b9329b2750bb374cd0",
-  "room": {
-    "id": 7462,
-    "title": [
-      "[Dark Grotto, Cavern]"
-    ],
-    "description": [
-      "A single huge stalactite descends from the ceiling at the center of this small cavern.  The uneven walls of the cavern have been worn smooth, as have the walls of the small tunnels leading into the cavern.  Every minute or so, the intense quiet of the cavern is shattered by the sound of a single drop of water, falling from the tip of the stalactite into a small pool that has collected in a depression at the center of the cavern."
-    ],
-    "paths": [
-      "Obvious exits: southeast, southwest, northwest"
-    ],
-    "location": "the Broken Lands",
-    "wayto": {
-      "7461": "/rooms/7462/wayto/stringproc-7461.rb",
-      "7463": "/rooms/7462/wayto/stringproc-7463.rb",
-      "7475": "/rooms/7462/wayto/stringproc-7475.rb"
-    },
-    "timeto": {
-      "7461": 0.2,
-      "7463": 0.2,
-      "7475": 0.2
-    },
-    "tags": [
-      "some glowing green lichen",
-      "some cave moss",
-      "sponge mushroom",
-      "some blackened moss",
-      "bone mushroom",
-      "magru"
-    ],
-    "uid": [
-      94005
-    ],
-    "image": "wl-broken-1264234799.png",
-    "image_coords": [
-      862,
-      880,
-      872,
-      890
-    ]
-  }
+  "id": 7462,
+  "title": [
+    "[Dark Grotto, Cavern]"
+  ],
+  "description": [
+    "A single huge stalactite descends from the ceiling at the center of this small cavern.  The uneven walls of the cavern have been worn smooth, as have the walls of the small tunnels leading into the cavern.  Every minute or so, the intense quiet of the cavern is shattered by the sound of a single drop of water, falling from the tip of the stalactite into a small pool that has collected in a depression at the center of the cavern."
+  ],
+  "paths": [
+    "Obvious exits: southeast, southwest, northwest"
+  ],
+  "location": "the Broken Lands",
+  "wayto": {
+    "7461": "/rooms/7462/wayto/stringproc-7461.rb",
+    "7463": "/rooms/7462/wayto/stringproc-7463.rb",
+    "7475": "/rooms/7462/wayto/stringproc-7475.rb"
+  },
+  "timeto": {
+    "7461": 0.2,
+    "7463": 0.2,
+    "7475": 0.2
+  },
+  "image": "wl-broken-1264234799.png",
+  "image_coords": [
+    862,
+    880,
+    872,
+    890
+  ],
+  "tags": [
+    "bone mushroom",
+    "magru",
+    "some blackened moss",
+    "some cave moss",
+    "some glowing green lichen",
+    "sponge mushroom"
+  ],
+  "uid": [
+    94005
+  ]
 }

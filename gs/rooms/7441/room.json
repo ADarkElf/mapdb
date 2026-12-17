@@ -1,52 +1,49 @@
 {
-  "checksum": "aacbef16931895d22de0b791317d4856",
-  "room": {
-    "id": 7441,
-    "title": [
-      "[The Broken Lands, Jagged Plain]"
-    ],
-    "description": [
-      "The dense tangle of wildly growing crystals to the north presents a formidable barrier.  While travel through the rocks and boulders of the jagged plains is difficult, trying to make your way through the sharp outcroppings of the crystal forest would be deadly."
-    ],
-    "paths": [
-      "Obvious paths: northeast, east, southeast, south, southwest"
-    ],
-    "location": "the Broken Lands",
-    "climate": "hot, damp",
-    "terrain": "barren scrub",
-    "wayto": {
-      "7438": "/rooms/7441/wayto/stringproc-7438.rb",
-      "7440": "/rooms/7441/wayto/stringproc-7440.rb",
-      "7442": "/rooms/7441/wayto/stringproc-7442.rb",
-      "23258": "/rooms/7441/wayto/stringproc-23258.rb",
-      "23259": "/rooms/7441/wayto/stringproc-23259.rb"
-    },
-    "timeto": {
-      "7438": 3.2,
-      "7440": 3.2,
-      "7442": 3.2,
-      "23258": 3.2,
-      "23259": 3.2
-    },
-    "tags": [
-      "large black toadstool",
-      "some blackened moss",
-      "hooded figure",
-      "giant fog beetle",
-      "blackened moss",
-      "black toadstool",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      306018
-    ],
-    "image": "wl-broken-1264234799.png",
-    "image_coords": [
-      622,
-      843,
-      634,
-      855
-    ]
-  }
+  "id": 7441,
+  "title": [
+    "[The Broken Lands, Jagged Plain]"
+  ],
+  "description": [
+    "The dense tangle of wildly growing crystals to the north presents a formidable barrier.  While travel through the rocks and boulders of the jagged plains is difficult, trying to make your way through the sharp outcroppings of the crystal forest would be deadly."
+  ],
+  "paths": [
+    "Obvious paths: northeast, east, southeast, south, southwest"
+  ],
+  "location": "the Broken Lands",
+  "climate": "hot, damp",
+  "terrain": "barren scrub",
+  "wayto": {
+    "7438": "/rooms/7441/wayto/stringproc-7438.rb",
+    "7440": "/rooms/7441/wayto/stringproc-7440.rb",
+    "7442": "/rooms/7441/wayto/stringproc-7442.rb",
+    "23258": "/rooms/7441/wayto/stringproc-23258.rb",
+    "23259": "/rooms/7441/wayto/stringproc-23259.rb"
+  },
+  "timeto": {
+    "7438": 3.2,
+    "7440": 3.2,
+    "7442": 3.2,
+    "23258": 3.2,
+    "23259": 3.2
+  },
+  "image": "wl-broken-1264234799.png",
+  "image_coords": [
+    622,
+    843,
+    634,
+    855
+  ],
+  "tags": [
+    "black toadstool",
+    "blackened moss",
+    "giant fog beetle",
+    "hooded figure",
+    "large black toadstool",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-01",
+    "some blackened moss"
+  ],
+  "uid": [
+    306018
+  ]
 }

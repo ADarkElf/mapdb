@@ -1,41 +1,38 @@
 {
-  "checksum": "58e70f0f272cd19fcf3b2b141873fe14",
-  "room": {
-    "id": 11071,
-    "title": [
-      "[Sea Caves]"
-    ],
-    "description": [
-      "A sizable excavation has been made to the north on this section of cave.  Apparently some precious metal or cache of gems was discovered in the cave wall and removed.  The sound of flowing water can be heard to the northwest."
-    ],
-    "paths": [
-      "Obvious exits: southeast, northwest"
-    ],
-    "location": "the Sea Caves",
-    "wayto": {
-      "11070": "northwest",
-      "11072": "southeast"
-    },
-    "timeto": {
-      "11070": 0.2,
-      "11072": 0.2
-    },
-    "tags": [
-      "murdroot",
-      "wingstem root",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2026-01",
-      "meta:forage-sensed:day:2026-01"
-    ],
-    "uid": [
-      26105
-    ],
-    "image": "rr-rivers_rest-1618766733.png",
-    "image_coords": [
-      4289,
-      931,
-      4310,
-      953
-    ]
-  }
+  "id": 11071,
+  "title": [
+    "[Sea Caves]"
+  ],
+  "description": [
+    "A sizable excavation has been made to the north on this section of cave.  Apparently some precious metal or cache of gems was discovered in the cave wall and removed.  The sound of flowing water can be heard to the northwest."
+  ],
+  "paths": [
+    "Obvious exits: southeast, northwest"
+  ],
+  "location": "the Sea Caves",
+  "wayto": {
+    "11070": "northwest",
+    "11072": "southeast"
+  },
+  "timeto": {
+    "11070": 0.2,
+    "11072": 0.2
+  },
+  "image": "rr-rivers_rest-1618766733.png",
+  "image_coords": [
+    4289,
+    931,
+    4310,
+    953
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2026-01",
+    "meta:forage-sensed:night:2026-01",
+    "murdroot",
+    "wingstem root"
+  ],
+  "uid": [
+    26105
+  ]
 }

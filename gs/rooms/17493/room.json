@@ -1,43 +1,40 @@
 {
-  "checksum": "3cd6cf6300b06d3f9f9ebb1559f58b95",
-  "room": {
-    "id": 17493,
-    "title": [
-      "[Jirkirl's Hilltop, Meadow]"
-    ],
-    "description": [
-      "An enormous boulder bearing an uncanny resemblance to a frog wearing a hat sits off the side of the road.  The rock is completely coated in a slimy green fungus.  Gooseberries line up along the edge of the hard dirt-packed road, and numerous yellow and red berries have been trampled into the ground."
-    ],
-    "paths": [
-      "Obvious paths: northeast, south"
-    ],
-    "location": "Highman Games near Icemule Trace",
-    "wayto": {
-      "3235": "/rooms/17493/wayto/stringproc-3235.rb",
-      "17454": "northeast",
-      "17494": "go arches",
-      "17499": "south"
-    },
-    "timeto": {
-      "3235": 0.2,
-      "17454": 0.2,
-      "17494": 0.2,
-      "17499": 0.2
-    },
-    "tags": [
-      "closed",
-      "meta:fest:highman",
-      "exit"
-    ],
-    "uid": [
-      7800031
-    ],
-    "image": "fest-highman_games-1265497377.png",
-    "image_coords": [
-      132,
-      238,
-      180,
-      286
-    ]
-  }
+  "id": 17493,
+  "title": [
+    "[Jirkirl's Hilltop, Meadow]"
+  ],
+  "description": [
+    "An enormous boulder bearing an uncanny resemblance to a frog wearing a hat sits off the side of the road.  The rock is completely coated in a slimy green fungus.  Gooseberries line up along the edge of the hard dirt-packed road, and numerous yellow and red berries have been trampled into the ground."
+  ],
+  "paths": [
+    "Obvious paths: northeast, south"
+  ],
+  "location": "Highman Games near Icemule Trace",
+  "wayto": {
+    "3235": "/rooms/17493/wayto/stringproc-3235.rb",
+    "17454": "northeast",
+    "17494": "go arches",
+    "17499": "south"
+  },
+  "timeto": {
+    "3235": 0.2,
+    "17454": 0.2,
+    "17494": 0.2,
+    "17499": 0.2
+  },
+  "image": "fest-highman_games-1265497377.png",
+  "image_coords": [
+    132,
+    238,
+    180,
+    286
+  ],
+  "tags": [
+    "closed",
+    "exit",
+    "meta:fest:highman"
+  ],
+  "uid": [
+    7800031
+  ]
 }

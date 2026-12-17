@@ -1,36 +1,33 @@
 {
-  "checksum": "841d2e393cbe9f681c4c1c7ac1de0010",
-  "room": {
-    "id": 11244,
-    "title": [
-      "[Infirmary, Patient Ward]"
-    ],
-    "description": [
-      "Eight beds with straw tick mattresses line the walls of this ward room.  The tattered shreds of the linen curtains used to separate the beds hang limply from their hooks.  The air, stuffy and still, smells of mold and dust."
-    ],
-    "paths": [
-      "Obvious exits: south"
-    ],
-    "location": "the Citadel",
-    "wayto": {
-      "11240": "south"
-    },
-    "timeto": {
-      "11240": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      377215
-    ],
-    "image": "rr-citadel-1717856937.png",
-    "image_coords": [
-      219,
-      493,
-      229,
-      503
-    ]
-  }
+  "id": 11244,
+  "title": [
+    "[Infirmary, Patient Ward]"
+  ],
+  "description": [
+    "Eight beds with straw tick mattresses line the walls of this ward room.  The tattered shreds of the linen curtains used to separate the beds hang limply from their hooks.  The air, stuffy and still, smells of mold and dust."
+  ],
+  "paths": [
+    "Obvious exits: south"
+  ],
+  "location": "the Citadel",
+  "wayto": {
+    "11240": "south"
+  },
+  "timeto": {
+    "11240": 0.2
+  },
+  "image": "rr-citadel-1717856937.png",
+  "image_coords": [
+    219,
+    493,
+    229,
+    503
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    377215
+  ]
 }

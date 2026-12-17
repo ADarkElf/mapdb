@@ -1,42 +1,39 @@
 {
-  "checksum": "998d808051caa6880f6a2f6d10af1825",
-  "room": {
-    "id": 23660,
-    "title": [
-      "[Locus Lyceum, Clerk's Office]"
-    ],
-    "description": [
-      "Screens painted with orange lotus blossoms create a protective barrier around the eastern and northern curve of the room, while the western curve is fashioned of dark green bamboo poles.  A glass-topped white rattan desk is positioned catty-corner to the room's only true corner and is arranged so that the person sitting in the rattan chair can watch both the western and southwestern corridors with an unhindered view."
-    ],
-    "paths": [
-      "Obvious exits: southwest, west"
-    ],
-    "location": "Mist Harbor",
-    "wayto": {
-      "23655": "west",
-      "23659": "southwest",
-      "30718": "/rooms/23660/wayto/stringproc-30718.rb"
-    },
-    "timeto": {
-      "23655": 0.2,
-      "23659": 0.2,
-      "30718": "/rooms/23660/timeto/stringproc-30718.rb"
-    },
-    "tags": [
-      "advguild",
-      "urchin-access",
-      "urchin guide bounty",
-      "bounty"
-    ],
-    "uid": [
-      15006003
-    ],
-    "image": "adventurers_guild-1485358936.png",
-    "image_coords": [
-      1165,
-      1568,
-      1235,
-      1633
-    ]
-  }
+  "id": 23660,
+  "title": [
+    "[Locus Lyceum, Clerk's Office]"
+  ],
+  "description": [
+    "Screens painted with orange lotus blossoms create a protective barrier around the eastern and northern curve of the room, while the western curve is fashioned of dark green bamboo poles.  A glass-topped white rattan desk is positioned catty-corner to the room's only true corner and is arranged so that the person sitting in the rattan chair can watch both the western and southwestern corridors with an unhindered view."
+  ],
+  "paths": [
+    "Obvious exits: southwest, west"
+  ],
+  "location": "Mist Harbor",
+  "wayto": {
+    "23655": "west",
+    "23659": "southwest",
+    "30718": "/rooms/23660/wayto/stringproc-30718.rb"
+  },
+  "timeto": {
+    "23655": 0.2,
+    "23659": 0.2,
+    "30718": "/rooms/23660/timeto/stringproc-30718.rb"
+  },
+  "image": "adventurers_guild-1485358936.png",
+  "image_coords": [
+    1165,
+    1568,
+    1235,
+    1633
+  ],
+  "tags": [
+    "advguild",
+    "bounty",
+    "urchin guide bounty",
+    "urchin-access"
+  ],
+  "uid": [
+    15006003
+  ]
 }

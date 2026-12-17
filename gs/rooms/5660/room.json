@@ -1,46 +1,43 @@
 {
-  "checksum": "a975f142232bda28c3ab290eace776aa",
-  "room": {
-    "id": 5660,
-    "title": [
-      "[Warrens]"
-    ],
-    "description": [
-      "A carpet of tangled roots has been placed over a small hole evidently in a feeble attempt to camouflage its existence.  The dim glow of torchlight peeking out from beneath the jumble of plants is further proof of the existence of a lower level below this room."
-    ],
-    "paths": [
-      "Obvious exits: northwest, down"
-    ],
-    "location": "the Vornavian Coast",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "5658": "northwest",
-      "5661": "down"
-    },
-    "timeto": {
-      "5658": 0.2,
-      "5661": 0.2
-    },
-    "tags": [
-      "withered black mushroom",
-      "pepperthorn root",
-      "murdroot",
-      "ironfern root",
-      "wingstem root",
-      "meta:forage-sensed",
-      "bur-clover root",
-      "meta:forage-sensed:day:2023-02"
-    ],
-    "uid": [
-      4006021
-    ],
-    "image": "vo-foggy_valley-1264234799.png",
-    "image_coords": [
-      682,
-      633,
-      692,
-      643
-    ]
-  }
+  "id": 5660,
+  "title": [
+    "[Warrens]"
+  ],
+  "description": [
+    "A carpet of tangled roots has been placed over a small hole evidently in a feeble attempt to camouflage its existence.  The dim glow of torchlight peeking out from beneath the jumble of plants is further proof of the existence of a lower level below this room."
+  ],
+  "paths": [
+    "Obvious exits: northwest, down"
+  ],
+  "location": "the Vornavian Coast",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "5658": "northwest",
+    "5661": "down"
+  },
+  "timeto": {
+    "5658": 0.2,
+    "5661": 0.2
+  },
+  "image": "vo-foggy_valley-1264234799.png",
+  "image_coords": [
+    682,
+    633,
+    692,
+    643
+  ],
+  "tags": [
+    "bur-clover root",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "murdroot",
+    "pepperthorn root",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    4006021
+  ]
 }

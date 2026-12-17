@@ -1,40 +1,37 @@
 {
-  "checksum": "892e3b75c02a2d4c8d7b492d3bbf5c3f",
-  "room": {
-    "id": 19962,
-    "title": [
-      "[Landmarks, Graveyard]"
-    ],
-    "description": [
-      "A replica massive bronze gate stands at the edge of a diorama sporting crumbling gravestones and wax figures.  In the remaining half of the room, a model granite crypt rests on the grey pebbled floor, surrounded by green silk weeds that encroach on the dilapidated structure.  A miniature black altar and a replicated marble monument sit on either side of the pale green rug that traverses the clear pathway through the room, ending with a carved modwir arch.  The sounds of wind whistling eerily and the mournful creaking of a metal gate can be heard every so often."
-    ],
-    "paths": [
-      "Obvious exits: east"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "19961": "go arch",
-      "19969": "east"
-    },
-    "timeto": {
-      "19961": 0.2,
-      "19969": 0.2
-    },
-    "tags": [
-      "meta:teleport:fwi",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-11"
-    ],
-    "uid": [
-      28140
-    ],
-    "image": "wl-museum-1487435869.png",
-    "image_coords": [
-      1457,
-      1032,
-      1600,
-      1092
-    ]
-  }
+  "id": 19962,
+  "title": [
+    "[Landmarks, Graveyard]"
+  ],
+  "description": [
+    "A replica massive bronze gate stands at the edge of a diorama sporting crumbling gravestones and wax figures.  In the remaining half of the room, a model granite crypt rests on the grey pebbled floor, surrounded by green silk weeds that encroach on the dilapidated structure.  A miniature black altar and a replicated marble monument sit on either side of the pale green rug that traverses the clear pathway through the room, ending with a carved modwir arch.  The sounds of wind whistling eerily and the mournful creaking of a metal gate can be heard every so often."
+  ],
+  "paths": [
+    "Obvious exits: east"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "19961": "go arch",
+    "19969": "east"
+  },
+  "timeto": {
+    "19961": 0.2,
+    "19969": 0.2
+  },
+  "image": "wl-museum-1487435869.png",
+  "image_coords": [
+    1457,
+    1032,
+    1600,
+    1092
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-11",
+    "meta:teleport:fwi",
+    "no forageables"
+  ],
+  "uid": [
+    28140
+  ]
 }

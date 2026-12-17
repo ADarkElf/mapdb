@@ -1,36 +1,33 @@
 {
-  "checksum": "9d473611611618c6a5b4cf29056ffb92",
-  "room": {
-    "id": 22349,
-    "title": [
-      "[Wehnimer's, A Very Dark Alley]"
-    ],
-    "description": [
-      "Cloaked in pervasive shades of black and grey, nebulous shadows conceal the features of this covert back street.  Any hint of sunlight is mercilessly smothered by the close-set buildings to either side.  Underfoot, the worn cobblestones remain perpetually slick as moisture seeps from the walls, coalescing into thin rivulets of slimy water that feed both moss and algae.  A single sputtering torch looks oddly out of place where its wan illumination dances on the stark brickwork at the alley's dead end."
-    ],
-    "paths": [
-      "Obvious paths: out"
-    ],
-    "location": "the town of Wehnimer's Landing",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "297": "out",
-      "22444": "/rooms/22349/wayto/stringproc-22444.rb"
-    },
-    "timeto": {
-      "297": 0.2,
-      "22444": 1
-    },
-    "tags": [
-      "meta:teleport:fwi",
-      "meta:forage-sensed",
-      "no forageables",
-      "meta:forage-sensed:day:2022-09",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      7357
-    ]
-  }
+  "id": 22349,
+  "title": [
+    "[Wehnimer's, A Very Dark Alley]"
+  ],
+  "description": [
+    "Cloaked in pervasive shades of black and grey, nebulous shadows conceal the features of this covert back street.  Any hint of sunlight is mercilessly smothered by the close-set buildings to either side.  Underfoot, the worn cobblestones remain perpetually slick as moisture seeps from the walls, coalescing into thin rivulets of slimy water that feed both moss and algae.  A single sputtering torch looks oddly out of place where its wan illumination dances on the stark brickwork at the alley's dead end."
+  ],
+  "paths": [
+    "Obvious paths: out"
+  ],
+  "location": "the town of Wehnimer's Landing",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "297": "out",
+    "22444": "/rooms/22349/wayto/stringproc-22444.rb"
+  },
+  "timeto": {
+    "297": 0.2,
+    "22444": 1
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "meta:forage-sensed:night:2023-01",
+    "meta:teleport:fwi",
+    "no forageables"
+  ],
+  "uid": [
+    7357
+  ]
 }

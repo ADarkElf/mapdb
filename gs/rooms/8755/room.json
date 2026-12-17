@@ -1,44 +1,41 @@
 {
-  "checksum": "b5122b846365fe8db0ef34b1826d0449",
-  "room": {
-    "id": 8755,
-    "title": [
-      "[Liabo Circle, Koar's Way]"
-    ],
-    "description": [
-      "The trees are neatly trimmed and of equal height, slightly taller than the large wood-and-stone homes lining this serene street.  No raucous noises disturb the air.  Even the cobblestones look polished."
-    ],
-    "paths": [
-      "Obvious paths: north, southeast"
-    ],
-    "location": "Wehnimer's Landing",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "258": "go gate",
-      "8756": "southeast",
-      "8766": "north"
-    },
-    "timeto": {
-      "258": 0.2,
-      "8756": 0.2,
-      "8766": 0.2
-    },
-    "tags": [
-      "meta:teleport:fwi",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-11"
-    ],
-    "uid": [
-      701051
-    ],
-    "image": "wl-homes-1-1264234799.png",
-    "image_coords": [
-      451,
-      1226,
-      469,
-      1244
-    ]
-  }
+  "id": 8755,
+  "title": [
+    "[Liabo Circle, Koar's Way]"
+  ],
+  "description": [
+    "The trees are neatly trimmed and of equal height, slightly taller than the large wood-and-stone homes lining this serene street.  No raucous noises disturb the air.  Even the cobblestones look polished."
+  ],
+  "paths": [
+    "Obvious paths: north, southeast"
+  ],
+  "location": "Wehnimer's Landing",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "258": "go gate",
+    "8756": "southeast",
+    "8766": "north"
+  },
+  "timeto": {
+    "258": 0.2,
+    "8756": 0.2,
+    "8766": 0.2
+  },
+  "image": "wl-homes-1-1264234799.png",
+  "image_coords": [
+    451,
+    1226,
+    469,
+    1244
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-11",
+    "meta:teleport:fwi",
+    "no forageables"
+  ],
+  "uid": [
+    701051
+  ]
 }

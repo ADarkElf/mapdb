@@ -1,40 +1,37 @@
 {
-  "checksum": "9ec697d3da84c138efc99033d3f55de5",
-  "room": {
-    "id": 6564,
-    "title": [
-      "[Anwyn Castle Yard]"
-    ],
-    "description": [
-      "The castle yard ends here, at a wall topped by crenellations that extends between the wall surrounding the inner ward and the exterior curtain wall.  A corridor with a fine, carved doorcase passes through the barrier, revealing its width to be more than ten spans.  The remains of an iron gate lie on the ground a short distance away."
-    ],
-    "paths": [
-      "Obvious paths: south"
-    ],
-    "location": "Castle Anwyn",
-    "climate": "cold, damp",
-    "terrain": "hard, flat",
-    "wayto": {
-      "6563": "south",
-      "6565": "go corridor"
-    },
-    "timeto": {
-      "6563": 0.2,
-      "6565": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4285025
-    ],
-    "image": "wl-lysierian-1264234799.png",
-    "image_coords": [
-      1394,
-      683,
-      1404,
-      693
-    ]
-  }
+  "id": 6564,
+  "title": [
+    "[Anwyn Castle Yard]"
+  ],
+  "description": [
+    "The castle yard ends here, at a wall topped by crenellations that extends between the wall surrounding the inner ward and the exterior curtain wall.  A corridor with a fine, carved doorcase passes through the barrier, revealing its width to be more than ten spans.  The remains of an iron gate lie on the ground a short distance away."
+  ],
+  "paths": [
+    "Obvious paths: south"
+  ],
+  "location": "Castle Anwyn",
+  "climate": "cold, damp",
+  "terrain": "hard, flat",
+  "wayto": {
+    "6563": "south",
+    "6565": "go corridor"
+  },
+  "timeto": {
+    "6563": 0.2,
+    "6565": 0.2
+  },
+  "image": "wl-lysierian-1264234799.png",
+  "image_coords": [
+    1394,
+    683,
+    1404,
+    693
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    4285025
+  ]
 }

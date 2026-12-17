@@ -1,39 +1,36 @@
 {
-  "checksum": "ab330c3ef45c785db5ff739a61bb4075",
-  "room": {
-    "id": 21773,
-    "title": [
-      "[Phoenix Annex, Quiet Temple]"
-    ],
-    "description": [
-      "The chamber is peaceful and serene, as if compelling one to speak in whispers out of respect for the holy patrons of this temple.  Large white marble pillars line both sides of the congregation area, a series of beautiful frescoes on the walls between them.  Though the room's scope and beauty is inspiring, the center of attention is a brilliant sapphire altar at the far end of the temple.  Heavy polished maple benches, trimmed in ivory, sit in ordered rows before the altar."
-    ],
-    "paths": [
-      "Obvious exits: east"
-    ],
-    "location": "Wehnimer's Landing",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "21772": "go archway",
-      "21781": "/rooms/21773/wayto/stringproc-21781.rb"
-    },
-    "timeto": {
-      "21772": 0.2,
-      "21781": 0.2
-    },
-    "tags": [
-      "no forageables"
-    ],
-    "uid": [
-      103510
-    ],
-    "image": "wl-house_phoenix-1485115199.png",
-    "image_coords": [
-      1253,
-      1670,
-      1370,
-      1748
-    ]
-  }
+  "id": 21773,
+  "title": [
+    "[Phoenix Annex, Quiet Temple]"
+  ],
+  "description": [
+    "The chamber is peaceful and serene, as if compelling one to speak in whispers out of respect for the holy patrons of this temple.  Large white marble pillars line both sides of the congregation area, a series of beautiful frescoes on the walls between them.  Though the room's scope and beauty is inspiring, the center of attention is a brilliant sapphire altar at the far end of the temple.  Heavy polished maple benches, trimmed in ivory, sit in ordered rows before the altar."
+  ],
+  "paths": [
+    "Obvious exits: east"
+  ],
+  "location": "Wehnimer's Landing",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "21772": "go archway",
+    "21781": "/rooms/21773/wayto/stringproc-21781.rb"
+  },
+  "timeto": {
+    "21772": 0.2,
+    "21781": 0.2
+  },
+  "image": "wl-house_phoenix-1485115199.png",
+  "image_coords": [
+    1253,
+    1670,
+    1370,
+    1748
+  ],
+  "tags": [
+    "no forageables"
+  ],
+  "uid": [
+    103510
+  ]
 }

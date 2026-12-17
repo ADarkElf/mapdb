@@ -1,50 +1,47 @@
 {
-  "checksum": "16c787250b0d1c85b7c2fd17b94863d2",
-  "room": {
-    "id": 16127,
-    "title": [
-      "[Miasmal Forest, Ghostly Trees]"
-    ],
-    "description": [
-      "The grey fog enwraps the area in a thick veil of foul, blighted air.  Tall, angular trees just paces off the trail appear pale and ghostly in the mist.  Anemic sunlight barely filters through the fog, casting dim and amorphous shadows on the spongy turf."
-    ],
-    "paths": [
-      "Obvious paths: northeast, southeast, southwest, northwest"
-    ],
-    "location": "the Miasmal Forest",
-    "wayto": {
-      "11620": "/rooms/16127/wayto/stringproc-11620.rb",
-      "11623": "/rooms/16127/wayto/stringproc-11623.rb",
-      "11653": "/rooms/16127/wayto/stringproc-11653.rb",
-      "22219": "/rooms/16127/wayto/stringproc-22219.rb"
-    },
-    "timeto": {
-      "11620": 10,
-      "11623": 10,
-      "11653": 10,
-      "22219": 10
-    },
-    "tags": [
-      "no-auto-map",
-      "meta:maze",
-      "meta:map:multi-uid"
-    ],
-    "uid": [
-      5004001,
-      5004002,
-      5004003,
-      5004004,
-      5004005,
-      5004006,
-      5004007,
-      5004008
-    ],
-    "image": "rr-maelstrom-1619824696.png",
-    "image_coords": [
-      739,
-      516,
-      748,
-      523
-    ]
-  }
+  "id": 16127,
+  "title": [
+    "[Miasmal Forest, Ghostly Trees]"
+  ],
+  "description": [
+    "The grey fog enwraps the area in a thick veil of foul, blighted air.  Tall, angular trees just paces off the trail appear pale and ghostly in the mist.  Anemic sunlight barely filters through the fog, casting dim and amorphous shadows on the spongy turf."
+  ],
+  "paths": [
+    "Obvious paths: northeast, southeast, southwest, northwest"
+  ],
+  "location": "the Miasmal Forest",
+  "wayto": {
+    "11620": "/rooms/16127/wayto/stringproc-11620.rb",
+    "11623": "/rooms/16127/wayto/stringproc-11623.rb",
+    "11653": "/rooms/16127/wayto/stringproc-11653.rb",
+    "22219": "/rooms/16127/wayto/stringproc-22219.rb"
+  },
+  "timeto": {
+    "11620": 10,
+    "11623": 10,
+    "11653": 10,
+    "22219": 10
+  },
+  "image": "rr-maelstrom-1619824696.png",
+  "image_coords": [
+    739,
+    516,
+    748,
+    523
+  ],
+  "tags": [
+    "meta:map:multi-uid",
+    "meta:maze",
+    "no-auto-map"
+  ],
+  "uid": [
+    5004001,
+    5004002,
+    5004003,
+    5004004,
+    5004005,
+    5004006,
+    5004007,
+    5004008
+  ]
 }

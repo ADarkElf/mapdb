@@ -1,37 +1,34 @@
 {
-  "checksum": "eeba1bc05545f771082b32d4cbf319be",
-  "room": {
-    "id": 7650,
-    "title": [
-      "[Sailors' Haven, Supply Room]"
-    ],
-    "description": [
-      "The scent of creosote and tar still pervades this room which once was used to store boat repair supplies.  Lumps of old tar litter the floor and walls, being flung haphazardly around the room by someone or something in a frenzy.  A coil of rope once used to stuff into cracks and leaks looks ready to crumble into dust at a touch."
-    ],
-    "paths": [
-      "Obvious exits: east"
-    ],
-    "location": "the Coastal Cliffs",
-    "wayto": {
-      "7649": "east"
-    },
-    "timeto": {
-      "7649": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      84114
-    ],
-    "image": "wl-coastal_cliffs-1264234799.png",
-    "image_coords": [
-      273,
-      660,
-      283,
-      670
-    ]
-  }
+  "id": 7650,
+  "title": [
+    "[Sailors' Haven, Supply Room]"
+  ],
+  "description": [
+    "The scent of creosote and tar still pervades this room which once was used to store boat repair supplies.  Lumps of old tar litter the floor and walls, being flung haphazardly around the room by someone or something in a frenzy.  A coil of rope once used to stuff into cracks and leaks looks ready to crumble into dust at a touch."
+  ],
+  "paths": [
+    "Obvious exits: east"
+  ],
+  "location": "the Coastal Cliffs",
+  "wayto": {
+    "7649": "east"
+  },
+  "timeto": {
+    "7649": 0.2
+  },
+  "image": "wl-coastal_cliffs-1264234799.png",
+  "image_coords": [
+    273,
+    660,
+    283,
+    670
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    84114
+  ]
 }

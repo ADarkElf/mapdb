@@ -1,41 +1,38 @@
 {
-  "checksum": "f24f5aa80241eeb441d94606455d5a10",
-  "room": {
-    "id": 12527,
-    "title": [
-      "[Riverbank, Stone Path]"
-    ],
-    "description": [
-      "The path is lined with large rocks, eye-high to a dwarf, of alternating blue and red granite.  Someone has recently planted a row of modwir saplings among them."
-    ],
-    "paths": [
-      "Obvious paths: north, southwest"
-    ],
-    "location": "the town of Kharam-Dzu",
-    "climate": "arid",
-    "terrain": "hard, flat",
-    "wayto": {
-      "12523": "north",
-      "12526": "southwest"
-    },
-    "timeto": {
-      "12523": 0.2,
-      "12526": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2023-01"
-    ],
-    "uid": [
-      703210
-    ],
-    "image": "ti-rr-homes-1264234799.png",
-    "image_coords": [
-      181,
-      516,
-      201,
-      536
-    ]
-  }
+  "id": 12527,
+  "title": [
+    "[Riverbank, Stone Path]"
+  ],
+  "description": [
+    "The path is lined with large rocks, eye-high to a dwarf, of alternating blue and red granite.  Someone has recently planted a row of modwir saplings among them."
+  ],
+  "paths": [
+    "Obvious paths: north, southwest"
+  ],
+  "location": "the town of Kharam-Dzu",
+  "climate": "arid",
+  "terrain": "hard, flat",
+  "wayto": {
+    "12523": "north",
+    "12526": "southwest"
+  },
+  "timeto": {
+    "12523": 0.2,
+    "12526": 0.2
+  },
+  "image": "ti-rr-homes-1264234799.png",
+  "image_coords": [
+    181,
+    516,
+    201,
+    536
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    703210
+  ]
 }

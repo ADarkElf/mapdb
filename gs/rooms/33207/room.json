@@ -1,32 +1,29 @@
 {
-  "checksum": "fc2cf09e9454d28ff27f137d50e1c510",
-  "room": {
-    "id": 33207,
-    "title": [
-      "[Rone Academy Annex]"
-    ],
-    "description": [
-      "Two huge toadstools in large stone pots illuminate a large, comfortable room.  Dusky brown granite benches line two of the marble walls, facing each other across the sapphire carpet.  On one wall, a brass arch allows exit to the corridor outside, while on the other wall a curtain provides entrance to the locker area."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Zul Logoth",
-    "wayto": {
-      "28675": "go brass arch",
-      "36087": "go curtain"
-    },
-    "timeto": {
-      "28675": 0.2,
-      "36087": 0.2
-    },
-    "tags": [
-      "meta:locker annex:Rone Academy",
-      "meta:che:rone_academy:entrance_locker",
-      "meta:che:rone_academy:entrance_annex"
-    ],
-    "uid": [
-      13010152
-    ]
-  }
+  "id": 33207,
+  "title": [
+    "[Rone Academy Annex]"
+  ],
+  "description": [
+    "Two huge toadstools in large stone pots illuminate a large, comfortable room.  Dusky brown granite benches line two of the marble walls, facing each other across the sapphire carpet.  On one wall, a brass arch allows exit to the corridor outside, while on the other wall a curtain provides entrance to the locker area."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Zul Logoth",
+  "wayto": {
+    "28675": "go brass arch",
+    "36087": "go curtain"
+  },
+  "timeto": {
+    "28675": 0.2,
+    "36087": 0.2
+  },
+  "tags": [
+    "meta:che:rone_academy:entrance_annex",
+    "meta:che:rone_academy:entrance_locker",
+    "meta:locker annex:Rone Academy"
+  ],
+  "uid": [
+    13010152
+  ]
 }

@@ -1,42 +1,39 @@
 {
-  "checksum": "26fb288f6f2b8dcbd25ca3293e09c37b",
-  "room": {
-    "id": 9147,
-    "title": [
-      "[Thurfel's Island]"
-    ],
-    "description": [
-      "The pier comes to a sudden and abrupt end with no guard rail or warning.  The broken and cracked bits of plank point to either storm damage or just plain rot.",
-      "The pier comes to a sudden and abrupt end with no guard rail or warning.  The broken and cracked bits of plank point to either storm damage or just plain rot.  A watery vortex churns dangerously in the waters just below the pier, its center crackling with energy."
-    ],
-    "paths": [
-      "Obvious exits: west"
-    ],
-    "location": "Thurfel's Island",
-    "wayto": {
-      "9146": "west",
-      "24863": "/rooms/9147/wayto/stringproc-24863.rb"
-    },
-    "timeto": {
-      "9146": 0.2,
-      "24863": 2
-    },
-    "tags": [
-      "some bur-clover root",
-      "murdroot",
-      "meta:forage-sensed",
-      "bur-clover root",
-      "meta:forage-sensed:day:2022-10"
-    ],
-    "uid": [
-      7530025
-    ],
-    "image": "imt-underground-1264234799.png",
-    "image_coords": [
-      589,
-      910,
-      599,
-      920
-    ]
-  }
+  "id": 9147,
+  "title": [
+    "[Thurfel's Island]"
+  ],
+  "description": [
+    "The pier comes to a sudden and abrupt end with no guard rail or warning.  The broken and cracked bits of plank point to either storm damage or just plain rot.",
+    "The pier comes to a sudden and abrupt end with no guard rail or warning.  The broken and cracked bits of plank point to either storm damage or just plain rot.  A watery vortex churns dangerously in the waters just below the pier, its center crackling with energy."
+  ],
+  "paths": [
+    "Obvious exits: west"
+  ],
+  "location": "Thurfel's Island",
+  "wayto": {
+    "9146": "west",
+    "24863": "/rooms/9147/wayto/stringproc-24863.rb"
+  },
+  "timeto": {
+    "9146": 0.2,
+    "24863": 2
+  },
+  "image": "imt-underground-1264234799.png",
+  "image_coords": [
+    589,
+    910,
+    599,
+    920
+  ],
+  "tags": [
+    "bur-clover root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-10",
+    "murdroot",
+    "some bur-clover root"
+  ],
+  "uid": [
+    7530025
+  ]
 }

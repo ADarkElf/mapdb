@@ -1,94 +1,91 @@
 {
-  "checksum": "07c1c4cdea6aa7e979cdbee69d3e1d85",
-  "room": {
-    "id": 10852,
-    "title": [
-      "[River's Rest, Commons Circle]"
-    ],
-    "description": [
-      "Here, the dusty roadway splits and continues to the northeast and northwest.  The rush of River Road traffic to the south is faint in the air and the pace of life seems slower and calmer to the north.  Between the roads, a dusty pathway fades into a broad expanse of green lawn."
-    ],
-    "paths": [
-      "Obvious paths: northeast, south, northwest"
-    ],
-    "location": "the town of River's Rest",
-    "climate": "temperate",
-    "terrain": "plain dirt",
-    "wayto": {
-      "10840": "south",
-      "10853": "northwest",
-      "10859": "northeast",
-      "10861": "go pathway",
-      "28717": "go patched tent",
-      "30711": "/rooms/10852/wayto/stringproc-30711.rb"
-    },
-    "timeto": {
-      "10840": 0.2,
-      "10853": 0.2,
-      "10859": 0.2,
-      "10861": 0.2,
-      "28717": 0.2,
-      "30711": "/rooms/10852/timeto/stringproc-30711.rb"
-    },
-    "tags": [
-      "pepperthorn root",
-      "stalk of chicory",
-      "sprig of thanot",
-      "ironfern root",
-      "handful of oats",
-      "murdroot",
-      "heath aster",
-      "sprig of alyssum",
-      "small daisy",
-      "yellow primrose",
-      "stalk of goldenrod",
-      "small rose",
-      "wild chokecherry",
-      "withered black mushroom",
-      "urchin-access",
-      "acantha leaf",
-      "calamia fruit",
-      "sovyn clove",
-      "small flower",
-      "angelica root",
-      "small wild rose",
-      "motherwort",
-      "sagebrush root",
-      "murkweed",
-      "mistweed",
-      "wingstem root",
-      "bur-clover root",
-      "pink peppercorn",
-      "black peppercorn",
-      "cardamom",
-      "vanilla bean",
-      "nutmeg",
-      "cumin seeds",
-      "star anise",
-      "meta:forage-sensed",
-      "sweet potato",
-      "agave heart",
-      "bright red beet",
-      "green guava",
-      "juniper berry",
-      "curly garlic scapes",
-      "birch bark",
-      "ghost pepper",
-      "hot pepper",
-      "spring onion",
-      "green garden cucumber",
-      "meta:forage-sensed:night:2026-01",
-      "meta:forage-sensed:day:2026-01"
-    ],
-    "uid": [
-      2101004
-    ],
-    "image": "rr-rivers_rest-1618766733.png",
-    "image_coords": [
-      2290,
-      1006,
-      2326,
-      1040
-    ]
-  }
+  "id": 10852,
+  "title": [
+    "[River's Rest, Commons Circle]"
+  ],
+  "description": [
+    "Here, the dusty roadway splits and continues to the northeast and northwest.  The rush of River Road traffic to the south is faint in the air and the pace of life seems slower and calmer to the north.  Between the roads, a dusty pathway fades into a broad expanse of green lawn."
+  ],
+  "paths": [
+    "Obvious paths: northeast, south, northwest"
+  ],
+  "location": "the town of River's Rest",
+  "climate": "temperate",
+  "terrain": "plain dirt",
+  "wayto": {
+    "10840": "south",
+    "10853": "northwest",
+    "10859": "northeast",
+    "10861": "go pathway",
+    "28717": "go patched tent",
+    "30711": "/rooms/10852/wayto/stringproc-30711.rb"
+  },
+  "timeto": {
+    "10840": 0.2,
+    "10853": 0.2,
+    "10859": 0.2,
+    "10861": 0.2,
+    "28717": 0.2,
+    "30711": "/rooms/10852/timeto/stringproc-30711.rb"
+  },
+  "image": "rr-rivers_rest-1618766733.png",
+  "image_coords": [
+    2290,
+    1006,
+    2326,
+    1040
+  ],
+  "tags": [
+    "acantha leaf",
+    "agave heart",
+    "angelica root",
+    "birch bark",
+    "black peppercorn",
+    "bright red beet",
+    "bur-clover root",
+    "calamia fruit",
+    "cardamom",
+    "cumin seeds",
+    "curly garlic scapes",
+    "ghost pepper",
+    "green garden cucumber",
+    "green guava",
+    "handful of oats",
+    "heath aster",
+    "hot pepper",
+    "ironfern root",
+    "juniper berry",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2026-01",
+    "meta:forage-sensed:night:2026-01",
+    "mistweed",
+    "motherwort",
+    "murdroot",
+    "murkweed",
+    "nutmeg",
+    "pepperthorn root",
+    "pink peppercorn",
+    "sagebrush root",
+    "small daisy",
+    "small flower",
+    "small rose",
+    "small wild rose",
+    "sovyn clove",
+    "sprig of alyssum",
+    "sprig of thanot",
+    "spring onion",
+    "stalk of chicory",
+    "stalk of goldenrod",
+    "star anise",
+    "sweet potato",
+    "urchin-access",
+    "vanilla bean",
+    "wild chokecherry",
+    "wingstem root",
+    "withered black mushroom",
+    "yellow primrose"
+  ],
+  "uid": [
+    2101004
+  ]
 }

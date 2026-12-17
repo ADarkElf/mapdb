@@ -1,47 +1,44 @@
 {
-  "checksum": "151f9a6b169a3901b0053a74e2663b2e",
-  "room": {
-    "id": 11124,
-    "title": [
-      "[Sea Tunnels]"
-    ],
-    "description": [
-      "The roar of the river is muted by the masses of mushrooms growing from the floor.  They appear to have a dampening effect on sound, so much so that even speech seems difficult here.  Fortunately, they also seem to be glowing, allowing you to see a tunnel to the southwest."
-    ],
-    "paths": [
-      "Obvious exits: north, southwest"
-    ],
-    "location": "the Citadel",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "11123": "north",
-      "11125": "southwest"
-    },
-    "timeto": {
-      "11123": 0.2,
-      "11125": 0.2
-    },
-    "tags": [
-      "withered black mushroom",
-      "cave moss",
-      "murdroot",
-      "wingstem root",
-      "bur-clover root",
-      "meta:forage-sensed",
-      "golden flax fronds",
-      "meta:forage-sensed:night:2026-01",
-      "meta:forage-sensed:day:2026-01"
-    ],
-    "uid": [
-      2103024
-    ],
-    "image": "rr-rivers_rest-1618766733.png",
-    "image_coords": [
-      3325,
-      694,
-      3361,
-      731
-    ]
-  }
+  "id": 11124,
+  "title": [
+    "[Sea Tunnels]"
+  ],
+  "description": [
+    "The roar of the river is muted by the masses of mushrooms growing from the floor.  They appear to have a dampening effect on sound, so much so that even speech seems difficult here.  Fortunately, they also seem to be glowing, allowing you to see a tunnel to the southwest."
+  ],
+  "paths": [
+    "Obvious exits: north, southwest"
+  ],
+  "location": "the Citadel",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "11123": "north",
+    "11125": "southwest"
+  },
+  "timeto": {
+    "11123": 0.2,
+    "11125": 0.2
+  },
+  "image": "rr-rivers_rest-1618766733.png",
+  "image_coords": [
+    3325,
+    694,
+    3361,
+    731
+  ],
+  "tags": [
+    "bur-clover root",
+    "cave moss",
+    "golden flax fronds",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2026-01",
+    "meta:forage-sensed:night:2026-01",
+    "murdroot",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    2103024
+  ]
 }

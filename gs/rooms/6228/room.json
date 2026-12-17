@@ -1,49 +1,46 @@
 {
-  "checksum": "7fbe3c52dded1978c6fb8ec2d274555d",
-  "room": {
-    "id": 6228,
-    "title": [
-      "[Labyrinth, Promontory]"
-    ],
-    "description": [
-      "A small stone promontory stretches outward slightly from the mountainside, overlooking the ground far below.  A gentle breeze swirls about playfully, carrying with it the strong scent of pine.  Stone benches travel around the walled edge of the circular platform, turned to face the handsome statue of a warrior-king.  A steep trail leads away from the simple sanctuary, down and across the cliffs of the plateau."
-    ],
-    "paths": [
-      "Obvious paths: none"
-    ],
-    "location": "The Hidden Plateau",
-    "climate": "cold, damp",
-    "terrain": "subterranean",
-    "wayto": {
-      "6227": "/rooms/6228/wayto/stringproc-6227.rb",
-      "9651": "climb trail"
-    },
-    "timeto": {
-      "6227": 0.2,
-      "9651": 0.2
-    },
-    "tags": [
-      "soft white mushroom",
-      "withered black mushroom",
-      "white hook mushroom",
-      "blue trafel mushroom",
-      "murdroot",
-      "ironfern root",
-      "bolmara lichen",
-      "meta:forage-sensed",
-      "wingstem root",
-      "meta:forage-sensed:day:2025-02",
-      "meta:forage-sensed:night:2025-06"
-    ],
-    "uid": [
-      2167110
-    ],
-    "image": "wl-wehntoph-1310775397.png",
-    "image_coords": [
-      843,
-      126,
-      877,
-      160
-    ]
-  }
+  "id": 6228,
+  "title": [
+    "[Labyrinth, Promontory]"
+  ],
+  "description": [
+    "A small stone promontory stretches outward slightly from the mountainside, overlooking the ground far below.  A gentle breeze swirls about playfully, carrying with it the strong scent of pine.  Stone benches travel around the walled edge of the circular platform, turned to face the handsome statue of a warrior-king.  A steep trail leads away from the simple sanctuary, down and across the cliffs of the plateau."
+  ],
+  "paths": [
+    "Obvious paths: none"
+  ],
+  "location": "The Hidden Plateau",
+  "climate": "cold, damp",
+  "terrain": "subterranean",
+  "wayto": {
+    "6227": "/rooms/6228/wayto/stringproc-6227.rb",
+    "9651": "climb trail"
+  },
+  "timeto": {
+    "6227": 0.2,
+    "9651": 0.2
+  },
+  "image": "wl-wehntoph-1310775397.png",
+  "image_coords": [
+    843,
+    126,
+    877,
+    160
+  ],
+  "tags": [
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "meta:forage-sensed:night:2025-06",
+    "murdroot",
+    "soft white mushroom",
+    "white hook mushroom",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    2167110
+  ]
 }

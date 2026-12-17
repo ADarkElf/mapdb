@@ -1,46 +1,43 @@
 {
-  "checksum": "5e58bd2d038aa61f48f6fb24c6cb186d",
-  "room": {
-    "id": 23399,
-    "title": [
-      "[A Dark Tunnel, Staircase]"
-    ],
-    "description": [
-      "It is very dark and cold here, and the steep stairs underfoot are very slippery."
-    ],
-    "paths": [
-      "Obvious exits: down"
-    ],
-    "location": "Zul Logoth",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "23398": "go stairs",
-      "23401": "/rooms/23399/wayto/stringproc-23401.rb"
-    },
-    "timeto": {
-      "23398": 0.2,
-      "23401": 0.2
-    },
-    "tags": [
-      "peer down =~ /Obvious exits: down/",
-      "white hook mushroom",
-      "glowing toadstool",
-      "ironfern root",
-      "bolmara lichen",
-      "wingstem root",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2023-02"
-    ],
-    "uid": [
-      13018025
-    ],
-    "image": "en-zul_logoth_liaerion-1703216519.png",
-    "image_coords": [
-      190,
-      399,
-      200,
-      409
-    ]
-  }
+  "id": 23399,
+  "title": [
+    "[A Dark Tunnel, Staircase]"
+  ],
+  "description": [
+    "It is very dark and cold here, and the steep stairs underfoot are very slippery."
+  ],
+  "paths": [
+    "Obvious exits: down"
+  ],
+  "location": "Zul Logoth",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "23398": "go stairs",
+    "23401": "/rooms/23399/wayto/stringproc-23401.rb"
+  },
+  "timeto": {
+    "23398": 0.2,
+    "23401": 0.2
+  },
+  "image": "en-zul_logoth_liaerion-1703216519.png",
+  "image_coords": [
+    190,
+    399,
+    200,
+    409
+  ],
+  "tags": [
+    "bolmara lichen",
+    "glowing toadstool",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-02",
+    "peer down =~ /Obvious exits: down/",
+    "white hook mushroom",
+    "wingstem root"
+  ],
+  "uid": [
+    13018025
+  ]
 }

@@ -1,41 +1,38 @@
 {
-  "checksum": "f6a9002c830da95ce7fe3ded2addaffc",
-  "room": {
-    "id": 17690,
-    "title": [
-      "[Smuggler's Tunnel, Opening]"
-    ],
-    "description": [
-      "Thick green and brown vines cover large stone blocks mortared together to fashion three sides of the small chamber, while a fourth side, free of vegetation, descends into a dark tunnel leading west.  A narrow stone archway, the entry point for the innumerable vines, offers the only illumination into the room with sunlight cascading in and across a vine and leaf-strewn stone floor.  A rickety chair sits to one side of the small chamber next to a larger archway leading south into an adjacent room.",
-      "Thick green and brown vines cover large stone blocks mortared together to fashion three sides of the small chamber, while a fourth side, free of vegetation, descends into a dark tunnel leading west.  A narrow stone archway, the entry point for the innumerable vines, offers the only illumination into the room with moonlight cascading in and across a vine and leaf-strewn stone floor.  A rickety chair sits to one side of the small chamber next to a larger archway leading south into an adjacent room."
-    ],
-    "paths": [
-      "Obvious exits: south, west"
-    ],
-    "location": "River's Rest",
-    "wayto": {
-      "11012": "go archway",
-      "17689": "west",
-      "17691": "south"
-    },
-    "timeto": {
-      "11012": 0.2,
-      "17689": 0.2,
-      "17691": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      5009019
-    ],
-    "image": "rr-rivers_rest-1618766733.png",
-    "image_coords": [
-      1323,
-      1568,
-      1361,
-      1606
-    ]
-  }
+  "id": 17690,
+  "title": [
+    "[Smuggler's Tunnel, Opening]"
+  ],
+  "description": [
+    "Thick green and brown vines cover large stone blocks mortared together to fashion three sides of the small chamber, while a fourth side, free of vegetation, descends into a dark tunnel leading west.  A narrow stone archway, the entry point for the innumerable vines, offers the only illumination into the room with sunlight cascading in and across a vine and leaf-strewn stone floor.  A rickety chair sits to one side of the small chamber next to a larger archway leading south into an adjacent room.",
+    "Thick green and brown vines cover large stone blocks mortared together to fashion three sides of the small chamber, while a fourth side, free of vegetation, descends into a dark tunnel leading west.  A narrow stone archway, the entry point for the innumerable vines, offers the only illumination into the room with moonlight cascading in and across a vine and leaf-strewn stone floor.  A rickety chair sits to one side of the small chamber next to a larger archway leading south into an adjacent room."
+  ],
+  "paths": [
+    "Obvious exits: south, west"
+  ],
+  "location": "River's Rest",
+  "wayto": {
+    "11012": "go archway",
+    "17689": "west",
+    "17691": "south"
+  },
+  "timeto": {
+    "11012": 0.2,
+    "17689": 0.2,
+    "17691": 0.2
+  },
+  "image": "rr-rivers_rest-1618766733.png",
+  "image_coords": [
+    1323,
+    1568,
+    1361,
+    1606
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    5009019
+  ]
 }

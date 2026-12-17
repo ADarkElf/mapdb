@@ -1,41 +1,38 @@
 {
-  "checksum": "658f49cfe4303e13d08490d08a637830",
-  "room": {
-    "id": 19963,
-    "title": [
-      "[Legends Wing, Healing Arts]"
-    ],
-    "description": [
-      "Centrally placed is a large wooden oak tree, painstakingly carved to replicate its living counterpart.  The branches meld with the ceiling to create a lush, green silk and oak branch canopy overhead.  On the cobblestones beneath the tree, three wax figures rest in various poses on carved juniper bases.  Two black-framed paintings hang on the trunk of the tree, while a carved stone bench sits nearby.  Glass-paned oil lanterns dot the muted blue walls, illuminating the room with a golden glow, while a bas-relief image of a woman hangs nearby.",
-      "Centrally placed is a large wooden oak tree, painstakingly carved to replicate its living counterpart.  The branches meld with the ceiling to create a lush, green silk and oak branch canopy overhead.  On the cobblestones beneath the tree, three wax figures rest in various poses on carved juniper bases.  Two black-framed paintings hang on the trunk of the tree, while a carved stone bench sits nearby.  Oil lanterns dot the muted blue walls, illuminating the room with a golden glow, while a bas-relief image of a woman hangs near a gnarled oak arch."
-    ],
-    "paths": [
-      "Obvious exits: east"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "19961": "go arch",
-      "19964": "east"
-    },
-    "timeto": {
-      "19961": 0.2,
-      "19964": 0.2
-    },
-    "tags": [
-      "meta:teleport:fwi",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-11"
-    ],
-    "uid": [
-      28134
-    ],
-    "image": "wl-museum-1487435869.png",
-    "image_coords": [
-      1459,
-      683,
-      1600,
-      741
-    ]
-  }
+  "id": 19963,
+  "title": [
+    "[Legends Wing, Healing Arts]"
+  ],
+  "description": [
+    "Centrally placed is a large wooden oak tree, painstakingly carved to replicate its living counterpart.  The branches meld with the ceiling to create a lush, green silk and oak branch canopy overhead.  On the cobblestones beneath the tree, three wax figures rest in various poses on carved juniper bases.  Two black-framed paintings hang on the trunk of the tree, while a carved stone bench sits nearby.  Glass-paned oil lanterns dot the muted blue walls, illuminating the room with a golden glow, while a bas-relief image of a woman hangs nearby.",
+    "Centrally placed is a large wooden oak tree, painstakingly carved to replicate its living counterpart.  The branches meld with the ceiling to create a lush, green silk and oak branch canopy overhead.  On the cobblestones beneath the tree, three wax figures rest in various poses on carved juniper bases.  Two black-framed paintings hang on the trunk of the tree, while a carved stone bench sits nearby.  Oil lanterns dot the muted blue walls, illuminating the room with a golden glow, while a bas-relief image of a woman hangs near a gnarled oak arch."
+  ],
+  "paths": [
+    "Obvious exits: east"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "19961": "go arch",
+    "19964": "east"
+  },
+  "timeto": {
+    "19961": 0.2,
+    "19964": 0.2
+  },
+  "image": "wl-museum-1487435869.png",
+  "image_coords": [
+    1459,
+    683,
+    1600,
+    741
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-11",
+    "meta:teleport:fwi",
+    "no forageables"
+  ],
+  "uid": [
+    28134
+  ]
 }

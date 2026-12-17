@@ -1,53 +1,50 @@
 {
-  "checksum": "1ef5d2cafb0cf2aa9adedd295770d2f5",
-  "room": {
-    "id": 9356,
-    "title": [
-      "[Cave Entrance]"
-    ],
-    "description": [
-      "Moonlight slants in the opening from outside, but deeper in the cave there is little illumination at all, and it may be difficult to see if you go any further inside.  Water drips from the ceiling of the cave in a slow, steady *plop*."
-    ],
-    "paths": [
-      "Obvious exits: northeast"
-    ],
-    "location": "the Cairnfang",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "9355": "go opening",
-      "9357": "northeast"
-    },
-    "timeto": {
-      "9355": 0.2,
-      "9357": 0.2
-    },
-    "tags": [
-      "ironfern root",
-      "wintergreen leaf",
-      "bright red teaberry",
-      "wild strawberry",
-      "blueberries",
-      "stalk of chicory",
-      "wild gooseberry",
-      "fiddlehead fern",
-      "broken twig",
-      "sprig of larkspur",
-      "small wild rose",
-      "wild chokecherry",
-      "meta:forage-sensed",
-      "leafy arugula",
-      "meta:forage-sensed:day:2025-06"
-    ],
-    "uid": [
-      630015
-    ],
-    "image": "vo-trail-1264234799.png",
-    "image_coords": [
-      956,
-      115,
-      968,
-      127
-    ]
-  }
+  "id": 9356,
+  "title": [
+    "[Cave Entrance]"
+  ],
+  "description": [
+    "Moonlight slants in the opening from outside, but deeper in the cave there is little illumination at all, and it may be difficult to see if you go any further inside.  Water drips from the ceiling of the cave in a slow, steady *plop*."
+  ],
+  "paths": [
+    "Obvious exits: northeast"
+  ],
+  "location": "the Cairnfang",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "9355": "go opening",
+    "9357": "northeast"
+  },
+  "timeto": {
+    "9355": 0.2,
+    "9357": 0.2
+  },
+  "image": "vo-trail-1264234799.png",
+  "image_coords": [
+    956,
+    115,
+    968,
+    127
+  ],
+  "tags": [
+    "blueberries",
+    "bright red teaberry",
+    "broken twig",
+    "fiddlehead fern",
+    "ironfern root",
+    "leafy arugula",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-06",
+    "small wild rose",
+    "sprig of larkspur",
+    "stalk of chicory",
+    "wild chokecherry",
+    "wild gooseberry",
+    "wild strawberry",
+    "wintergreen leaf"
+  ],
+  "uid": [
+    630015
+  ]
 }

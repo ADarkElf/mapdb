@@ -1,44 +1,41 @@
 {
-  "checksum": "8d3431171a26a5b42a085332e209ef94",
-  "room": {
-    "id": 32445,
-    "title": [
-      "[Moonsedge Castle, Well]"
-    ],
-    "description": [
-      "A covered well sits at the intersection of two flagstone paths, one winding toward the castle entrance in the east and the other dwindling as it meanders northward.  The sounds of flowing water echo up from below, crisply musical.  A number of pottery jugs rest next to the well, consumed by the high grasses during the flora's unfettered growth."
-    ],
-    "paths": [
-      "Obvious paths: southeast, southwest, northwest"
-    ],
-    "location": "Moonsedge",
-    "climate": "cold, dry",
-    "terrain": "hard, flat",
-    "wayto": {
-      "32444": "southwest",
-      "32450": "southeast",
-      "32494": "northwest"
-    },
-    "timeto": {
-      "32444": 0.2,
-      "32450": 0.2,
-      "32494": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2023-01",
-      "stalk of bluebells",
-      "meta:forage-sensed:night:2025-11"
-    ],
-    "uid": [
-      4577109
-    ],
-    "image": "moonsedge.png",
-    "image_coords": [
-      684,
-      705,
-      706,
-      729
-    ]
-  }
+  "id": 32445,
+  "title": [
+    "[Moonsedge Castle, Well]"
+  ],
+  "description": [
+    "A covered well sits at the intersection of two flagstone paths, one winding toward the castle entrance in the east and the other dwindling as it meanders northward.  The sounds of flowing water echo up from below, crisply musical.  A number of pottery jugs rest next to the well, consumed by the high grasses during the flora's unfettered growth."
+  ],
+  "paths": [
+    "Obvious paths: southeast, southwest, northwest"
+  ],
+  "location": "Moonsedge",
+  "climate": "cold, dry",
+  "terrain": "hard, flat",
+  "wayto": {
+    "32444": "southwest",
+    "32450": "southeast",
+    "32494": "northwest"
+  },
+  "timeto": {
+    "32444": 0.2,
+    "32450": 0.2,
+    "32494": 0.2
+  },
+  "image": "moonsedge.png",
+  "image_coords": [
+    684,
+    705,
+    706,
+    729
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "meta:forage-sensed:night:2025-11",
+    "stalk of bluebells"
+  ],
+  "uid": [
+    4577109
+  ]
 }

@@ -1,38 +1,35 @@
 {
-  "checksum": "a6e673c1ca422e62423fc61372d3addd",
-  "room": {
-    "id": 6875,
-    "title": [
-      "[Abandoned Inn, Kitchen]"
-    ],
-    "description": [
-      "The kitchen is a whirlwind of ordered chaos.  Assistants, corporeal and non, bustle about tending pots and preparing ingredients in a masterfully orchestrated dance.  Their choreographer is a massive zombie wearing an oversized chef's hat, who shouts orders in a voice loud enough to rattle the glass in the windows.  A trapdoor dominates one corner of the room, presumably leading down to the cellar space."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "the Abandoned Inn",
-    "wayto": {
-      "6874": "go door",
-      "6876": "go trapdoor"
-    },
-    "timeto": {
-      "6874": 0.2,
-      "6876": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      21112
-    ],
-    "image": "wl-gates-1264234799.png",
-    "image_coords": [
-      888,
-      967,
-      898,
-      977
-    ]
-  }
+  "id": 6875,
+  "title": [
+    "[Abandoned Inn, Kitchen]"
+  ],
+  "description": [
+    "The kitchen is a whirlwind of ordered chaos.  Assistants, corporeal and non, bustle about tending pots and preparing ingredients in a masterfully orchestrated dance.  Their choreographer is a massive zombie wearing an oversized chef's hat, who shouts orders in a voice loud enough to rattle the glass in the windows.  A trapdoor dominates one corner of the room, presumably leading down to the cellar space."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "the Abandoned Inn",
+  "wayto": {
+    "6874": "go door",
+    "6876": "go trapdoor"
+  },
+  "timeto": {
+    "6874": 0.2,
+    "6876": 0.2
+  },
+  "image": "wl-gates-1264234799.png",
+  "image_coords": [
+    888,
+    967,
+    898,
+    977
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    21112
+  ]
 }

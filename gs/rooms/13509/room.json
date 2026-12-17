@@ -1,36 +1,33 @@
 {
-  "checksum": "8c03e193b8b85167dd6d7718caef3492",
-  "room": {
-    "id": 13509,
-    "title": [
-      "[Temple of Industry, Junction]"
-    ],
-    "description": [
-      "An arch of fluted silver gleams in the northern wall, marking the intersection of the southeastern and southwestern paths.  Visible through its argent borders is a sloping corridor leading into a muraled chamber.  To the south, the floor stones march into a low tunnel beneath the entryway's platform."
-    ],
-    "paths": [
-      "Obvious exits: southeast, southwest, down"
-    ],
-    "location": "the town of Solhaven",
-    "wayto": {
-      "13507": "southwest",
-      "13508": "southeast",
-      "13510": "go corridor",
-      "13511": "down"
-    },
-    "timeto": {
-      "13507": 0.2,
-      "13508": 0.2,
-      "13510": 0.2,
-      "13511": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "no forageables",
-      "meta:forage-sensed:day:2022-11"
-    ],
-    "uid": [
-      4749408
-    ]
-  }
+  "id": 13509,
+  "title": [
+    "[Temple of Industry, Junction]"
+  ],
+  "description": [
+    "An arch of fluted silver gleams in the northern wall, marking the intersection of the southeastern and southwestern paths.  Visible through its argent borders is a sloping corridor leading into a muraled chamber.  To the south, the floor stones march into a low tunnel beneath the entryway's platform."
+  ],
+  "paths": [
+    "Obvious exits: southeast, southwest, down"
+  ],
+  "location": "the town of Solhaven",
+  "wayto": {
+    "13507": "southwest",
+    "13508": "southeast",
+    "13510": "go corridor",
+    "13511": "down"
+  },
+  "timeto": {
+    "13507": 0.2,
+    "13508": 0.2,
+    "13510": 0.2,
+    "13511": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    4749408
+  ]
 }

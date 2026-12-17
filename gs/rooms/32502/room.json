@@ -1,34 +1,31 @@
 {
-  "checksum": "298fd6af513af0950c5b1a44e6103b24",
-  "room": {
-    "id": 32502,
-    "title": [
-      "[Consortium, Exchange Hall]"
-    ],
-    "description": [
-      "Dark wooden posts support the high ceiling of the exchange hall, which houses several wooden tables and chairs, many arranged in circles to offer plenty of space to allow conversations and trade to occur.  Heavy brocade curtains are pulled back along each wall to provide just enough light to seep in through a collection of large glass windows.  The wooden floor has lost its polish and is now marred by countless scuff marks from boots."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "the town of Wehnimer's Landing",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "32501": "go doors",
-      "32503": "go stairs"
-    },
-    "timeto": {
-      "32501": 0.2,
-      "32503": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-11"
-    ],
-    "uid": [
-      336188
-    ]
-  }
+  "id": 32502,
+  "title": [
+    "[Consortium, Exchange Hall]"
+  ],
+  "description": [
+    "Dark wooden posts support the high ceiling of the exchange hall, which houses several wooden tables and chairs, many arranged in circles to offer plenty of space to allow conversations and trade to occur.  Heavy brocade curtains are pulled back along each wall to provide just enough light to seep in through a collection of large glass windows.  The wooden floor has lost its polish and is now marred by countless scuff marks from boots."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "the town of Wehnimer's Landing",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "32501": "go doors",
+    "32503": "go stairs"
+  },
+  "timeto": {
+    "32501": 0.2,
+    "32503": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    336188
+  ]
 }

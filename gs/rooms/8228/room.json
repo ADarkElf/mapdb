@@ -1,38 +1,35 @@
 {
-  "checksum": "db4645c8838a0419808ed6b466224390",
-  "room": {
-    "id": 8228,
-    "title": [
-      "[Wolves' Den, Assembly Hall]"
-    ],
-    "description": [
-      "This long, vast hall is empty.  Torch sconces line the grey stone walls.  The remains of a small podium molder at the southern end.  A passage just beyond them leads south into the shadows."
-    ],
-    "paths": [
-      "Obvious exits: north, south"
-    ],
-    "location": "the Wolves' Den",
-    "wayto": {
-      "8227": "north",
-      "8229": "south"
-    },
-    "timeto": {
-      "8227": 0.2,
-      "8229": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      390006
-    ],
-    "image": "wl-mineroad-1264234799.png",
-    "image_coords": [
-      133,
-      309,
-      143,
-      319
-    ]
-  }
+  "id": 8228,
+  "title": [
+    "[Wolves' Den, Assembly Hall]"
+  ],
+  "description": [
+    "This long, vast hall is empty.  Torch sconces line the grey stone walls.  The remains of a small podium molder at the southern end.  A passage just beyond them leads south into the shadows."
+  ],
+  "paths": [
+    "Obvious exits: north, south"
+  ],
+  "location": "the Wolves' Den",
+  "wayto": {
+    "8227": "north",
+    "8229": "south"
+  },
+  "timeto": {
+    "8227": 0.2,
+    "8229": 0.2
+  },
+  "image": "wl-mineroad-1264234799.png",
+  "image_coords": [
+    133,
+    309,
+    143,
+    319
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    390006
+  ]
 }

@@ -1,40 +1,37 @@
 {
-  "checksum": "a6c49b26df148b05cf4c495a5b66f929",
-  "room": {
-    "id": 8353,
-    "title": [
-      "[Spider Temple, Leg of Victim]"
-    ],
-    "description": [
-      "A long hallway, its thick stone walls beaded with moisture from the humidity, presses close as it stretches its way west and southeast."
-    ],
-    "paths": [
-      "Obvious exits: southeast, west"
-    ],
-    "location": "the Spider Temple",
-    "wayto": {
-      "8352": "southeast",
-      "8354": "west",
-      "8358": "go door"
-    },
-    "timeto": {
-      "8352": 0.2,
-      "8354": 0.2,
-      "8358": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      13022
-    ],
-    "image": "wl-spider_temple-1264234799.png",
-    "image_coords": [
-      524,
-      695,
-      534,
-      705
-    ]
-  }
+  "id": 8353,
+  "title": [
+    "[Spider Temple, Leg of Victim]"
+  ],
+  "description": [
+    "A long hallway, its thick stone walls beaded with moisture from the humidity, presses close as it stretches its way west and southeast."
+  ],
+  "paths": [
+    "Obvious exits: southeast, west"
+  ],
+  "location": "the Spider Temple",
+  "wayto": {
+    "8352": "southeast",
+    "8354": "west",
+    "8358": "go door"
+  },
+  "timeto": {
+    "8352": 0.2,
+    "8354": 0.2,
+    "8358": 0.2
+  },
+  "image": "wl-spider_temple-1264234799.png",
+  "image_coords": [
+    524,
+    695,
+    534,
+    705
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    13022
+  ]
 }

@@ -1,40 +1,37 @@
 {
-  "checksum": "d8de9c7b930e0deba058e94843f7d467",
-  "room": {
-    "id": 9779,
-    "title": [
-      "[Maaghara Labyrinth]"
-    ],
-    "description": [
-      "The three way intersection of tunnels creates a noticeable air tunnel, heavy with currents of mist-laden vapor.  Fog swirls and eddies, spinning wisps of vapor from side to side as it caresses the damp, root-burdened walls."
-    ],
-    "paths": [
-      "Obvious exits: northeast, southeast, northwest"
-    ],
-    "location": "the Maaghara Tower",
-    "wayto": {
-      "9778": "northwest",
-      "9780": "southeast",
-      "9796": "northeast"
-    },
-    "timeto": {
-      "9778": 0.2,
-      "9780": 0.2,
-      "9796": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      13022044
-    ],
-    "image": "en-tower-1264234799.png",
-    "image_coords": [
-      1176,
-      679,
-      1186,
-      689
-    ]
-  }
+  "id": 9779,
+  "title": [
+    "[Maaghara Labyrinth]"
+  ],
+  "description": [
+    "The three way intersection of tunnels creates a noticeable air tunnel, heavy with currents of mist-laden vapor.  Fog swirls and eddies, spinning wisps of vapor from side to side as it caresses the damp, root-burdened walls."
+  ],
+  "paths": [
+    "Obvious exits: northeast, southeast, northwest"
+  ],
+  "location": "the Maaghara Tower",
+  "wayto": {
+    "9778": "northwest",
+    "9780": "southeast",
+    "9796": "northeast"
+  },
+  "timeto": {
+    "9778": 0.2,
+    "9780": 0.2,
+    "9796": 0.2
+  },
+  "image": "en-tower-1264234799.png",
+  "image_coords": [
+    1176,
+    679,
+    1186,
+    689
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    13022044
+  ]
 }

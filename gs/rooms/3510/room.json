@@ -1,51 +1,48 @@
 {
-  "checksum": "14a8945de74e4437a149744816fe3bff",
-  "room": {
-    "id": 3510,
-    "title": [
-      "[Ta'Vaalor, Gaeld Var]"
-    ],
-    "description": [
-      "A whitewashed wooden fence merges with a low stonework barricade covered with a thick, lush carpet of creeping fig.  Bright purple anemones and fragrant yellow buttercups mingle in the scant space available between the cobbled var and the base of the fence.",
-      "Broken slats of a wooden fence lie scattered across the var, and the acrid smell of burnt flowers and herbs hangs heavy in the air.  Wide cracks and chunks of brick line the path that leads beyond the wreckage.",
-      "A whitewashed wooden fence merges with a low stonework barricade covered with a thick, lush carpet of creeping fig.  Bright purple anemones and fragrant yellow buttercups creep through the slats in the fence from the garden beyond.  Citizens, both in and out of military dress, stroll casually up and down the brick path that leads through the fence."
-    ],
-    "paths": [
-      "Obvious paths: east, west"
-    ],
-    "location": "the city of Ta'Vaalor",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "3509": "west",
-      "3511": "east",
-      "10759": "go path",
-      "30713": "/rooms/3510/wayto/stringproc-30713.rb"
-    },
-    "timeto": {
-      "3509": 0.2,
-      "3511": 0.2,
-      "10759": 0.2,
-      "30713": "/rooms/3510/timeto/stringproc-30713.rb"
-    },
-    "tags": [
-      "empathguild",
-      "urchin guide empathguild",
-      "urchin-access",
-      "meta:forage-sensed",
-      "no forageables",
-      "meta:forage-sensed:night:2023-01",
-      "empath guild"
-    ],
-    "uid": [
-      14100072
-    ],
-    "image": "en-tavaalor-1565907614.png",
-    "image_coords": [
-      550,
-      780,
-      582,
-      815
-    ]
-  }
+  "id": 3510,
+  "title": [
+    "[Ta'Vaalor, Gaeld Var]"
+  ],
+  "description": [
+    "A whitewashed wooden fence merges with a low stonework barricade covered with a thick, lush carpet of creeping fig.  Bright purple anemones and fragrant yellow buttercups mingle in the scant space available between the cobbled var and the base of the fence.",
+    "Broken slats of a wooden fence lie scattered across the var, and the acrid smell of burnt flowers and herbs hangs heavy in the air.  Wide cracks and chunks of brick line the path that leads beyond the wreckage.",
+    "A whitewashed wooden fence merges with a low stonework barricade covered with a thick, lush carpet of creeping fig.  Bright purple anemones and fragrant yellow buttercups creep through the slats in the fence from the garden beyond.  Citizens, both in and out of military dress, stroll casually up and down the brick path that leads through the fence."
+  ],
+  "paths": [
+    "Obvious paths: east, west"
+  ],
+  "location": "the city of Ta'Vaalor",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "3509": "west",
+    "3511": "east",
+    "10759": "go path",
+    "30713": "/rooms/3510/wayto/stringproc-30713.rb"
+  },
+  "timeto": {
+    "3509": 0.2,
+    "3511": 0.2,
+    "10759": 0.2,
+    "30713": "/rooms/3510/timeto/stringproc-30713.rb"
+  },
+  "image": "en-tavaalor-1565907614.png",
+  "image_coords": [
+    550,
+    780,
+    582,
+    815
+  ],
+  "tags": [
+    "empath guild",
+    "empathguild",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables",
+    "urchin guide empathguild",
+    "urchin-access"
+  ],
+  "uid": [
+    14100072
+  ]
 }

@@ -1,45 +1,42 @@
 {
-  "checksum": "de5d10e357435cb6efd30f900db84a4d",
-  "room": {
-    "id": 16203,
-    "title": [
-      "[Beacon Hall, Lofty Room]"
-    ],
-    "description": [
-      "A vaulted ceiling rises high above this large, unfurnished room.  A number of crates and barrels, most still sealed, are stacked about the room.  They bear labels indicating their contents to be books, scrolls, maps, and assorted scholarly paraphernalia, obviously intended for the Archive library but not yet unpacked.  The few open containers give off a satisfying smell of leather and parchment, and literary riches can be glimpsed within."
-    ],
-    "paths": [
-      "Obvious exits: east, south, west"
-    ],
-    "location": "Maelstrom Bay",
-    "wayto": {
-      "16189": "west",
-      "16201": "climb staircase",
-      "16204": "south",
-      "16205": "east"
-    },
-    "timeto": {
-      "16189": 0.2,
-      "16201": 0.2,
-      "16204": 0.2,
-      "16205": 0.2
-    },
-    "tags": [
-      "meta:che:Beacon Hall Archive",
-      "fire lily",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2026-01",
-      "no forageables"
-    ],
-    "uid": [
-      216022
-    ],
-    "image": "rr-beacon_hall-1405076623.png",
-    "image_coords": [
-      1212,
-      465,
-      1257,
-      510
-    ]
-  }
+  "id": 16203,
+  "title": [
+    "[Beacon Hall, Lofty Room]"
+  ],
+  "description": [
+    "A vaulted ceiling rises high above this large, unfurnished room.  A number of crates and barrels, most still sealed, are stacked about the room.  They bear labels indicating their contents to be books, scrolls, maps, and assorted scholarly paraphernalia, obviously intended for the Archive library but not yet unpacked.  The few open containers give off a satisfying smell of leather and parchment, and literary riches can be glimpsed within."
+  ],
+  "paths": [
+    "Obvious exits: east, south, west"
+  ],
+  "location": "Maelstrom Bay",
+  "wayto": {
+    "16189": "west",
+    "16201": "climb staircase",
+    "16204": "south",
+    "16205": "east"
+  },
+  "timeto": {
+    "16189": 0.2,
+    "16201": 0.2,
+    "16204": 0.2,
+    "16205": 0.2
+  },
+  "image": "rr-beacon_hall-1405076623.png",
+  "image_coords": [
+    1212,
+    465,
+    1257,
+    510
+  ],
+  "tags": [
+    "fire lily",
+    "meta:che:Beacon Hall Archive",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2026-01",
+    "no forageables"
+  ],
+  "uid": [
+    216022
+  ]
 }

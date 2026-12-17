@@ -1,43 +1,40 @@
 {
-  "checksum": "bb67bf1d9c714ce006c049ba35d5e551",
-  "room": {
-    "id": 195,
-    "title": [
-      "[Ta'Illistim, Fraendel Court]"
-    ],
-    "description": [
-      "Bright yellow and orange flowers grow abundantly from window boxes attached to each dwelling that lines the street.  The display is almost overdone, as each resident attempts to best his neighbor in the display of color.",
-      "Bright yellow and orange flowers, their colors muted by the lack of sunlight, grow abundantly from window boxes attached to each dwelling that lines the street.  The display is almost overdone, as each resident attempts to best his neighbor in the display of color.",
-      "Small houses crowd together along the var, each one small but neat.  A few tiles on one building's roof have clearly been replaced, as their sapphire hue is an order brighter than the rest of the street's lapis.  The stoops are clean and the cobblestones are tended, despite the center of the road being slightly more worn than the edges."
-    ],
-    "paths": [
-      "Obvious paths: north, southwest"
-    ],
-    "location": "Ta'Illistim",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "17": "north",
-      "194": "southwest"
-    },
-    "timeto": {
-      "17": 0.2,
-      "194": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      13100077
-    ],
-    "image": "en-ta_illistim-new.jpg",
-    "image_coords": [
-      792,
-      618,
-      813,
-      639
-    ]
-  }
+  "id": 195,
+  "title": [
+    "[Ta'Illistim, Fraendel Court]"
+  ],
+  "description": [
+    "Bright yellow and orange flowers grow abundantly from window boxes attached to each dwelling that lines the street.  The display is almost overdone, as each resident attempts to best his neighbor in the display of color.",
+    "Bright yellow and orange flowers, their colors muted by the lack of sunlight, grow abundantly from window boxes attached to each dwelling that lines the street.  The display is almost overdone, as each resident attempts to best his neighbor in the display of color.",
+    "Small houses crowd together along the var, each one small but neat.  A few tiles on one building's roof have clearly been replaced, as their sapphire hue is an order brighter than the rest of the street's lapis.  The stoops are clean and the cobblestones are tended, despite the center of the road being slightly more worn than the edges."
+  ],
+  "paths": [
+    "Obvious paths: north, southwest"
+  ],
+  "location": "Ta'Illistim",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "17": "north",
+    "194": "southwest"
+  },
+  "timeto": {
+    "17": 0.2,
+    "194": 0.2
+  },
+  "image": "en-ta_illistim-new.jpg",
+  "image_coords": [
+    792,
+    618,
+    813,
+    639
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    13100077
+  ]
 }

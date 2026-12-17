@@ -1,49 +1,46 @@
 {
-  "checksum": "2ddc6a94c22cda9ea365ffbbd612787e",
-  "room": {
-    "id": 4670,
-    "title": [
-      "[Rhyaesdid Hall]"
-    ],
-    "description": [
-      "Ivory inlaid doors line both sides of the hallway.  Most of the doors remain closed and locked while the rooms behind them are still undergoing construction.  Further down the hall, an opened doorway that leads to the citizenship office and a stairway leads to the upper floor.  A magnificent bouquet of delphinuris thrives in a faceted crystal vase sitting atop an ebonwood table that features fluted legs and gilded scrollwork."
-    ],
-    "paths": [
-      "Obvious exits: east, down, out"
-    ],
-    "location": "Cysaegir",
-    "wayto": {
-      "4643": "out",
-      "9678": "down",
-      "9683": "east",
-      "17132": "climb stairway",
-      "17133": "go door",
-      "30717": "/rooms/4670/wayto/stringproc-30717.rb"
-    },
-    "timeto": {
-      "4643": 0.2,
-      "9678": 0.2,
-      "9683": 0.2,
-      "17132": 0.2,
-      "17133": 0.2,
-      "30717": "/rooms/4670/timeto/stringproc-30717.rb"
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "urchin-access",
-      "urchin guide townhall",
-      "townhall"
-    ],
-    "uid": [
-      14053001
-    ],
-    "image": "en-cysaegir-1679641246.png",
-    "image_coords": [
-      493,
-      545,
-      518,
-      568
-    ]
-  }
+  "id": 4670,
+  "title": [
+    "[Rhyaesdid Hall]"
+  ],
+  "description": [
+    "Ivory inlaid doors line both sides of the hallway.  Most of the doors remain closed and locked while the rooms behind them are still undergoing construction.  Further down the hall, an opened doorway that leads to the citizenship office and a stairway leads to the upper floor.  A magnificent bouquet of delphinuris thrives in a faceted crystal vase sitting atop an ebonwood table that features fluted legs and gilded scrollwork."
+  ],
+  "paths": [
+    "Obvious exits: east, down, out"
+  ],
+  "location": "Cysaegir",
+  "wayto": {
+    "4643": "out",
+    "9678": "down",
+    "9683": "east",
+    "17132": "climb stairway",
+    "17133": "go door",
+    "30717": "/rooms/4670/wayto/stringproc-30717.rb"
+  },
+  "timeto": {
+    "4643": 0.2,
+    "9678": 0.2,
+    "9683": 0.2,
+    "17132": 0.2,
+    "17133": 0.2,
+    "30717": "/rooms/4670/timeto/stringproc-30717.rb"
+  },
+  "image": "en-cysaegir-1679641246.png",
+  "image_coords": [
+    493,
+    545,
+    518,
+    568
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables",
+    "townhall",
+    "urchin guide townhall",
+    "urchin-access"
+  ],
+  "uid": [
+    14053001
+  ]
 }

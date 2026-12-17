@@ -1,65 +1,62 @@
 {
-  "checksum": "bc9ed4068664b25831470a98cab51ba9",
-  "room": {
-    "id": 6220,
-    "title": [
-      "[Labyrinth, The Unending Path]"
-    ],
-    "description": [
-      "A series of large chutes snakes back and forth above, swiveling and swerving in and out of the shadows.  Small motes and specks of dirt and dust dance slowly downward, visible in the streams of moonlight that break in through the holes in the ceiling above.",
-      "A series of large chutes snakes back and forth above, swiveling and swerving in and out of the shadows.  Small motes and specks of dirt and dust dance slowly downward, visible in the streams of daylight that break in through the holes in the ceiling above."
-    ],
-    "paths": [
-      "Obvious exits: north, northeast, east, southeast, south, southwest, west, northwest"
-    ],
-    "location": "The Hidden Plateau",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "6212": "/rooms/6220/wayto/stringproc-6212.rb",
-      "6213": "/rooms/6220/wayto/stringproc-6213.rb",
-      "6214": "/rooms/6220/wayto/stringproc-6214.rb",
-      "6215": "/rooms/6220/wayto/stringproc-6215.rb",
-      "6216": "/rooms/6220/wayto/stringproc-6216.rb",
-      "6217": "/rooms/6220/wayto/stringproc-6217.rb",
-      "6218": "/rooms/6220/wayto/stringproc-6218.rb",
-      "6219": "/rooms/6220/wayto/stringproc-6219.rb"
-    },
-    "timeto": {
-      "6212": 0.5,
-      "6213": 0.5,
-      "6214": 0.5,
-      "6215": 0.5,
-      "6216": 0.5,
-      "6217": 0.5,
-      "6218": 0.5,
-      "6219": 0.5
-    },
-    "tags": [
-      "withered black mushroom",
-      "black hook mushroom",
-      "soft white mushroom",
-      "white hook mushroom",
-      "blue trafel mushroom",
-      "cave moss",
-      "murdroot",
-      "ironfern root",
-      "bolmara lichen",
-      "meta:forage-sensed",
-      "red trafel mushroom",
-      "wingstem root",
-      "meta:forage-sensed:day:2025-02",
-      "meta:forage-sensed:night:2025-06"
-    ],
-    "uid": [
-      2167094
-    ],
-    "image": "wl-wehntoph-1310775397.png",
-    "image_coords": [
-      679,
-      685,
-      694,
-      703
-    ]
-  }
+  "id": 6220,
+  "title": [
+    "[Labyrinth, The Unending Path]"
+  ],
+  "description": [
+    "A series of large chutes snakes back and forth above, swiveling and swerving in and out of the shadows.  Small motes and specks of dirt and dust dance slowly downward, visible in the streams of moonlight that break in through the holes in the ceiling above.",
+    "A series of large chutes snakes back and forth above, swiveling and swerving in and out of the shadows.  Small motes and specks of dirt and dust dance slowly downward, visible in the streams of daylight that break in through the holes in the ceiling above."
+  ],
+  "paths": [
+    "Obvious exits: north, northeast, east, southeast, south, southwest, west, northwest"
+  ],
+  "location": "The Hidden Plateau",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "6212": "/rooms/6220/wayto/stringproc-6212.rb",
+    "6213": "/rooms/6220/wayto/stringproc-6213.rb",
+    "6214": "/rooms/6220/wayto/stringproc-6214.rb",
+    "6215": "/rooms/6220/wayto/stringproc-6215.rb",
+    "6216": "/rooms/6220/wayto/stringproc-6216.rb",
+    "6217": "/rooms/6220/wayto/stringproc-6217.rb",
+    "6218": "/rooms/6220/wayto/stringproc-6218.rb",
+    "6219": "/rooms/6220/wayto/stringproc-6219.rb"
+  },
+  "timeto": {
+    "6212": 0.5,
+    "6213": 0.5,
+    "6214": 0.5,
+    "6215": 0.5,
+    "6216": 0.5,
+    "6217": 0.5,
+    "6218": 0.5,
+    "6219": 0.5
+  },
+  "image": "wl-wehntoph-1310775397.png",
+  "image_coords": [
+    679,
+    685,
+    694,
+    703
+  ],
+  "tags": [
+    "black hook mushroom",
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "cave moss",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "meta:forage-sensed:night:2025-06",
+    "murdroot",
+    "red trafel mushroom",
+    "soft white mushroom",
+    "white hook mushroom",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    2167094
+  ]
 }

@@ -1,42 +1,39 @@
 {
-  "checksum": "2c61e8ba6102ec1745130b1a38d30868",
-  "room": {
-    "id": 13985,
-    "title": [
-      "[Castle Varunar, Barbican]"
-    ],
-    "description": [
-      "The stone barbican surrounds you, with a massive portcullis standing at each end.  The walls are covered with scorching and brownish stains that might be blood.  Above you, numerous murder holes have been cut into the ceiling and you can imagine the destruction that might have rained down on any invader unlucky enough to find themselves trapped between the closed gates.  To the north you see the inner drawbridge spanning the castle moat.  To the south you see the outer drawbridge."
-    ],
-    "paths": [
-      "Obvious paths: south"
-    ],
-    "location": "Castle Varunar",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "13984": "south",
-      "13986": "go drawbridge"
-    },
-    "timeto": {
-      "13984": 0.2,
-      "13986": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "no forageables",
-      "agave heart",
-      "meta:forage-sensed:day:2023-01"
-    ],
-    "uid": [
-      4750003
-    ],
-    "image": "vo-trail-1264234799.png",
-    "image_coords": [
-      656,
-      512,
-      666,
-      522
-    ]
-  }
+  "id": 13985,
+  "title": [
+    "[Castle Varunar, Barbican]"
+  ],
+  "description": [
+    "The stone barbican surrounds you, with a massive portcullis standing at each end.  The walls are covered with scorching and brownish stains that might be blood.  Above you, numerous murder holes have been cut into the ceiling and you can imagine the destruction that might have rained down on any invader unlucky enough to find themselves trapped between the closed gates.  To the north you see the inner drawbridge spanning the castle moat.  To the south you see the outer drawbridge."
+  ],
+  "paths": [
+    "Obvious paths: south"
+  ],
+  "location": "Castle Varunar",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "13984": "south",
+    "13986": "go drawbridge"
+  },
+  "timeto": {
+    "13984": 0.2,
+    "13986": 0.2
+  },
+  "image": "vo-trail-1264234799.png",
+  "image_coords": [
+    656,
+    512,
+    666,
+    522
+  ],
+  "tags": [
+    "agave heart",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    4750003
+  ]
 }

@@ -1,57 +1,54 @@
 {
-  "checksum": "2653ea633bb8d83805b576bb7ee3e637",
-  "room": {
-    "id": 7025,
-    "title": [
-      "[Castle Darkstone, Outer Ward]"
-    ],
-    "description": [
-      "Two huge D-shaped towers here form a massive gatehouse which guards the entrance to the inner keep.  The walls here are much heavier in their construction than the outer curtain, and much higher.  To the north is the much smaller gatehouse."
-    ],
-    "paths": [
-      "Obvious paths: north, south"
-    ],
-    "location": "Darkstone Castle",
-    "climate": "cold, dry",
-    "terrain": "plain dirt",
-    "wayto": {
-      "7000": "north",
-      "7026": "south",
-      "7031": "go gatehouse"
-    },
-    "timeto": {
-      "7000": 0.2,
-      "7026": 0.2,
-      "7031": 0.2
-    },
-    "tags": [
-      "sweetfern stalk",
-      "bright red cranberry",
-      "heath aster",
-      "cuctucae berry",
-      "acantha leaf",
-      "wolifrew lichen",
-      "sassafras leaf",
-      "angelica root",
-      "valerian root",
-      "pennyroyal stem",
-      "stalk of chicory",
-      "ironfern root",
-      "wingstem root",
-      "meta:forage-sensed",
-      "moonlight cactus-bloom",
-      "meta:forage-sensed:night:2023-01",
-      "meta:forage-sensed:day:2025-02"
-    ],
-    "uid": [
-      45115
-    ],
-    "image": "wl-darkstone-1717380773.png",
-    "image_coords": [
-      488,
-      509,
-      498,
-      519
-    ]
-  }
+  "id": 7025,
+  "title": [
+    "[Castle Darkstone, Outer Ward]"
+  ],
+  "description": [
+    "Two huge D-shaped towers here form a massive gatehouse which guards the entrance to the inner keep.  The walls here are much heavier in their construction than the outer curtain, and much higher.  To the north is the much smaller gatehouse."
+  ],
+  "paths": [
+    "Obvious paths: north, south"
+  ],
+  "location": "Darkstone Castle",
+  "climate": "cold, dry",
+  "terrain": "plain dirt",
+  "wayto": {
+    "7000": "north",
+    "7026": "south",
+    "7031": "go gatehouse"
+  },
+  "timeto": {
+    "7000": 0.2,
+    "7026": 0.2,
+    "7031": 0.2
+  },
+  "image": "wl-darkstone-1717380773.png",
+  "image_coords": [
+    488,
+    509,
+    498,
+    519
+  ],
+  "tags": [
+    "acantha leaf",
+    "angelica root",
+    "bright red cranberry",
+    "cuctucae berry",
+    "heath aster",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "meta:forage-sensed:night:2023-01",
+    "moonlight cactus-bloom",
+    "pennyroyal stem",
+    "sassafras leaf",
+    "stalk of chicory",
+    "sweetfern stalk",
+    "valerian root",
+    "wingstem root",
+    "wolifrew lichen"
+  ],
+  "uid": [
+    45115
+  ]
 }

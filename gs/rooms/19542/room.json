@@ -1,37 +1,34 @@
 {
-  "checksum": "b209f9088059079243b55ba06d9fcc81",
-  "room": {
-    "id": 19542,
-    "title": [
-      "[Dark Grotto, Long Stairway]"
-    ],
-    "description": [
-      "Huge steps have been carved into the stone wall of the cavern forming a stairway of gigantic proportions.  No creature that you have ever seen has had the size or length of leg to negotiate stairs of this size.  Looking out over the cavern far below, you can see tall spires of stone that look like small splinters of rock from this distance."
-    ],
-    "paths": [
-      "Obvious exits: up, down"
-    ],
-    "location": "the Broken Lands",
-    "wayto": {
-      "24560": "/rooms/19542/wayto/stringproc-24560.rb",
-      "24574": "/rooms/19542/wayto/stringproc-24574.rb"
-    },
-    "timeto": {
-      "24560": "/rooms/19542/timeto/stringproc-24560.rb",
-      "24574": "/rooms/19542/timeto/stringproc-24574.rb"
-    },
-    "tags": [
-      "set desc on; peer up =~ /^Huge steps .* Details of the cavern floor far below are lost in the shadowy distance./"
-    ],
-    "uid": [
-      94033
-    ],
-    "image": "wl-broken-1264234799.png",
-    "image_coords": [
-      1000,
-      569,
-      1012,
-      580
-    ]
-  }
+  "id": 19542,
+  "title": [
+    "[Dark Grotto, Long Stairway]"
+  ],
+  "description": [
+    "Huge steps have been carved into the stone wall of the cavern forming a stairway of gigantic proportions.  No creature that you have ever seen has had the size or length of leg to negotiate stairs of this size.  Looking out over the cavern far below, you can see tall spires of stone that look like small splinters of rock from this distance."
+  ],
+  "paths": [
+    "Obvious exits: up, down"
+  ],
+  "location": "the Broken Lands",
+  "wayto": {
+    "24560": "/rooms/19542/wayto/stringproc-24560.rb",
+    "24574": "/rooms/19542/wayto/stringproc-24574.rb"
+  },
+  "timeto": {
+    "24560": "/rooms/19542/timeto/stringproc-24560.rb",
+    "24574": "/rooms/19542/timeto/stringproc-24574.rb"
+  },
+  "image": "wl-broken-1264234799.png",
+  "image_coords": [
+    1000,
+    569,
+    1012,
+    580
+  ],
+  "tags": [
+    "set desc on; peer up =~ /^Huge steps .* Details of the cavern floor far below are lost in the shadowy distance./"
+  ],
+  "uid": [
+    94033
+  ]
 }

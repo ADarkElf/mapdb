@@ -1,42 +1,39 @@
 {
-  "checksum": "ac11bf0c4309add8bb4ebc4099b5f794",
-  "room": {
-    "id": 19701,
-    "title": [
-      "[Cavernhold, Living Area]"
-    ],
-    "description": [
-      "This room is a maze of beds, trunks, tables and chairs.  Most of the furniture is made of stone with the remainder being fashioned from wood."
-    ],
-    "paths": [
-      "Obvious exits: north, southeast, west"
-    ],
-    "location": "the foothills of Zeltoph",
-    "wayto": {
-      "19700": "southeast",
-      "19702": "west",
-      "19717": "north"
-    },
-    "timeto": {
-      "19700": 0.2,
-      "19702": 0.2,
-      "19717": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09",
-      "meta:trap"
-    ],
-    "uid": [
-      11021
-    ],
-    "image": "wl-cavernhold-1295073688.png",
-    "image_coords": [
-      709,
-      675,
-      721,
-      688
-    ]
-  }
+  "id": 19701,
+  "title": [
+    "[Cavernhold, Living Area]"
+  ],
+  "description": [
+    "This room is a maze of beds, trunks, tables and chairs.  Most of the furniture is made of stone with the remainder being fashioned from wood."
+  ],
+  "paths": [
+    "Obvious exits: north, southeast, west"
+  ],
+  "location": "the foothills of Zeltoph",
+  "wayto": {
+    "19700": "southeast",
+    "19702": "west",
+    "19717": "north"
+  },
+  "timeto": {
+    "19700": 0.2,
+    "19702": 0.2,
+    "19717": 0.2
+  },
+  "image": "wl-cavernhold-1295073688.png",
+  "image_coords": [
+    709,
+    675,
+    721,
+    688
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "meta:trap",
+    "no forageables"
+  ],
+  "uid": [
+    11021
+  ]
 }

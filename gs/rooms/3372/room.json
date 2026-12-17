@@ -1,39 +1,36 @@
 {
-  "checksum": "d9104530eafd0ed2e3ac4d86019089c4",
-  "room": {
-    "id": 3372,
-    "title": [
-      "[Paspartu Moving Co., Lobby]"
-    ],
-    "description": [
-      "A cozy fire burns in the stone fireplace, casting a warm glow about the room.  Numbered boxes line the walls, marked with scrawled destinations.  In the center of the lobby, a group of burly halfling movers play a game of dice on a low table."
-    ],
-    "paths": [
-      "Obvious exits: out"
-    ],
-    "location": "Icemule Trace",
-    "wayto": {
-      "2451": "out",
-      "3373": "go door"
-    },
-    "timeto": {
-      "2451": 0.2,
-      "3373": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-09"
-    ],
-    "uid": [
-      4043356
-    ],
-    "image": "imt-icemule-1474811966.png",
-    "image_coords": [
-      848,
-      786,
-      884,
-      822
-    ]
-  }
+  "id": 3372,
+  "title": [
+    "[Paspartu Moving Co., Lobby]"
+  ],
+  "description": [
+    "A cozy fire burns in the stone fireplace, casting a warm glow about the room.  Numbered boxes line the walls, marked with scrawled destinations.  In the center of the lobby, a group of burly halfling movers play a game of dice on a low table."
+  ],
+  "paths": [
+    "Obvious exits: out"
+  ],
+  "location": "Icemule Trace",
+  "wayto": {
+    "2451": "out",
+    "3373": "go door"
+  },
+  "timeto": {
+    "2451": 0.2,
+    "3373": 0.2
+  },
+  "image": "imt-icemule-1474811966.png",
+  "image_coords": [
+    848,
+    786,
+    884,
+    822
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    4043356
+  ]
 }

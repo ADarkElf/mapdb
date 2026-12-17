@@ -1,43 +1,40 @@
 {
-  "checksum": "073aaf095d90f478edbc903ebf608543",
-  "room": {
-    "id": 20786,
-    "title": [
-      "[Ruined Temple, Dais]"
-    ],
-    "description": [
-      "Gentle waves ebb and flow across the short dais, crashing into the carved staircase that leads to the floor above.  Several large metal pots, etched with intricate wavy designs, rest at the base of the staircase, rusted and worn where submerged."
-    ],
-    "paths": [
-      "Obvious exits: down",
-      ""
-    ],
-    "location": "the Ruined Temple",
-    "wayto": {
-      "12662": "/rooms/20786/wayto/stringproc-12662.rb",
-      "12677": "/rooms/20786/wayto/stringproc-12677.rb",
-      "12712": "go staircase"
-    },
-    "timeto": {
-      "12662": 45,
-      "12677": 45,
-      "12712": 0.2
-    },
-    "tags": [
-      "peer down =~ /^Obvious exits: southeast/",
-      "meta:map:ignore-blanks",
-      "no forageables",
-      "meta:splashy"
-    ],
-    "uid": [
-      3031024
-    ],
-    "image": "ti-nelemar-1262373036.png",
-    "image_coords": [
-      609,
-      862,
-      643,
-      897
-    ]
-  }
+  "id": 20786,
+  "title": [
+    "[Ruined Temple, Dais]"
+  ],
+  "description": [
+    "Gentle waves ebb and flow across the short dais, crashing into the carved staircase that leads to the floor above.  Several large metal pots, etched with intricate wavy designs, rest at the base of the staircase, rusted and worn where submerged."
+  ],
+  "paths": [
+    "Obvious exits: down",
+    ""
+  ],
+  "location": "the Ruined Temple",
+  "wayto": {
+    "12662": "/rooms/20786/wayto/stringproc-12662.rb",
+    "12677": "/rooms/20786/wayto/stringproc-12677.rb",
+    "12712": "go staircase"
+  },
+  "timeto": {
+    "12662": 45,
+    "12677": 45,
+    "12712": 0.2
+  },
+  "image": "ti-nelemar-1262373036.png",
+  "image_coords": [
+    609,
+    862,
+    643,
+    897
+  ],
+  "tags": [
+    "meta:map:ignore-blanks",
+    "meta:splashy",
+    "no forageables",
+    "peer down =~ /^Obvious exits: southeast/"
+  ],
+  "uid": [
+    3031024
+  ]
 }

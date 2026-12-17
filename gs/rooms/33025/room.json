@@ -1,32 +1,29 @@
 {
-  "checksum": "143530e00f5b59e1237d2bb1e134cb40",
-  "room": {
-    "id": 33025,
-    "title": [
-      "[Sylvanfair Annex]"
-    ],
-    "description": [
-      "Two huge toadstools in large stone pots illuminate a large, comfortable room.  Dusky brown granite benches line two of the marble walls, facing each other across the sapphire carpet.  On one wall, a brass arch allows exit to the corridor outside, while on the other wall a curtain provides entrance to the locker area."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Zul Logoth",
-    "wayto": {
-      "9500": "go brass arch",
-      "33026": "go curtain"
-    },
-    "timeto": {
-      "9500": 0.2,
-      "33026": 0.2
-    },
-    "tags": [
-      "meta:locker annex:House Sylvanfair",
-      "meta:che:sylvanfair:entrance_locker",
-      "meta:che:sylvanfair:entrance_annex"
-    ],
-    "uid": [
-      13010148
-    ]
-  }
+  "id": 33025,
+  "title": [
+    "[Sylvanfair Annex]"
+  ],
+  "description": [
+    "Two huge toadstools in large stone pots illuminate a large, comfortable room.  Dusky brown granite benches line two of the marble walls, facing each other across the sapphire carpet.  On one wall, a brass arch allows exit to the corridor outside, while on the other wall a curtain provides entrance to the locker area."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Zul Logoth",
+  "wayto": {
+    "9500": "go brass arch",
+    "33026": "go curtain"
+  },
+  "timeto": {
+    "9500": 0.2,
+    "33026": 0.2
+  },
+  "tags": [
+    "meta:che:sylvanfair:entrance_annex",
+    "meta:che:sylvanfair:entrance_locker",
+    "meta:locker annex:House Sylvanfair"
+  ],
+  "uid": [
+    13010148
+  ]
 }

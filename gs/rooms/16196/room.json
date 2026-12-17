@@ -1,45 +1,42 @@
 {
-  "checksum": "50270374a7d8857f535534872b33967e",
-  "room": {
-    "id": 16196,
-    "title": [
-      "[Beacon Hall, Hallway]"
-    ],
-    "description": [
-      "This hallway is paved with pale gold flagstones.  Sunlight flows through the thick translucent quartz skylights above and reflects off the flagstones, bathing the white tile walls in an even, golden glow.  The west wall supports two large mosaics: a silver-framed panel with a silver plaque on it and a gold-framed panel with a gold plaque on it."
-    ],
-    "paths": [
-      "Obvious exits: north, south"
-    ],
-    "location": "Maelstrom Bay",
-    "wayto": {
-      "16185": "south",
-      "16195": "north",
-      "16197": "go door",
-      "22225": "/rooms/16196/wayto/stringproc-22225.rb"
-    },
-    "timeto": {
-      "16185": 0.2,
-      "16195": 0.2,
-      "16197": 0.2,
-      "22225": 0.4
-    },
-    "tags": [
-      "meta:che:Beacon Hall Archive",
-      "fire lily",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2026-01",
-      "no forageables"
-    ],
-    "uid": [
-      216007
-    ],
-    "image": "rr-beacon_hall-1405076623.png",
-    "image_coords": [
-      408,
-      465,
-      455,
-      510
-    ]
-  }
+  "id": 16196,
+  "title": [
+    "[Beacon Hall, Hallway]"
+  ],
+  "description": [
+    "This hallway is paved with pale gold flagstones.  Sunlight flows through the thick translucent quartz skylights above and reflects off the flagstones, bathing the white tile walls in an even, golden glow.  The west wall supports two large mosaics: a silver-framed panel with a silver plaque on it and a gold-framed panel with a gold plaque on it."
+  ],
+  "paths": [
+    "Obvious exits: north, south"
+  ],
+  "location": "Maelstrom Bay",
+  "wayto": {
+    "16185": "south",
+    "16195": "north",
+    "16197": "go door",
+    "22225": "/rooms/16196/wayto/stringproc-22225.rb"
+  },
+  "timeto": {
+    "16185": 0.2,
+    "16195": 0.2,
+    "16197": 0.2,
+    "22225": 0.4
+  },
+  "image": "rr-beacon_hall-1405076623.png",
+  "image_coords": [
+    408,
+    465,
+    455,
+    510
+  ],
+  "tags": [
+    "fire lily",
+    "meta:che:Beacon Hall Archive",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2026-01",
+    "no forageables"
+  ],
+  "uid": [
+    216007
+  ]
 }

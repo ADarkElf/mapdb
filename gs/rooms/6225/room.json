@@ -1,71 +1,68 @@
 {
-  "checksum": "8040efec12f8e90d7ee747a55b9ef4de",
-  "room": {
-    "id": 6225,
-    "title": [
-      "[Labyrinth]"
-    ],
-    "description": [
-      "The pitch black stone passage continues in several directions with no remarkable changes, immersed in silence."
-    ],
-    "paths": [
-      "Obvious exits: north, northeast, east, southeast, south, southwest, west, northwest"
-    ],
-    "location": "The Hidden Plateau",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "6222": "/rooms/6225/wayto/stringproc-6222.rb",
-      "6223": "/rooms/6225/wayto/stringproc-6223.rb",
-      "6224": "/rooms/6225/wayto/stringproc-6224.rb",
-      "6226": "west",
-      "6229": "/rooms/6225/wayto/stringproc-6229.rb",
-      "6230": "/rooms/6225/wayto/stringproc-6230.rb",
-      "6231": "/rooms/6225/wayto/stringproc-6231.rb",
-      "6232": "/rooms/6225/wayto/stringproc-6232.rb",
-      "6233": "/rooms/6225/wayto/stringproc-6233.rb",
-      "6234": "/rooms/6225/wayto/stringproc-6234.rb",
-      "6235": "/rooms/6225/wayto/stringproc-6235.rb"
-    },
-    "timeto": {
-      "6222": 0.5,
-      "6223": 0.5,
-      "6224": 0.5,
-      "6226": 0.2,
-      "6229": 0.5,
-      "6230": 0.5,
-      "6231": 0.5,
-      "6232": 0.5,
-      "6233": 0.5,
-      "6234": 0.5,
-      "6235": 0.5
-    },
-    "tags": [
-      "withered black mushroom",
-      "genkew mushroom",
-      "soft white mushroom",
-      "daggerstalk mushroom",
-      "flathead mushroom",
-      "blue trafel mushroom",
-      "cave moss",
-      "pepperthorn root",
-      "murdroot",
-      "ironfern root",
-      "bolmara lichen",
-      "meta:forage-sensed",
-      "wingstem root",
-      "meta:forage-sensed:day:2025-02",
-      "meta:forage-sensed:night:2025-06"
-    ],
-    "uid": [
-      2167121
-    ],
-    "image": "wl-wehntoph-1310775397.png",
-    "image_coords": [
-      977,
-      235,
-      995,
-      253
-    ]
-  }
+  "id": 6225,
+  "title": [
+    "[Labyrinth]"
+  ],
+  "description": [
+    "The pitch black stone passage continues in several directions with no remarkable changes, immersed in silence."
+  ],
+  "paths": [
+    "Obvious exits: north, northeast, east, southeast, south, southwest, west, northwest"
+  ],
+  "location": "The Hidden Plateau",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "6222": "/rooms/6225/wayto/stringproc-6222.rb",
+    "6223": "/rooms/6225/wayto/stringproc-6223.rb",
+    "6224": "/rooms/6225/wayto/stringproc-6224.rb",
+    "6226": "west",
+    "6229": "/rooms/6225/wayto/stringproc-6229.rb",
+    "6230": "/rooms/6225/wayto/stringproc-6230.rb",
+    "6231": "/rooms/6225/wayto/stringproc-6231.rb",
+    "6232": "/rooms/6225/wayto/stringproc-6232.rb",
+    "6233": "/rooms/6225/wayto/stringproc-6233.rb",
+    "6234": "/rooms/6225/wayto/stringproc-6234.rb",
+    "6235": "/rooms/6225/wayto/stringproc-6235.rb"
+  },
+  "timeto": {
+    "6222": 0.5,
+    "6223": 0.5,
+    "6224": 0.5,
+    "6226": 0.2,
+    "6229": 0.5,
+    "6230": 0.5,
+    "6231": 0.5,
+    "6232": 0.5,
+    "6233": 0.5,
+    "6234": 0.5,
+    "6235": 0.5
+  },
+  "image": "wl-wehntoph-1310775397.png",
+  "image_coords": [
+    977,
+    235,
+    995,
+    253
+  ],
+  "tags": [
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "cave moss",
+    "daggerstalk mushroom",
+    "flathead mushroom",
+    "genkew mushroom",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "meta:forage-sensed:night:2025-06",
+    "murdroot",
+    "pepperthorn root",
+    "soft white mushroom",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    2167121
+  ]
 }

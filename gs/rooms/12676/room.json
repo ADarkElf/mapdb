@@ -1,41 +1,38 @@
 {
-  "checksum": "cde39a77a8a1e48d080aecf65f42b576",
-  "room": {
-    "id": 12676,
-    "title": [
-      "[Ruined Temple]"
-    ],
-    "description": [
-      "Dented and rusted pots litter the crumbling remains of a grand staircase.  A gaping hole in the western wall indicates the former location of the column that is now permanently imbedded in the upper section of steps."
-    ],
-    "paths": [
-      "Obvious exits: southwest, up",
-      ""
-    ],
-    "location": false,
-    "wayto": {
-      "12662": "/rooms/12676/wayto/stringproc-12662.rb",
-      "12677": "/rooms/12676/wayto/stringproc-12677.rb",
-      "20786": "/rooms/12676/wayto/stringproc-20786.rb"
-    },
-    "timeto": {
-      "12662": 45,
-      "12677": 45,
-      "20786": 45
-    },
-    "tags": [
-      "meta:map:ignore-blanks",
-      "no forageables"
-    ],
-    "uid": [
-      3031043
-    ],
-    "image": "ti-nelemar-1262373036.png",
-    "image_coords": [
-      742,
-      927,
-      778,
-      963
-    ]
-  }
+  "id": 12676,
+  "title": [
+    "[Ruined Temple]"
+  ],
+  "description": [
+    "Dented and rusted pots litter the crumbling remains of a grand staircase.  A gaping hole in the western wall indicates the former location of the column that is now permanently imbedded in the upper section of steps."
+  ],
+  "paths": [
+    "Obvious exits: southwest, up",
+    ""
+  ],
+  "location": false,
+  "wayto": {
+    "12662": "/rooms/12676/wayto/stringproc-12662.rb",
+    "12677": "/rooms/12676/wayto/stringproc-12677.rb",
+    "20786": "/rooms/12676/wayto/stringproc-20786.rb"
+  },
+  "timeto": {
+    "12662": 45,
+    "12677": 45,
+    "20786": 45
+  },
+  "image": "ti-nelemar-1262373036.png",
+  "image_coords": [
+    742,
+    927,
+    778,
+    963
+  ],
+  "tags": [
+    "meta:map:ignore-blanks",
+    "no forageables"
+  ],
+  "uid": [
+    3031043
+  ]
 }

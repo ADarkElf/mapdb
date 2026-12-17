@@ -1,46 +1,43 @@
 {
-  "checksum": "6ec6ba5e17c086a774247688da4fde19",
-  "room": {
-    "id": 7795,
-    "title": [
-      "[Cave, Drip Room]"
-    ],
-    "description": [
-      "Water drips from the ceiling of this room with a rhythmic, almost hypnotizing, cadence.  The air is damp and heavy but the smell of \"cave perfume\" is nearly as intoxicating as a strong ale."
-    ],
-    "paths": [
-      "Obvious exits: southwest, northwest"
-    ],
-    "location": "the Upper Trollfang",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "7794": "southwest",
-      "7796": "northwest"
-    },
-    "timeto": {
-      "7794": 0.2,
-      "7796": 0.2
-    },
-    "tags": [
-      "withered black mushroom",
-      "cave moss",
-      "murdroot",
-      "wingstem root",
-      "meta:forage-sensed",
-      "bur-clover root",
-      "meta:forage-sensed:night:2023-02",
-      "meta:forage-sensed:day:2025-05"
-    ],
-    "uid": [
-      14056
-    ],
-    "image": "wl-danjirland-1264234799.png",
-    "image_coords": [
-      200,
-      741,
-      210,
-      751
-    ]
-  }
+  "id": 7795,
+  "title": [
+    "[Cave, Drip Room]"
+  ],
+  "description": [
+    "Water drips from the ceiling of this room with a rhythmic, almost hypnotizing, cadence.  The air is damp and heavy but the smell of \"cave perfume\" is nearly as intoxicating as a strong ale."
+  ],
+  "paths": [
+    "Obvious exits: southwest, northwest"
+  ],
+  "location": "the Upper Trollfang",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "7794": "southwest",
+    "7796": "northwest"
+  },
+  "timeto": {
+    "7794": 0.2,
+    "7796": 0.2
+  },
+  "image": "wl-danjirland-1264234799.png",
+  "image_coords": [
+    200,
+    741,
+    210,
+    751
+  ],
+  "tags": [
+    "bur-clover root",
+    "cave moss",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-05",
+    "meta:forage-sensed:night:2023-02",
+    "murdroot",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    14056
+  ]
 }

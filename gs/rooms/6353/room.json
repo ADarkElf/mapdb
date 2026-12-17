@@ -1,35 +1,32 @@
 {
-  "checksum": "220140d9edb230d7ccf3e2d53fa213ef",
-  "room": {
-    "id": 6353,
-    "title": [
-      "[Wizard Guild, Stairway NE]"
-    ],
-    "description": [
-      "The narrow stairs wind their way up into the dark tower far higher than one would expect, only to dead end at the top with a door.  Spaced out along the walls are eonake sconces that hold glowing torches that provides more than enough light to see by without any visible flame.  An occasional cool night breeze sneaks through the few open narrow windows.",
-      "The narrow stairs wind their way up the tower far higher than one would expect only to end at a door at the top.  Light streams in from the narrow windows that ring the tower at evenly spaced intervals."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "6350": "go stairs",
-      "6354": "go door"
-    },
-    "timeto": {
-      "6350": 0.2,
-      "6354": 0.2
-    },
-    "uid": [
-      681028
-    ],
-    "image": "wl-wizard_guild.jpg",
-    "image_coords": [
-      523,
-      207,
-      573,
-      256
-    ]
-  }
+  "id": 6353,
+  "title": [
+    "[Wizard Guild, Stairway NE]"
+  ],
+  "description": [
+    "The narrow stairs wind their way up into the dark tower far higher than one would expect, only to dead end at the top with a door.  Spaced out along the walls are eonake sconces that hold glowing torches that provides more than enough light to see by without any visible flame.  An occasional cool night breeze sneaks through the few open narrow windows.",
+    "The narrow stairs wind their way up the tower far higher than one would expect only to end at a door at the top.  Light streams in from the narrow windows that ring the tower at evenly spaced intervals."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "6350": "go stairs",
+    "6354": "go door"
+  },
+  "timeto": {
+    "6350": 0.2,
+    "6354": 0.2
+  },
+  "image": "wl-wizard_guild.jpg",
+  "image_coords": [
+    523,
+    207,
+    573,
+    256
+  ],
+  "uid": [
+    681028
+  ]
 }

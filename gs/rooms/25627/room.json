@@ -1,34 +1,31 @@
 {
-  "checksum": "e0585ab8156d3c359a00c0e43bec8b69",
-  "room": {
-    "id": 25627,
-    "title": [
-      "[Annatto Bridge Tunnel, Passage]"
-    ],
-    "description": [
-      "Oil was apparently spilled here at one time and never cleaned.  Speckles of dirt and tiny rocks roll beneath you, covered in the thick liquid.  The grimy slick makes the crawlway difficult to pass through safely."
-    ],
-    "paths": [
-      "Obvious exits: southeast, northwest"
-    ],
-    "location": "Ta'Vaalor",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "25626": "northwest",
-      "25628": "southeast"
-    },
-    "timeto": {
-      "25626": 0.2,
-      "25628": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      14115011
-    ]
-  }
+  "id": 25627,
+  "title": [
+    "[Annatto Bridge Tunnel, Passage]"
+  ],
+  "description": [
+    "Oil was apparently spilled here at one time and never cleaned.  Speckles of dirt and tiny rocks roll beneath you, covered in the thick liquid.  The grimy slick makes the crawlway difficult to pass through safely."
+  ],
+  "paths": [
+    "Obvious exits: southeast, northwest"
+  ],
+  "location": "Ta'Vaalor",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "25626": "northwest",
+    "25628": "southeast"
+  },
+  "timeto": {
+    "25626": 0.2,
+    "25628": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    14115011
+  ]
 }

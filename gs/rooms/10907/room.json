@@ -1,34 +1,31 @@
 {
-  "checksum": "0a51f3ce111909295343d210c2266440",
-  "room": {
-    "id": 10907,
-    "title": [
-      "[Comfy Catnaps]"
-    ],
-    "description": [
-      "Felines crawl all over the wares in this establishment.  Many are curled on the beds presented, sleeping the day away with contented expressions, while others play hide-and-seek under the beds and hammocks.  They, at least, seem to approve of what is being sold here."
-    ],
-    "paths": [
-      "Obvious exits: east, south, west"
-    ],
-    "location": "River's Rest",
-    "wayto": {
-      "10906": "south",
-      "10908": "west",
-      "10910": "east"
-    },
-    "timeto": {
-      "10906": 0.2,
-      "10908": 0.2,
-      "10910": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      2300021
-    ]
-  }
+  "id": 10907,
+  "title": [
+    "[Comfy Catnaps]"
+  ],
+  "description": [
+    "Felines crawl all over the wares in this establishment.  Many are curled on the beds presented, sleeping the day away with contented expressions, while others play hide-and-seek under the beds and hammocks.  They, at least, seem to approve of what is being sold here."
+  ],
+  "paths": [
+    "Obvious exits: east, south, west"
+  ],
+  "location": "River's Rest",
+  "wayto": {
+    "10906": "south",
+    "10908": "west",
+    "10910": "east"
+  },
+  "timeto": {
+    "10906": 0.2,
+    "10908": 0.2,
+    "10910": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    2300021
+  ]
 }

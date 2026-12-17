@@ -1,40 +1,37 @@
 {
-  "checksum": "86f7894814a3e63e424d54b4f59ada1b",
-  "room": {
-    "id": 7044,
-    "title": [
-      "[Castle Darkstone, Tower]"
-    ],
-    "description": [
-      "The entire top of the tower has been smashed and broken off here, just about at the level of your head.  Whether this damage was due to enemy aggression or to the long passage of time is not at all clear, but the thought of a massive stone tower falling, for any reason, makes you uneasy."
-    ],
-    "paths": [
-      "Obvious exits: down"
-    ],
-    "location": "Darkstone Castle",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "7043": "down"
-    },
-    "timeto": {
-      "7043": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09",
-      "no forageables",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      45130
-    ],
-    "image": "wl-darkstone-1717380773.png",
-    "image_coords": [
-      622,
-      576,
-      632,
-      586
-    ]
-  }
+  "id": 7044,
+  "title": [
+    "[Castle Darkstone, Tower]"
+  ],
+  "description": [
+    "The entire top of the tower has been smashed and broken off here, just about at the level of your head.  Whether this damage was due to enemy aggression or to the long passage of time is not at all clear, but the thought of a massive stone tower falling, for any reason, makes you uneasy."
+  ],
+  "paths": [
+    "Obvious exits: down"
+  ],
+  "location": "Darkstone Castle",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "7043": "down"
+  },
+  "timeto": {
+    "7043": 0.2
+  },
+  "image": "wl-darkstone-1717380773.png",
+  "image_coords": [
+    622,
+    576,
+    632,
+    586
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    45130
+  ]
 }

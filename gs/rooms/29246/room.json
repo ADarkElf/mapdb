@@ -1,34 +1,31 @@
 {
-  "checksum": "cb3e92778e5cc485ef095a60d7533a33",
-  "room": {
-    "id": 29246,
-    "title": [
-      "[Museum Alerreth, Lower Platform]"
-    ],
-    "description": [
-      "A marble staircase cuts a diagonal across the back side of the building, leading upwards to the second story.  On one side of the staircase is a copper railing and on the other, an unobstructed view through the glass wall to the city outside.  Several arches lead off from the main platform floor, each one leading into a more contained chamber."
-    ],
-    "paths": [
-      "Obvious exits: south"
-    ],
-    "location": "Ta'Illistim",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "28963": "south",
-      "29247": "climb staircase"
-    },
-    "timeto": {
-      "28963": 0.2,
-      "29247": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      13122005
-    ]
-  }
+  "id": 29246,
+  "title": [
+    "[Museum Alerreth, Lower Platform]"
+  ],
+  "description": [
+    "A marble staircase cuts a diagonal across the back side of the building, leading upwards to the second story.  On one side of the staircase is a copper railing and on the other, an unobstructed view through the glass wall to the city outside.  Several arches lead off from the main platform floor, each one leading into a more contained chamber."
+  ],
+  "paths": [
+    "Obvious exits: south"
+  ],
+  "location": "Ta'Illistim",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "28963": "south",
+    "29247": "climb staircase"
+  },
+  "timeto": {
+    "28963": 0.2,
+    "29247": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    13122005
+  ]
 }

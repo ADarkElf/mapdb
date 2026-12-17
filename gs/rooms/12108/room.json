@@ -1,56 +1,53 @@
 {
-  "checksum": "e452938b151b68311230643b4f6672cb",
-  "room": {
-    "id": 12108,
-    "title": [
-      "[The Rift]"
-    ],
-    "description": [
-      "An immense statue stands before you towering hundreds of feet high, giving you an excellent view of its ankle.  The statue has a large, muscular frame, and is resting his hands on the pommel of a two-handed sword.  As you look up the statue's length, you realize it has one fatal flaw--it is headless."
-    ],
-    "paths": [
-      "Obvious paths: northeast",
-      "Obvious exits: northeast"
-    ],
-    "location": "the Rift",
-    "climate": "cold, dry",
-    "terrain": "hard, flat",
-    "wayto": {
-      "2605": "/rooms/12108/wayto/stringproc-2605.rb",
-      "2635": "/rooms/12108/wayto/stringproc-2635.rb",
-      "12093": "/rooms/12108/wayto/stringproc-12093.rb",
-      "12107": "northeast"
-    },
-    "timeto": {
-      "2605": 16,
-      "2635": 16,
-      "12093": 21.6,
-      "12107": 0.2
-    },
-    "tags": [
-      "withered deathblossom",
-      "twisted black mawflower",
-      "slime-covered grave blossom",
-      "oozing fleshsore bulb",
-      "discolored fleshbinder bud",
-      "rotting bile green fleshbulb",
-      "mass of congealed slime",
-      "fleshsore bulb",
-      "fleshbinder bud",
-      "grave blossom",
-      "black mawflower",
-      "green fleshbulb",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4567046
-    ],
-    "image": "imt-rift-1554575848.png",
-    "image_coords": [
-      949,
-      754,
-      957,
-      762
-    ]
-  }
+  "id": 12108,
+  "title": [
+    "[The Rift]"
+  ],
+  "description": [
+    "An immense statue stands before you towering hundreds of feet high, giving you an excellent view of its ankle.  The statue has a large, muscular frame, and is resting his hands on the pommel of a two-handed sword.  As you look up the statue's length, you realize it has one fatal flaw--it is headless."
+  ],
+  "paths": [
+    "Obvious paths: northeast",
+    "Obvious exits: northeast"
+  ],
+  "location": "the Rift",
+  "climate": "cold, dry",
+  "terrain": "hard, flat",
+  "wayto": {
+    "2605": "/rooms/12108/wayto/stringproc-2605.rb",
+    "2635": "/rooms/12108/wayto/stringproc-2635.rb",
+    "12093": "/rooms/12108/wayto/stringproc-12093.rb",
+    "12107": "northeast"
+  },
+  "timeto": {
+    "2605": 16,
+    "2635": 16,
+    "12093": 21.6,
+    "12107": 0.2
+  },
+  "image": "imt-rift-1554575848.png",
+  "image_coords": [
+    949,
+    754,
+    957,
+    762
+  ],
+  "tags": [
+    "black mawflower",
+    "discolored fleshbinder bud",
+    "fleshbinder bud",
+    "fleshsore bulb",
+    "grave blossom",
+    "green fleshbulb",
+    "mass of congealed slime",
+    "meta:forage-sensed",
+    "oozing fleshsore bulb",
+    "rotting bile green fleshbulb",
+    "slime-covered grave blossom",
+    "twisted black mawflower",
+    "withered deathblossom"
+  ],
+  "uid": [
+    4567046
+  ]
 }

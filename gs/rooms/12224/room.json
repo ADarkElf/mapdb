@@ -1,58 +1,55 @@
 {
-  "checksum": "8733962f21be7c0ab47572f3e51e1d66",
-  "room": {
-    "id": 12224,
-    "title": [
-      "[The Rift]"
-    ],
-    "description": [
-      "A beached ship lies in the middle of the field here, no clues or explanation as to how it arrived.  The once shiny maoral wood has dulled now with age, and the ship's ribs and masts have split and fallen.  The only passengers of the vessel are the rats, which number in the thousands.  It's almost as if the boat itself writhes with their movements.  High above, on the one remaining mast, flies a flag bearing a rat skull and crossbones."
-    ],
-    "paths": [
-      "Obvious paths: east, west",
-      "Obvious exits: east, west"
-    ],
-    "location": "the Rift",
-    "climate": "cold, dry",
-    "terrain": "hard, flat",
-    "wayto": {
-      "2635": "/rooms/12224/wayto/stringproc-2635.rb",
-      "12089": "/rooms/12224/wayto/stringproc-12089.rb",
-      "12152": "/rooms/12224/wayto/stringproc-12152.rb",
-      "12223": "west",
-      "12225": "east"
-    },
-    "timeto": {
-      "2635": 21.6,
-      "12089": 21.6,
-      "12152": 21.6,
-      "12223": 0.2,
-      "12225": 0.2
-    },
-    "tags": [
-      "twisted black mawflower",
-      "discolored fleshbinder bud",
-      "mass of congealed slime",
-      "slime-covered grave blossom",
-      "oozing fleshsore bulb",
-      "rotting bile green fleshbulb",
-      "withered deathblossom",
-      "fleshsore bulb",
-      "fleshbinder bud",
-      "grave blossom",
-      "black mawflower",
-      "green fleshbulb",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4568052
-    ],
-    "image": "imt-rift-1554575848.png",
-    "image_coords": [
-      199,
-      1058,
-      209,
-      1068
-    ]
-  }
+  "id": 12224,
+  "title": [
+    "[The Rift]"
+  ],
+  "description": [
+    "A beached ship lies in the middle of the field here, no clues or explanation as to how it arrived.  The once shiny maoral wood has dulled now with age, and the ship's ribs and masts have split and fallen.  The only passengers of the vessel are the rats, which number in the thousands.  It's almost as if the boat itself writhes with their movements.  High above, on the one remaining mast, flies a flag bearing a rat skull and crossbones."
+  ],
+  "paths": [
+    "Obvious paths: east, west",
+    "Obvious exits: east, west"
+  ],
+  "location": "the Rift",
+  "climate": "cold, dry",
+  "terrain": "hard, flat",
+  "wayto": {
+    "2635": "/rooms/12224/wayto/stringproc-2635.rb",
+    "12089": "/rooms/12224/wayto/stringproc-12089.rb",
+    "12152": "/rooms/12224/wayto/stringproc-12152.rb",
+    "12223": "west",
+    "12225": "east"
+  },
+  "timeto": {
+    "2635": 21.6,
+    "12089": 21.6,
+    "12152": 21.6,
+    "12223": 0.2,
+    "12225": 0.2
+  },
+  "image": "imt-rift-1554575848.png",
+  "image_coords": [
+    199,
+    1058,
+    209,
+    1068
+  ],
+  "tags": [
+    "black mawflower",
+    "discolored fleshbinder bud",
+    "fleshbinder bud",
+    "fleshsore bulb",
+    "grave blossom",
+    "green fleshbulb",
+    "mass of congealed slime",
+    "meta:forage-sensed",
+    "oozing fleshsore bulb",
+    "rotting bile green fleshbulb",
+    "slime-covered grave blossom",
+    "twisted black mawflower",
+    "withered deathblossom"
+  ],
+  "uid": [
+    4568052
+  ]
 }

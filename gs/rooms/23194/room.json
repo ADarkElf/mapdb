@@ -1,31 +1,28 @@
 {
-  "checksum": "71f2ecab92d0fb1034a0651278cae443",
-  "room": {
-    "id": 23194,
-    "title": [
-      "[Paupers, Cubby]"
-    ],
-    "description": [
-      "This small antechamber to the locker area is lighted by a simple brass oil lamp.  The walls, crafted from smooth panels of yew wood, are bare of any adornment.  A plain cotton rug muffles your footsteps."
-    ],
-    "paths": [
-      "Obvious exits: east"
-    ],
-    "location": "River's Rest",
-    "wayto": {
-      "16132": "east",
-      "32849": "go beaded curtain"
-    },
-    "timeto": {
-      "16132": 0.2,
-      "32849": 0.2
-    },
-    "tags": [
-      "meta:locker annex:House of Paupers",
-      "meta:che:paupers:entrance_locker"
-    ],
-    "uid": [
-      5001070
-    ]
-  }
+  "id": 23194,
+  "title": [
+    "[Paupers, Cubby]"
+  ],
+  "description": [
+    "This small antechamber to the locker area is lighted by a simple brass oil lamp.  The walls, crafted from smooth panels of yew wood, are bare of any adornment.  A plain cotton rug muffles your footsteps."
+  ],
+  "paths": [
+    "Obvious exits: east"
+  ],
+  "location": "River's Rest",
+  "wayto": {
+    "16132": "east",
+    "32849": "go beaded curtain"
+  },
+  "timeto": {
+    "16132": 0.2,
+    "32849": 0.2
+  },
+  "tags": [
+    "meta:che:paupers:entrance_locker",
+    "meta:locker annex:House of Paupers"
+  ],
+  "uid": [
+    5001070
+  ]
 }

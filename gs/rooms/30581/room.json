@@ -1,34 +1,31 @@
 {
-  "checksum": "f58d93ea19cbcd6faa8d876b4d616e8a",
-  "room": {
-    "id": 30581,
-    "title": [
-      "[Darkness]"
-    ],
-    "description": [
-      ""
-    ],
-    "paths": [
-      ""
-    ],
-    "location": "the Graveyard",
-    "wayto": {
-      "7626": "crawl out",
-      "30582": "/rooms/30581/wayto/stringproc-30582.rb"
-    },
-    "timeto": {
-      "7626": 0.2,
-      "30582": 12
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11",
-      "meta:map:ignore-blanks",
-      "meta:nomagic"
-    ],
-    "uid": [
-      312200
-    ]
-  }
+  "id": 30581,
+  "title": [
+    "[Darkness]"
+  ],
+  "description": [
+    ""
+  ],
+  "paths": [
+    ""
+  ],
+  "location": "the Graveyard",
+  "wayto": {
+    "7626": "crawl out",
+    "30582": "/rooms/30581/wayto/stringproc-30582.rb"
+  },
+  "timeto": {
+    "7626": 0.2,
+    "30582": 12
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "meta:map:ignore-blanks",
+    "meta:nomagic",
+    "no forageables"
+  ],
+  "uid": [
+    312200
+  ]
 }

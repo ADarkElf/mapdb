@@ -1,33 +1,30 @@
 {
-  "checksum": "093eafa58d6d9ec0358a05b8e7a94378",
-  "room": {
-    "id": 16312,
-    "title": [
-      "[Atrium, Hallway]"
-    ],
-    "description": [
-      "A pansy-embroidered curtain hangs on one wall, providing access to a small alcove.  More curtains can be seen farther down the hallway."
-    ],
-    "paths": [
-      "Obvious exits: east, west"
-    ],
-    "location": "Mist Harbor",
-    "wayto": {
-      "16311": "east",
-      "16313": "west",
-      "27956": "go curtain"
-    },
-    "timeto": {
-      "16311": 0.2,
-      "16313": 0.2,
-      "27956": 0.2
-    },
-    "tags": [
-      "publiclockers",
-      "public locker"
-    ],
-    "uid": [
-      3204118
-    ]
-  }
+  "id": 16312,
+  "title": [
+    "[Atrium, Hallway]"
+  ],
+  "description": [
+    "A pansy-embroidered curtain hangs on one wall, providing access to a small alcove.  More curtains can be seen farther down the hallway."
+  ],
+  "paths": [
+    "Obvious exits: east, west"
+  ],
+  "location": "Mist Harbor",
+  "wayto": {
+    "16311": "east",
+    "16313": "west",
+    "27956": "go curtain"
+  },
+  "timeto": {
+    "16311": 0.2,
+    "16313": 0.2,
+    "27956": 0.2
+  },
+  "tags": [
+    "public locker",
+    "publiclockers"
+  ],
+  "uid": [
+    3204118
+  ]
 }

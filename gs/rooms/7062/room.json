@@ -1,48 +1,45 @@
 {
-  "checksum": "294663936e280525b2a4ab169595d875",
-  "room": {
-    "id": 7062,
-    "title": [
-      "[Darkstone, Dungeon]"
-    ],
-    "description": [
-      "A skeletal arm protrudes, fingers outstretched in a gesture of supplication, from the rubble of a section of collapsed dirt wall."
-    ],
-    "paths": [
-      "Obvious exits: northeast, southwest"
-    ],
-    "location": "Darkstone Castle",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "7061": "northeast",
-      "7063": "southwest"
-    },
-    "timeto": {
-      "7061": 0.2,
-      "7063": 0.2
-    },
-    "tags": [
-      "withered black mushroom",
-      "roa'ter",
-      "wolifrew lichen",
-      "cave moss",
-      "murdroot",
-      "ironfern root",
-      "wingstem root",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2023-01",
-      "meta:forage-sensed:day:2025-02"
-    ],
-    "uid": [
-      42514
-    ],
-    "image": "wl-darkstone-1717380773.png",
-    "image_coords": [
-      271,
-      899,
-      281,
-      909
-    ]
-  }
+  "id": 7062,
+  "title": [
+    "[Darkstone, Dungeon]"
+  ],
+  "description": [
+    "A skeletal arm protrudes, fingers outstretched in a gesture of supplication, from the rubble of a section of collapsed dirt wall."
+  ],
+  "paths": [
+    "Obvious exits: northeast, southwest"
+  ],
+  "location": "Darkstone Castle",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "7061": "northeast",
+    "7063": "southwest"
+  },
+  "timeto": {
+    "7061": 0.2,
+    "7063": 0.2
+  },
+  "image": "wl-darkstone-1717380773.png",
+  "image_coords": [
+    271,
+    899,
+    281,
+    909
+  ],
+  "tags": [
+    "cave moss",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "meta:forage-sensed:night:2023-01",
+    "murdroot",
+    "roa'ter",
+    "wingstem root",
+    "withered black mushroom",
+    "wolifrew lichen"
+  ],
+  "uid": [
+    42514
+  ]
 }

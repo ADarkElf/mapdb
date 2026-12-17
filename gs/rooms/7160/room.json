@@ -1,75 +1,72 @@
 {
-  "checksum": "11de3301e2c629809d87d4d49c528482",
-  "room": {
-    "id": 7160,
-    "title": [
-      "[Upper Trollfang]"
-    ],
-    "description": [
-      "You are standing on the north bank of a fast moving stream that has cut a deep gully through this part of the forest.  A dense growth of thick underbrush surrounds you, the leaves of which sparkle with tiny drops of water that have been cast into the air by the rushing water.  A tremendous elm tree has been felled and placed across the gully and appears to provide you with a way to bridge the chasm."
-    ],
-    "paths": [
-      "Obvious paths: up"
-    ],
-    "location": "the Upper Trollfang",
-    "climate": "temperate",
-    "terrain": "mountainous",
-    "wayto": {
-      "7159": "up",
-      "8432": "/rooms/7160/wayto/stringproc-8432.rb"
-    },
-    "timeto": {
-      "7159": 0.2,
-      "8432": 10
-    },
-    "tags": [
-      "small apple",
-      "stalk of bluebells",
-      "sprig of larkspur",
-      "sprig of holly",
-      "sprig of ivy",
-      "angelica root",
-      "wild pink geranium",
-      "yellow primrose",
-      "golden aster",
-      "pepperthorn root",
-      "ironfern root",
-      "sunburst blossom",
-      "bolmara lichen",
-      "wingstem root",
-      "meta:forage-sensed",
-      "alder bark",
-      "deep purple shockroot",
-      "rhubarb",
-      "stalk of celery",
-      "leek",
-      "shallot",
-      "hop flowers",
-      "agave heart",
-      "meta:forage-sensed:night:2023-02",
-      "dwarf billberry",
-      "round grumbleberry",
-      "birch bark",
-      "small watermelon",
-      "cherry peppers",
-      "fresh catnip",
-      "peppermint leaves",
-      "sprig of rooibos",
-      "sun-wilted tea leaves",
-      "lemon balm",
-      "lemon verbena",
-      "dwarf bilberry",
-      "meta:forage-sensed:day:2025-05"
-    ],
-    "uid": [
-      16002
-    ],
-    "image": "wl-trollfang-1264234799.png",
-    "image_coords": [
-      714,
-      482,
-      724,
-      492
-    ]
-  }
+  "id": 7160,
+  "title": [
+    "[Upper Trollfang]"
+  ],
+  "description": [
+    "You are standing on the north bank of a fast moving stream that has cut a deep gully through this part of the forest.  A dense growth of thick underbrush surrounds you, the leaves of which sparkle with tiny drops of water that have been cast into the air by the rushing water.  A tremendous elm tree has been felled and placed across the gully and appears to provide you with a way to bridge the chasm."
+  ],
+  "paths": [
+    "Obvious paths: up"
+  ],
+  "location": "the Upper Trollfang",
+  "climate": "temperate",
+  "terrain": "mountainous",
+  "wayto": {
+    "7159": "up",
+    "8432": "/rooms/7160/wayto/stringproc-8432.rb"
+  },
+  "timeto": {
+    "7159": 0.2,
+    "8432": 10
+  },
+  "image": "wl-trollfang-1264234799.png",
+  "image_coords": [
+    714,
+    482,
+    724,
+    492
+  ],
+  "tags": [
+    "agave heart",
+    "alder bark",
+    "angelica root",
+    "birch bark",
+    "bolmara lichen",
+    "cherry peppers",
+    "deep purple shockroot",
+    "dwarf bilberry",
+    "dwarf billberry",
+    "fresh catnip",
+    "golden aster",
+    "hop flowers",
+    "ironfern root",
+    "leek",
+    "lemon balm",
+    "lemon verbena",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-05",
+    "meta:forage-sensed:night:2023-02",
+    "peppermint leaves",
+    "pepperthorn root",
+    "rhubarb",
+    "round grumbleberry",
+    "shallot",
+    "small apple",
+    "small watermelon",
+    "sprig of holly",
+    "sprig of ivy",
+    "sprig of larkspur",
+    "sprig of rooibos",
+    "stalk of bluebells",
+    "stalk of celery",
+    "sun-wilted tea leaves",
+    "sunburst blossom",
+    "wild pink geranium",
+    "wingstem root",
+    "yellow primrose"
+  ],
+  "uid": [
+    16002
+  ]
 }

@@ -1,46 +1,43 @@
 {
-  "checksum": "9284bc7a26fa311e344a4cd6a2c0e5f7",
-  "room": {
-    "id": 10,
-    "title": [
-      "[Ta'Illistim, BriarStone Court]"
-    ],
-    "description": [
-      "Set well back from the court stands a small stonework building, its marble doorpost and window embrasures heavily carved with fan-tailed peacocks.  A tarnished mithglin plaque swings from a rod mounted beside the building's thick door.  A single lantern mounted on a nearby post casts a diffuse blue glow across the area.",
-      "Set well back from the court stands a small stonework building, its grey granite doorpost and window embrasures heavily carved with grinning gargoyles.  A dark mithglin plaque swings from a rod mounted beside the building's thick ironwood door.",
-      "Set well back from the court stands a small stonework building, its grey granite doorpost and window embrasures heavily carved with grinning gargoyles.  A dark mithglin plaque swings from a rod mounted beside the building's thick ironwood door.  A single lantern mounted on a nearby post casts a dull yellow glow across the area.",
-      "Set well back from the court stands a small stonework building, its marble doorpost and window embrasures heavily carved with fan-tailed peacocks.  A tarnished mithglin plaque swings from a rod mounted beside the building's thick door."
-    ],
-    "paths": [
-      "Obvious paths: northeast, south"
-    ],
-    "location": "Ta'Illistim",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "206": "northeast",
-      "208": "south",
-      "644": "go building"
-    },
-    "timeto": {
-      "206": 0.2,
-      "208": 0.2,
-      "644": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      13101023
-    ],
-    "image": "en-ta_illistim-new.jpg",
-    "image_coords": [
-      480,
-      297,
-      504,
-      319
-    ]
-  }
+  "id": 10,
+  "title": [
+    "[Ta'Illistim, BriarStone Court]"
+  ],
+  "description": [
+    "Set well back from the court stands a small stonework building, its marble doorpost and window embrasures heavily carved with fan-tailed peacocks.  A tarnished mithglin plaque swings from a rod mounted beside the building's thick door.  A single lantern mounted on a nearby post casts a diffuse blue glow across the area.",
+    "Set well back from the court stands a small stonework building, its grey granite doorpost and window embrasures heavily carved with grinning gargoyles.  A dark mithglin plaque swings from a rod mounted beside the building's thick ironwood door.",
+    "Set well back from the court stands a small stonework building, its grey granite doorpost and window embrasures heavily carved with grinning gargoyles.  A dark mithglin plaque swings from a rod mounted beside the building's thick ironwood door.  A single lantern mounted on a nearby post casts a dull yellow glow across the area.",
+    "Set well back from the court stands a small stonework building, its marble doorpost and window embrasures heavily carved with fan-tailed peacocks.  A tarnished mithglin plaque swings from a rod mounted beside the building's thick door."
+  ],
+  "paths": [
+    "Obvious paths: northeast, south"
+  ],
+  "location": "Ta'Illistim",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "206": "northeast",
+    "208": "south",
+    "644": "go building"
+  },
+  "timeto": {
+    "206": 0.2,
+    "208": 0.2,
+    "644": 0.2
+  },
+  "image": "en-ta_illistim-new.jpg",
+  "image_coords": [
+    480,
+    297,
+    504,
+    319
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    13101023
+  ]
 }

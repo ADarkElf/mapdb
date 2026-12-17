@@ -1,75 +1,72 @@
 {
-  "checksum": "d1b37fddc12e043978d4b6ca17da756e",
-  "room": {
-    "id": 31746,
-    "title": [
-      "[Evermore Hotel, Restaurant]"
-    ],
-    "description": [
-      "An impeccably dressed host stands alert behind a golden oak podium carved into a griffin, its wings spread wide, welcoming guests to the formal dining area.  Drink-laden trolley carts are pushed around by footmen waiting on patrons seated at various tables while additional kitchen staff quietly appear with silver serving trays piled high with smoked meats and assorted delicacies.  A bell dings repeatedly in the foyer just beyond a carved mahogany door."
-    ],
-    "paths": [
-      "Obvious exits: northwest"
-    ],
-    "location": "Naidem",
-    "wayto": {
-      "31570": "go door",
-      "31791": "northwest",
-      "32114": "/rooms/31746/wayto/stringproc-32114.rb",
-      "32148": "/rooms/31746/wayto/stringproc-32148.rb",
-      "32149": "/rooms/31746/wayto/stringproc-32149.rb",
-      "32150": "/rooms/31746/wayto/stringproc-32150.rb",
-      "32151": "/rooms/31746/wayto/stringproc-32151.rb",
-      "32152": "/rooms/31746/wayto/stringproc-32152.rb",
-      "32153": "/rooms/31746/wayto/stringproc-32153.rb",
-      "32154": "/rooms/31746/wayto/stringproc-32154.rb",
-      "32155": "/rooms/31746/wayto/stringproc-32155.rb",
-      "32156": "/rooms/31746/wayto/stringproc-32156.rb",
-      "32157": "/rooms/31746/wayto/stringproc-32157.rb",
-      "32158": "/rooms/31746/wayto/stringproc-32158.rb",
-      "32159": "/rooms/31746/wayto/stringproc-32159.rb",
-      "32160": "/rooms/31746/wayto/stringproc-32160.rb",
-      "32161": "/rooms/31746/wayto/stringproc-32161.rb",
-      "32162": "/rooms/31746/wayto/stringproc-32162.rb",
-      "32163": "/rooms/31746/wayto/stringproc-32163.rb",
-      "32164": "/rooms/31746/wayto/stringproc-32164.rb",
-      "32165": "/rooms/31746/wayto/stringproc-32165.rb",
-      "32166": "/rooms/31746/wayto/stringproc-32166.rb"
-    },
-    "timeto": {
-      "31570": 0.2,
-      "31791": 0.2,
-      "32114": 0.2,
-      "32148": 0.2,
-      "32149": 0.2,
-      "32150": 0.2,
-      "32151": 0.2,
-      "32152": 0.2,
-      "32153": 0.2,
-      "32154": 0.2,
-      "32155": 0.2,
-      "32156": 0.2,
-      "32157": 0.2,
-      "32158": 0.2,
-      "32159": 0.2,
-      "32160": 0.2,
-      "32161": 0.2,
-      "32162": 0.2,
-      "32163": 0.2,
-      "32164": 0.2,
-      "32165": 0.2,
-      "32166": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-10",
-      "tables",
-      "tables2",
-      "table"
-    ],
-    "uid": [
-      8087128
-    ]
-  }
+  "id": 31746,
+  "title": [
+    "[Evermore Hotel, Restaurant]"
+  ],
+  "description": [
+    "An impeccably dressed host stands alert behind a golden oak podium carved into a griffin, its wings spread wide, welcoming guests to the formal dining area.  Drink-laden trolley carts are pushed around by footmen waiting on patrons seated at various tables while additional kitchen staff quietly appear with silver serving trays piled high with smoked meats and assorted delicacies.  A bell dings repeatedly in the foyer just beyond a carved mahogany door."
+  ],
+  "paths": [
+    "Obvious exits: northwest"
+  ],
+  "location": "Naidem",
+  "wayto": {
+    "31570": "go door",
+    "31791": "northwest",
+    "32114": "/rooms/31746/wayto/stringproc-32114.rb",
+    "32148": "/rooms/31746/wayto/stringproc-32148.rb",
+    "32149": "/rooms/31746/wayto/stringproc-32149.rb",
+    "32150": "/rooms/31746/wayto/stringproc-32150.rb",
+    "32151": "/rooms/31746/wayto/stringproc-32151.rb",
+    "32152": "/rooms/31746/wayto/stringproc-32152.rb",
+    "32153": "/rooms/31746/wayto/stringproc-32153.rb",
+    "32154": "/rooms/31746/wayto/stringproc-32154.rb",
+    "32155": "/rooms/31746/wayto/stringproc-32155.rb",
+    "32156": "/rooms/31746/wayto/stringproc-32156.rb",
+    "32157": "/rooms/31746/wayto/stringproc-32157.rb",
+    "32158": "/rooms/31746/wayto/stringproc-32158.rb",
+    "32159": "/rooms/31746/wayto/stringproc-32159.rb",
+    "32160": "/rooms/31746/wayto/stringproc-32160.rb",
+    "32161": "/rooms/31746/wayto/stringproc-32161.rb",
+    "32162": "/rooms/31746/wayto/stringproc-32162.rb",
+    "32163": "/rooms/31746/wayto/stringproc-32163.rb",
+    "32164": "/rooms/31746/wayto/stringproc-32164.rb",
+    "32165": "/rooms/31746/wayto/stringproc-32165.rb",
+    "32166": "/rooms/31746/wayto/stringproc-32166.rb"
+  },
+  "timeto": {
+    "31570": 0.2,
+    "31791": 0.2,
+    "32114": 0.2,
+    "32148": 0.2,
+    "32149": 0.2,
+    "32150": 0.2,
+    "32151": 0.2,
+    "32152": 0.2,
+    "32153": 0.2,
+    "32154": 0.2,
+    "32155": 0.2,
+    "32156": 0.2,
+    "32157": 0.2,
+    "32158": 0.2,
+    "32159": 0.2,
+    "32160": 0.2,
+    "32161": 0.2,
+    "32162": 0.2,
+    "32163": 0.2,
+    "32164": 0.2,
+    "32165": 0.2,
+    "32166": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-10",
+    "no forageables",
+    "table",
+    "tables",
+    "tables2"
+  ],
+  "uid": [
+    8087128
+  ]
 }

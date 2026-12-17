@@ -1,49 +1,46 @@
 {
-  "checksum": "0dc6e24e91ddd9f690fc6b7ace6ab903",
-  "room": {
-    "id": 21,
-    "title": [
-      "[Ta'Illistim, Glamesine Var]"
-    ],
-    "description": [
-      "The theatre to the south towers above the tops of the cottages lining this part of the var.  The stone and slate-clad homes' diamond-paned glaesine windows glow in the night with a pale yellow shimmer.",
-      "The theatre to the south towers above the tops of the cottages lining this part of the var.  The stone and slate-clad homes' diamond-paned glaesine windows sparkle in the light with an almost iridescent shimmer.",
-      "The nearby theatre, lit up with lanterns, towers above the blue-tiled tops of the var's houses.  The homes' clerestory windows are paned in stained glass and their front doors are arched and painted to match the sapphire of their tops.  Standing apart in design, as well as at a distance, an ornate gate provides entry to a cobblestone courtyard that surrounds a sprawling villa.",
-      "Casting long shadows over the var, the theatre towers above the blue-tiled tops of the nearby houses.  The homes' clerestory windows are paned in stained glass, and their front doors are arched and painted to match the sapphire of their tops.  Standing apart in design, as well as at a distance, an ornate gate provides entry to a cobblestone courtyard that surrounds a sprawling villa."
-    ],
-    "paths": [
-      "Obvious paths: north, south"
-    ],
-    "location": "Ta'Illistim",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "20": "north",
-      "22": "south",
-      "17193": "go gate",
-      "30714": "/rooms/21/wayto/stringproc-30714.rb"
-    },
-    "timeto": {
-      "20": 0.2,
-      "22": 0.2,
-      "17193": "/rooms/21/timeto/stringproc-17193.rb",
-      "30714": "/rooms/21/timeto/stringproc-30714.rb"
-    },
-    "tags": [
-      "urchin-access",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      13100050
-    ],
-    "image": "en-ta_illistim-new.jpg",
-    "image_coords": [
-      947,
-      607,
-      969,
-      628
-    ]
-  }
+  "id": 21,
+  "title": [
+    "[Ta'Illistim, Glamesine Var]"
+  ],
+  "description": [
+    "The theatre to the south towers above the tops of the cottages lining this part of the var.  The stone and slate-clad homes' diamond-paned glaesine windows glow in the night with a pale yellow shimmer.",
+    "The theatre to the south towers above the tops of the cottages lining this part of the var.  The stone and slate-clad homes' diamond-paned glaesine windows sparkle in the light with an almost iridescent shimmer.",
+    "The nearby theatre, lit up with lanterns, towers above the blue-tiled tops of the var's houses.  The homes' clerestory windows are paned in stained glass and their front doors are arched and painted to match the sapphire of their tops.  Standing apart in design, as well as at a distance, an ornate gate provides entry to a cobblestone courtyard that surrounds a sprawling villa.",
+    "Casting long shadows over the var, the theatre towers above the blue-tiled tops of the nearby houses.  The homes' clerestory windows are paned in stained glass, and their front doors are arched and painted to match the sapphire of their tops.  Standing apart in design, as well as at a distance, an ornate gate provides entry to a cobblestone courtyard that surrounds a sprawling villa."
+  ],
+  "paths": [
+    "Obvious paths: north, south"
+  ],
+  "location": "Ta'Illistim",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "20": "north",
+    "22": "south",
+    "17193": "go gate",
+    "30714": "/rooms/21/wayto/stringproc-30714.rb"
+  },
+  "timeto": {
+    "20": 0.2,
+    "22": 0.2,
+    "17193": "/rooms/21/timeto/stringproc-17193.rb",
+    "30714": "/rooms/21/timeto/stringproc-30714.rb"
+  },
+  "image": "en-ta_illistim-new.jpg",
+  "image_coords": [
+    947,
+    607,
+    969,
+    628
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables",
+    "urchin-access"
+  ],
+  "uid": [
+    13100050
+  ]
 }

@@ -1,51 +1,48 @@
 {
-  "checksum": "0c6cb400e05c899d9e129cfb0fd556f7",
-  "room": {
-    "id": 3530,
-    "title": [
-      "[Ta'Vaalor, Caerneaes Var]",
-      "[Ta'Vaalor, Caernaeas Var]"
-    ],
-    "description": [
-      "Thick-caned climbing roses nearly obscure the walls of the nearby cottage, its whitewashed stone peeking out in small patches from behind the draped greenery and heavy red blossoms that trail along its walls.  The cottage's lone window stands open, the diamond-shaped glaesine panes sparkling in the light.",
-      "Thick-caned climbing roses nearly obscure the walls of the nearby cottage, its whitewashed stone peeking out in small patches from behind the draped greenery and heavy red blossoms that trail along its walls.  The cottage's lone window shines in the darkness, the diamond-shaped glaesine panes sparkling with an amber hue.",
-      "The burnt remains of climbing rose vines cling desperately to the shattered remains of a nearby cottage, pieces of its blackened stone structure and shattered glaesine panes spread across the var.  Soldiers stand guard over a number of workers that are picking through the rubble and hauling off what cannot be used to rebuild.",
-      "The burnt remains of climbing rose vines cling desperately to the shattered remains of a nearby cottage, pieces of its blackened stone structure and shattered glaesine panes spread across the var.  Soldiers patrol the area, picking through the rubble with suspicious eyes.",
-      "Identical limestone houses line the var, each with a precisely manicured lawn bordered by a neat row of haon shrubs.  Several of the homes have dim lights shining from the windows, where goodwives can be seen tending to household chores.",
-      "Identical limestone houses line the var, each with a precisely manicured lawn bordered by a neat row of haon shrubs.  Elven children play near the houses, striking at each other with balls or wooden sticks."
-    ],
-    "paths": [
-      "Obvious paths: north, east, south"
-    ],
-    "location": "the city of Ta'Vaalor",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "3529": "south",
-      "3531": "north",
-      "3533": "east",
-      "26025": "/rooms/3530/wayto/stringproc-26025.rb"
-    },
-    "timeto": {
-      "3529": 0.2,
-      "3531": 0.2,
-      "3533": 0.2,
-      "26025": 5
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "no forageables",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      14100021
-    ],
-    "image": "en-tavaalor-1565907614.png",
-    "image_coords": [
-      1228,
-      404,
-      1259,
-      440
-    ]
-  }
+  "id": 3530,
+  "title": [
+    "[Ta'Vaalor, Caerneaes Var]",
+    "[Ta'Vaalor, Caernaeas Var]"
+  ],
+  "description": [
+    "Thick-caned climbing roses nearly obscure the walls of the nearby cottage, its whitewashed stone peeking out in small patches from behind the draped greenery and heavy red blossoms that trail along its walls.  The cottage's lone window stands open, the diamond-shaped glaesine panes sparkling in the light.",
+    "Thick-caned climbing roses nearly obscure the walls of the nearby cottage, its whitewashed stone peeking out in small patches from behind the draped greenery and heavy red blossoms that trail along its walls.  The cottage's lone window shines in the darkness, the diamond-shaped glaesine panes sparkling with an amber hue.",
+    "The burnt remains of climbing rose vines cling desperately to the shattered remains of a nearby cottage, pieces of its blackened stone structure and shattered glaesine panes spread across the var.  Soldiers stand guard over a number of workers that are picking through the rubble and hauling off what cannot be used to rebuild.",
+    "The burnt remains of climbing rose vines cling desperately to the shattered remains of a nearby cottage, pieces of its blackened stone structure and shattered glaesine panes spread across the var.  Soldiers patrol the area, picking through the rubble with suspicious eyes.",
+    "Identical limestone houses line the var, each with a precisely manicured lawn bordered by a neat row of haon shrubs.  Several of the homes have dim lights shining from the windows, where goodwives can be seen tending to household chores.",
+    "Identical limestone houses line the var, each with a precisely manicured lawn bordered by a neat row of haon shrubs.  Elven children play near the houses, striking at each other with balls or wooden sticks."
+  ],
+  "paths": [
+    "Obvious paths: north, east, south"
+  ],
+  "location": "the city of Ta'Vaalor",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "3529": "south",
+    "3531": "north",
+    "3533": "east",
+    "26025": "/rooms/3530/wayto/stringproc-26025.rb"
+  },
+  "timeto": {
+    "3529": 0.2,
+    "3531": 0.2,
+    "3533": 0.2,
+    "26025": 5
+  },
+  "image": "en-tavaalor-1565907614.png",
+  "image_coords": [
+    1228,
+    404,
+    1259,
+    440
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    14100021
+  ]
 }

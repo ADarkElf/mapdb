@@ -1,60 +1,57 @@
 {
-  "checksum": "e30574344babf119dbeb47e57189f094",
-  "room": {
-    "id": 12102,
-    "title": [
-      "[The Rift]"
-    ],
-    "description": [
-      "The sound of hoofbeats approaches rapidly.  When you whirl around, a white horse emerges from the surrounding mist with a black robed figure on its back.  As the horse gallops by, the sound of a blade cutting the air fills your ears, and a burst of wind brushes your neck.  The horseman quickly fades into the mist before you, a scythe the last thing you see as it disappears."
-    ],
-    "paths": [
-      "Obvious paths: east, southeast, west",
-      "Obvious exits: east, southeast, west"
-    ],
-    "location": "the Rift",
-    "climate": "cold, dry",
-    "terrain": "hard, flat",
-    "wayto": {
-      "2605": "/rooms/12102/wayto/stringproc-2605.rb",
-      "2634": "southeast",
-      "2635": "/rooms/12102/wayto/stringproc-2635.rb",
-      "12093": "/rooms/12102/wayto/stringproc-12093.rb",
-      "12118": "west",
-      "12120": "east"
-    },
-    "timeto": {
-      "2605": 16,
-      "2634": 0.2,
-      "2635": 16,
-      "12093": 21.6,
-      "12118": 0.2,
-      "12120": 0.2
-    },
-    "tags": [
-      "withered deathblossom",
-      "rotting bile green fleshbulb",
-      "slime-covered grave blossom",
-      "twisted black mawflower",
-      "mass of congealed slime",
-      "oozing fleshsore bulb",
-      "discolored fleshbinder bud",
-      "fleshsore bulb",
-      "fleshbinder bud",
-      "grave blossom",
-      "black mawflower",
-      "green fleshbulb",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4567002
-    ],
-    "image": "imt-rift-1554575848.png",
-    "image_coords": [
-      894,
-      590,
-      904,
-      600
-    ]
-  }
+  "id": 12102,
+  "title": [
+    "[The Rift]"
+  ],
+  "description": [
+    "The sound of hoofbeats approaches rapidly.  When you whirl around, a white horse emerges from the surrounding mist with a black robed figure on its back.  As the horse gallops by, the sound of a blade cutting the air fills your ears, and a burst of wind brushes your neck.  The horseman quickly fades into the mist before you, a scythe the last thing you see as it disappears."
+  ],
+  "paths": [
+    "Obvious paths: east, southeast, west",
+    "Obvious exits: east, southeast, west"
+  ],
+  "location": "the Rift",
+  "climate": "cold, dry",
+  "terrain": "hard, flat",
+  "wayto": {
+    "2605": "/rooms/12102/wayto/stringproc-2605.rb",
+    "2634": "southeast",
+    "2635": "/rooms/12102/wayto/stringproc-2635.rb",
+    "12093": "/rooms/12102/wayto/stringproc-12093.rb",
+    "12118": "west",
+    "12120": "east"
+  },
+  "timeto": {
+    "2605": 16,
+    "2634": 0.2,
+    "2635": 16,
+    "12093": 21.6,
+    "12118": 0.2,
+    "12120": 0.2
+  },
+  "image": "imt-rift-1554575848.png",
+  "image_coords": [
+    894,
+    590,
+    904,
+    600
+  ],
+  "tags": [
+    "black mawflower",
+    "discolored fleshbinder bud",
+    "fleshbinder bud",
+    "fleshsore bulb",
+    "grave blossom",
+    "green fleshbulb",
+    "mass of congealed slime",
+    "meta:forage-sensed",
+    "oozing fleshsore bulb",
+    "rotting bile green fleshbulb",
+    "slime-covered grave blossom",
+    "twisted black mawflower",
+    "withered deathblossom"
+  ],
+  "uid": [
+    4567002
+  ]
 }

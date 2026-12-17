@@ -1,36 +1,33 @@
 {
-  "checksum": "f84b2180d9d8a9dc6dd254b83f1f81ae",
-  "room": {
-    "id": 16135,
-    "title": [
-      "[Timor's Storage, Hallway]"
-    ],
-    "description": [
-      "You are in a dimly lit hallway.  The torches on the walls flicker and fade casting all manner of shadows about the hallway."
-    ],
-    "paths": [
-      "Obvious exits: north, down"
-    ],
-    "location": "River's Rest",
-    "wayto": {
-      "16134": "down",
-      "16287": "north",
-      "18011": "go opening"
-    },
-    "timeto": {
-      "16134": 0.2,
-      "16287": 0.2,
-      "18011": 240
-    },
-    "tags": [
-      "publiclockers",
-      "agave heart",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2023-01",
-      "public locker"
-    ],
-    "uid": [
-      5001010
-    ]
-  }
+  "id": 16135,
+  "title": [
+    "[Timor's Storage, Hallway]"
+  ],
+  "description": [
+    "You are in a dimly lit hallway.  The torches on the walls flicker and fade casting all manner of shadows about the hallway."
+  ],
+  "paths": [
+    "Obvious exits: north, down"
+  ],
+  "location": "River's Rest",
+  "wayto": {
+    "16134": "down",
+    "16287": "north",
+    "18011": "go opening"
+  },
+  "timeto": {
+    "16134": 0.2,
+    "16287": 0.2,
+    "18011": 240
+  },
+  "tags": [
+    "agave heart",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-01",
+    "public locker",
+    "publiclockers"
+  ],
+  "uid": [
+    5001010
+  ]
 }

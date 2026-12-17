@@ -1,36 +1,33 @@
 {
-  "checksum": "2c049b8fa7c8f87222213007e28ffa4e",
-  "room": {
-    "id": 31020,
-    "title": [
-      "[Lockers, Antechamber]"
-    ],
-    "description": [
-      "A simple wooden chair and a short square table are the only furnishings in this bare room.  The open ceiling shows the warehouse roof high above.  The sounds of workers moving crates in the warehouse below can be easily heard through the thin floors."
-    ],
-    "paths": [
-      "Obvious exits: north",
-      "Obvious exits: north, out"
-    ],
-    "location": "Solhaven",
-    "wayto": {
-      "30743": "out",
-      "31021": "north",
-      "31022": "go curtained opening"
-    },
-    "timeto": {
-      "30743": 0.2,
-      "31021": 0.2,
-      "31022": 0.2
-    },
-    "tags": [
-      "brigatta locker",
-      "meta:locker annex:House Brigatta",
-      "meta:che:brigatta:entrance_annex",
-      "meta:che:brigatta:entrance_locker"
-    ],
-    "uid": [
-      4219392
-    ]
-  }
+  "id": 31020,
+  "title": [
+    "[Lockers, Antechamber]"
+  ],
+  "description": [
+    "A simple wooden chair and a short square table are the only furnishings in this bare room.  The open ceiling shows the warehouse roof high above.  The sounds of workers moving crates in the warehouse below can be easily heard through the thin floors."
+  ],
+  "paths": [
+    "Obvious exits: north",
+    "Obvious exits: north, out"
+  ],
+  "location": "Solhaven",
+  "wayto": {
+    "30743": "out",
+    "31021": "north",
+    "31022": "go curtained opening"
+  },
+  "timeto": {
+    "30743": 0.2,
+    "31021": 0.2,
+    "31022": 0.2
+  },
+  "tags": [
+    "brigatta locker",
+    "meta:che:brigatta:entrance_annex",
+    "meta:che:brigatta:entrance_locker",
+    "meta:locker annex:House Brigatta"
+  ],
+  "uid": [
+    4219392
+  ]
 }

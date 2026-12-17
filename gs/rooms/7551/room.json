@@ -1,53 +1,50 @@
 {
-  "checksum": "7611e612107956454240fc69435750c1",
-  "room": {
-    "id": 7551,
-    "title": [
-      "[Twisting Tunnel]"
-    ],
-    "description": [
-      "You are in a narrow tunnel that forks to the northeast and northwest.  Small patches of phosphorescent moss cling to the walls and ceiling, providing a dim glow.  The floor is choked with rubble and debris, making it difficult not to trip in the darkness."
-    ],
-    "paths": [
-      "Obvious exits: northeast, south, northwest"
-    ],
-    "location": "the catacombs",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "7550": "south",
-      "7552": "northeast",
-      "7560": "northwest"
-    },
-    "timeto": {
-      "7550": 0.2,
-      "7552": 0.2,
-      "7560": 0.2
-    },
-    "tags": [
-      "soft white mushroom",
-      "withered black mushroom",
-      "black hook mushroom",
-      "white hook mushroom",
-      "blue trafel mushroom",
-      "cave moss",
-      "murdroot",
-      "ironfern root",
-      "bolmara lichen",
-      "meta:forage-sensed",
-      "red trafel mushroom",
-      "wingstem root",
-      "meta:forage-sensed:day:2023-02"
-    ],
-    "uid": [
-      490005
-    ],
-    "image": "wl-catacombs-1264234799.png",
-    "image_coords": [
-      286,
-      1043,
-      296,
-      1053
-    ]
-  }
+  "id": 7551,
+  "title": [
+    "[Twisting Tunnel]"
+  ],
+  "description": [
+    "You are in a narrow tunnel that forks to the northeast and northwest.  Small patches of phosphorescent moss cling to the walls and ceiling, providing a dim glow.  The floor is choked with rubble and debris, making it difficult not to trip in the darkness."
+  ],
+  "paths": [
+    "Obvious exits: northeast, south, northwest"
+  ],
+  "location": "the catacombs",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "7550": "south",
+    "7552": "northeast",
+    "7560": "northwest"
+  },
+  "timeto": {
+    "7550": 0.2,
+    "7552": 0.2,
+    "7560": 0.2
+  },
+  "image": "wl-catacombs-1264234799.png",
+  "image_coords": [
+    286,
+    1043,
+    296,
+    1053
+  ],
+  "tags": [
+    "black hook mushroom",
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "cave moss",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "murdroot",
+    "red trafel mushroom",
+    "soft white mushroom",
+    "white hook mushroom",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    490005
+  ]
 }

@@ -1,43 +1,40 @@
 {
-  "checksum": "d530c8274ff05fd2728a08b22ad5bf18",
-  "room": {
-    "id": 8616,
-    "title": [
-      "[Blacksmith, Forge]"
-    ],
-    "description": [
-      "Iron Jack's boasts four well-sized forges, three of which are currently in operation.  Several new apprentices are gathered around one, learning the finer points of Smithery, while the blacksmith's eldest son is crafting a large sword at another.  At the third forge, two older apprentices are working on shorter blades suitable for knives."
-    ],
-    "paths": [
-      "Obvious exits: north, south"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "8615": "south",
-      "8617": "north",
-      "30708": "/rooms/8616/wayto/stringproc-30708.rb"
-    },
-    "timeto": {
-      "8615": 0.2,
-      "8617": 0.2,
-      "30708": "/rooms/8616/timeto/stringproc-30708.rb"
-    },
-    "tags": [
-      "urchin-access",
-      "urchin guide blacksmith",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-11"
-    ],
-    "uid": [
-      3020
-    ],
-    "image": "wl-wehnimers-1264234799.png",
-    "image_coords": [
-      505,
-      463,
-      514,
-      473
-    ]
-  }
+  "id": 8616,
+  "title": [
+    "[Blacksmith, Forge]"
+  ],
+  "description": [
+    "Iron Jack's boasts four well-sized forges, three of which are currently in operation.  Several new apprentices are gathered around one, learning the finer points of Smithery, while the blacksmith's eldest son is crafting a large sword at another.  At the third forge, two older apprentices are working on shorter blades suitable for knives."
+  ],
+  "paths": [
+    "Obvious exits: north, south"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "8615": "south",
+    "8617": "north",
+    "30708": "/rooms/8616/wayto/stringproc-30708.rb"
+  },
+  "timeto": {
+    "8615": 0.2,
+    "8617": 0.2,
+    "30708": "/rooms/8616/timeto/stringproc-30708.rb"
+  },
+  "image": "wl-wehnimers-1264234799.png",
+  "image_coords": [
+    505,
+    463,
+    514,
+    473
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-11",
+    "no forageables",
+    "urchin guide blacksmith",
+    "urchin-access"
+  ],
+  "uid": [
+    3020
+  ]
 }

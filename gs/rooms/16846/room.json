@@ -1,36 +1,33 @@
 {
-  "checksum": "4aa8965fcfb69865a5760711639d7fac",
-  "room": {
-    "id": 16846,
-    "title": [
-      "[Zul Logoth, Clerk's Office]"
-    ],
-    "description": [
-      "Looking more like a forgotten nook in the tunnel than an office constructed for transacting government business, the clerk's cramped quarters is merely a fifteen-foot-square room with unpainted granite walls, floor and ceiling.  Exposed timbers shore up the ceiling timbers that bend precariously in the middle.  A warped desk with an unpadded metal chair behind it rests near a steel door.  Cabinets overflow with documents, and a post board near a steel door holds notices long outdated."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Zul Logoth",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "16843": "go door",
-      "30712": "/rooms/16846/wayto/stringproc-30712.rb"
-    },
-    "timeto": {
-      "16843": 0.2,
-      "30712": "/rooms/16846/timeto/stringproc-30712.rb"
-    },
-    "tags": [
-      "urchin-access",
-      "urchin guide debts",
-      "debts",
-      "no forageables",
-      "meta:nomagic"
-    ],
-    "uid": [
-      13010008
-    ]
-  }
+  "id": 16846,
+  "title": [
+    "[Zul Logoth, Clerk's Office]"
+  ],
+  "description": [
+    "Looking more like a forgotten nook in the tunnel than an office constructed for transacting government business, the clerk's cramped quarters is merely a fifteen-foot-square room with unpainted granite walls, floor and ceiling.  Exposed timbers shore up the ceiling timbers that bend precariously in the middle.  A warped desk with an unpadded metal chair behind it rests near a steel door.  Cabinets overflow with documents, and a post board near a steel door holds notices long outdated."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Zul Logoth",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "16843": "go door",
+    "30712": "/rooms/16846/wayto/stringproc-30712.rb"
+  },
+  "timeto": {
+    "16843": 0.2,
+    "30712": "/rooms/16846/timeto/stringproc-30712.rb"
+  },
+  "tags": [
+    "debts",
+    "meta:nomagic",
+    "no forageables",
+    "urchin guide debts",
+    "urchin-access"
+  ],
+  "uid": [
+    13010008
+  ]
 }

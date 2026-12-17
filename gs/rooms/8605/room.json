@@ -1,55 +1,52 @@
 {
-  "checksum": "d0e15aa84f65c67c07de0aa6b0977817",
-  "room": {
-    "id": 8605,
-    "title": [
-      "[Krag Slopes, Darkened Chamber]"
-    ],
-    "description": [
-      "The floor of this small area is strewn with bits of bone, decaying flesh and tufts of fur, all of which indicate that some carnivorous creature could be close at hand.  The faint light that creeps in through the cleft offers very little illumination.  There is nothing here to offer comfort to the faint of heart.",
-      "The floor of this small area is strewn with bits of bone, decaying flesh and tufts of fur, all of which indicate that some carnivorous creature could be close at hand.  The faint moonlight that creeps in through the cleft offers very little illumination.  There is nothing here to offer comfort to the faint of heart."
-    ],
-    "paths": [
-      "Obvious exits: east"
-    ],
-    "location": "the Krag slopes",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "8604": "go cleft",
-      "8606": "east"
-    },
-    "timeto": {
-      "8604": 0.2,
-      "8606": 0.2
-    },
-    "tags": [
-      "wintergreen leaf",
-      "bright red teaberry",
-      "wild strawberry",
-      "blueberries",
-      "stalk of chicory",
-      "wild gooseberry",
-      "fiddlehead fern",
-      "broken twig",
-      "sprig of larkspur",
-      "small wild rose",
-      "wild chokecherry",
-      "ironfern root",
-      "meta:forage-sensed",
-      "leafy arugula",
-      "meta:forage-sensed:day:2025-05",
-      "meta:forage-sensed:night:2025-06"
-    ],
-    "uid": [
-      495024
-    ],
-    "image": "wl-wehntoph-1310775397.png",
-    "image_coords": [
-      1502,
-      492,
-      1538,
-      528
-    ]
-  }
+  "id": 8605,
+  "title": [
+    "[Krag Slopes, Darkened Chamber]"
+  ],
+  "description": [
+    "The floor of this small area is strewn with bits of bone, decaying flesh and tufts of fur, all of which indicate that some carnivorous creature could be close at hand.  The faint light that creeps in through the cleft offers very little illumination.  There is nothing here to offer comfort to the faint of heart.",
+    "The floor of this small area is strewn with bits of bone, decaying flesh and tufts of fur, all of which indicate that some carnivorous creature could be close at hand.  The faint moonlight that creeps in through the cleft offers very little illumination.  There is nothing here to offer comfort to the faint of heart."
+  ],
+  "paths": [
+    "Obvious exits: east"
+  ],
+  "location": "the Krag slopes",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "8604": "go cleft",
+    "8606": "east"
+  },
+  "timeto": {
+    "8604": 0.2,
+    "8606": 0.2
+  },
+  "image": "wl-wehntoph-1310775397.png",
+  "image_coords": [
+    1502,
+    492,
+    1538,
+    528
+  ],
+  "tags": [
+    "blueberries",
+    "bright red teaberry",
+    "broken twig",
+    "fiddlehead fern",
+    "ironfern root",
+    "leafy arugula",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-05",
+    "meta:forage-sensed:night:2025-06",
+    "small wild rose",
+    "sprig of larkspur",
+    "stalk of chicory",
+    "wild chokecherry",
+    "wild gooseberry",
+    "wild strawberry",
+    "wintergreen leaf"
+  ],
+  "uid": [
+    495024
+  ]
 }

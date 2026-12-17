@@ -1,47 +1,44 @@
 {
-  "checksum": "037dd833c0b39d3ea70ed9676774de0f",
-  "room": {
-    "id": 12096,
-    "title": [
-      "[The Rift]"
-    ],
-    "description": [
-      "The ground beneath you is white, strangely grainy and light.  Tunnels lead off to the northeast and southwest, winding erratically through the odd earth.  Walls made of a hard, transparent material close about you, distorting the images beyond them.  Looking carefully, it almost seems that a small human sits just beyond the glass, staring at you with great interest."
-    ],
-    "paths": [
-      "Obvious exits: northeast, southwest",
-      "Obvious paths: northeast, southwest"
-    ],
-    "location": "the Rift",
-    "wayto": {
-      "12095": "northeast",
-      "12156": "southwest",
-      "12207": "/rooms/12096/wayto/stringproc-12207.rb",
-      "12235": "/rooms/12096/wayto/stringproc-12235.rb"
-    },
-    "timeto": {
-      "12095": 0.2,
-      "12156": 0.2,
-      "12207": 11.4,
-      "12235": 11.4
-    },
-    "tags": [
-      "slime-covered grave blossom",
-      "oozing fleshsore bulb",
-      "withered deathblossom",
-      "discolored fleshbinder bud",
-      "twisted black mawflower",
-      "mass of congealed slime"
-    ],
-    "uid": [
-      4569022
-    ],
-    "image": "imt-rift-1554575848.png",
-    "image_coords": [
-      676,
-      1234,
-      686,
-      1244
-    ]
-  }
+  "id": 12096,
+  "title": [
+    "[The Rift]"
+  ],
+  "description": [
+    "The ground beneath you is white, strangely grainy and light.  Tunnels lead off to the northeast and southwest, winding erratically through the odd earth.  Walls made of a hard, transparent material close about you, distorting the images beyond them.  Looking carefully, it almost seems that a small human sits just beyond the glass, staring at you with great interest."
+  ],
+  "paths": [
+    "Obvious exits: northeast, southwest",
+    "Obvious paths: northeast, southwest"
+  ],
+  "location": "the Rift",
+  "wayto": {
+    "12095": "northeast",
+    "12156": "southwest",
+    "12207": "/rooms/12096/wayto/stringproc-12207.rb",
+    "12235": "/rooms/12096/wayto/stringproc-12235.rb"
+  },
+  "timeto": {
+    "12095": 0.2,
+    "12156": 0.2,
+    "12207": 11.4,
+    "12235": 11.4
+  },
+  "image": "imt-rift-1554575848.png",
+  "image_coords": [
+    676,
+    1234,
+    686,
+    1244
+  ],
+  "tags": [
+    "discolored fleshbinder bud",
+    "mass of congealed slime",
+    "oozing fleshsore bulb",
+    "slime-covered grave blossom",
+    "twisted black mawflower",
+    "withered deathblossom"
+  ],
+  "uid": [
+    4569022
+  ]
 }

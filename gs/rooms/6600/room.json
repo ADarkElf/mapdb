@@ -1,44 +1,41 @@
 {
-  "checksum": "a035b0ca00c7bafefe78de84e19febbc",
-  "room": {
-    "id": 6600,
-    "title": [
-      "[Anwyn Castle, Hall]"
-    ],
-    "description": [
-      "The castle's buttery opens off of this hall's southern end.  To the north, the hall continues, where the main stair into Anwyn's Great Hall can be seen.  The windows here are tall and furnished with the facing window seats pervasive throughout the place.  A hall to the southeast grants entry into one of the octagonal corner towers, and some narrow stairs curve up out of sight.  A wooden doorway stands open to the inner yard, admitting a chilly breeze."
-    ],
-    "paths": [
-      "Obvious exits: north, southeast, south"
-    ],
-    "location": "Castle Anwyn",
-    "wayto": {
-      "6569": "north",
-      "6597": "go doorway",
-      "6601": "southeast",
-      "6602": "south",
-      "6603": "climb stairs"
-    },
-    "timeto": {
-      "6569": 0.2,
-      "6597": 0.2,
-      "6601": 0.2,
-      "6602": 0.2,
-      "6603": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4285012
-    ],
-    "image": "wl-lysierian-1264234799.png",
-    "image_coords": [
-      1315,
-      633,
-      1325,
-      643
-    ]
-  }
+  "id": 6600,
+  "title": [
+    "[Anwyn Castle, Hall]"
+  ],
+  "description": [
+    "The castle's buttery opens off of this hall's southern end.  To the north, the hall continues, where the main stair into Anwyn's Great Hall can be seen.  The windows here are tall and furnished with the facing window seats pervasive throughout the place.  A hall to the southeast grants entry into one of the octagonal corner towers, and some narrow stairs curve up out of sight.  A wooden doorway stands open to the inner yard, admitting a chilly breeze."
+  ],
+  "paths": [
+    "Obvious exits: north, southeast, south"
+  ],
+  "location": "Castle Anwyn",
+  "wayto": {
+    "6569": "north",
+    "6597": "go doorway",
+    "6601": "southeast",
+    "6602": "south",
+    "6603": "climb stairs"
+  },
+  "timeto": {
+    "6569": 0.2,
+    "6597": 0.2,
+    "6601": 0.2,
+    "6602": 0.2,
+    "6603": 0.2
+  },
+  "image": "wl-lysierian-1264234799.png",
+  "image_coords": [
+    1315,
+    633,
+    1325,
+    643
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    4285012
+  ]
 }

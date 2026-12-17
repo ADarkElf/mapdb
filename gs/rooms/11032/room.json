@@ -1,80 +1,77 @@
 {
-  "checksum": "ba31103040d9db09624303ee88907f74",
-  "room": {
-    "id": 11032,
-    "title": [
-      "[South River Road]"
-    ],
-    "description": [
-      "The trees alongside the road filter out the majority of the sound from the falls to the northeast, shielding your ears from the noise.  The road also runs westward along the bank of the river."
-    ],
-    "paths": [
-      "Obvious paths: northeast, west"
-    ],
-    "location": "the South River Road",
-    "climate": "moist",
-    "terrain": "riparian",
-    "wayto": {
-      "6274": "/rooms/11032/wayto/stringproc-6274.rb",
-      "11025": "west",
-      "11033": "northeast",
-      "16015": "go pathway",
-      "16016": "go rough-cut track"
-    },
-    "timeto": {
-      "6274": 100,
-      "11025": 0.2,
-      "11033": 0.2,
-      "16015": 0.2,
-      "16016": 0.2
-    },
-    "tags": [
-      "blue trafel mushroom",
-      "boot",
-      "acantha leaf",
-      "calamia fruit",
-      "aloeas stem",
-      "soft white mushroom",
-      "withered black mushroom",
-      "striped heart mushroom",
-      "daggerstalk mushroom",
-      "flathead mushroom",
-      "genkew mushroom",
-      "water chestnut",
-      "stalk of cattail",
-      "stalk of bluebells",
-      "wild chokecherry",
-      "bright red cranberry",
-      "kylan berry",
-      "murdroot",
-      "wavepetal blossom",
-      "sunburst blossom",
-      "talneo root",
-      "banana leaf",
-      "meta:forage-sensed",
-      "golden flax fronds",
-      "cassava root",
-      "small green quenepas",
-      "vibrant green plantain",
-      "bright yellow plantain",
-      "cone-shaped pineapple",
-      "bright orange",
-      "blood orange",
-      "grapefruit",
-      "coffee cherries",
-      "round yuzu",
-      "meta:forage-sensed:night:2026-01",
-      "meta:forage-sensed:day:2026-01"
-    ],
-    "uid": [
-      2104014
-    ],
-    "image": "rr-rivers_rest-1618766733.png",
-    "image_coords": [
-      2611,
-      1565,
-      2633,
-      1588
-    ]
-  }
+  "id": 11032,
+  "title": [
+    "[South River Road]"
+  ],
+  "description": [
+    "The trees alongside the road filter out the majority of the sound from the falls to the northeast, shielding your ears from the noise.  The road also runs westward along the bank of the river."
+  ],
+  "paths": [
+    "Obvious paths: northeast, west"
+  ],
+  "location": "the South River Road",
+  "climate": "moist",
+  "terrain": "riparian",
+  "wayto": {
+    "6274": "/rooms/11032/wayto/stringproc-6274.rb",
+    "11025": "west",
+    "11033": "northeast",
+    "16015": "go pathway",
+    "16016": "go rough-cut track"
+  },
+  "timeto": {
+    "6274": 100,
+    "11025": 0.2,
+    "11033": 0.2,
+    "16015": 0.2,
+    "16016": 0.2
+  },
+  "image": "rr-rivers_rest-1618766733.png",
+  "image_coords": [
+    2611,
+    1565,
+    2633,
+    1588
+  ],
+  "tags": [
+    "acantha leaf",
+    "aloeas stem",
+    "banana leaf",
+    "blood orange",
+    "blue trafel mushroom",
+    "boot",
+    "bright orange",
+    "bright red cranberry",
+    "bright yellow plantain",
+    "calamia fruit",
+    "cassava root",
+    "coffee cherries",
+    "cone-shaped pineapple",
+    "daggerstalk mushroom",
+    "flathead mushroom",
+    "genkew mushroom",
+    "golden flax fronds",
+    "grapefruit",
+    "kylan berry",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2026-01",
+    "meta:forage-sensed:night:2026-01",
+    "murdroot",
+    "round yuzu",
+    "small green quenepas",
+    "soft white mushroom",
+    "stalk of bluebells",
+    "stalk of cattail",
+    "striped heart mushroom",
+    "sunburst blossom",
+    "talneo root",
+    "vibrant green plantain",
+    "water chestnut",
+    "wavepetal blossom",
+    "wild chokecherry",
+    "withered black mushroom"
+  ],
+  "uid": [
+    2104014
+  ]
 }

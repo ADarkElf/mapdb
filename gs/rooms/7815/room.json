@@ -1,37 +1,34 @@
 {
-  "checksum": "330c98fce64918b5dd2f432ec93f7421",
-  "room": {
-    "id": 7815,
-    "title": [
-      "[Cave, Living Quarters]"
-    ],
-    "description": [
-      "This is apparently the living quarters of whoever or whatever lives in this cave.  A few sticks of crude furniture, some rough leather clothing and a firepit are the only contents of the small room."
-    ],
-    "paths": [
-      "Obvious exits: southeast"
-    ],
-    "location": "the Upper Trollfang",
-    "wayto": {
-      "7814": "southeast"
-    },
-    "timeto": {
-      "7814": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      14034
-    ],
-    "image": "wl-danjirland-1264234799.png",
-    "image_coords": [
-      287,
-      745,
-      297,
-      755
-    ]
-  }
+  "id": 7815,
+  "title": [
+    "[Cave, Living Quarters]"
+  ],
+  "description": [
+    "This is apparently the living quarters of whoever or whatever lives in this cave.  A few sticks of crude furniture, some rough leather clothing and a firepit are the only contents of the small room."
+  ],
+  "paths": [
+    "Obvious exits: southeast"
+  ],
+  "location": "the Upper Trollfang",
+  "wayto": {
+    "7814": "southeast"
+  },
+  "timeto": {
+    "7814": 0.2
+  },
+  "image": "wl-danjirland-1264234799.png",
+  "image_coords": [
+    287,
+    745,
+    297,
+    755
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    14034
+  ]
 }

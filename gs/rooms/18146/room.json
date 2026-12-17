@@ -1,42 +1,39 @@
 {
-  "checksum": "54f3711151b6455948abe849d836c58b",
-  "room": {
-    "id": 18146,
-    "title": [
-      "[Ta'Illistim Keep, Citizenry]"
-    ],
-    "description": [
-      "A mosaic frieze, placed high up near the blue-lacquered wooden ceiling, depicts argent peacocks on a gentian blue band.  The birds, in pairs and triads, strut around the room, each group separated from the next by a silver tower with a fluttering pennon.  On a lower plane, a labradorite-capped mistwood counter partitions the room into distinctly public and private space."
-    ],
-    "paths": [
-      "Obvious exits: out"
-    ],
-    "location": "Ta'Illistim",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "18143": "out"
-    },
-    "timeto": {
-      "18143": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11",
-      "citizenship",
-      "citizen"
-    ],
-    "uid": [
-      13102036
-    ],
-    "image": "en-ta_illistim-new.jpg",
-    "image_coords": [
-      484,
-      926,
-      506,
-      947
-    ],
-    "check_location": false
-  }
+  "id": 18146,
+  "title": [
+    "[Ta'Illistim Keep, Citizenry]"
+  ],
+  "description": [
+    "A mosaic frieze, placed high up near the blue-lacquered wooden ceiling, depicts argent peacocks on a gentian blue band.  The birds, in pairs and triads, strut around the room, each group separated from the next by a silver tower with a fluttering pennon.  On a lower plane, a labradorite-capped mistwood counter partitions the room into distinctly public and private space."
+  ],
+  "paths": [
+    "Obvious exits: out"
+  ],
+  "location": "Ta'Illistim",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "18143": "out"
+  },
+  "timeto": {
+    "18143": 0.2
+  },
+  "image": "en-ta_illistim-new.jpg",
+  "image_coords": [
+    484,
+    926,
+    506,
+    947
+  ],
+  "tags": [
+    "citizen",
+    "citizenship",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "check_location": false,
+  "uid": [
+    13102036
+  ]
 }

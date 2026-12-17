@@ -1,43 +1,40 @@
 {
-  "checksum": "71976d8d0c956bac0d2c3684c5887268",
-  "room": {
-    "id": 5809,
-    "title": [
-      "[Zaerthu Tunnels, Main Tunnel]"
-    ],
-    "description": [
-      "Subterranean creatures scratch furtively in fissures lining the rock walls of the tunnel, clearly heard but unseen in the ghostly light of phosphorescent lichen.  Deeper shadows between the ceiling supports mark the position of a series of round holes, each about a giantman's arm-span in diameter.  In the faint illumination, it's impossible to say whether the holes are natural formations or the product of conscious design."
-    ],
-    "paths": [
-      "Obvious exits: southeast, down"
-    ],
-    "location": "the Zaerthu Tunnels",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "5808": "southeast",
-      "5810": "down"
-    },
-    "timeto": {
-      "5808": 0.2,
-      "5810": 0.2
-    },
-    "tags": [
-      "wolifrew lichen",
-      "ironfern root",
-      "meta:forage-sensed",
-      "wingstem root",
-      "meta:forage-sensed:day:2023-02"
-    ],
-    "uid": [
-      13009014
-    ],
-    "image": "en-zul_logoth-1639816187.png",
-    "image_coords": [
-      126,
-      715,
-      136,
-      725
-    ]
-  }
+  "id": 5809,
+  "title": [
+    "[Zaerthu Tunnels, Main Tunnel]"
+  ],
+  "description": [
+    "Subterranean creatures scratch furtively in fissures lining the rock walls of the tunnel, clearly heard but unseen in the ghostly light of phosphorescent lichen.  Deeper shadows between the ceiling supports mark the position of a series of round holes, each about a giantman's arm-span in diameter.  In the faint illumination, it's impossible to say whether the holes are natural formations or the product of conscious design."
+  ],
+  "paths": [
+    "Obvious exits: southeast, down"
+  ],
+  "location": "the Zaerthu Tunnels",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "5808": "southeast",
+    "5810": "down"
+  },
+  "timeto": {
+    "5808": 0.2,
+    "5810": 0.2
+  },
+  "image": "en-zul_logoth-1639816187.png",
+  "image_coords": [
+    126,
+    715,
+    136,
+    725
+  ],
+  "tags": [
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "wingstem root",
+    "wolifrew lichen"
+  ],
+  "uid": [
+    13009014
+  ]
 }

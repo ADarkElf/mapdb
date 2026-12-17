@@ -1,40 +1,37 @@
 {
-  "checksum": "9c56b23be2e1f971bdb7ef49eab1d519",
-  "room": {
-    "id": 2540,
-    "title": [
-      "[Glatoph, Shallow Gully]"
-    ],
-    "description": [
-      "Snow is piled in deep drifts and slows your movement through the gully.  By the edge of the river a large tree stands covered with ice.  Its branches, like skeletal arms, droop low giving it the appearance that it is waiting to catch something."
-    ],
-    "paths": [
-      "Obvious paths: north, southwest"
-    ],
-    "location": "the Icemule Trail",
-    "climate": "snowy, arctic",
-    "terrain": "hard, flat",
-    "wayto": {
-      "2539": "north",
-      "2541": "southwest"
-    },
-    "timeto": {
-      "2539": 0.2,
-      "2541": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4044018
-    ],
-    "image": "imt-trail-1264234799.png",
-    "image_coords": [
-      817,
-      590,
-      827,
-      600
-    ]
-  }
+  "id": 2540,
+  "title": [
+    "[Glatoph, Shallow Gully]"
+  ],
+  "description": [
+    "Snow is piled in deep drifts and slows your movement through the gully.  By the edge of the river a large tree stands covered with ice.  Its branches, like skeletal arms, droop low giving it the appearance that it is waiting to catch something."
+  ],
+  "paths": [
+    "Obvious paths: north, southwest"
+  ],
+  "location": "the Icemule Trail",
+  "climate": "snowy, arctic",
+  "terrain": "hard, flat",
+  "wayto": {
+    "2539": "north",
+    "2541": "southwest"
+  },
+  "timeto": {
+    "2539": 0.2,
+    "2541": 0.2
+  },
+  "image": "imt-trail-1264234799.png",
+  "image_coords": [
+    817,
+    590,
+    827,
+    600
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    4044018
+  ]
 }

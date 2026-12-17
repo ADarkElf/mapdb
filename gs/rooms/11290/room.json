@@ -1,36 +1,33 @@
 {
-  "checksum": "f9e69f5e9845dd7cb73b296c4aa15043",
-  "room": {
-    "id": 11290,
-    "title": [
-      "[Zoo, Storage Room]"
-    ],
-    "description": [
-      "The room is barren except for a pile of blankets in the corner.  The thick dust is criss-cossed with footprints."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "the Citadel",
-    "wayto": {
-      "11289": "go trapdoor"
-    },
-    "timeto": {
-      "11289": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      377085
-    ],
-    "image": "rr-citadel-1717856937.png",
-    "image_coords": [
-      414,
-      761,
-      424,
-      771
-    ]
-  }
+  "id": 11290,
+  "title": [
+    "[Zoo, Storage Room]"
+  ],
+  "description": [
+    "The room is barren except for a pile of blankets in the corner.  The thick dust is criss-cossed with footprints."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "the Citadel",
+  "wayto": {
+    "11289": "go trapdoor"
+  },
+  "timeto": {
+    "11289": 0.2
+  },
+  "image": "rr-citadel-1717856937.png",
+  "image_coords": [
+    414,
+    761,
+    424,
+    771
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    377085
+  ]
 }

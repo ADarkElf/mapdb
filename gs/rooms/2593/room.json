@@ -1,54 +1,51 @@
 {
-  "checksum": "0db35d32542a9f12472ff0c41ac2da69",
-  "room": {
-    "id": 2593,
-    "title": [
-      "[The Rift]"
-    ],
-    "description": [
-      "A dilapidated yellow house sits just to the west of you.  It is surrounded by a small, white fence, and a pebble walkway flanked by withered flowers leads to the old domicile.  Sitting in the windowsill is a large, orange cat that looks at you with spectral eyes.  Just behind it is a small, ghostly girl with her hair in pigtails, stroking the fur of her long departed friend. She looks at you with large eyes, seeming to see through you into some other realm altogether."
-    ],
-    "paths": [
-      "Obvious paths: east, southwest",
-      "Obvious exits: east, southwest"
-    ],
-    "location": "the Rift",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "2592": "east",
-      "2594": "southwest",
-      "2635": "/rooms/2593/wayto/stringproc-2635.rb",
-      "12101": "/rooms/2593/wayto/stringproc-12101.rb",
-      "12208": "/rooms/2593/wayto/stringproc-12208.rb"
-    },
-    "timeto": {
-      "2592": 0.2,
-      "2594": 0.2,
-      "2635": 22,
-      "12101": 26,
-      "12208": 22
-    },
-    "tags": [
-      "mass of congealed slime",
-      "oozing fleshsore bulb",
-      "discolored fleshbinder bud",
-      "rotting bile green fleshbulb",
-      "slime-covered grave blossom",
-      "withered deathblossom",
-      "twisted black mawflower",
-      "congealed slime",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4566011
-    ],
-    "image": "imt-rift-1554575848.png",
-    "image_coords": [
-      133,
-      697,
-      141,
-      705
-    ]
-  }
+  "id": 2593,
+  "title": [
+    "[The Rift]"
+  ],
+  "description": [
+    "A dilapidated yellow house sits just to the west of you.  It is surrounded by a small, white fence, and a pebble walkway flanked by withered flowers leads to the old domicile.  Sitting in the windowsill is a large, orange cat that looks at you with spectral eyes.  Just behind it is a small, ghostly girl with her hair in pigtails, stroking the fur of her long departed friend. She looks at you with large eyes, seeming to see through you into some other realm altogether."
+  ],
+  "paths": [
+    "Obvious paths: east, southwest",
+    "Obvious exits: east, southwest"
+  ],
+  "location": "the Rift",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "2592": "east",
+    "2594": "southwest",
+    "2635": "/rooms/2593/wayto/stringproc-2635.rb",
+    "12101": "/rooms/2593/wayto/stringproc-12101.rb",
+    "12208": "/rooms/2593/wayto/stringproc-12208.rb"
+  },
+  "timeto": {
+    "2592": 0.2,
+    "2594": 0.2,
+    "2635": 22,
+    "12101": 26,
+    "12208": 22
+  },
+  "image": "imt-rift-1554575848.png",
+  "image_coords": [
+    133,
+    697,
+    141,
+    705
+  ],
+  "tags": [
+    "congealed slime",
+    "discolored fleshbinder bud",
+    "mass of congealed slime",
+    "meta:forage-sensed",
+    "oozing fleshsore bulb",
+    "rotting bile green fleshbulb",
+    "slime-covered grave blossom",
+    "twisted black mawflower",
+    "withered deathblossom"
+  ],
+  "uid": [
+    4566011
+  ]
 }

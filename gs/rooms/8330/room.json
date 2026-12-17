@@ -1,38 +1,35 @@
 {
-  "checksum": "d3a192985a532b2618d4e0befe7ae1e5",
-  "room": {
-    "id": 8330,
-    "title": [
-      "[Spider Temple, Leg of Volnar]"
-    ],
-    "description": [
-      "This long corridor of a room is spartanly furnished with a single desk and chair.  The walls are covered with murals which depict Arachne in all of her power.  A small curtained area lies roughly southeast."
-    ],
-    "paths": [
-      "Obvious exits: southeast"
-    ],
-    "location": "the Spider Temple",
-    "wayto": {
-      "8327": "go door",
-      "8331": "southeast"
-    },
-    "timeto": {
-      "8327": 0.2,
-      "8331": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      13003
-    ],
-    "image": "wl-spider_temple-1264234799.png",
-    "image_coords": [
-      709,
-      903,
-      719,
-      913
-    ]
-  }
+  "id": 8330,
+  "title": [
+    "[Spider Temple, Leg of Volnar]"
+  ],
+  "description": [
+    "This long corridor of a room is spartanly furnished with a single desk and chair.  The walls are covered with murals which depict Arachne in all of her power.  A small curtained area lies roughly southeast."
+  ],
+  "paths": [
+    "Obvious exits: southeast"
+  ],
+  "location": "the Spider Temple",
+  "wayto": {
+    "8327": "go door",
+    "8331": "southeast"
+  },
+  "timeto": {
+    "8327": 0.2,
+    "8331": 0.2
+  },
+  "image": "wl-spider_temple-1264234799.png",
+  "image_coords": [
+    709,
+    903,
+    719,
+    913
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    13003
+  ]
 }

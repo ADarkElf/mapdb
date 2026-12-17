@@ -1,35 +1,32 @@
 {
-  "checksum": "f11266fe7c9d66df0db593f2c551813e",
-  "room": {
-    "id": 31060,
-    "title": [
-      "[Bramblefist's Tanning, Furrier]"
-    ],
-    "description": [
-      "A snarling warg head stares down from over the doorway leading into the small shop, watchful eyes taking in the collection of tanning racks and barrels of stinking liquid.  Beyond the crowded foyer is a counter of spruce draped in elk hide.  Wreaths of pine and other woven evergreens hang on the walls amid trophies of the hunt, but the fresh woodsy scents do little to ameliorate the sour odor of the business."
-    ],
-    "paths": [
-      "Obvious exits: out"
-    ],
-    "location": "the Hinterwilds",
-    "wayto": {
-      "29871": "out",
-      "34399": "/rooms/31060/wayto/stringproc-34399.rb"
-    },
-    "timeto": {
-      "29871": 0.2,
-      "34399": "/rooms/31060/timeto/stringproc-34399.rb"
-    },
-    "tags": [
-      "furrier",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2023-01",
-      "urchin-access",
-      "urchin guide furrier"
-    ],
-    "uid": [
-      7503258
-    ]
-  }
+  "id": 31060,
+  "title": [
+    "[Bramblefist's Tanning, Furrier]"
+  ],
+  "description": [
+    "A snarling warg head stares down from over the doorway leading into the small shop, watchful eyes taking in the collection of tanning racks and barrels of stinking liquid.  Beyond the crowded foyer is a counter of spruce draped in elk hide.  Wreaths of pine and other woven evergreens hang on the walls amid trophies of the hunt, but the fresh woodsy scents do little to ameliorate the sour odor of the business."
+  ],
+  "paths": [
+    "Obvious exits: out"
+  ],
+  "location": "the Hinterwilds",
+  "wayto": {
+    "29871": "out",
+    "34399": "/rooms/31060/wayto/stringproc-34399.rb"
+  },
+  "timeto": {
+    "29871": 0.2,
+    "34399": "/rooms/31060/timeto/stringproc-34399.rb"
+  },
+  "tags": [
+    "furrier",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables",
+    "urchin guide furrier",
+    "urchin-access"
+  ],
+  "uid": [
+    7503258
+  ]
 }

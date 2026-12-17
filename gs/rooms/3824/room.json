@@ -1,34 +1,31 @@
 {
-  "checksum": "a77505c8b62f1f18f42113ad83f9346e",
-  "room": {
-    "id": 3824,
-    "title": [
-      "[Healer's Tent, Treatment Room]"
-    ],
-    "description": [
-      "A sense of relief and anticipation pervades the softly-lit tent.  The makeshift room, small and crowded with the ill and wounded, contains the astringent odor of balms and ungents.  Old rugs depicting the healing powers of various deities and magical practices lie on the ground.  At the far end of the tent stands a long, padded table.",
-      "A sense of relief and anticipation pervades the softly-lit tent.  The makeshift room, small and crowded with the ill and wounded, contains the astringent odor of balms and unguents.  Old rugs depicting the healing powers of various deities and magical practices lie on the ground.  At the far end of the tent stands a long, padded table."
-    ],
-    "paths": [
-      "Obvious exits: out"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "266": "out",
-      "30708": "/rooms/3824/wayto/stringproc-30708.rb"
-    },
-    "timeto": {
-      "266": 0.2,
-      "30708": "/rooms/3824/timeto/stringproc-30708.rb"
-    },
-    "tags": [
-      "npchealer",
-      "healer",
-      "urchin-access",
-      "urchin guide healer"
-    ],
-    "uid": [
-      1015
-    ]
-  }
+  "id": 3824,
+  "title": [
+    "[Healer's Tent, Treatment Room]"
+  ],
+  "description": [
+    "A sense of relief and anticipation pervades the softly-lit tent.  The makeshift room, small and crowded with the ill and wounded, contains the astringent odor of balms and ungents.  Old rugs depicting the healing powers of various deities and magical practices lie on the ground.  At the far end of the tent stands a long, padded table.",
+    "A sense of relief and anticipation pervades the softly-lit tent.  The makeshift room, small and crowded with the ill and wounded, contains the astringent odor of balms and unguents.  Old rugs depicting the healing powers of various deities and magical practices lie on the ground.  At the far end of the tent stands a long, padded table."
+  ],
+  "paths": [
+    "Obvious exits: out"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "266": "out",
+    "30708": "/rooms/3824/wayto/stringproc-30708.rb"
+  },
+  "timeto": {
+    "266": 0.2,
+    "30708": "/rooms/3824/timeto/stringproc-30708.rb"
+  },
+  "tags": [
+    "healer",
+    "npchealer",
+    "urchin guide healer",
+    "urchin-access"
+  ],
+  "uid": [
+    1015
+  ]
 }

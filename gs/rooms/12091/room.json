@@ -1,49 +1,46 @@
 {
-  "checksum": "ae4e1e61959f349f8f2b7699a5142c3f",
-  "room": {
-    "id": 12091,
-    "title": [
-      "[The Rift]"
-    ],
-    "description": [
-      "The sound of blades violently whipping through the air fills your ears.  As you move a bit further, the fog churning around you parts, and you see an unusual type of cell before you.  Scimitars whirl through the air of their own volition, holding a roughly circular pattern.  Inside the cell sits an old Krolvin warlord missing a few chunks of flesh, probably from attempted escapes."
-    ],
-    "paths": [
-      "Obvious exits: north, south",
-      "Obvious paths: north, south"
-    ],
-    "location": "the Rift",
-    "wayto": {
-      "2635": "/rooms/12091/wayto/stringproc-2635.rb",
-      "12089": "/rooms/12091/wayto/stringproc-12089.rb",
-      "12092": "north",
-      "12152": "/rooms/12091/wayto/stringproc-12152.rb",
-      "12218": "south"
-    },
-    "timeto": {
-      "2635": 21.6,
-      "12089": 21.6,
-      "12092": 0.2,
-      "12152": 21.6,
-      "12218": 0.2
-    },
-    "tags": [
-      "twisted black mawflower",
-      "withered deathblossom",
-      "mass of congealed slime",
-      "slime-covered grave blossom",
-      "discolored fleshbinder bud",
-      "rotting bile green fleshbulb"
-    ],
-    "uid": [
-      4568047
-    ],
-    "image": "imt-rift-1554575848.png",
-    "image_coords": [
-      119,
-      1168,
-      127,
-      1176
-    ]
-  }
+  "id": 12091,
+  "title": [
+    "[The Rift]"
+  ],
+  "description": [
+    "The sound of blades violently whipping through the air fills your ears.  As you move a bit further, the fog churning around you parts, and you see an unusual type of cell before you.  Scimitars whirl through the air of their own volition, holding a roughly circular pattern.  Inside the cell sits an old Krolvin warlord missing a few chunks of flesh, probably from attempted escapes."
+  ],
+  "paths": [
+    "Obvious exits: north, south",
+    "Obvious paths: north, south"
+  ],
+  "location": "the Rift",
+  "wayto": {
+    "2635": "/rooms/12091/wayto/stringproc-2635.rb",
+    "12089": "/rooms/12091/wayto/stringproc-12089.rb",
+    "12092": "north",
+    "12152": "/rooms/12091/wayto/stringproc-12152.rb",
+    "12218": "south"
+  },
+  "timeto": {
+    "2635": 21.6,
+    "12089": 21.6,
+    "12092": 0.2,
+    "12152": 21.6,
+    "12218": 0.2
+  },
+  "image": "imt-rift-1554575848.png",
+  "image_coords": [
+    119,
+    1168,
+    127,
+    1176
+  ],
+  "tags": [
+    "discolored fleshbinder bud",
+    "mass of congealed slime",
+    "rotting bile green fleshbulb",
+    "slime-covered grave blossom",
+    "twisted black mawflower",
+    "withered deathblossom"
+  ],
+  "uid": [
+    4568047
+  ]
 }

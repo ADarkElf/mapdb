@@ -1,43 +1,40 @@
 {
-  "checksum": "a74d42487ea1532e2cf45997a6ef4eaa",
-  "room": {
-    "id": 29622,
-    "title": [
-      "[Estate, Approach]"
-    ],
-    "description": [
-      "Half-timbered walls painted white and black in repeating patterns rise up to an elegant gray slate roof.  Tucked amongst the slate are several airy gables and five red brick chimneys, thrusting upward from the estate like the fingers of a massive hand.  A cobbled carriage path leads from the street to five salt-and-pepper granite steps on which is centered a pair of massive monir doors banded with iron straps and decorated with rose head nails.  The western side of the estate appears to have been reduced to rubble."
-    ],
-    "paths": [
-      "Obvious paths: none"
-    ],
-    "location": "Kraken's Fall",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "28913": "go carriage path",
-      "29623": "go massive doors",
-      "30716": "/rooms/29622/wayto/stringproc-30716.rb"
-    },
-    "timeto": {
-      "28913": 0.2,
-      "29623": 0.2,
-      "30716": "/rooms/29622/timeto/stringproc-30716.rb"
-    },
-    "tags": [
-      "urchin-access",
-      "meta:forage-sensed",
-      "no forageables"
-    ],
-    "uid": [
-      18050001
-    ],
-    "image": "mho-hand_of_the_arkati-1652309586.png",
-    "image_coords": [
-      371,
-      502,
-      452,
-      578
-    ]
-  }
+  "id": 29622,
+  "title": [
+    "[Estate, Approach]"
+  ],
+  "description": [
+    "Half-timbered walls painted white and black in repeating patterns rise up to an elegant gray slate roof.  Tucked amongst the slate are several airy gables and five red brick chimneys, thrusting upward from the estate like the fingers of a massive hand.  A cobbled carriage path leads from the street to five salt-and-pepper granite steps on which is centered a pair of massive monir doors banded with iron straps and decorated with rose head nails.  The western side of the estate appears to have been reduced to rubble."
+  ],
+  "paths": [
+    "Obvious paths: none"
+  ],
+  "location": "Kraken's Fall",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "28913": "go carriage path",
+    "29623": "go massive doors",
+    "30716": "/rooms/29622/wayto/stringproc-30716.rb"
+  },
+  "timeto": {
+    "28913": 0.2,
+    "29623": 0.2,
+    "30716": "/rooms/29622/timeto/stringproc-30716.rb"
+  },
+  "image": "mho-hand_of_the_arkati-1652309586.png",
+  "image_coords": [
+    371,
+    502,
+    452,
+    578
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables",
+    "urchin-access"
+  ],
+  "uid": [
+    18050001
+  ]
 }

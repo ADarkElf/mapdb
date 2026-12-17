@@ -1,29 +1,26 @@
 {
-  "checksum": "ac74ad83e33d367babce493b355d3b33",
-  "room": {
-    "id": 33041,
-    "title": [
-      "[Warehouse, Lockers]"
-    ],
-    "description": [
-      "The far wall of this small room is filled with an array of small, locked doors."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Solhaven",
-    "wayto": {
-      "33040": "go curtained opening"
-    },
-    "timeto": {
-      "33040": 0.2
-    },
-    "tags": [
-      "meta:locker",
-      "meta:che:sovyn:locker"
-    ],
-    "uid": [
-      4219408
-    ]
-  }
+  "id": 33041,
+  "title": [
+    "[Warehouse, Lockers]"
+  ],
+  "description": [
+    "The far wall of this small room is filled with an array of small, locked doors."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Solhaven",
+  "wayto": {
+    "33040": "go curtained opening"
+  },
+  "timeto": {
+    "33040": 0.2
+  },
+  "tags": [
+    "meta:che:sovyn:locker",
+    "meta:locker"
+  ],
+  "uid": [
+    4219408
+  ]
 }

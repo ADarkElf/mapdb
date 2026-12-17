@@ -1,40 +1,37 @@
 {
-  "checksum": "a5e03e1e4ff0cf4cd265fdc3905eac02",
-  "room": {
-    "id": 4664,
-    "title": [
-      "[Helden Hall, Private Armory]"
-    ],
-    "description": [
-      "This small chamber is made purely of stone.  Torchlight illuminates all and the pungent smell of polishing oil fills the air.  A bedraggled brown curtain covers half the room."
-    ],
-    "paths": [
-      "Obvious exits: north"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "3880": "go archway",
-      "24247": "north",
-      "35983": "go brown curtain"
-    },
-    "timeto": {
-      "3880": 0.2,
-      "24247": 0.2,
-      "35983": 0.2
-    },
-    "tags": [
-      "meta:che:Helden Hall",
-      "meta:che:helden_hall:entrance_locker"
-    ],
-    "uid": [
-      212007
-    ],
-    "image": "wl-heldenhall-1502386358.png",
-    "image_coords": [
-      137,
-      805,
-      176,
-      841
-    ]
-  }
+  "id": 4664,
+  "title": [
+    "[Helden Hall, Private Armory]"
+  ],
+  "description": [
+    "This small chamber is made purely of stone.  Torchlight illuminates all and the pungent smell of polishing oil fills the air.  A bedraggled brown curtain covers half the room."
+  ],
+  "paths": [
+    "Obvious exits: north"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "3880": "go archway",
+    "24247": "north",
+    "35983": "go brown curtain"
+  },
+  "timeto": {
+    "3880": 0.2,
+    "24247": 0.2,
+    "35983": 0.2
+  },
+  "image": "wl-heldenhall-1502386358.png",
+  "image_coords": [
+    137,
+    805,
+    176,
+    841
+  ],
+  "tags": [
+    "meta:che:Helden Hall",
+    "meta:che:helden_hall:entrance_locker"
+  ],
+  "uid": [
+    212007
+  ]
 }

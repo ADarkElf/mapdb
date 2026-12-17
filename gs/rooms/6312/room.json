@@ -1,41 +1,38 @@
 {
-  "checksum": "a3cdefb352387e847c737e990ff076ae",
-  "room": {
-    "id": 6312,
-    "title": [
-      "[Dirt Mines, Mud Pits]"
-    ],
-    "description": [
-      "Great bubbles burst up from the mud on all sides, filling the chamber with a putrid smell of sulphur.  The overpowering odor probably reminds the kobolds of the rotten eggs their mothers used to serve for breakfast.  It just reminds you of kobolds."
-    ],
-    "paths": [
-      "Obvious exits: north, southeast"
-    ],
-    "location": "the Lower Dragonsclaw",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "6311": "north",
-      "6313": "southeast"
-    },
-    "timeto": {
-      "6311": 0.2,
-      "6313": 0.2
-    },
-    "tags": [
-      "murdroot",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2025-02"
-    ],
-    "uid": [
-      372038
-    ],
-    "image": "wl-gates-1264234799.png",
-    "image_coords": [
-      38,
-      84,
-      48,
-      94
-    ]
-  }
+  "id": 6312,
+  "title": [
+    "[Dirt Mines, Mud Pits]"
+  ],
+  "description": [
+    "Great bubbles burst up from the mud on all sides, filling the chamber with a putrid smell of sulphur.  The overpowering odor probably reminds the kobolds of the rotten eggs their mothers used to serve for breakfast.  It just reminds you of kobolds."
+  ],
+  "paths": [
+    "Obvious exits: north, southeast"
+  ],
+  "location": "the Lower Dragonsclaw",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "6311": "north",
+    "6313": "southeast"
+  },
+  "timeto": {
+    "6311": 0.2,
+    "6313": 0.2
+  },
+  "image": "wl-gates-1264234799.png",
+  "image_coords": [
+    38,
+    84,
+    48,
+    94
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "murdroot"
+  ],
+  "uid": [
+    372038
+  ]
 }

@@ -1,26 +1,23 @@
 {
-  "checksum": "1f221fbf00c24a93eaa3f213528d763f",
-  "room": {
-    "id": 24239,
-    "title": [
-      "[Smuggling Tunnels, Black River]"
-    ],
-    "description": [
-      "Water rushes all around you, swiriling and splashing black liquid to and fro.  The current is particularly strong on the side nearest the open space of the cavern, visibly creating eddies that look as if they might suck you under.  The middle of the river, however, allows you to stay afloat and fight, though not easily, being pulled further downstream.  Opposite the slick rock ledge leading into the cavern, a rockslide rife with boulders and rocks of all sizes leads up to a massive hole in the wall."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "the Feywrot Mire",
-    "wayto": {
-      "24236": "jump",
-      "24238": "go rockslide",
-      "24240": "/rooms/24239/wayto/stringproc-24240.rb"
-    },
-    "timeto": {
-      "24236": 0.2,
-      "24238": 0.2,
-      "24240": 0.2
-    }
+  "id": 24239,
+  "title": [
+    "[Smuggling Tunnels, Black River]"
+  ],
+  "description": [
+    "Water rushes all around you, swiriling and splashing black liquid to and fro.  The current is particularly strong on the side nearest the open space of the cavern, visibly creating eddies that look as if they might suck you under.  The middle of the river, however, allows you to stay afloat and fight, though not easily, being pulled further downstream.  Opposite the slick rock ledge leading into the cavern, a rockslide rife with boulders and rocks of all sizes leads up to a massive hole in the wall."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "the Feywrot Mire",
+  "wayto": {
+    "24236": "jump",
+    "24238": "go rockslide",
+    "24240": "/rooms/24239/wayto/stringproc-24240.rb"
+  },
+  "timeto": {
+    "24236": 0.2,
+    "24238": 0.2,
+    "24240": 0.2
   }
 }

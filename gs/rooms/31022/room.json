@@ -1,29 +1,26 @@
 {
-  "checksum": "c133d6d22a6642da0c01953ccfc649a8",
-  "room": {
-    "id": 31022,
-    "title": [
-      "[Warehouse, Lockers]"
-    ],
-    "description": [
-      "The far wall of this small room is filled with an array of small, locked doors."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Solhaven",
-    "wayto": {
-      "31020": "go curtained opening"
-    },
-    "timeto": {
-      "31020": 0.2
-    },
-    "tags": [
-      "meta:locker",
-      "meta:che:brigatta:locker"
-    ],
-    "uid": [
-      4219393
-    ]
-  }
+  "id": 31022,
+  "title": [
+    "[Warehouse, Lockers]"
+  ],
+  "description": [
+    "The far wall of this small room is filled with an array of small, locked doors."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Solhaven",
+  "wayto": {
+    "31020": "go curtained opening"
+  },
+  "timeto": {
+    "31020": 0.2
+  },
+  "tags": [
+    "meta:che:brigatta:locker",
+    "meta:locker"
+  ],
+  "uid": [
+    4219393
+  ]
 }

@@ -1,45 +1,42 @@
 {
-  "checksum": "f64ffc27307b3362a740926d66bcdba9",
-  "room": {
-    "id": 16838,
-    "title": [
-      "[Bluerock Brewery, Office]"
-    ],
-    "description": [
-      "Promotional scrolls for many of Bluerock Brewery's signature beers and ales have been tacked carefully upon the bleached stone walls.  Neatly furnished, the tidy office features a glaes-paned curio cabinet, an immaculately clean desk, and a sturdy high-backed chair.  The faint aroma of roasted barley lingers in the air, mingling with a distinctly earthy scent originating from somewhere unseen."
-    ],
-    "paths": [
-      "Obvious exits: out"
-    ],
-    "location": "Zul Logoth",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "9450": "out",
-      "17897": "/rooms/16838/wayto/stringproc-17897.rb"
-    },
-    "timeto": {
-      "9450": 0.2,
-      "17897": "/rooms/16838/timeto/stringproc-17897.rb"
-    },
-    "tags": [
-      "rogue guild",
-      "meta:mapname:Zul Logoth - Rogue Guild",
-      "meta:mapcategory:Zul Logoth",
-      "meta:mapcategory:Guilds",
-      "meta:mapshortname:Rogue Guild (Zul Logoth)",
-      "no forageables",
-      "rogueguild"
-    ],
-    "uid": [
-      268001
-    ],
-    "image": "en-zul_logoth-rogue-1648915933.jpg",
-    "image_coords": [
-      110,
-      239,
-      150,
-      277
-    ]
-  }
+  "id": 16838,
+  "title": [
+    "[Bluerock Brewery, Office]"
+  ],
+  "description": [
+    "Promotional scrolls for many of Bluerock Brewery's signature beers and ales have been tacked carefully upon the bleached stone walls.  Neatly furnished, the tidy office features a glaes-paned curio cabinet, an immaculately clean desk, and a sturdy high-backed chair.  The faint aroma of roasted barley lingers in the air, mingling with a distinctly earthy scent originating from somewhere unseen."
+  ],
+  "paths": [
+    "Obvious exits: out"
+  ],
+  "location": "Zul Logoth",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "9450": "out",
+    "17897": "/rooms/16838/wayto/stringproc-17897.rb"
+  },
+  "timeto": {
+    "9450": 0.2,
+    "17897": "/rooms/16838/timeto/stringproc-17897.rb"
+  },
+  "image": "en-zul_logoth-rogue-1648915933.jpg",
+  "image_coords": [
+    110,
+    239,
+    150,
+    277
+  ],
+  "tags": [
+    "meta:mapcategory:Guilds",
+    "meta:mapcategory:Zul Logoth",
+    "meta:mapname:Zul Logoth - Rogue Guild",
+    "meta:mapshortname:Rogue Guild (Zul Logoth)",
+    "no forageables",
+    "rogue guild",
+    "rogueguild"
+  ],
+  "uid": [
+    268001
+  ]
 }

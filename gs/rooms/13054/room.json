@@ -1,36 +1,33 @@
 {
-  "checksum": "8aaee8149889aa98ff201245e3ca425b",
-  "room": {
-    "id": 13054,
-    "title": [
-      "[Ragnoz Bumbledown's Furrier]"
-    ],
-    "description": [
-      "Bundles of furs and skins are piled haphazardly to the ceiling.  Bones of all sizes and shapes are stacked upon large shelves along one wall.  A long counter sits at the rear of the shop."
-    ],
-    "paths": [
-      "Obvious exits: out"
-    ],
-    "location": "the free port of Solhaven",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "1473": "out",
-      "30710": "/rooms/13054/wayto/stringproc-30710.rb"
-    },
-    "timeto": {
-      "1473": 0.2,
-      "30710": "/rooms/13054/timeto/stringproc-30710.rb"
-    },
-    "tags": [
-      "furrier",
-      "urchin-access",
-      "urchin guide furrier",
-      "meta:forage-sensed",
-      "no forageables"
-    ],
-    "uid": [
-      4740150
-    ]
-  }
+  "id": 13054,
+  "title": [
+    "[Ragnoz Bumbledown's Furrier]"
+  ],
+  "description": [
+    "Bundles of furs and skins are piled haphazardly to the ceiling.  Bones of all sizes and shapes are stacked upon large shelves along one wall.  A long counter sits at the rear of the shop."
+  ],
+  "paths": [
+    "Obvious exits: out"
+  ],
+  "location": "the free port of Solhaven",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "1473": "out",
+    "30710": "/rooms/13054/wayto/stringproc-30710.rb"
+  },
+  "timeto": {
+    "1473": 0.2,
+    "30710": "/rooms/13054/timeto/stringproc-30710.rb"
+  },
+  "tags": [
+    "furrier",
+    "meta:forage-sensed",
+    "no forageables",
+    "urchin guide furrier",
+    "urchin-access"
+  ],
+  "uid": [
+    4740150
+  ]
 }

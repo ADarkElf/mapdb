@@ -1,47 +1,44 @@
 {
-  "checksum": "0aaccae70661bb635f33b7a63bd5104d",
-  "room": {
-    "id": 3499,
-    "title": [
-      "[Ta'Vaalor, Emaereld Var]"
-    ],
-    "description": [
-      "Lanterns swing from lamppost situated at the corner of the var, their glaesine-paned windows glimmering in the sunlight.  Townsfolk hurry along the var, intent upon their business of the hour.",
-      "Lanterns swing from a tall lamppost situated at the corner of the var, their glaesine-paned windows glimmering with a deep golden hue.  A few passersby hurry along the var, intent upon their business of the hour.",
-      "Lanterns swing from lamppost situated at the corner of the var, their glaesine-paned windows glimmering with a deep golden hue.  A few passersby hurry along the var, intent upon their business of the hour.",
-      "The windowless facade of an alabaster villa is lit by the glow of several lanterns, which swing from lamppost set along the var.  A path of flat, pewter-colored stone slabs leads between the street and the white building.",
-      "The windowless facade of an alabaster villa sits back behind a row of lamppost set along the var.  A path of flat, pewter-colored stone slabs leads between the street and the white building."
-    ],
-    "paths": [
-      "Obvious paths: east, south"
-    ],
-    "location": "the city of Ta'Vaalor",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "3497": "east",
-      "3500": "south",
-      "24511": "go arched door"
-    },
-    "timeto": {
-      "3497": 0.2,
-      "3500": 0.2,
-      "24511": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "no forageables",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      14100064
-    ],
-    "image": "en-tavaalor-1565907614.png",
-    "image_coords": [
-      548,
-      327,
-      588,
-      365
-    ]
-  }
+  "id": 3499,
+  "title": [
+    "[Ta'Vaalor, Emaereld Var]"
+  ],
+  "description": [
+    "Lanterns swing from lamppost situated at the corner of the var, their glaesine-paned windows glimmering in the sunlight.  Townsfolk hurry along the var, intent upon their business of the hour.",
+    "Lanterns swing from a tall lamppost situated at the corner of the var, their glaesine-paned windows glimmering with a deep golden hue.  A few passersby hurry along the var, intent upon their business of the hour.",
+    "Lanterns swing from lamppost situated at the corner of the var, their glaesine-paned windows glimmering with a deep golden hue.  A few passersby hurry along the var, intent upon their business of the hour.",
+    "The windowless facade of an alabaster villa is lit by the glow of several lanterns, which swing from lamppost set along the var.  A path of flat, pewter-colored stone slabs leads between the street and the white building.",
+    "The windowless facade of an alabaster villa sits back behind a row of lamppost set along the var.  A path of flat, pewter-colored stone slabs leads between the street and the white building."
+  ],
+  "paths": [
+    "Obvious paths: east, south"
+  ],
+  "location": "the city of Ta'Vaalor",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "3497": "east",
+    "3500": "south",
+    "24511": "go arched door"
+  },
+  "timeto": {
+    "3497": 0.2,
+    "3500": 0.2,
+    "24511": 0.2
+  },
+  "image": "en-tavaalor-1565907614.png",
+  "image_coords": [
+    548,
+    327,
+    588,
+    365
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    14100064
+  ]
 }

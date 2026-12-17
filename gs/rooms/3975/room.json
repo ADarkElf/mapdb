@@ -1,41 +1,38 @@
 {
-  "checksum": "3ca1659fbd1b4e5621d54c37f7cd46f0",
-  "room": {
-    "id": 3975,
-    "title": [
-      "[Abandoned Sewer]"
-    ],
-    "description": [
-      "This tunnel has obviously been neglected for a number of years.  The mortar is falling out from around many of the bricks, some of which are broken.  Much of the floor is covered with various mosses and slimes, puddles of stagnant water, and many kinds of disgusting creepy-crawlies."
-    ],
-    "paths": [
-      "Obvious exits: southeast, northwest"
-    ],
-    "location": "the catacombs",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "3942": "northwest",
-      "3976": "southeast"
-    },
-    "timeto": {
-      "3942": 0.2,
-      "3976": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2023-01"
-    ],
-    "uid": [
-      2136103
-    ],
-    "image": "wl-catacombs-1264234799.png",
-    "image_coords": [
-      691,
-      597,
-      701,
-      606
-    ]
-  }
+  "id": 3975,
+  "title": [
+    "[Abandoned Sewer]"
+  ],
+  "description": [
+    "This tunnel has obviously been neglected for a number of years.  The mortar is falling out from around many of the bricks, some of which are broken.  Much of the floor is covered with various mosses and slimes, puddles of stagnant water, and many kinds of disgusting creepy-crawlies."
+  ],
+  "paths": [
+    "Obvious exits: southeast, northwest"
+  ],
+  "location": "the catacombs",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "3942": "northwest",
+    "3976": "southeast"
+  },
+  "timeto": {
+    "3942": 0.2,
+    "3976": 0.2
+  },
+  "image": "wl-catacombs-1264234799.png",
+  "image_coords": [
+    691,
+    597,
+    701,
+    606
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    2136103
+  ]
 }

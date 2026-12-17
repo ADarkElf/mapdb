@@ -1,53 +1,50 @@
 {
-  "checksum": "0c0b05d6f2283e3841edc6b66dca859d",
-  "room": {
-    "id": 6201,
-    "title": [
-      "[Labyrinth, The Unending Path]"
-    ],
-    "description": [
-      "The pungent stench of decay has settled on this section of the tunnel, but its source remains hidden.  The path begins to decline steeply, heading deeper into the heart of the darkness."
-    ],
-    "paths": [
-      "Obvious exits: east, southeast",
-      "Obvious exits: southeast, west",
-      "Obvious exits: north, southeast",
-      "Obvious exits: northeast, southeast",
-      "Obvious exits: southeast, northwest"
-    ],
-    "location": "The Hidden Plateau",
-    "wayto": {
-      "6200": "southeast",
-      "6202": "/rooms/6201/wayto/stringproc-6202.rb"
-    },
-    "timeto": {
-      "6200": 0.2,
-      "6202": 0.2
-    },
-    "tags": [
-      "withered black mushroom",
-      "black hook mushroom",
-      "some cave moss",
-      "soft white mushroom",
-      "white hook mushroom",
-      "blue trafel mushroom",
-      "cave moss",
-      "murdroot",
-      "ironfern root",
-      "bolmara lichen",
-      "meta:forage-sensed",
-      "wingstem root",
-      "meta:forage-sensed:night:2022-09"
-    ],
-    "uid": [
-      2167070
-    ],
-    "image": "wl-wehntoph-1310775397.png",
-    "image_coords": [
-      843,
-      302,
-      877,
-      336
-    ]
-  }
+  "id": 6201,
+  "title": [
+    "[Labyrinth, The Unending Path]"
+  ],
+  "description": [
+    "The pungent stench of decay has settled on this section of the tunnel, but its source remains hidden.  The path begins to decline steeply, heading deeper into the heart of the darkness."
+  ],
+  "paths": [
+    "Obvious exits: east, southeast",
+    "Obvious exits: southeast, west",
+    "Obvious exits: north, southeast",
+    "Obvious exits: northeast, southeast",
+    "Obvious exits: southeast, northwest"
+  ],
+  "location": "The Hidden Plateau",
+  "wayto": {
+    "6200": "southeast",
+    "6202": "/rooms/6201/wayto/stringproc-6202.rb"
+  },
+  "timeto": {
+    "6200": 0.2,
+    "6202": 0.2
+  },
+  "image": "wl-wehntoph-1310775397.png",
+  "image_coords": [
+    843,
+    302,
+    877,
+    336
+  ],
+  "tags": [
+    "black hook mushroom",
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "cave moss",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-09",
+    "murdroot",
+    "soft white mushroom",
+    "some cave moss",
+    "white hook mushroom",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    2167070
+  ]
 }

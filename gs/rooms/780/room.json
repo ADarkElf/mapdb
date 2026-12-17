@@ -1,41 +1,38 @@
 {
-  "checksum": "1698bba35a917cbc656bf5aade7c2c5c",
-  "room": {
-    "id": 780,
-    "title": [
-      "[Whistler's Pass, Rocky Ledge]"
-    ],
-    "description": [
-      "A basaltic outcropping juts out of the peak as if reaching across the yawning chasm toward the neighboring summits.  A hawk plummets between the twin peaks, its cry echoing between their sheer walls of stone."
-    ],
-    "paths": [
-      "Obvious paths: north"
-    ],
-    "location": "Whistler's Pass",
-    "climate": "cold, dry",
-    "terrain": "hard, flat",
-    "wayto": {
-      "779": "north",
-      "781": "go opening"
-    },
-    "timeto": {
-      "779": 0.2,
-      "781": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      13016096
-    ],
-    "image": "en-sapphire-1658723758.png",
-    "image_coords": [
-      419,
-      1114,
-      429,
-      1124
-    ]
-  }
+  "id": 780,
+  "title": [
+    "[Whistler's Pass, Rocky Ledge]"
+  ],
+  "description": [
+    "A basaltic outcropping juts out of the peak as if reaching across the yawning chasm toward the neighboring summits.  A hawk plummets between the twin peaks, its cry echoing between their sheer walls of stone."
+  ],
+  "paths": [
+    "Obvious paths: north"
+  ],
+  "location": "Whistler's Pass",
+  "climate": "cold, dry",
+  "terrain": "hard, flat",
+  "wayto": {
+    "779": "north",
+    "781": "go opening"
+  },
+  "timeto": {
+    "779": 0.2,
+    "781": 0.2
+  },
+  "image": "en-sapphire-1658723758.png",
+  "image_coords": [
+    419,
+    1114,
+    429,
+    1124
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    13016096
+  ]
 }

@@ -1,46 +1,43 @@
 {
-  "checksum": "0c035c4b94070ae0d5e45e9302eba479",
-  "room": {
-    "id": 5710,
-    "title": [
-      "[Bank of Vornavis, Solhaven]"
-    ],
-    "description": [
-      "Dark panelled walls rise above you, culminating in a carved coffered ceiling.  The plush burgundy carpets are silent underfoot.  Merchants and townsfolk mill about, speaking in hushed, reverent whispers.  Three teller windows are open, the quiet clink of coins drifting from within."
-    ],
-    "paths": [
-      "Obvious exits: out"
-    ],
-    "location": "the free port of Solhaven",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "1461": "out",
-      "13242": "go booth",
-      "30710": "/rooms/5710/wayto/stringproc-30710.rb"
-    },
-    "timeto": {
-      "1461": 0.2,
-      "13242": 0.2,
-      "30710": "/rooms/5710/timeto/stringproc-30710.rb"
-    },
-    "tags": [
-      "bank",
-      "urchin-access",
-      "urchin guide bank",
-      "meta:forage-sensed",
-      "no forageables",
-      "meta:nomagic"
-    ],
-    "uid": [
-      4740018
-    ],
-    "image": "vo-solhaven-1675635404.png",
-    "image_coords": [
-      1083,
-      660,
-      1085,
-      660
-    ]
-  }
+  "id": 5710,
+  "title": [
+    "[Bank of Vornavis, Solhaven]"
+  ],
+  "description": [
+    "Dark panelled walls rise above you, culminating in a carved coffered ceiling.  The plush burgundy carpets are silent underfoot.  Merchants and townsfolk mill about, speaking in hushed, reverent whispers.  Three teller windows are open, the quiet clink of coins drifting from within."
+  ],
+  "paths": [
+    "Obvious exits: out"
+  ],
+  "location": "the free port of Solhaven",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "1461": "out",
+    "13242": "go booth",
+    "30710": "/rooms/5710/wayto/stringproc-30710.rb"
+  },
+  "timeto": {
+    "1461": 0.2,
+    "13242": 0.2,
+    "30710": "/rooms/5710/timeto/stringproc-30710.rb"
+  },
+  "image": "vo-solhaven-1675635404.png",
+  "image_coords": [
+    1083,
+    660,
+    1085,
+    660
+  ],
+  "tags": [
+    "bank",
+    "meta:forage-sensed",
+    "meta:nomagic",
+    "no forageables",
+    "urchin guide bank",
+    "urchin-access"
+  ],
+  "uid": [
+    4740018
+  ]
 }

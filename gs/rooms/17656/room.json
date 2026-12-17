@@ -1,49 +1,46 @@
 {
-  "checksum": "34b30e7e25938936a64eca0ac4494911",
-  "room": {
-    "id": 17656,
-    "title": [
-      "[Smuggler's Tunnels, Vault]"
-    ],
-    "description": [
-      "The tunnel dead-ends into a vaulted chamber constructed of enormous blocks of granite and thick oak timbers.  Across the stone floor is a light layer of grit tracked in from the tunnel to the northeast, which leads to a large iron-bound door set into the west wall of the vaulted room.  Two torches flank either side of the door, burning brightly, while their smoke stains the ceiling above them a sooty black."
-    ],
-    "paths": [
-      "Obvious exits: northeast"
-    ],
-    "location": "River's Rest",
-    "wayto": {
-      "17655": "northeast",
-      "17657": "go door"
-    },
-    "timeto": {
-      "17655": 0.2,
-      "17657": 0.2
-    },
-    "tags": [
-      "withered black mushroom",
-      "genkew mushroom",
-      "black hook mushroom",
-      "soft white mushroom",
-      "daggerstalk mushroom",
-      "flathead mushroom",
-      "blue trafel mushroom",
-      "cave moss",
-      "murdroot",
-      "bolmara lichen",
-      "meta:forage-sensed",
-      "wingstem root",
-      "meta:forage-sensed:night:2023-01"
-    ],
-    "uid": [
-      5009003
-    ],
-    "image": "rr-rivers_rest-1618766733.png",
-    "image_coords": [
-      520,
-      531,
-      558,
-      569
-    ]
-  }
+  "id": 17656,
+  "title": [
+    "[Smuggler's Tunnels, Vault]"
+  ],
+  "description": [
+    "The tunnel dead-ends into a vaulted chamber constructed of enormous blocks of granite and thick oak timbers.  Across the stone floor is a light layer of grit tracked in from the tunnel to the northeast, which leads to a large iron-bound door set into the west wall of the vaulted room.  Two torches flank either side of the door, burning brightly, while their smoke stains the ceiling above them a sooty black."
+  ],
+  "paths": [
+    "Obvious exits: northeast"
+  ],
+  "location": "River's Rest",
+  "wayto": {
+    "17655": "northeast",
+    "17657": "go door"
+  },
+  "timeto": {
+    "17655": 0.2,
+    "17657": 0.2
+  },
+  "image": "rr-rivers_rest-1618766733.png",
+  "image_coords": [
+    520,
+    531,
+    558,
+    569
+  ],
+  "tags": [
+    "black hook mushroom",
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "cave moss",
+    "daggerstalk mushroom",
+    "flathead mushroom",
+    "genkew mushroom",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-01",
+    "murdroot",
+    "soft white mushroom",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    5009003
+  ]
 }

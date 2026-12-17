@@ -1,37 +1,34 @@
 {
-  "checksum": "17bb67c641dcce9ab7fa42eac14f7170",
-  "room": {
-    "id": 11112,
-    "title": [
-      "[Krol Ship, Purser's Office]"
-    ],
-    "description": [
-      "The Purser's Office, once the orderly financial center of the ship, appears to have been recently ransacked.  The strongboxes and files have been strewn about, and the furniture smashed."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "the Sea Caves",
-    "wayto": {
-      "11111": "go door"
-    },
-    "timeto": {
-      "11111": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      26024
-    ],
-    "image": "rr-rivers_rest-1618766733.png",
-    "image_coords": [
-      3723,
-      1525,
-      3746,
-      1549
-    ]
-  }
+  "id": 11112,
+  "title": [
+    "[Krol Ship, Purser's Office]"
+  ],
+  "description": [
+    "The Purser's Office, once the orderly financial center of the ship, appears to have been recently ransacked.  The strongboxes and files have been strewn about, and the furniture smashed."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "the Sea Caves",
+  "wayto": {
+    "11111": "go door"
+  },
+  "timeto": {
+    "11111": 0.2
+  },
+  "image": "rr-rivers_rest-1618766733.png",
+  "image_coords": [
+    3723,
+    1525,
+    3746,
+    1549
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    26024
+  ]
 }

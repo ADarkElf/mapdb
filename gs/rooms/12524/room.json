@@ -1,41 +1,38 @@
 {
-  "checksum": "498bd11149b6436ceaa9b4c4e21655c5",
-  "room": {
-    "id": 12524,
-    "title": [
-      "[Riverbank, Rocky Shore]"
-    ],
-    "description": [
-      "The river laps up against great grey and black rocks strewn about the shore.  Small birds flit about them and squabble like aging healers.  Someone has left a fishing pole propped up against a folding wooden chair."
-    ],
-    "paths": [
-      "Obvious paths: northeast, south"
-    ],
-    "location": "the town of Kharam-Dzu",
-    "climate": "arid",
-    "terrain": "hard, flat",
-    "wayto": {
-      "12517": "northeast",
-      "12525": "south"
-    },
-    "timeto": {
-      "12517": 0.2,
-      "12525": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2023-01"
-    ],
-    "uid": [
-      703213
-    ],
-    "image": "ti-rr-homes-1264234799.png",
-    "image_coords": [
-      146,
-      481,
-      164,
-      499
-    ]
-  }
+  "id": 12524,
+  "title": [
+    "[Riverbank, Rocky Shore]"
+  ],
+  "description": [
+    "The river laps up against great grey and black rocks strewn about the shore.  Small birds flit about them and squabble like aging healers.  Someone has left a fishing pole propped up against a folding wooden chair."
+  ],
+  "paths": [
+    "Obvious paths: northeast, south"
+  ],
+  "location": "the town of Kharam-Dzu",
+  "climate": "arid",
+  "terrain": "hard, flat",
+  "wayto": {
+    "12517": "northeast",
+    "12525": "south"
+  },
+  "timeto": {
+    "12517": 0.2,
+    "12525": 0.2
+  },
+  "image": "ti-rr-homes-1264234799.png",
+  "image_coords": [
+    146,
+    481,
+    164,
+    499
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    703213
+  ]
 }

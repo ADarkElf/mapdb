@@ -1,50 +1,47 @@
 {
-  "checksum": "6778c5b49d409be60e38fbeceb8c177b",
-  "room": {
-    "id": 12191,
-    "title": [
-      "[The Rift]"
-    ],
-    "description": [
-      "A small, faded festival tent has been set up in a patch of grass here.  The tent covers several long tables with cakes and pastries arranged on them.  Behind and to the sides of the tent, couples dance together, completely oblivious to your presence.  The crowd of revelers moves stiffly, like puppets under the hand of a new master.  Slowly they all turn and look at you, lifeless eyes pleading for release from this grim masquerade, then return to their partners in resignation as the dance continues."
-    ],
-    "paths": [
-      "Obvious exits: east, northwest",
-      "Obvious paths: east, northwest"
-    ],
-    "location": "the Rift",
-    "wayto": {
-      "2635": "/rooms/12191/wayto/stringproc-2635.rb",
-      "12089": "/rooms/12191/wayto/stringproc-12089.rb",
-      "12152": "/rooms/12191/wayto/stringproc-12152.rb",
-      "12190": "east",
-      "12192": "northwest"
-    },
-    "timeto": {
-      "2635": 21.6,
-      "12089": 21.6,
-      "12152": 21.6,
-      "12190": 0.2,
-      "12192": 0.2
-    },
-    "tags": [
-      "twisted black mawflower",
-      "slime-covered grave blossom",
-      "mass of congealed slime",
-      "oozing fleshsore bulb",
-      "withered deathblossom",
-      "rotting bile green fleshbulb",
-      "discolored fleshbinder bud"
-    ],
-    "uid": [
-      4568022
-    ],
-    "image": "imt-rift-1554575848.png",
-    "image_coords": [
-      118,
-      1248,
-      128,
-      1258
-    ]
-  }
+  "id": 12191,
+  "title": [
+    "[The Rift]"
+  ],
+  "description": [
+    "A small, faded festival tent has been set up in a patch of grass here.  The tent covers several long tables with cakes and pastries arranged on them.  Behind and to the sides of the tent, couples dance together, completely oblivious to your presence.  The crowd of revelers moves stiffly, like puppets under the hand of a new master.  Slowly they all turn and look at you, lifeless eyes pleading for release from this grim masquerade, then return to their partners in resignation as the dance continues."
+  ],
+  "paths": [
+    "Obvious exits: east, northwest",
+    "Obvious paths: east, northwest"
+  ],
+  "location": "the Rift",
+  "wayto": {
+    "2635": "/rooms/12191/wayto/stringproc-2635.rb",
+    "12089": "/rooms/12191/wayto/stringproc-12089.rb",
+    "12152": "/rooms/12191/wayto/stringproc-12152.rb",
+    "12190": "east",
+    "12192": "northwest"
+  },
+  "timeto": {
+    "2635": 21.6,
+    "12089": 21.6,
+    "12152": 21.6,
+    "12190": 0.2,
+    "12192": 0.2
+  },
+  "image": "imt-rift-1554575848.png",
+  "image_coords": [
+    118,
+    1248,
+    128,
+    1258
+  ],
+  "tags": [
+    "discolored fleshbinder bud",
+    "mass of congealed slime",
+    "oozing fleshsore bulb",
+    "rotting bile green fleshbulb",
+    "slime-covered grave blossom",
+    "twisted black mawflower",
+    "withered deathblossom"
+  ],
+  "uid": [
+    4568022
+  ]
 }

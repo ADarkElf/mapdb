@@ -1,44 +1,41 @@
 {
-  "checksum": "fe52917ac0a574451533df20c5e60e76",
-  "room": {
-    "id": 11812,
-    "title": [
-      "[Ta'Faendryl Approach]"
-    ],
-    "description": [
-      "The swamp moves across the road to the north, disrupting the stones and eventually sucking them all down into the mire.  Passage is impossible in that direction.  To the southwest the road is still passable, though, as its surface is still above the muddy plain.  A huge mud mound rises just to the northeast and extends eastward as far as the eye can see."
-    ],
-    "paths": [
-      "Obvious paths: southwest"
-    ],
-    "location": "Old Ta'Faendryl",
-    "climate": "humid",
-    "terrain": "barren scrub",
-    "wayto": {
-      "11811": "southwest",
-      "11813": "go flickering portal"
-    },
-    "timeto": {
-      "11811": 0.2,
-      "11813": 0.2
-    },
-    "tags": [
-      "pothinir grass",
-      "wild chokecherry",
-      "wingstem root",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2023-11",
-      "meta:forage-sensed:day:2024-05"
-    ],
-    "uid": [
-      17000009
-    ],
-    "image": "en-old_ta_faendryl-1716923763.png",
-    "image_coords": [
-      597,
-      973,
-      607,
-      983
-    ]
-  }
+  "id": 11812,
+  "title": [
+    "[Ta'Faendryl Approach]"
+  ],
+  "description": [
+    "The swamp moves across the road to the north, disrupting the stones and eventually sucking them all down into the mire.  Passage is impossible in that direction.  To the southwest the road is still passable, though, as its surface is still above the muddy plain.  A huge mud mound rises just to the northeast and extends eastward as far as the eye can see."
+  ],
+  "paths": [
+    "Obvious paths: southwest"
+  ],
+  "location": "Old Ta'Faendryl",
+  "climate": "humid",
+  "terrain": "barren scrub",
+  "wayto": {
+    "11811": "southwest",
+    "11813": "go flickering portal"
+  },
+  "timeto": {
+    "11811": 0.2,
+    "11813": 0.2
+  },
+  "image": "en-old_ta_faendryl-1716923763.png",
+  "image_coords": [
+    597,
+    973,
+    607,
+    983
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2024-05",
+    "meta:forage-sensed:night:2023-11",
+    "pothinir grass",
+    "wild chokecherry",
+    "wingstem root"
+  ],
+  "uid": [
+    17000009
+  ]
 }

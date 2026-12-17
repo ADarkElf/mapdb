@@ -1,43 +1,40 @@
 {
-  "checksum": "4817d927844ab31e8775772e17ea9d94",
-  "room": {
-    "id": 6456,
-    "title": [
-      "[Cavern, Stalagmite Forest]"
-    ],
-    "description": [
-      "Tall columns of limestone surge upward from floor to ceiling, mingling there with splendid formations of multicolored stalactites that drape like a magical canopy over this enchanting forest.  At the very highest point of the expansive ceiling, a large cluster of crystals have formed, and each flicker of light passing through the natural prisms splits into thin beams that dance across the cavern."
-    ],
-    "paths": [
-      "Obvious exits: northeast, southeast, southwest, northwest"
-    ],
-    "location": "the Lysierian Hills",
-    "wayto": {
-      "6451": "southeast",
-      "6452": "northeast",
-      "6454": "northwest",
-      "6455": "southwest"
-    },
-    "timeto": {
-      "6451": 0.2,
-      "6452": 0.2,
-      "6454": 0.2,
-      "6455": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      485011
-    ],
-    "image": "wl-lysierian-1264234799.png",
-    "image_coords": [
-      1305,
-      160,
-      1315,
-      170
-    ]
-  }
+  "id": 6456,
+  "title": [
+    "[Cavern, Stalagmite Forest]"
+  ],
+  "description": [
+    "Tall columns of limestone surge upward from floor to ceiling, mingling there with splendid formations of multicolored stalactites that drape like a magical canopy over this enchanting forest.  At the very highest point of the expansive ceiling, a large cluster of crystals have formed, and each flicker of light passing through the natural prisms splits into thin beams that dance across the cavern."
+  ],
+  "paths": [
+    "Obvious exits: northeast, southeast, southwest, northwest"
+  ],
+  "location": "the Lysierian Hills",
+  "wayto": {
+    "6451": "southeast",
+    "6452": "northeast",
+    "6454": "northwest",
+    "6455": "southwest"
+  },
+  "timeto": {
+    "6451": 0.2,
+    "6452": 0.2,
+    "6454": 0.2,
+    "6455": 0.2
+  },
+  "image": "wl-lysierian-1264234799.png",
+  "image_coords": [
+    1305,
+    160,
+    1315,
+    170
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    485011
+  ]
 }

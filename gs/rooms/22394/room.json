@@ -1,41 +1,38 @@
 {
-  "checksum": "ba8d310fd83d6118a8f1fad64f59c1bd",
-  "room": {
-    "id": 22394,
-    "title": [
-      "[Dwarven Embassy, Hallway]"
-    ],
-    "description": [
-      "Rectangular tiles of blue-flecked white marble comprise the hallway's floor, lined with moss green runners embroidered with tawny whorls.  A blue sapphire-inset door resides in the eastern wall, while a set of tall silver-traced doors occupies the terminus of the corridor.  Within a modest recess nearest to the antechamber, a simple stone door has been partially hidden behind a velvety blue curtain."
-    ],
-    "paths": [
-      "Obvious exits: south"
-    ],
-    "location": "Ta'Illistim Embassies",
-    "wayto": {
-      "22392": "south",
-      "22395": "go silver door",
-      "22396": "go sapphire door",
-      "22418": "go stone door"
-    },
-    "timeto": {
-      "22392": 0.2,
-      "22395": 0.2,
-      "22396": 0.2,
-      "22418": "/rooms/22394/timeto/stringproc-22418.rb"
-    },
-    "tags": [
-      "no forageables"
-    ],
-    "uid": [
-      13125018
-    ],
-    "image": "en-ta_illistim-embassies-1405076623.png",
-    "image_coords": [
-      878,
-      657,
-      942,
-      696
-    ]
-  }
+  "id": 22394,
+  "title": [
+    "[Dwarven Embassy, Hallway]"
+  ],
+  "description": [
+    "Rectangular tiles of blue-flecked white marble comprise the hallway's floor, lined with moss green runners embroidered with tawny whorls.  A blue sapphire-inset door resides in the eastern wall, while a set of tall silver-traced doors occupies the terminus of the corridor.  Within a modest recess nearest to the antechamber, a simple stone door has been partially hidden behind a velvety blue curtain."
+  ],
+  "paths": [
+    "Obvious exits: south"
+  ],
+  "location": "Ta'Illistim Embassies",
+  "wayto": {
+    "22392": "south",
+    "22395": "go silver door",
+    "22396": "go sapphire door",
+    "22418": "go stone door"
+  },
+  "timeto": {
+    "22392": 0.2,
+    "22395": 0.2,
+    "22396": 0.2,
+    "22418": "/rooms/22394/timeto/stringproc-22418.rb"
+  },
+  "image": "en-ta_illistim-embassies-1405076623.png",
+  "image_coords": [
+    878,
+    657,
+    942,
+    696
+  ],
+  "tags": [
+    "no forageables"
+  ],
+  "uid": [
+    13125018
+  ]
 }

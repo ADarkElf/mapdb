@@ -1,50 +1,47 @@
 {
-  "checksum": "d76edc4fed5b4add255c003488a27084",
-  "room": {
-    "id": 9465,
-    "title": [
-      "[Mraent Cavern, Hidden Tunnel]"
-    ],
-    "description": [
-      "An iron trapdoor covers the entrance to this hidden tunnel, which runs from the gneiss into a layer of schist below.  The high mica content of the schist creates an unstable environment as the stone breaks off in silvery flakes at the slightest disturbance."
-    ],
-    "paths": [
-      "Obvious exits: down"
-    ],
-    "location": "the Mraent Caverns",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "9463": "/rooms/9465/wayto/stringproc-9463.rb",
-      "9466": "down"
-    },
-    "timeto": {
-      "9463": 0.2,
-      "9466": 0.2
-    },
-    "tags": [
-      "red trafel mushroom",
-      "soft white mushroom",
-      "withered black mushroom",
-      "black hook mushroom",
-      "blue trafel mushroom",
-      "glowing toadstool",
-      "murdroot",
-      "ironfern root",
-      "bolmara lichen",
-      "meta:forage-sensed",
-      "wingstem root",
-      "meta:forage-sensed:day:2023-02"
-    ],
-    "uid": [
-      13008034
-    ],
-    "image": "en-zul_logoth-1639816187.png",
-    "image_coords": [
-      357,
-      355,
-      367,
-      365
-    ]
-  }
+  "id": 9465,
+  "title": [
+    "[Mraent Cavern, Hidden Tunnel]"
+  ],
+  "description": [
+    "An iron trapdoor covers the entrance to this hidden tunnel, which runs from the gneiss into a layer of schist below.  The high mica content of the schist creates an unstable environment as the stone breaks off in silvery flakes at the slightest disturbance."
+  ],
+  "paths": [
+    "Obvious exits: down"
+  ],
+  "location": "the Mraent Caverns",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "9463": "/rooms/9465/wayto/stringproc-9463.rb",
+    "9466": "down"
+  },
+  "timeto": {
+    "9463": 0.2,
+    "9466": 0.2
+  },
+  "image": "en-zul_logoth-1639816187.png",
+  "image_coords": [
+    357,
+    355,
+    367,
+    365
+  ],
+  "tags": [
+    "black hook mushroom",
+    "blue trafel mushroom",
+    "bolmara lichen",
+    "glowing toadstool",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-02",
+    "murdroot",
+    "red trafel mushroom",
+    "soft white mushroom",
+    "wingstem root",
+    "withered black mushroom"
+  ],
+  "uid": [
+    13008034
+  ]
 }

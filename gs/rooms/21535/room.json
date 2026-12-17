@@ -1,42 +1,39 @@
 {
-  "checksum": "25d5f6a0f2937f4bc617f23a30e8b1dd",
-  "room": {
-    "id": 21535,
-    "title": [
-      "[Under the Rampart]"
-    ],
-    "description": [
-      "Dark and dank enough that the moisture seeps from the stone walls and cobblestone floor, this spot looks eminently defensible.  Portcullises, situated at the outer and inner ends of the walkway, are raised now, but are ready to be lowered at a moment's notice.  Trapdoors open from the ceiling, making the area even less hospitable to unwelcome visitors."
-    ],
-    "paths": [
-      "Obvious paths: none"
-    ],
-    "location": "near Fearling Pass",
-    "climate": "cold, damp",
-    "terrain": "hard, flat",
-    "wayto": {
-      "10125": "go bridge",
-      "21582": "go inner portcullis"
-    },
-    "timeto": {
-      "10125": 0.2,
-      "21582": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11",
-      "meta:society:Order of Voln"
-    ],
-    "uid": [
-      14116003
-    ],
-    "image": "society-voln-1686351593.png",
-    "image_coords": [
-      643,
-      375,
-      656,
-      388
-    ]
-  }
+  "id": 21535,
+  "title": [
+    "[Under the Rampart]"
+  ],
+  "description": [
+    "Dark and dank enough that the moisture seeps from the stone walls and cobblestone floor, this spot looks eminently defensible.  Portcullises, situated at the outer and inner ends of the walkway, are raised now, but are ready to be lowered at a moment's notice.  Trapdoors open from the ceiling, making the area even less hospitable to unwelcome visitors."
+  ],
+  "paths": [
+    "Obvious paths: none"
+  ],
+  "location": "near Fearling Pass",
+  "climate": "cold, damp",
+  "terrain": "hard, flat",
+  "wayto": {
+    "10125": "go bridge",
+    "21582": "go inner portcullis"
+  },
+  "timeto": {
+    "10125": 0.2,
+    "21582": 0.2
+  },
+  "image": "society-voln-1686351593.png",
+  "image_coords": [
+    643,
+    375,
+    656,
+    388
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "meta:society:Order of Voln",
+    "no forageables"
+  ],
+  "uid": [
+    14116003
+  ]
 }

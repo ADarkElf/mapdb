@@ -1,48 +1,45 @@
 {
-  "checksum": "45cd21214488945a504772a4339384c9",
-  "room": {
-    "id": 4307,
-    "title": [
-      "[Mine]"
-    ],
-    "description": [
-      "A wide opening in the western wall is partially blocked by fallen timbers.  Dust trickles from the ceiling as some of the shoring desperately needs repair.  This north-south passage you stand in seems unaffected."
-    ],
-    "paths": [
-      "Obvious exits: north, south, west"
-    ],
-    "location": "the crystal caves",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "4306": "south",
-      "4308": "north",
-      "4322": "west"
-    },
-    "timeto": {
-      "4306": 0.2,
-      "4308": 0.2,
-      "4322": 0.2
-    },
-    "tags": [
-      "wolifrew lichen",
-      "withered black mushroom",
-      "cave moss",
-      "murdroot",
-      "ironfern root",
-      "meta:forage-sensed",
-      "wingstem root",
-      "meta:forage-sensed:day:2025-02"
-    ],
-    "uid": [
-      24020
-    ],
-    "image": "wl-mineroad-1264234799.png",
-    "image_coords": [
-      755,
-      527,
-      765,
-      537
-    ]
-  }
+  "id": 4307,
+  "title": [
+    "[Mine]"
+  ],
+  "description": [
+    "A wide opening in the western wall is partially blocked by fallen timbers.  Dust trickles from the ceiling as some of the shoring desperately needs repair.  This north-south passage you stand in seems unaffected."
+  ],
+  "paths": [
+    "Obvious exits: north, south, west"
+  ],
+  "location": "the crystal caves",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "4306": "south",
+    "4308": "north",
+    "4322": "west"
+  },
+  "timeto": {
+    "4306": 0.2,
+    "4308": 0.2,
+    "4322": 0.2
+  },
+  "image": "wl-mineroad-1264234799.png",
+  "image_coords": [
+    755,
+    527,
+    765,
+    537
+  ],
+  "tags": [
+    "cave moss",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "murdroot",
+    "wingstem root",
+    "withered black mushroom",
+    "wolifrew lichen"
+  ],
+  "uid": [
+    24020
+  ]
 }

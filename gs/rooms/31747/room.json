@@ -1,75 +1,72 @@
 {
-  "checksum": "2cc467cb9e974dd8b8a7a9608ee7cd93",
-  "room": {
-    "id": 31747,
-    "title": [
-      "[Evermore Hotel, Bar]"
-    ],
-    "description": [
-      "On both sides of an archway leading to the foyer, ornate sconces hang between paintings on emerald-papered walls above dark-stained wainscoting.  A line of padded stools covered in cognac-hued leather welcome patrons to a long ebony bar fitted with a brass kickplate in front.  Reflected in a wall-length mirror positioned behind the well-stocked bar, groupings of oversized leather chairs around low tables offer more intimate conversation."
-    ],
-    "paths": [
-      "Obvious exits: northeast"
-    ],
-    "location": "Naidem",
-    "wayto": {
-      "31570": "go archway",
-      "31750": "northeast",
-      "32113": "/rooms/31747/wayto/stringproc-32113.rb",
-      "32129": "/rooms/31747/wayto/stringproc-32129.rb",
-      "32130": "/rooms/31747/wayto/stringproc-32130.rb",
-      "32131": "/rooms/31747/wayto/stringproc-32131.rb",
-      "32132": "/rooms/31747/wayto/stringproc-32132.rb",
-      "32133": "/rooms/31747/wayto/stringproc-32133.rb",
-      "32134": "/rooms/31747/wayto/stringproc-32134.rb",
-      "32135": "/rooms/31747/wayto/stringproc-32135.rb",
-      "32136": "/rooms/31747/wayto/stringproc-32136.rb",
-      "32137": "/rooms/31747/wayto/stringproc-32137.rb",
-      "32138": "/rooms/31747/wayto/stringproc-32138.rb",
-      "32139": "/rooms/31747/wayto/stringproc-32139.rb",
-      "32140": "/rooms/31747/wayto/stringproc-32140.rb",
-      "32141": "/rooms/31747/wayto/stringproc-32141.rb",
-      "32142": "/rooms/31747/wayto/stringproc-32142.rb",
-      "32143": "/rooms/31747/wayto/stringproc-32143.rb",
-      "32144": "/rooms/31747/wayto/stringproc-32144.rb",
-      "32145": "/rooms/31747/wayto/stringproc-32145.rb",
-      "32146": "/rooms/31747/wayto/stringproc-32146.rb",
-      "32147": "/rooms/31747/wayto/stringproc-32147.rb"
-    },
-    "timeto": {
-      "31570": 0.2,
-      "31750": 0.2,
-      "32113": 0.2,
-      "32129": 0.2,
-      "32130": 0.2,
-      "32131": 0.2,
-      "32132": 0.2,
-      "32133": 0.2,
-      "32134": 0.2,
-      "32135": 0.2,
-      "32136": 0.2,
-      "32137": 0.2,
-      "32138": 0.2,
-      "32139": 0.2,
-      "32140": 0.2,
-      "32141": 0.2,
-      "32142": 0.2,
-      "32143": 0.2,
-      "32144": 0.2,
-      "32145": 0.2,
-      "32146": 0.2,
-      "32147": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-10",
-      "table",
-      "tables",
-      "tables1"
-    ],
-    "uid": [
-      8087103
-    ]
-  }
+  "id": 31747,
+  "title": [
+    "[Evermore Hotel, Bar]"
+  ],
+  "description": [
+    "On both sides of an archway leading to the foyer, ornate sconces hang between paintings on emerald-papered walls above dark-stained wainscoting.  A line of padded stools covered in cognac-hued leather welcome patrons to a long ebony bar fitted with a brass kickplate in front.  Reflected in a wall-length mirror positioned behind the well-stocked bar, groupings of oversized leather chairs around low tables offer more intimate conversation."
+  ],
+  "paths": [
+    "Obvious exits: northeast"
+  ],
+  "location": "Naidem",
+  "wayto": {
+    "31570": "go archway",
+    "31750": "northeast",
+    "32113": "/rooms/31747/wayto/stringproc-32113.rb",
+    "32129": "/rooms/31747/wayto/stringproc-32129.rb",
+    "32130": "/rooms/31747/wayto/stringproc-32130.rb",
+    "32131": "/rooms/31747/wayto/stringproc-32131.rb",
+    "32132": "/rooms/31747/wayto/stringproc-32132.rb",
+    "32133": "/rooms/31747/wayto/stringproc-32133.rb",
+    "32134": "/rooms/31747/wayto/stringproc-32134.rb",
+    "32135": "/rooms/31747/wayto/stringproc-32135.rb",
+    "32136": "/rooms/31747/wayto/stringproc-32136.rb",
+    "32137": "/rooms/31747/wayto/stringproc-32137.rb",
+    "32138": "/rooms/31747/wayto/stringproc-32138.rb",
+    "32139": "/rooms/31747/wayto/stringproc-32139.rb",
+    "32140": "/rooms/31747/wayto/stringproc-32140.rb",
+    "32141": "/rooms/31747/wayto/stringproc-32141.rb",
+    "32142": "/rooms/31747/wayto/stringproc-32142.rb",
+    "32143": "/rooms/31747/wayto/stringproc-32143.rb",
+    "32144": "/rooms/31747/wayto/stringproc-32144.rb",
+    "32145": "/rooms/31747/wayto/stringproc-32145.rb",
+    "32146": "/rooms/31747/wayto/stringproc-32146.rb",
+    "32147": "/rooms/31747/wayto/stringproc-32147.rb"
+  },
+  "timeto": {
+    "31570": 0.2,
+    "31750": 0.2,
+    "32113": 0.2,
+    "32129": 0.2,
+    "32130": 0.2,
+    "32131": 0.2,
+    "32132": 0.2,
+    "32133": 0.2,
+    "32134": 0.2,
+    "32135": 0.2,
+    "32136": 0.2,
+    "32137": 0.2,
+    "32138": 0.2,
+    "32139": 0.2,
+    "32140": 0.2,
+    "32141": 0.2,
+    "32142": 0.2,
+    "32143": 0.2,
+    "32144": 0.2,
+    "32145": 0.2,
+    "32146": 0.2,
+    "32147": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-10",
+    "no forageables",
+    "table",
+    "tables",
+    "tables1"
+  ],
+  "uid": [
+    8087103
+  ]
 }

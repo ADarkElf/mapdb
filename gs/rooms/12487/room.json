@@ -1,41 +1,38 @@
 {
-  "checksum": "c5748f2ae0860e9879eba095c10a339e",
-  "room": {
-    "id": 12487,
-    "title": [
-      "[Pebble Court, Agate Way]"
-    ],
-    "description": [
-      "The street bends about an enormous boulder, nearly 20 feet high and a bit more around.  It's impossible to say how it got there, but everyone seems to give it a wide berth."
-    ],
-    "paths": [
-      "Obvious paths: northeast, northwest"
-    ],
-    "location": "the town of Kharam-Dzu",
-    "climate": "arid",
-    "terrain": "hard, flat",
-    "wayto": {
-      "12482": "northwest",
-      "12488": "northeast"
-    },
-    "timeto": {
-      "12482": 0.2,
-      "12488": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2023-01"
-    ],
-    "uid": [
-      703064
-    ],
-    "image": "ti-rr-homes-1264234799.png",
-    "image_coords": [
-      154,
-      1005,
-      172,
-      1023
-    ]
-  }
+  "id": 12487,
+  "title": [
+    "[Pebble Court, Agate Way]"
+  ],
+  "description": [
+    "The street bends about an enormous boulder, nearly 20 feet high and a bit more around.  It's impossible to say how it got there, but everyone seems to give it a wide berth."
+  ],
+  "paths": [
+    "Obvious paths: northeast, northwest"
+  ],
+  "location": "the town of Kharam-Dzu",
+  "climate": "arid",
+  "terrain": "hard, flat",
+  "wayto": {
+    "12482": "northwest",
+    "12488": "northeast"
+  },
+  "timeto": {
+    "12482": 0.2,
+    "12488": 0.2
+  },
+  "image": "ti-rr-homes-1264234799.png",
+  "image_coords": [
+    154,
+    1005,
+    172,
+    1023
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    703064
+  ]
 }

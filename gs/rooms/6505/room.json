@@ -1,43 +1,40 @@
 {
-  "checksum": "95d549ae2f0da42fdd4a2b0ccc842e07",
-  "room": {
-    "id": 6505,
-    "title": [
-      "[Monastery, Misty Chamber]"
-    ],
-    "description": [
-      "A damp mist seems to seep from the very walls of this vast chamber casting the walls in an eerie green pallor.  A large round stone stands upright in the center of the room, rotating like a coin that has been stood on edge and spun.  The opening at the center of the stone is pitch black and odd runes are engraved around the edge.  A low steady hum emanates from the stone, and the sound soothes your tired nerves."
-    ],
-    "paths": [
-      "Obvious exits: out"
-    ],
-    "location": "the Lysierian Hills",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "6504": "out",
-      "6621": "/rooms/6505/wayto/stringproc-6621.rb"
-    },
-    "timeto": {
-      "6504": 0.2,
-      "6621": 0.2
-    },
-    "tags": [
-      "node",
-      "meta:mapname:Wehnimer's Landing - Lysierian Hills",
-      "meta:mapshortname:Lysierian Hills",
-      "meta:mapcategory:Wehnimer's Landing",
-      "no forageables"
-    ],
-    "uid": [
-      95186
-    ],
-    "image": "wl-lysierian-1264234799.png",
-    "image_coords": [
-      168,
-      1101,
-      178,
-      1111
-    ]
-  }
+  "id": 6505,
+  "title": [
+    "[Monastery, Misty Chamber]"
+  ],
+  "description": [
+    "A damp mist seems to seep from the very walls of this vast chamber casting the walls in an eerie green pallor.  A large round stone stands upright in the center of the room, rotating like a coin that has been stood on edge and spun.  The opening at the center of the stone is pitch black and odd runes are engraved around the edge.  A low steady hum emanates from the stone, and the sound soothes your tired nerves."
+  ],
+  "paths": [
+    "Obvious exits: out"
+  ],
+  "location": "the Lysierian Hills",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "6504": "out",
+    "6621": "/rooms/6505/wayto/stringproc-6621.rb"
+  },
+  "timeto": {
+    "6504": 0.2,
+    "6621": 0.2
+  },
+  "image": "wl-lysierian-1264234799.png",
+  "image_coords": [
+    168,
+    1101,
+    178,
+    1111
+  ],
+  "tags": [
+    "meta:mapcategory:Wehnimer's Landing",
+    "meta:mapname:Wehnimer's Landing - Lysierian Hills",
+    "meta:mapshortname:Lysierian Hills",
+    "no forageables",
+    "node"
+  ],
+  "uid": [
+    95186
+  ]
 }

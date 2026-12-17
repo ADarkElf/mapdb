@@ -1,41 +1,38 @@
 {
-  "checksum": "74fcec665e226fa03f2e3b03e3e50520",
-  "room": {
-    "id": 6311,
-    "title": [
-      "[Dirt Mines, Mud Pits]"
-    ],
-    "description": [
-      "It looks like something big has been rolling around in the muck here.  Whatever it was, you really hope you don't come across it.  A few tufts of hair can be seen sticking out of the mud."
-    ],
-    "paths": [
-      "Obvious exits: north, south"
-    ],
-    "location": "the Lower Dragonsclaw",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "6310": "north",
-      "6312": "south"
-    },
-    "timeto": {
-      "6310": 0.2,
-      "6312": 0.2
-    },
-    "tags": [
-      "murdroot",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2025-02"
-    ],
-    "uid": [
-      372037
-    ],
-    "image": "wl-gates-1264234799.png",
-    "image_coords": [
-      37,
-      56,
-      47,
-      66
-    ]
-  }
+  "id": 6311,
+  "title": [
+    "[Dirt Mines, Mud Pits]"
+  ],
+  "description": [
+    "It looks like something big has been rolling around in the muck here.  Whatever it was, you really hope you don't come across it.  A few tufts of hair can be seen sticking out of the mud."
+  ],
+  "paths": [
+    "Obvious exits: north, south"
+  ],
+  "location": "the Lower Dragonsclaw",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "6310": "north",
+    "6312": "south"
+  },
+  "timeto": {
+    "6310": 0.2,
+    "6312": 0.2
+  },
+  "image": "wl-gates-1264234799.png",
+  "image_coords": [
+    37,
+    56,
+    47,
+    66
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-02",
+    "murdroot"
+  ],
+  "uid": [
+    372037
+  ]
 }

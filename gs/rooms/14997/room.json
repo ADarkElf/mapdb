@@ -1,31 +1,28 @@
 {
-  "checksum": "a995205f9425a553e399cc3ac23f5fef",
-  "room": {
-    "id": 14997,
-    "title": [
-      "[Brewery, Vat Room]"
-    ],
-    "description": [
-      "This is the fermentation room of the brewery.  Old oaken vats banded with iron form two rows with narrow aisles along both walls.  Brewers weave between them, climbing up short stepladders to take samples or add ingredients.  Full casks filled of aged ale and beer awaiting transport stand by the mouth of a corridor."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "8910": "go corridor"
-    },
-    "timeto": {
-      "8910": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-11",
-      "meta:nomagic"
-    ],
-    "uid": [
-      5020
-    ]
-  }
+  "id": 14997,
+  "title": [
+    "[Brewery, Vat Room]"
+  ],
+  "description": [
+    "This is the fermentation room of the brewery.  Old oaken vats banded with iron form two rows with narrow aisles along both walls.  Brewers weave between them, climbing up short stepladders to take samples or add ingredients.  Full casks filled of aged ale and beer awaiting transport stand by the mouth of a corridor."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "8910": "go corridor"
+  },
+  "timeto": {
+    "8910": 0.2
+  },
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-11",
+    "meta:nomagic",
+    "no forageables"
+  ],
+  "uid": [
+    5020
+  ]
 }

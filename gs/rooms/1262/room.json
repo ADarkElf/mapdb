@@ -1,71 +1,68 @@
 {
-  "checksum": "caf2caa032ad0374f3937b6afbda12d9",
-  "room": {
-    "id": 1262,
-    "title": [
-      "[Frith's Inn, Parlour]"
-    ],
-    "description": [
-      "This room is a bit quieter than the main saloon.  A fireplace of large river stones dominates the far wall, a fire within it crackling cheerfully.  Sturdy tables fill the room, awaiting paying customers.  Serving wenches bustle about, always ready with a smile and a foam-topped tankard of ale."
-    ],
-    "paths": [
-      "Obvious exits: south"
-    ],
-    "location": "Wehnimer's Landing",
-    "climate": "none",
-    "terrain": "none",
-    "wayto": {
-      "1263": "south",
-      "14965": "/rooms/1262/wayto/stringproc-14965.rb",
-      "22171": "/rooms/1262/wayto/stringproc-22171.rb",
-      "22172": "/rooms/1262/wayto/stringproc-22172.rb",
-      "22173": "/rooms/1262/wayto/stringproc-22173.rb",
-      "22174": "/rooms/1262/wayto/stringproc-22174.rb",
-      "22175": "/rooms/1262/wayto/stringproc-22175.rb",
-      "22176": "/rooms/1262/wayto/stringproc-22176.rb",
-      "22177": "/rooms/1262/wayto/stringproc-22177.rb",
-      "22178": "/rooms/1262/wayto/stringproc-22178.rb",
-      "22179": "/rooms/1262/wayto/stringproc-22179.rb",
-      "22180": "/rooms/1262/wayto/stringproc-22180.rb",
-      "22181": "/rooms/1262/wayto/stringproc-22181.rb",
-      "22182": "/rooms/1262/wayto/stringproc-22182.rb",
-      "22183": "/rooms/1262/wayto/stringproc-22183.rb",
-      "22184": "/rooms/1262/wayto/stringproc-22184.rb",
-      "22185": "/rooms/1262/wayto/stringproc-22185.rb",
-      "22186": "/rooms/1262/wayto/stringproc-22186.rb",
-      "22187": "/rooms/1262/wayto/stringproc-22187.rb",
-      "22188": "/rooms/1262/wayto/stringproc-22188.rb",
-      "22189": "/rooms/1262/wayto/stringproc-22189.rb"
-    },
-    "timeto": {
-      "1263": 0.2,
-      "14965": 0.2,
-      "22171": 0.2,
-      "22172": 0.2,
-      "22173": 0.2,
-      "22174": 0.2,
-      "22175": 0.2,
-      "22176": 0.2,
-      "22177": 0.2,
-      "22178": 0.2,
-      "22179": 0.2,
-      "22180": 0.2,
-      "22181": 0.2,
-      "22182": 0.2,
-      "22183": 0.2,
-      "22184": 0.2,
-      "22185": 0.2,
-      "22186": 0.2,
-      "22187": 0.2,
-      "22188": 0.2,
-      "22189": 0.2
-    },
-    "tags": [
-      "table",
-      "no forageables"
-    ],
-    "uid": [
-      412045
-    ]
-  }
+  "id": 1262,
+  "title": [
+    "[Frith's Inn, Parlour]"
+  ],
+  "description": [
+    "This room is a bit quieter than the main saloon.  A fireplace of large river stones dominates the far wall, a fire within it crackling cheerfully.  Sturdy tables fill the room, awaiting paying customers.  Serving wenches bustle about, always ready with a smile and a foam-topped tankard of ale."
+  ],
+  "paths": [
+    "Obvious exits: south"
+  ],
+  "location": "Wehnimer's Landing",
+  "climate": "none",
+  "terrain": "none",
+  "wayto": {
+    "1263": "south",
+    "14965": "/rooms/1262/wayto/stringproc-14965.rb",
+    "22171": "/rooms/1262/wayto/stringproc-22171.rb",
+    "22172": "/rooms/1262/wayto/stringproc-22172.rb",
+    "22173": "/rooms/1262/wayto/stringproc-22173.rb",
+    "22174": "/rooms/1262/wayto/stringproc-22174.rb",
+    "22175": "/rooms/1262/wayto/stringproc-22175.rb",
+    "22176": "/rooms/1262/wayto/stringproc-22176.rb",
+    "22177": "/rooms/1262/wayto/stringproc-22177.rb",
+    "22178": "/rooms/1262/wayto/stringproc-22178.rb",
+    "22179": "/rooms/1262/wayto/stringproc-22179.rb",
+    "22180": "/rooms/1262/wayto/stringproc-22180.rb",
+    "22181": "/rooms/1262/wayto/stringproc-22181.rb",
+    "22182": "/rooms/1262/wayto/stringproc-22182.rb",
+    "22183": "/rooms/1262/wayto/stringproc-22183.rb",
+    "22184": "/rooms/1262/wayto/stringproc-22184.rb",
+    "22185": "/rooms/1262/wayto/stringproc-22185.rb",
+    "22186": "/rooms/1262/wayto/stringproc-22186.rb",
+    "22187": "/rooms/1262/wayto/stringproc-22187.rb",
+    "22188": "/rooms/1262/wayto/stringproc-22188.rb",
+    "22189": "/rooms/1262/wayto/stringproc-22189.rb"
+  },
+  "timeto": {
+    "1263": 0.2,
+    "14965": 0.2,
+    "22171": 0.2,
+    "22172": 0.2,
+    "22173": 0.2,
+    "22174": 0.2,
+    "22175": 0.2,
+    "22176": 0.2,
+    "22177": 0.2,
+    "22178": 0.2,
+    "22179": 0.2,
+    "22180": 0.2,
+    "22181": 0.2,
+    "22182": 0.2,
+    "22183": 0.2,
+    "22184": 0.2,
+    "22185": 0.2,
+    "22186": 0.2,
+    "22187": 0.2,
+    "22188": 0.2,
+    "22189": 0.2
+  },
+  "tags": [
+    "no forageables",
+    "table"
+  ],
+  "uid": [
+    412045
+  ]
 }

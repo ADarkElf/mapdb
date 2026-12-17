@@ -1,43 +1,40 @@
 {
-  "checksum": "ef4f12ee3cb271338698098973a84895",
-  "room": {
-    "id": 30795,
-    "title": [
-      "[Enemy Ship, Cargo Hold]"
-    ],
-    "description": [
-      "Crates and barrels fill the cargo hold, all the supplies a crew might need for a long journey.  A few treasure chests fastened with heavy locks are partially concealed underneath the stairs leading up onto the deck.  Piles of sailcloth and tangled nets have been left here for mending."
-    ],
-    "paths": [
-      "Obvious exits: up"
-    ],
-    "location": "The Tenebrous Cauldron",
-    "wayto": {
-      "30792": "up"
-    },
-    "timeto": {
-      "30792": 0.2
-    },
-    "tags": [
-      "enemy brigantine",
-      "meta:morphing",
-      "meta:map:multi-uid"
-    ],
-    "uid": [
-      7120003,
-      7120015,
-      7120027,
-      7120039,
-      7120051,
-      7120063,
-      7120075
-    ],
-    "image": "osa-ships-1649101574.jpg",
-    "image_coords": [
-      805,
-      457,
-      818,
-      470
-    ]
-  }
+  "id": 30795,
+  "title": [
+    "[Enemy Ship, Cargo Hold]"
+  ],
+  "description": [
+    "Crates and barrels fill the cargo hold, all the supplies a crew might need for a long journey.  A few treasure chests fastened with heavy locks are partially concealed underneath the stairs leading up onto the deck.  Piles of sailcloth and tangled nets have been left here for mending."
+  ],
+  "paths": [
+    "Obvious exits: up"
+  ],
+  "location": "The Tenebrous Cauldron",
+  "wayto": {
+    "30792": "up"
+  },
+  "timeto": {
+    "30792": 0.2
+  },
+  "image": "osa-ships-1649101574.jpg",
+  "image_coords": [
+    805,
+    457,
+    818,
+    470
+  ],
+  "tags": [
+    "enemy brigantine",
+    "meta:map:multi-uid",
+    "meta:morphing"
+  ],
+  "uid": [
+    7120003,
+    7120015,
+    7120027,
+    7120039,
+    7120051,
+    7120063,
+    7120075
+  ]
 }

@@ -1,43 +1,40 @@
 {
-  "checksum": "3caa69963f43ed9b2ee8844bac392535",
-  "room": {
-    "id": 1351,
-    "title": [
-      "[Zortahg's Spine]"
-    ],
-    "description": [
-      "Arcing over a chasm to the north, a grey stone bridge connects the highroad with a cut stone archway set into the mountain's side."
-    ],
-    "paths": [
-      "Obvious paths: north, east, southwest"
-    ],
-    "location": "the Central Caravansary",
-    "climate": "cold, dry",
-    "terrain": "hard, flat",
-    "wayto": {
-      "1350": "east",
-      "1352": "southwest",
-      "9325": "north"
-    },
-    "timeto": {
-      "1350": 0.2,
-      "1352": 0.2,
-      "9325": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "no forageables",
-      "meta:forage-sensed:day:2023-01"
-    ],
-    "uid": [
-      4748025
-    ],
-    "image": "vo-trail-1264234799.png",
-    "image_coords": [
-      520,
-      740,
-      530,
-      750
-    ]
-  }
+  "id": 1351,
+  "title": [
+    "[Zortahg's Spine]"
+  ],
+  "description": [
+    "Arcing over a chasm to the north, a grey stone bridge connects the highroad with a cut stone archway set into the mountain's side."
+  ],
+  "paths": [
+    "Obvious paths: north, east, southwest"
+  ],
+  "location": "the Central Caravansary",
+  "climate": "cold, dry",
+  "terrain": "hard, flat",
+  "wayto": {
+    "1350": "east",
+    "1352": "southwest",
+    "9325": "north"
+  },
+  "timeto": {
+    "1350": 0.2,
+    "1352": 0.2,
+    "9325": 0.2
+  },
+  "image": "vo-trail-1264234799.png",
+  "image_coords": [
+    520,
+    740,
+    530,
+    750
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    4748025
+  ]
 }

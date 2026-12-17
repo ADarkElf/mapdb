@@ -1,37 +1,34 @@
 {
-  "checksum": "4737be5ad8baaa8bec852334b19ce295",
-  "room": {
-    "id": 2229,
-    "title": [
-      "[Depths of V'Tull, Lower Eye]"
-    ],
-    "description": [
-      "The river of molten lava flows past the narrow ledge of rock like a living thing roiling with suppressed fury.  A rock cliff edges the perilous overhang, and large boulders stand to either side blocking further progress.  Loud pops and hissing from the magma punctuate the tenuous nature of this perch, as if the molten lava is deriding any attempt to find purchase on such a thin projection of safety over the river of death rampaging beneath."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "the Eye of V'Tull",
-    "wayto": {
-      "2216": "/rooms/2229/wayto/stringproc-2216.rb",
-      "2230": "go fissure"
-    },
-    "timeto": {
-      "2216": 2,
-      "2230": 0.2
-    },
-    "tags": [
-      "no forageables"
-    ],
-    "uid": [
-      3051031
-    ],
-    "image": "ti-vtull-1663120653.png",
-    "image_coords": [
-      499,
-      987,
-      509,
-      997
-    ]
-  }
+  "id": 2229,
+  "title": [
+    "[Depths of V'Tull, Lower Eye]"
+  ],
+  "description": [
+    "The river of molten lava flows past the narrow ledge of rock like a living thing roiling with suppressed fury.  A rock cliff edges the perilous overhang, and large boulders stand to either side blocking further progress.  Loud pops and hissing from the magma punctuate the tenuous nature of this perch, as if the molten lava is deriding any attempt to find purchase on such a thin projection of safety over the river of death rampaging beneath."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "the Eye of V'Tull",
+  "wayto": {
+    "2216": "/rooms/2229/wayto/stringproc-2216.rb",
+    "2230": "go fissure"
+  },
+  "timeto": {
+    "2216": 2,
+    "2230": 0.2
+  },
+  "image": "ti-vtull-1663120653.png",
+  "image_coords": [
+    499,
+    987,
+    509,
+    997
+  ],
+  "tags": [
+    "no forageables"
+  ],
+  "uid": [
+    3051031
+  ]
 }

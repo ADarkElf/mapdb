@@ -1,71 +1,68 @@
 {
-  "checksum": "313eb18e63aedbfec434e9b74a830e8a",
-  "room": {
-    "id": 1042,
-    "title": [
-      "[Glo'antern Moor]"
-    ],
-    "description": [
-      "Something has disturbed the grasses at this point in the trail, and although the way is obvious to the west, it is totally indiscernible in the other direction.  The heavy mists do not help matters, limiting vision to twenty yards at best, and the wet grass seems to be especially tall all around.  A dark obsidian boulder perhaps ten feet high sits nearby, its surface scarred and deeply gouged by implements unknown."
-    ],
-    "paths": [
-      "Obvious paths: west"
-    ],
-    "location": "the Locksmehr Trail",
-    "climate": "cold, damp",
-    "terrain": "grassland",
-    "wayto": {
-      "1041": "/rooms/1042/wayto/stringproc-1041.rb",
-      "1043": "west",
-      "1265": "climb boulder"
-    },
-    "timeto": {
-      "1041": 3,
-      "1043": 0.2,
-      "1265": 0.2
-    },
-    "tags": [
-      "fairy primrose",
-      "acantha leaf",
-      "wolifrew lichen",
-      "cuctucae berry",
-      "sassafras leaf",
-      "sweetfern stalk",
-      "angelica root",
-      "valerian root",
-      "pennyroyal stem",
-      "soft white mushroom",
-      "withered black mushroom",
-      "blue trafel mushroom",
-      "wintergreen leaf",
-      "bright red teaberry",
-      "wild strawberry",
-      "stalk of chicory",
-      "sprig of larkspur",
-      "small wild rose",
-      "wild chokecherry",
-      "bright red cranberry",
-      "golden aster",
-      "luckbloom blossom",
-      "murdroot",
-      "wavepetal blossom",
-      "ironfern root",
-      "sunburst blossom",
-      "meta:forage-sensed",
-      "white hook mushroom",
-      "brostheras grass",
-      "rainbow chard",
-      "meta:forage-sensed:night:2023-02"
-    ],
-    "uid": [
-      13001070
-    ],
-    "image": "en-trail-1264234799.png",
-    "image_coords": [
-      1172,
-      477,
-      1182,
-      487
-    ]
-  }
+  "id": 1042,
+  "title": [
+    "[Glo'antern Moor]"
+  ],
+  "description": [
+    "Something has disturbed the grasses at this point in the trail, and although the way is obvious to the west, it is totally indiscernible in the other direction.  The heavy mists do not help matters, limiting vision to twenty yards at best, and the wet grass seems to be especially tall all around.  A dark obsidian boulder perhaps ten feet high sits nearby, its surface scarred and deeply gouged by implements unknown."
+  ],
+  "paths": [
+    "Obvious paths: west"
+  ],
+  "location": "the Locksmehr Trail",
+  "climate": "cold, damp",
+  "terrain": "grassland",
+  "wayto": {
+    "1041": "/rooms/1042/wayto/stringproc-1041.rb",
+    "1043": "west",
+    "1265": "climb boulder"
+  },
+  "timeto": {
+    "1041": 3,
+    "1043": 0.2,
+    "1265": 0.2
+  },
+  "image": "en-trail-1264234799.png",
+  "image_coords": [
+    1172,
+    477,
+    1182,
+    487
+  ],
+  "tags": [
+    "acantha leaf",
+    "angelica root",
+    "blue trafel mushroom",
+    "bright red cranberry",
+    "bright red teaberry",
+    "brostheras grass",
+    "cuctucae berry",
+    "fairy primrose",
+    "golden aster",
+    "ironfern root",
+    "luckbloom blossom",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-02",
+    "murdroot",
+    "pennyroyal stem",
+    "rainbow chard",
+    "sassafras leaf",
+    "small wild rose",
+    "soft white mushroom",
+    "sprig of larkspur",
+    "stalk of chicory",
+    "sunburst blossom",
+    "sweetfern stalk",
+    "valerian root",
+    "wavepetal blossom",
+    "white hook mushroom",
+    "wild chokecherry",
+    "wild strawberry",
+    "wintergreen leaf",
+    "withered black mushroom",
+    "wolifrew lichen"
+  ],
+  "uid": [
+    13001070
+  ]
 }

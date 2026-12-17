@@ -1,42 +1,39 @@
 {
-  "checksum": "d9b64fbdb5e1324155f35d07c6bed5c8",
-  "room": {
-    "id": 7664,
-    "title": [
-      "[Sea Cave, Rocky Cavern]"
-    ],
-    "description": [
-      "Jagged stone teeth protrude from the floor beneath you, as though from the rotting jaw of a decaying giant.  As you make your way through the stalagmites, you notice one rough column of stone that extends over to a high ledge."
-    ],
-    "paths": [
-      "Obvious exits: northeast, west"
-    ],
-    "location": "the Coastal Cliffs",
-    "wayto": {
-      "7659": "northeast",
-      "7665": "west",
-      "7669": "/rooms/7664/wayto/stringproc-7669.rb"
-    },
-    "timeto": {
-      "7659": 0.2,
-      "7665": 0.2,
-      "7669": 0.2
-    },
-    "tags": [
-      "shelfae chieftain",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      84406
-    ],
-    "image": "wl-coastal_cliffs-1264234799.png",
-    "image_coords": [
-      857,
-      412,
-      867,
-      422
-    ]
-  }
+  "id": 7664,
+  "title": [
+    "[Sea Cave, Rocky Cavern]"
+  ],
+  "description": [
+    "Jagged stone teeth protrude from the floor beneath you, as though from the rotting jaw of a decaying giant.  As you make your way through the stalagmites, you notice one rough column of stone that extends over to a high ledge."
+  ],
+  "paths": [
+    "Obvious exits: northeast, west"
+  ],
+  "location": "the Coastal Cliffs",
+  "wayto": {
+    "7659": "northeast",
+    "7665": "west",
+    "7669": "/rooms/7664/wayto/stringproc-7669.rb"
+  },
+  "timeto": {
+    "7659": 0.2,
+    "7665": 0.2,
+    "7669": 0.2
+  },
+  "image": "wl-coastal_cliffs-1264234799.png",
+  "image_coords": [
+    857,
+    412,
+    867,
+    422
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables",
+    "shelfae chieftain"
+  ],
+  "uid": [
+    84406
+  ]
 }

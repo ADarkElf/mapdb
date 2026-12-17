@@ -1,44 +1,41 @@
 {
-  "checksum": "bb2a18810f3068020d590aedfeaaaa19",
-  "room": {
-    "id": 29903,
-    "title": [
-      "[Ojandhaart, Smithy]"
-    ],
-    "description": [
-      "Smoke belches from the rounded chimney of a nearby smithy.  The stones comprising it are huge blackened blocks of ponderous weight.  Crossed axes and a round, notched shield hang over the high open doorway.  The quality of the work is exceptional, but the weapons and targe are too large to be wielded."
-    ],
-    "paths": [
-      "Obvious paths: southeast, northwest"
-    ],
-    "location": "the Hinterwilds",
-    "climate": "snowy, arctic",
-    "terrain": "hard, flat",
-    "wayto": {
-      "29902": "northwest",
-      "29904": "go smithy",
-      "29906": "southeast"
-    },
-    "timeto": {
-      "29902": 0.2,
-      "29904": 0.2,
-      "29906": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2023-01",
-      "meta:forage-sensed:day:2023-01"
-    ],
-    "uid": [
-      7503308
-    ],
-    "image": "imt-Hinterwilds-1651886165.jpg",
-    "image_coords": [
-      1181,
-      1145,
-      1195,
-      1161
-    ]
-  }
+  "id": 29903,
+  "title": [
+    "[Ojandhaart, Smithy]"
+  ],
+  "description": [
+    "Smoke belches from the rounded chimney of a nearby smithy.  The stones comprising it are huge blackened blocks of ponderous weight.  Crossed axes and a round, notched shield hang over the high open doorway.  The quality of the work is exceptional, but the weapons and targe are too large to be wielded."
+  ],
+  "paths": [
+    "Obvious paths: southeast, northwest"
+  ],
+  "location": "the Hinterwilds",
+  "climate": "snowy, arctic",
+  "terrain": "hard, flat",
+  "wayto": {
+    "29902": "northwest",
+    "29904": "go smithy",
+    "29906": "southeast"
+  },
+  "timeto": {
+    "29902": 0.2,
+    "29904": 0.2,
+    "29906": 0.2
+  },
+  "image": "imt-Hinterwilds-1651886165.jpg",
+  "image_coords": [
+    1181,
+    1145,
+    1195,
+    1161
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "meta:forage-sensed:night:2023-01",
+    "no forageables"
+  ],
+  "uid": [
+    7503308
+  ]
 }

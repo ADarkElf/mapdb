@@ -1,41 +1,38 @@
 {
-  "checksum": "bd88a26a0fe569c6340b1435c7d6b08a",
-  "room": {
-    "id": 8694,
-    "title": [
-      "[Temple, Behind Pillars]"
-    ],
-    "description": [
-      "The floor here is littered with dust and a few dry leaves, swept inside by eddies of wind.  Very little in the way of decoration relieves the stark feel of this plain, austere anteroom."
-    ],
-    "paths": [
-      "Obvious exits: out"
-    ],
-    "location": "Wehnimer's Landing",
-    "wayto": {
-      "234": "out"
-    },
-    "timeto": {
-      "234": 0.2
-    },
-    "tags": [
-      "meta:teleport:fwi",
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-11"
-    ],
-    "uid": [
-      2102
-    ],
-    "image": "wl-wehnimers-1264234799.png",
-    "image_coords": [
-      641,
-      820,
-      649,
-      828
-    ],
-    "unique_loot": [
-      "simple wooden plaque"
-    ]
-  }
+  "id": 8694,
+  "title": [
+    "[Temple, Behind Pillars]"
+  ],
+  "description": [
+    "The floor here is littered with dust and a few dry leaves, swept inside by eddies of wind.  Very little in the way of decoration relieves the stark feel of this plain, austere anteroom."
+  ],
+  "paths": [
+    "Obvious exits: out"
+  ],
+  "location": "Wehnimer's Landing",
+  "wayto": {
+    "234": "out"
+  },
+  "timeto": {
+    "234": 0.2
+  },
+  "image": "wl-wehnimers-1264234799.png",
+  "image_coords": [
+    641,
+    820,
+    649,
+    828
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-11",
+    "meta:teleport:fwi",
+    "no forageables"
+  ],
+  "unique_loot": [
+    "simple wooden plaque"
+  ],
+  "uid": [
+    2102
+  ]
 }

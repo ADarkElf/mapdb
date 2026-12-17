@@ -1,38 +1,35 @@
 {
-  "checksum": "360012f1f6de2b969e25b7af15f9fc6d",
-  "room": {
-    "id": 6580,
-    "title": [
-      "[Tower Chamber]"
-    ],
-    "description": [
-      "This circular room was probably once living quarters.  Now however, it's in a shambles, with broken pieces of furnishings cluttering the floor.  The remains of heavy draperies -- now tattered -- hang from the towering windows, like shrouds hanging off of a graveyard mummy.  A cold wind blows through, making the strips flutter hopelessly in the half-light.  A hazardous-looking staircase winds up to the floor above."
-    ],
-    "paths": [
-      "Obvious exits: down"
-    ],
-    "location": "Castle Anwyn",
-    "wayto": {
-      "6579": "down",
-      "6581": "climb staircase"
-    },
-    "timeto": {
-      "6579": 0.2,
-      "6581": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed"
-    ],
-    "uid": [
-      4285039
-    ],
-    "image": "wl-lysierian-1264234799.png",
-    "image_coords": [
-      1016,
-      490,
-      1026,
-      500
-    ]
-  }
+  "id": 6580,
+  "title": [
+    "[Tower Chamber]"
+  ],
+  "description": [
+    "This circular room was probably once living quarters.  Now however, it's in a shambles, with broken pieces of furnishings cluttering the floor.  The remains of heavy draperies -- now tattered -- hang from the towering windows, like shrouds hanging off of a graveyard mummy.  A cold wind blows through, making the strips flutter hopelessly in the half-light.  A hazardous-looking staircase winds up to the floor above."
+  ],
+  "paths": [
+    "Obvious exits: down"
+  ],
+  "location": "Castle Anwyn",
+  "wayto": {
+    "6579": "down",
+    "6581": "climb staircase"
+  },
+  "timeto": {
+    "6579": 0.2,
+    "6581": 0.2
+  },
+  "image": "wl-lysierian-1264234799.png",
+  "image_coords": [
+    1016,
+    490,
+    1026,
+    500
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "no forageables"
+  ],
+  "uid": [
+    4285039
+  ]
 }

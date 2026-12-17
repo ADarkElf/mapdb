@@ -1,89 +1,86 @@
 {
-  "checksum": "006befd04cc70a67725dd0c56f5b21cc",
-  "room": {
-    "id": 11556,
-    "title": [
-      "[Maelstrom Bay, Rocky Beach]"
-    ],
-    "description": [
-      "The narrow inlet is sheltered from the large swells and waves of Maelstrom Bay by a rocky reef.  The beach is comprised of small black and grey stones.  The gentle action of the waves washing up on the beach creates a continuous rattle as the stones abrade each other.  Moonlight glints off the stony beach, making it seem to sparkle.  Tall bluffs and cliffs rise to the east.  A much-battered ship...a carrack of krolvin design...is careened awkwardly on the beach.",
-      "The narrow inlet is sheltered from the large swells and waves of Maelstrom Bay by a rocky reef.  The beach is comprised of small black and grey stones.  The gentle action of the waves washing up on the beach creates a continuous rattle as the stones abrade each other.  The sun glints off the stony beach, making it seem to sparkle.  Tall bluffs and cliffs rise to the east.  A much-battered ship...a carrack of krolvin design...is careened awkwardly on the beach."
-    ],
-    "paths": [
-      "Obvious paths: east"
-    ],
-    "location": "the Shattered Moors",
-    "climate": "temperate",
-    "terrain": "riparian",
-    "wayto": {
-      "11555": "east",
-      "11557": "/rooms/11556/wayto/stringproc-11557.rb"
-    },
-    "timeto": {
-      "11555": 0.2,
-      "11557": 0.6
-    },
-    "tags": [
-      "bright red teaberry",
-      "fiddlehead fern",
-      "handful of currants",
-      "sprig of wild lilac",
-      "yellow clover blossom",
-      "purple clover blossom",
-      "stalk of cattail",
-      "acantha leaf",
-      "calamia fruit",
-      "soft white mushroom",
-      "withered black mushroom",
-      "daggerstalk mushroom",
-      "flathead mushroom",
-      "genkew mushroom",
-      "blue trafel mushroom",
-      "wintergreen leaf",
-      "blueberries",
-      "wild gooseberry",
-      "water chestnut",
-      "wild grapes",
-      "stalk of bluebells",
-      "red clover blossom",
-      "pink clover blossom",
-      "white clover blossom",
-      "stalk of goldenrod",
-      "small wild rose",
-      "Imaera's Lace",
-      "wild chokecherry",
-      "mistweed",
-      "kylan berry",
-      "pepperthorn root",
-      "murdroot",
-      "wavepetal blossom",
-      "ironfern root",
-      "meta:forage-sensed",
-      "sunburst blossom",
-      "talneo root",
-      "small coconut",
-      "banana leaf",
-      "small green quenepas",
-      "vibrant green plantain",
-      "bright yellow plantain",
-      "cone-shaped pineapple",
-      "bright orange",
-      "blood orange",
-      "grapefruit",
-      "coffee cherries",
-      "round yuzu",
-      "meta:forage-sensed:night:2026-01",
-      "meta:forage-sensed:day:2026-01"
-    ],
-    "uid": [
-      420001
-    ],
-    "image": "rr-maelstrom-1619824696.png",
-    "image_coords": [
-      131,
-      829,
-      141,
-      839
-    ]
-  }
+  "id": 11556,
+  "title": [
+    "[Maelstrom Bay, Rocky Beach]"
+  ],
+  "description": [
+    "The narrow inlet is sheltered from the large swells and waves of Maelstrom Bay by a rocky reef.  The beach is comprised of small black and grey stones.  The gentle action of the waves washing up on the beach creates a continuous rattle as the stones abrade each other.  Moonlight glints off the stony beach, making it seem to sparkle.  Tall bluffs and cliffs rise to the east.  A much-battered ship...a carrack of krolvin design...is careened awkwardly on the beach.",
+    "The narrow inlet is sheltered from the large swells and waves of Maelstrom Bay by a rocky reef.  The beach is comprised of small black and grey stones.  The gentle action of the waves washing up on the beach creates a continuous rattle as the stones abrade each other.  The sun glints off the stony beach, making it seem to sparkle.  Tall bluffs and cliffs rise to the east.  A much-battered ship...a carrack of krolvin design...is careened awkwardly on the beach."
+  ],
+  "paths": [
+    "Obvious paths: east"
+  ],
+  "location": "the Shattered Moors",
+  "climate": "temperate",
+  "terrain": "riparian",
+  "wayto": {
+    "11555": "east",
+    "11557": "/rooms/11556/wayto/stringproc-11557.rb"
+  },
+  "timeto": {
+    "11555": 0.2,
+    "11557": 0.6
+  },
+  "image": "rr-maelstrom-1619824696.png",
+  "image_coords": [
+    131,
+    829,
+    141,
+    839
+  ],
+  "tags": [
+    "acantha leaf",
+    "banana leaf",
+    "blood orange",
+    "blue trafel mushroom",
+    "blueberries",
+    "bright orange",
+    "bright red teaberry",
+    "bright yellow plantain",
+    "calamia fruit",
+    "coffee cherries",
+    "cone-shaped pineapple",
+    "daggerstalk mushroom",
+    "fiddlehead fern",
+    "flathead mushroom",
+    "genkew mushroom",
+    "grapefruit",
+    "handful of currants",
+    "Imaera's Lace",
+    "ironfern root",
+    "kylan berry",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2026-01",
+    "meta:forage-sensed:night:2026-01",
+    "mistweed",
+    "murdroot",
+    "pepperthorn root",
+    "pink clover blossom",
+    "purple clover blossom",
+    "red clover blossom",
+    "round yuzu",
+    "small coconut",
+    "small green quenepas",
+    "small wild rose",
+    "soft white mushroom",
+    "sprig of wild lilac",
+    "stalk of bluebells",
+    "stalk of cattail",
+    "stalk of goldenrod",
+    "sunburst blossom",
+    "talneo root",
+    "vibrant green plantain",
+    "water chestnut",
+    "wavepetal blossom",
+    "white clover blossom",
+    "wild chokecherry",
+    "wild gooseberry",
+    "wild grapes",
+    "wintergreen leaf",
+    "withered black mushroom",
+    "yellow clover blossom"
+  ],
+  "uid": [
+    420001
+  ]
 }

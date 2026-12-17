@@ -1,58 +1,55 @@
 {
-  "checksum": "9002ce19a20f7285f9bd8a2d41d75c27",
-  "room": {
-    "id": 11313,
-    "title": [
-      "[Citadel, Outside]"
-    ],
-    "description": [
-      "By night, the dominant hues of the courtyard are the delicate silver of reflected moonlight and the greenish-black of shadowy leaves.  Crumbling walls border the courtyard, demarcating the line between an untended interior and an equally wild exterior.  Broken slate tiles and shattered pots litter the ground around the remains of a fallen balcony.  A single shaft of moonlight pierces a jagged crack in the building's wall, but darkness dominates whatever lies beyond.",
-      "Crumbling walls border the courtyard, demarcating the line between an untended interior and an equally wild exterior.  Broken slate tiles and shattered pots litter the ground around the remains of a fallen balcony.  Part of the building's interior may be glimpsed through a jagged crack in the wall, seeming shadowy and dim by contrast with the brilliant orchids and verdant leaves that fill the overgrown garden."
-    ],
-    "paths": [
-      "Obvious paths: none"
-    ],
-    "location": "the Citadel",
-    "climate": "temperate",
-    "terrain": "cultivated",
-    "wayto": {
-      "11300": "go crack",
-      "11314": "/rooms/11313/wayto/stringproc-11314.rb"
-    },
-    "timeto": {
-      "11300": 0.2,
-      "11314": 0.2
-    },
-    "tags": [
-      "sovyn clove",
-      "meta:forage-sensed",
-      "trollfear mushroom",
-      "spider lily",
-      "fire lily",
-      "meta:forage-sensed:night:2023-02",
-      "viburnum twig",
-      "curly garlic scapes",
-      "horseradish root",
-      "ghost pepper",
-      "hot pepper",
-      "sprig of tarragon",
-      "curly leaf parsley",
-      "flat-leaf parsley",
-      "round red radish",
-      "bright orange",
-      "rabbit's ear rose",
-      "pink wild rose",
-      "no forageables"
-    ],
-    "uid": [
-      377118
-    ],
-    "image": "rr-citadel-1717856937.png",
-    "image_coords": [
-      883,
-      811,
-      893,
-      821
-    ]
-  }
+  "id": 11313,
+  "title": [
+    "[Citadel, Outside]"
+  ],
+  "description": [
+    "By night, the dominant hues of the courtyard are the delicate silver of reflected moonlight and the greenish-black of shadowy leaves.  Crumbling walls border the courtyard, demarcating the line between an untended interior and an equally wild exterior.  Broken slate tiles and shattered pots litter the ground around the remains of a fallen balcony.  A single shaft of moonlight pierces a jagged crack in the building's wall, but darkness dominates whatever lies beyond.",
+    "Crumbling walls border the courtyard, demarcating the line between an untended interior and an equally wild exterior.  Broken slate tiles and shattered pots litter the ground around the remains of a fallen balcony.  Part of the building's interior may be glimpsed through a jagged crack in the wall, seeming shadowy and dim by contrast with the brilliant orchids and verdant leaves that fill the overgrown garden."
+  ],
+  "paths": [
+    "Obvious paths: none"
+  ],
+  "location": "the Citadel",
+  "climate": "temperate",
+  "terrain": "cultivated",
+  "wayto": {
+    "11300": "go crack",
+    "11314": "/rooms/11313/wayto/stringproc-11314.rb"
+  },
+  "timeto": {
+    "11300": 0.2,
+    "11314": 0.2
+  },
+  "image": "rr-citadel-1717856937.png",
+  "image_coords": [
+    883,
+    811,
+    893,
+    821
+  ],
+  "tags": [
+    "bright orange",
+    "curly garlic scapes",
+    "curly leaf parsley",
+    "fire lily",
+    "flat-leaf parsley",
+    "ghost pepper",
+    "horseradish root",
+    "hot pepper",
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2023-02",
+    "no forageables",
+    "pink wild rose",
+    "rabbit's ear rose",
+    "round red radish",
+    "sovyn clove",
+    "spider lily",
+    "sprig of tarragon",
+    "trollfear mushroom",
+    "viburnum twig"
+  ],
+  "uid": [
+    377118
+  ]
 }

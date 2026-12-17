@@ -1,77 +1,74 @@
 {
-  "checksum": "26dd269c3958934112ba3a07447e4e04",
-  "room": {
-    "id": 28256,
-    "title": [
-      "[City Stables, Stalls]"
-    ],
-    "description": [
-      "Soft whinnying, snorting, and the stamping of hooves resounds throughout the stables.  Stablehands are constantly on the move, fetching fresh horses for the traveling merchants, messengers, or guards who board their steeds here.  The stalls are clean and well-tended, and the horses seem content with their lots in life here in the Landing."
-    ],
-    "paths": [
-      "Obvious paths: northeast, northwest, out",
-      "Obvious paths: out"
-    ],
-    "location": "Wehnimer's Landing",
-    "climate": "temperate",
-    "terrain": "plain dirt",
-    "wayto": {
-      "278": "out",
-      "7541": "go hay",
-      "30586": "northwest",
-      "30587": "northeast",
-      "30708": "/rooms/28256/wayto/stringproc-30708.rb"
-    },
-    "timeto": {
-      "278": 0.2,
-      "7541": 0.2,
-      "30586": 0.2,
-      "30587": 0.2,
-      "30708": "/rooms/28256/timeto/stringproc-30708.rb"
-    },
-    "tags": [
-      "urchin guide stable",
-      "urchin-access",
-      "stable",
-      "acantha leaf",
-      "calamia fruit",
-      "sovyn clove",
-      "small flower",
-      "small rose",
-      "small daisy",
-      "angelica root",
-      "withered black mushroom",
-      "stalk of chicory",
-      "sprig of alyssum",
-      "heath aster",
-      "stalk of goldenrod",
-      "yellow primrose",
-      "small wild rose",
-      "wild carrot",
-      "ginger root",
-      "wild chokecherry",
-      "motherwort",
-      "murkweed",
-      "blue whortleberry",
-      "white baneberry",
-      "pepperthorn root",
-      "murdroot",
-      "ironfern root",
-      "wingstem root",
-      "bur-clover root",
-      "pink peppercorn",
-      "black peppercorn",
-      "cardamom",
-      "vanilla bean",
-      "nutmeg",
-      "cumin seeds",
-      "star anise",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-11",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      12001100
-    ]
-  }
+  "id": 28256,
+  "title": [
+    "[City Stables, Stalls]"
+  ],
+  "description": [
+    "Soft whinnying, snorting, and the stamping of hooves resounds throughout the stables.  Stablehands are constantly on the move, fetching fresh horses for the traveling merchants, messengers, or guards who board their steeds here.  The stalls are clean and well-tended, and the horses seem content with their lots in life here in the Landing."
+  ],
+  "paths": [
+    "Obvious paths: northeast, northwest, out",
+    "Obvious paths: out"
+  ],
+  "location": "Wehnimer's Landing",
+  "climate": "temperate",
+  "terrain": "plain dirt",
+  "wayto": {
+    "278": "out",
+    "7541": "go hay",
+    "30586": "northwest",
+    "30587": "northeast",
+    "30708": "/rooms/28256/wayto/stringproc-30708.rb"
+  },
+  "timeto": {
+    "278": 0.2,
+    "7541": 0.2,
+    "30586": 0.2,
+    "30587": 0.2,
+    "30708": "/rooms/28256/timeto/stringproc-30708.rb"
+  },
+  "tags": [
+    "acantha leaf",
+    "angelica root",
+    "black peppercorn",
+    "blue whortleberry",
+    "bur-clover root",
+    "calamia fruit",
+    "cardamom",
+    "cumin seeds",
+    "ginger root",
+    "heath aster",
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-11",
+    "meta:forage-sensed:night:2022-11",
+    "motherwort",
+    "murdroot",
+    "murkweed",
+    "nutmeg",
+    "pepperthorn root",
+    "pink peppercorn",
+    "small daisy",
+    "small flower",
+    "small rose",
+    "small wild rose",
+    "sovyn clove",
+    "sprig of alyssum",
+    "stable",
+    "stalk of chicory",
+    "stalk of goldenrod",
+    "star anise",
+    "urchin guide stable",
+    "urchin-access",
+    "vanilla bean",
+    "white baneberry",
+    "wild carrot",
+    "wild chokecherry",
+    "wingstem root",
+    "withered black mushroom",
+    "yellow primrose"
+  ],
+  "uid": [
+    12001100
+  ]
 }

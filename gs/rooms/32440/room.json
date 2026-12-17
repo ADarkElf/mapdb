@@ -1,44 +1,41 @@
 {
-  "checksum": "e6702d1ef08d5db544664f8fd92df97c",
-  "room": {
-    "id": 32440,
-    "title": [
-      "[Moonsedge, Castle Approach]"
-    ],
-    "description": [
-      "Winding down from the castle's high hilltop, a pale stone bridge stretches, long and serpentine, over a treacherous ravine.  Spread-winged grotesques stand on parapets along the bridge, guarding its length.  The bridge is carved from exquisite white stone aglitter with countless flecks of prismatic mica."
-    ],
-    "paths": [
-      "Obvious paths: southeast, west"
-    ],
-    "location": "Moonsedge",
-    "climate": "cold, dry",
-    "terrain": "hard, flat",
-    "wayto": {
-      "32439": "go stone bridge",
-      "32441": "west",
-      "32442": "southeast"
-    },
-    "timeto": {
-      "32439": 0.2,
-      "32441": 0.2,
-      "32442": 0.2
-    },
-    "tags": [
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2023-01",
-      "stalk of bluebells",
-      "meta:forage-sensed:night:2025-11"
-    ],
-    "uid": [
-      4577104
-    ],
-    "image": "moonsedge.png",
-    "image_coords": [
-      440,
-      708,
-      461,
-      727
-    ]
-  }
+  "id": 32440,
+  "title": [
+    "[Moonsedge, Castle Approach]"
+  ],
+  "description": [
+    "Winding down from the castle's high hilltop, a pale stone bridge stretches, long and serpentine, over a treacherous ravine.  Spread-winged grotesques stand on parapets along the bridge, guarding its length.  The bridge is carved from exquisite white stone aglitter with countless flecks of prismatic mica."
+  ],
+  "paths": [
+    "Obvious paths: southeast, west"
+  ],
+  "location": "Moonsedge",
+  "climate": "cold, dry",
+  "terrain": "hard, flat",
+  "wayto": {
+    "32439": "go stone bridge",
+    "32441": "west",
+    "32442": "southeast"
+  },
+  "timeto": {
+    "32439": 0.2,
+    "32441": 0.2,
+    "32442": 0.2
+  },
+  "image": "moonsedge.png",
+  "image_coords": [
+    440,
+    708,
+    461,
+    727
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-01",
+    "meta:forage-sensed:night:2025-11",
+    "stalk of bluebells"
+  ],
+  "uid": [
+    4577104
+  ]
 }

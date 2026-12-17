@@ -1,58 +1,55 @@
 {
-  "checksum": "bb58772158d8a628140d110177c02d32",
-  "room": {
-    "id": 16193,
-    "title": [
-      "[Beacon Hall, Rock Room]"
-    ],
-    "description": [
-      "This room appears to be unfinished.  Although it is encompassed on all four sides by stone walls, it lacks a ceiling, and sunlight streams in unhindered.  The floor is made up entirely of small rocks and pebbles, which crunch loudly underfoot."
-    ],
-    "paths": [
-      "Obvious paths: none"
-    ],
-    "location": "Maelstrom Bay",
-    "wayto": {
-      "16192": "/rooms/16193/wayto/stringproc-16192.rb",
-      "16194": "go door"
-    },
-    "timeto": {
-      "16192": 0.4,
-      "16194": 0.2
-    },
-    "tags": [
-      "meta:che:Beacon Hall Archive",
-      "acantha leaf",
-      "cactacae spine",
-      "angelica root",
-      "yellow primrose",
-      "sagebrush root",
-      "tiger lily",
-      "murdroot",
-      "wingstem root",
-      "bur-clover root",
-      "small coconut",
-      "pink peppercorn",
-      "black peppercorn",
-      "cardamom",
-      "vanilla bean",
-      "nutmeg",
-      "cumin seeds",
-      "star anise",
-      "banana leaf",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2026-01",
-      "meta:forage-sensed:day:2026-01"
-    ],
-    "uid": [
-      216010
-    ],
-    "image": "rr-beacon_hall-1405076623.png",
-    "image_coords": [
-      509,
-      262,
-      556,
-      307
-    ]
-  }
+  "id": 16193,
+  "title": [
+    "[Beacon Hall, Rock Room]"
+  ],
+  "description": [
+    "This room appears to be unfinished.  Although it is encompassed on all four sides by stone walls, it lacks a ceiling, and sunlight streams in unhindered.  The floor is made up entirely of small rocks and pebbles, which crunch loudly underfoot."
+  ],
+  "paths": [
+    "Obvious paths: none"
+  ],
+  "location": "Maelstrom Bay",
+  "wayto": {
+    "16192": "/rooms/16193/wayto/stringproc-16192.rb",
+    "16194": "go door"
+  },
+  "timeto": {
+    "16192": 0.4,
+    "16194": 0.2
+  },
+  "image": "rr-beacon_hall-1405076623.png",
+  "image_coords": [
+    509,
+    262,
+    556,
+    307
+  ],
+  "tags": [
+    "acantha leaf",
+    "angelica root",
+    "banana leaf",
+    "black peppercorn",
+    "bur-clover root",
+    "cactacae spine",
+    "cardamom",
+    "cumin seeds",
+    "meta:che:Beacon Hall Archive",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2026-01",
+    "meta:forage-sensed:night:2026-01",
+    "murdroot",
+    "nutmeg",
+    "pink peppercorn",
+    "sagebrush root",
+    "small coconut",
+    "star anise",
+    "tiger lily",
+    "vanilla bean",
+    "wingstem root",
+    "yellow primrose"
+  ],
+  "uid": [
+    216010
+  ]
 }

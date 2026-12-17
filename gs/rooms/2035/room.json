@@ -1,41 +1,38 @@
 {
-  "checksum": "538e5de482c2d959baf862d5c8e50310",
-  "room": {
-    "id": 2035,
-    "title": [
-      "[Cave]"
-    ],
-    "description": [
-      "The tunnel drops as it makes a turn, and there, puddles collect into a shallow, slippery pool of water across the passageway's floor.  Steam rises off the surface of the water, mixing with fog crowding the pool's edge.  Complex patterns of lichens cover the southern wall, which glows with eerie phosphorescent light."
-    ],
-    "paths": [
-      "Obvious exits: north, northeast, northwest"
-    ],
-    "location": "Greymist Woods",
-    "wayto": {
-      "2034": "north",
-      "2036": "northwest",
-      "2038": "northeast"
-    },
-    "timeto": {
-      "2034": 0.2,
-      "2036": 0.2,
-      "2038": 0.2
-    },
-    "tags": [
-      "pepperthorn root",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2023-11"
-    ],
-    "uid": [
-      3022034
-    ],
-    "image": "ti-wilds-1643860469.png",
-    "image_coords": [
-      150,
-      552,
-      160,
-      562
-    ]
-  }
+  "id": 2035,
+  "title": [
+    "[Cave]"
+  ],
+  "description": [
+    "The tunnel drops as it makes a turn, and there, puddles collect into a shallow, slippery pool of water across the passageway's floor.  Steam rises off the surface of the water, mixing with fog crowding the pool's edge.  Complex patterns of lichens cover the southern wall, which glows with eerie phosphorescent light."
+  ],
+  "paths": [
+    "Obvious exits: north, northeast, northwest"
+  ],
+  "location": "Greymist Woods",
+  "wayto": {
+    "2034": "north",
+    "2036": "northwest",
+    "2038": "northeast"
+  },
+  "timeto": {
+    "2034": 0.2,
+    "2036": 0.2,
+    "2038": 0.2
+  },
+  "image": "ti-wilds-1643860469.png",
+  "image_coords": [
+    150,
+    552,
+    160,
+    562
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2023-11",
+    "pepperthorn root"
+  ],
+  "uid": [
+    3022034
+  ]
 }

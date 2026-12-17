@@ -1,39 +1,36 @@
 {
-  "checksum": "1d8460c9eb53bc9e289c921f64248d4a",
-  "room": {
-    "id": 4190,
-    "title": [
-      "[Minion Quarters]"
-    ],
-    "description": [
-      "The heat is not quite so intense here.  But the air is still hot with humidity.  The normal dampness of the cavern has been heated up to cause a sauna like effect in the area.  This has also caused a natural layer of fog to seep into the room obscuring your view of the ground."
-    ],
-    "paths": [
-      "Obvious exits: east, west"
-    ],
-    "location": "the Graveyard",
-    "wayto": {
-      "4175": "west",
-      "4189": "east"
-    },
-    "timeto": {
-      "4175": 0.2,
-      "4189": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:day:2022-09"
-    ],
-    "uid": [
-      2138131
-    ],
-    "image": "wl-graveyard-1264234799.png",
-    "image_coords": [
-      802,
-      997,
-      812,
-      1007
-    ]
-  }
+  "id": 4190,
+  "title": [
+    "[Minion Quarters]"
+  ],
+  "description": [
+    "The heat is not quite so intense here.  But the air is still hot with humidity.  The normal dampness of the cavern has been heated up to cause a sauna like effect in the area.  This has also caused a natural layer of fog to seep into the room obscuring your view of the ground."
+  ],
+  "paths": [
+    "Obvious exits: east, west"
+  ],
+  "location": "the Graveyard",
+  "wayto": {
+    "4175": "west",
+    "4189": "east"
+  },
+  "timeto": {
+    "4175": 0.2,
+    "4189": 0.2
+  },
+  "image": "wl-graveyard-1264234799.png",
+  "image_coords": [
+    802,
+    997,
+    812,
+    1007
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2022-09",
+    "no forageables"
+  ],
+  "uid": [
+    2138131
+  ]
 }

@@ -1,44 +1,41 @@
 {
-  "checksum": "82e0dff68e36171351491fe545fc0815",
-  "room": {
-    "id": 709,
-    "title": [
-      "[Ta'Illistim, Glamesine Var]"
-    ],
-    "description": [
-      "The var comes to an end in a pleasant little cul-de-sac, framed on three sides by blue-grey marble buildings.  Several elves are taking advantage of the polished marble benches resting in the shelter of two dwarf maoral trees.  In an open window high above the var, a pale golden light illuminates some blue and silver curtains that flutter in the gentle night breeze.",
-      "The var comes to an end in a pleasant little cul-de-sac, framed on three sides by blue-grey marble buildings.  Several elves are taking advantage of the polished marble benches resting in the shadow of two dwarf maoral trees.  In an open window high above the var, some blue and silver curtains flutter in the gentle breeze.",
-      "The var comes to an end in a little cul-de-sac, framed on three sides by white marble buildings, including the Ta'Illistim Royal Arboretum.  A dwarf maoral tree sits near the Arboretum's doorway, hung with a silver lantern and shading a low bench.",
-      "The var comes to an end in a little cul-de-sac, framed on three sides by white marble buildings, including the Ta'Illistim Royal Arboretum.  A dwarf maoral tree sits near the Arboretum's doorway, shading a low bench."
-    ],
-    "paths": [
-      "Obvious paths: south"
-    ],
-    "location": "Ta'Illistim",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "708": "south",
-      "13350": "go arboretum"
-    },
-    "timeto": {
-      "708": 0.2,
-      "13350": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      13100057
-    ],
-    "image": "en-ta_illistim-new.jpg",
-    "image_coords": [
-      1204,
-      321,
-      1226,
-      344
-    ]
-  }
+  "id": 709,
+  "title": [
+    "[Ta'Illistim, Glamesine Var]"
+  ],
+  "description": [
+    "The var comes to an end in a pleasant little cul-de-sac, framed on three sides by blue-grey marble buildings.  Several elves are taking advantage of the polished marble benches resting in the shelter of two dwarf maoral trees.  In an open window high above the var, a pale golden light illuminates some blue and silver curtains that flutter in the gentle night breeze.",
+    "The var comes to an end in a pleasant little cul-de-sac, framed on three sides by blue-grey marble buildings.  Several elves are taking advantage of the polished marble benches resting in the shadow of two dwarf maoral trees.  In an open window high above the var, some blue and silver curtains flutter in the gentle breeze.",
+    "The var comes to an end in a little cul-de-sac, framed on three sides by white marble buildings, including the Ta'Illistim Royal Arboretum.  A dwarf maoral tree sits near the Arboretum's doorway, hung with a silver lantern and shading a low bench.",
+    "The var comes to an end in a little cul-de-sac, framed on three sides by white marble buildings, including the Ta'Illistim Royal Arboretum.  A dwarf maoral tree sits near the Arboretum's doorway, shading a low bench."
+  ],
+  "paths": [
+    "Obvious paths: south"
+  ],
+  "location": "Ta'Illistim",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "708": "south",
+    "13350": "go arboretum"
+  },
+  "timeto": {
+    "708": 0.2,
+    "13350": 0.2
+  },
+  "image": "en-ta_illistim-new.jpg",
+  "image_coords": [
+    1204,
+    321,
+    1226,
+    344
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    13100057
+  ]
 }

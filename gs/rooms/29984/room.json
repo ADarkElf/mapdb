@@ -1,40 +1,37 @@
 {
-  "checksum": "49c9814077529d6283f7e4c241ed86e6",
-  "room": {
-    "id": 29984,
-    "title": [
-      "[Angargreft, Pits of the Dead]"
-    ],
-    "description": [
-      "Fallen stones from the ceiling form a jagged hill that nearly occludes the passage to the northeast.  The ground underfoot is tacky and dark with a fluid that reeks heavily of copper.  The air is thick with its bitter odor."
-    ],
-    "paths": [
-      "Obvious exits: northeast, southeast"
-    ],
-    "location": "the Hinterwilds",
-    "wayto": {
-      "29983": "southeast",
-      "29985": "northeast"
-    },
-    "timeto": {
-      "29983": 0.2,
-      "29985": 0.2
-    },
-    "tags": [
-      "ironfern root",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2023-01",
-      "meta:forage-sensed:day:2025-03"
-    ],
-    "uid": [
-      7503461
-    ],
-    "image": "imt-Hinterwilds-1651886165.jpg",
-    "image_coords": [
-      442,
-      397,
-      459,
-      412
-    ]
-  }
+  "id": 29984,
+  "title": [
+    "[Angargreft, Pits of the Dead]"
+  ],
+  "description": [
+    "Fallen stones from the ceiling form a jagged hill that nearly occludes the passage to the northeast.  The ground underfoot is tacky and dark with a fluid that reeks heavily of copper.  The air is thick with its bitter odor."
+  ],
+  "paths": [
+    "Obvious exits: northeast, southeast"
+  ],
+  "location": "the Hinterwilds",
+  "wayto": {
+    "29983": "southeast",
+    "29985": "northeast"
+  },
+  "timeto": {
+    "29983": 0.2,
+    "29985": 0.2
+  },
+  "image": "imt-Hinterwilds-1651886165.jpg",
+  "image_coords": [
+    442,
+    397,
+    459,
+    412
+  ],
+  "tags": [
+    "ironfern root",
+    "meta:forage-sensed",
+    "meta:forage-sensed:day:2025-03",
+    "meta:forage-sensed:night:2023-01"
+  ],
+  "uid": [
+    7503461
+  ]
 }

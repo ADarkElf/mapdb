@@ -1,44 +1,41 @@
 {
-  "checksum": "a044feaac0c1cb174f206de5ddd218d6",
-  "room": {
-    "id": 701,
-    "title": [
-      "[Ta'Illistim, Sylvar Wey]"
-    ],
-    "description": [
-      "The nearby belltower dominates the view from the wey, its lapis-tiled spire sparkling in the moonlight.  A merchant's cart, its linen canopy folded down, is packed up for the night.",
-      "The nearby belltower dominates the view from the wey, its lapis-tiled spire sparkling in the day's light.  A merchant nearby sells brightly colored ribbons from her cart, occasionally calling out her wares in a musical voice.",
-      "The neighboring bell tower dominates the view from the wey, its lapis-tiled spire sparkling in the moonlight.  Nearby, a merchant's cart, its linen canopy folded down, is packed up for the night.",
-      "The neighboring bell tower dominates the view from the wey, its lapis-tiled spire sparkling in the day's light.  Nearby, a linen-canopied merchant cart is pulled up along the side of the road."
-    ],
-    "paths": [
-      "Obvious paths: northeast, southwest"
-    ],
-    "location": "Ta'Illistim",
-    "climate": "temperate",
-    "terrain": "hard, flat",
-    "wayto": {
-      "700": "southwest",
-      "702": "northeast"
-    },
-    "timeto": {
-      "700": 0.2,
-      "702": 0.2
-    },
-    "tags": [
-      "no forageables",
-      "meta:forage-sensed",
-      "meta:forage-sensed:night:2022-11"
-    ],
-    "uid": [
-      13100061
-    ],
-    "image": "en-ta_illistim-new.jpg",
-    "image_coords": [
-      1186,
-      262,
-      1208,
-      282
-    ]
-  }
+  "id": 701,
+  "title": [
+    "[Ta'Illistim, Sylvar Wey]"
+  ],
+  "description": [
+    "The nearby belltower dominates the view from the wey, its lapis-tiled spire sparkling in the moonlight.  A merchant's cart, its linen canopy folded down, is packed up for the night.",
+    "The nearby belltower dominates the view from the wey, its lapis-tiled spire sparkling in the day's light.  A merchant nearby sells brightly colored ribbons from her cart, occasionally calling out her wares in a musical voice.",
+    "The neighboring bell tower dominates the view from the wey, its lapis-tiled spire sparkling in the moonlight.  Nearby, a merchant's cart, its linen canopy folded down, is packed up for the night.",
+    "The neighboring bell tower dominates the view from the wey, its lapis-tiled spire sparkling in the day's light.  Nearby, a linen-canopied merchant cart is pulled up along the side of the road."
+  ],
+  "paths": [
+    "Obvious paths: northeast, southwest"
+  ],
+  "location": "Ta'Illistim",
+  "climate": "temperate",
+  "terrain": "hard, flat",
+  "wayto": {
+    "700": "southwest",
+    "702": "northeast"
+  },
+  "timeto": {
+    "700": 0.2,
+    "702": 0.2
+  },
+  "image": "en-ta_illistim-new.jpg",
+  "image_coords": [
+    1186,
+    262,
+    1208,
+    282
+  ],
+  "tags": [
+    "meta:forage-sensed",
+    "meta:forage-sensed:night:2022-11",
+    "no forageables"
+  ],
+  "uid": [
+    13100061
+  ]
 }

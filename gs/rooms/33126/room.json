@@ -1,31 +1,28 @@
 {
-  "checksum": "c48c1695ea5d607fdcd65ef6183762ba",
-  "room": {
-    "id": 33126,
-    "title": [
-      "[Darkened Chamber]"
-    ],
-    "description": [
-      "A single glaesine sconce attached to the wall illuminates the small chamber, casting a fitfully flickering light across the room's few features.  Smooth, dark-veined granite walls rise into the shadowed darkness.  Dangling from a chain at one side of the room is a small mithglin ring.  At the far end of the chamber is a simple curtained opening."
-    ],
-    "paths": [
-      "Obvious exits: none"
-    ],
-    "location": "Ta'Vaalor",
-    "wayto": {
-      "33125": "pull ring",
-      "33127": "go curtained opening"
-    },
-    "timeto": {
-      "33125": 0.2,
-      "33127": 0.2
-    },
-    "tags": [
-      "meta:locker annex:Willow Hall",
-      "meta:che:willow_hall:entrance_locker"
-    ],
-    "uid": [
-      14109213
-    ]
-  }
+  "id": 33126,
+  "title": [
+    "[Darkened Chamber]"
+  ],
+  "description": [
+    "A single glaesine sconce attached to the wall illuminates the small chamber, casting a fitfully flickering light across the room's few features.  Smooth, dark-veined granite walls rise into the shadowed darkness.  Dangling from a chain at one side of the room is a small mithglin ring.  At the far end of the chamber is a simple curtained opening."
+  ],
+  "paths": [
+    "Obvious exits: none"
+  ],
+  "location": "Ta'Vaalor",
+  "wayto": {
+    "33125": "pull ring",
+    "33127": "go curtained opening"
+  },
+  "timeto": {
+    "33125": 0.2,
+    "33127": 0.2
+  },
+  "tags": [
+    "meta:che:willow_hall:entrance_locker",
+    "meta:locker annex:Willow Hall"
+  ],
+  "uid": [
+    14109213
+  ]
 }
