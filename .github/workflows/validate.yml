@@ -21,7 +21,7 @@ env:
   # PR's tree. Keep in step with release-please.yaml.
   # The commit a release tag points to; bump it to take a new release.
   CARTOGRAPHER_REF: 565c729608118bc00fa73f134e0ce9a834ef17f2 # v1.0.1
-  # One directory per game: gs/rooms and dr/rooms.
+  # One directory per game: gs/rooms and gs/images, dr/rooms and dr/images.
   GAMES: gs dr
 
 jobs:
@@ -119,6 +119,20 @@ jobs:
             ruby ../cartographer/exe/cartographer validate --game "$game" -i "$RUNNER_TEMP/mapdb-$game.json"
             # cartographer builds an empty map from a missing tree; never pass one.
             ruby -rjson -e 'abort "#{ARGV[0]} has no rooms; is #{ARGV[1]}/rooms missing?" if JSON.parse(File.read(ARGV[0])).empty?' "$RUNNER_TEMP/mapdb-$game.json" "$game"
+          done
+
+      # Every PR as well: a room edit can name an image that isn't here, and an
+      # image PR can drop one that rooms still use. The script only reads bytes;
+      # it never decodes an image. The base branch's copy of the script is used
+      # when it has one, so a PR can't loosen the check it is held to.
+      - name: Check the map images
+        working-directory: head
+        run: |
+          set -euo pipefail
+          script=../base/.github/scripts/check-images.rb
+          [ -f "$script" ] || script=.github/scripts/check-images.rb
+          for game in $GAMES; do
+            ruby "$script" "$game/images" "$RUNNER_TEMP/mapdb-$game.json"
           done
 
       - name: Save results for the PR comment

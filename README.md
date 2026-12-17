@@ -11,7 +11,8 @@ fixes are ordinary pull requests. Tooling: [cartographer](https://github.com/ela
 gs/rooms/<id>/room.json                     one room, in Lich's own format
 gs/rooms/<id>/wayto/stringproc-<to>.rb      the Ruby for a StringProc wayto
 gs/rooms/<id>/timeto/stringproc-<to>.rb     the Ruby for a StringProc timeto
-dr/rooms/...                                the same layout for DragonRealms
+gs/images/<name>                            a map image, named by rooms' "image" field
+dr/rooms/..., dr/images/...                 the same layout for DragonRealms
 ```
 
 `room.json` is exactly what Lich's `Room#to_json` writes, plus a final newline: keys in Lich's order,
@@ -53,6 +54,7 @@ Each [release](https://github.com/elanthia-online/mapdb/releases) has:
 |---|---|
 | `mapdb-gs.json`, `mapdb-dr.json` | Lich. The whole map in Lich's native format, StringProcs inline; Lich loads it as `data/<game>/map-<epoch>.json`. |
 | `mapdb-gs-userland.json` + `stringprocs-gs.tar.gz`, `mapdb-dr-userland.json` + `stringprocs-dr.tar.gz` | Clients that resolve StringProcs themselves (VellumFE). StringProcs are `;e Cartographer.evaluate_script('wayto/room-<from>-to-<to>.rb')` references to files in the tarball. Lich can't load this format. |
+| `images-gs.tar.gz`, `images-dr.tar.gz` | The map images. A room's `image` field is a file name in this archive. The files are at the top of the archive, so unpack it into Lich's `maps/` directory (`MAP_DIR`), where `;map` looks for them. |
 
 The newest release's assets are always at a fixed address:
 
@@ -72,7 +74,8 @@ and `stringprocs-gs.tar.gz`.
 
 ## Changing the map
 
-1. Fork, branch, and edit files under `gs/rooms/` or `dr/rooms/`.
+1. Fork, branch, and edit files under `gs/rooms/` or `dr/rooms/`. Map images go in `gs/images/`
+   or `dr/images/`; see [Map images](#map-images).
 2. Keep the files canonical. Check with the cartographer release CI uses (the tag below matches
    `CARTOGRAPHER_REF` in `.github/workflows/validate.yml`):
 
@@ -100,6 +103,30 @@ count; older problems in a room you edit don't block you.
 
 StringProcs are Ruby that runs on every player's machine, so changes to them need a maintainer's
 review.
+
+### Map images
+
+A room points at its map with two fields: `image` is a file name in `<game>/images/`, and
+`image_coords` is the room's box on that picture. Room 228 in GemStone, for example:
+
+```json
+"image": "wl-wehnimers-1264234799.png",
+"image_coords": [277, 615, 313, 651],
+```
+
+To add or replace a map, put the picture in `<game>/images/` and set `image` on its rooms in the
+same pull request. Give a replacement a new name (the old maps end in the time they were made)
+instead of overwriting the file: players keep the images they already have, and a new name is
+how their copy gets replaced.
+
+Every pull request checks both image directories:
+
+| | |
+|---|---|
+| Fails | A file that is not a PNG, GIF or JPEG, by name or by content. A file over 5 MB. Two names that differ only by case. A room whose `image` has no file. |
+| Warns | An image no room uses. An image of one type under another type's extension. |
+
+The check reads the first bytes of each file and never decodes a picture.
 
 ## Releases
 

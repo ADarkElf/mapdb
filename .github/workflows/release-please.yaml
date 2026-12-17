@@ -64,6 +64,7 @@ jobs:
   #   mapdb-<game>.json             Lich's native format (StringProcs inline); what Lich loads
   #   mapdb-<game>-userland.json    "userland" format with Cartographer.evaluate_script references,
   #   stringprocs-<game>.tar.gz     plus their code, for clients that resolve them (VellumFE)
+  #   images-<game>.tar.gz          the map images the rooms' "image" fields name, no directory inside
   build-and-upload:
     if: needs.release-please.outputs.release_created == 'true'
     needs: release-please
@@ -109,6 +110,16 @@ jobs:
             cp "userland-$game/mapdb.json" "mapdb-$game-userland.json"
             tar -czf "stringprocs-$game.tar.gz" -C "userland-$game" stringprocs
           done
+      # The files sit at the top of the archive, so it unpacks straight into
+      # Lich's maps directory. Sorted and ownerless, so the same images always
+      # give the same listing.
+      - name: Bundle the map images
+        run: |
+          set -euo pipefail
+          for game in $GAMES; do
+            ruby .github/scripts/check-images.rb "$game/images" "mapdb-$game.json"
+            (cd "$game/images" && tar -czf "../../images-$game.tar.gz" --sort=name --owner=0 --group=0 --numeric-owner -- *)
+          done
 
       # gh finds the draft by its tag (the release isn't published yet).
       - name: Upload release assets
@@ -119,7 +130,8 @@ jobs:
           gh release upload "$TAG" --clobber \
             mapdb-gs.json mapdb-dr.json \
             mapdb-gs-userland.json stringprocs-gs.tar.gz \
-            mapdb-dr-userland.json stringprocs-dr.tar.gz
+            mapdb-dr-userland.json stringprocs-dr.tar.gz \
+            images-gs.tar.gz images-dr.tar.gz
       - name: Publish the release and mark it latest
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

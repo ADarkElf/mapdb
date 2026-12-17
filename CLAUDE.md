@@ -18,6 +18,8 @@ and its README is the reference for the format.
   `check` must say all rooms are canonical.
 - **Never reformat StringProc code** (`<game>/rooms/*/wayto|timeto/*.rb`). It runs on players' machines;
   change it only on purpose, and expect maintainer review.
+- Map images in `<game>/images/` are binary (`.gitattributes`). Never rename one without updating
+  every room whose `image` names it.
 - The repo has ~37,000 GS rooms and ~19,000 DR rooms. Search with `rg` and narrow by room id; don't load everything.
 
 ## Commands
@@ -39,6 +41,8 @@ git diff --name-only -z main -- gs/rooms | $C validate-files --base <main checko
 - `validation-comment.yml` (workflow_run, trusted): posts them, treating them as untrusted text.
   Its logic is in `.github/scripts/validation-comment.cjs`.
 - `release-please.yaml`: release PRs, and the release assets.
+- `.github/scripts/check-images.rb`: run by both of the above on `<game>/images` against the built
+  map. Every room's `image` must be a file there; files must be PNG, GIF or JPEG under 5 MB.
 
 `CARTOGRAPHER_REF` is pinned in both `validate.yml` and `release-please.yaml`, and README.md's
 `git clone --branch` names the same release; change all three together.
