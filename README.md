@@ -54,7 +54,6 @@ Each [release](https://github.com/elanthia-online/mapdb/releases) has:
 |---|---|
 | `mapdb-gs.json`, `mapdb-dr.json` | Lich. The whole map in Lich's native format, StringProcs inline; Lich loads it as `data/<game>/map-<epoch>.json`. |
 | `mapdb-gs-userland.json` + `stringprocs-gs.tar.gz`, `mapdb-dr-userland.json` + `stringprocs-dr.tar.gz` | Clients that resolve StringProcs themselves (VellumFE). StringProcs are `;e Cartographer.evaluate_script('wayto/room-<from>-to-<to>.rb')` references to files in the tarball. Lich can't load this format. |
-| `images-gs.tar.gz`, `images-dr.tar.gz` | The map images. A room's `image` field is a file name in this archive. The files are at the top of the archive, so unpack it into Lich's `maps/` directory (`MAP_DIR`), where `;map` looks for them. |
 
 The newest release's assets are always at a fixed address:
 
@@ -67,6 +66,17 @@ half-uploaded release. Both games share one version, so a release can change one
 leave the other's byte for byte the same. To download only when a map changed, compare the asset's
 `digest` (`sha256:…`) from `GET https://api.github.com/repos/elanthia-online/mapdb/releases/latest`
 with the one you saved, rather than comparing version numbers.
+
+Map images are not release assets. Fetch the ones you don't have yet one at a time, at the tag of
+the release your map came from, so the pictures match the map:
+
+```
+https://raw.githubusercontent.com/elanthia-online/mapdb/<tag>/<game>/images/<image>
+```
+
+`<game>` is `gs` or `dr`, and `<image>` is a room's `image` field, URL-encoded (some names have
+spaces and commas). Lich looks for the files in `maps/` (`MAP_DIR`), one directory for both games.
+A name always means the same picture, so a file you already have never needs downloading again.
 
 Releases before the DragonRealms map was added (v0.3.0 and earlier) had only `mapdb.json` and
 `stringprocs.tar.gz`, the GS userland pair. Those names are gone; use `mapdb-gs-userland.json`
@@ -116,17 +126,18 @@ A room points at its map with two fields: `image` is a file name in `<game>/imag
 
 To add or replace a map, put the picture in `<game>/images/` and set `image` on its rooms in the
 same pull request. Give a replacement a new name (the old maps end in the time they were made)
-instead of overwriting the file: players keep the images they already have, and a new name is
-how their copy gets replaced.
+instead of overwriting the file: clients only download names they don't have, so a new name is how
+players get the new picture. Don't reuse a deleted image's name either; the check can't see those.
+A name can't be used by both games, because Lich keeps both games' images in one directory.
 
 Every pull request checks both image directories:
 
 | | |
 |---|---|
-| Fails | A file that is not a PNG, GIF or JPEG, by name or by content. A file over 5 MB. Two names that differ only by case. A room whose `image` has no file. |
+| Fails | A file that is not a PNG, GIF or JPEG, by name or by content. A file over 5 MB. Two names that differ only by case. A picture under a name that already had a different one. A name the other game uses. A room whose `image` has no file. |
 | Warns | An image no room uses. An image of one type under another type's extension. |
 
-The check reads the first bytes of each file and never decodes a picture.
+The check compares bytes and never decodes a picture.
 
 ## Releases
 

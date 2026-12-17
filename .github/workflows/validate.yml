@@ -124,16 +124,25 @@ jobs:
       # Every PR as well: a room edit can name an image that isn't here, and an
       # image PR can drop one that rooms still use. The script only reads bytes;
       # it never decodes an image. The base branch's copy of the script is used
-      # when it has one, so a PR can't loosen the check it is held to.
+      # when it has one, so a PR that edits check-images.rb is still checked by
+      # the base copy (changes to this workflow need a maintainer's review).
       - name: Check the map images
         working-directory: head
         run: |
           set -euo pipefail
           script=../base/.github/scripts/check-images.rb
           [ -f "$script" ] || script=.github/scripts/check-images.rb
+          status=0
           for game in $GAMES; do
-            ruby "$script" "$game/images" "$RUNNER_TEMP/mapdb-$game.json"
+            args=()
+            # No base directory yet when a PR imports a game's first images.
+            if [ -d "../base/$game/images" ]; then args+=(--base "../base/$game/images"); fi
+            for other in $GAMES; do
+              if [ "$other" != "$game" ]; then args+=(--other "$other/images"); fi
+            done
+            ruby "$script" "$game/images" "$RUNNER_TEMP/mapdb-$game.json" "${args[@]}" || status=1
           done
+          exit "$status"
 
       - name: Save results for the PR comment
         if: always()
