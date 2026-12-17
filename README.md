@@ -53,7 +53,22 @@ Each [release](https://github.com/elanthia-online/mapdb/releases) has:
 |---|---|
 | `mapdb-gs.json`, `mapdb-dr.json` | Lich. The whole map in Lich's native format, StringProcs inline; Lich loads it as `data/<game>/map-<epoch>.json`. |
 | `mapdb-gs-userland.json` + `stringprocs-gs.tar.gz`, `mapdb-dr-userland.json` + `stringprocs-dr.tar.gz` | Clients that resolve StringProcs themselves (VellumFE). StringProcs are `;e Cartographer.evaluate_script('wayto/room-<from>-to-<to>.rb')` references to files in the tarball. Lich can't load this format. |
-| `mapdb.json` + `stringprocs.tar.gz` | The GS userland pair under the names earlier releases used. |
+
+The newest release's assets are always at a fixed address:
+
+```
+https://github.com/elanthia-online/mapdb/releases/latest/download/<asset>
+```
+
+A release is published only after all its assets are attached, so these URLs never point at a
+half-uploaded release. Both games share one version, so a release can change one game's map and
+leave the other's byte for byte the same. To download only when a map changed, compare the asset's
+`digest` (`sha256:…`) from `GET https://api.github.com/repos/elanthia-online/mapdb/releases/latest`
+with the one you saved, rather than comparing version numbers.
+
+Releases before the DragonRealms map was added (v0.3.0 and earlier) had only `mapdb.json` and
+`stringprocs.tar.gz`, the GS userland pair. Those names are gone; use `mapdb-gs-userland.json`
+and `stringprocs-gs.tar.gz`.
 
 ## Changing the map
 
@@ -62,7 +77,7 @@ Each [release](https://github.com/elanthia-online/mapdb/releases) has:
    `CARTOGRAPHER_REF` in `.github/workflows/validate.yml`):
 
    ```sh
-   git clone --branch v1.0.0 --depth 1 https://github.com/elanthia-online/cartographer ../cartographer
+   git clone --branch v1.0.1 --depth 1 https://github.com/elanthia-online/cartographer ../cartographer
    ruby ../cartographer/exe/cartographer check gs
    ruby ../cartographer/exe/cartographer check --dr dr
    ```

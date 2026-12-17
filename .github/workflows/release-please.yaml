@@ -1,6 +1,11 @@
 # Release Please keeps a release PR open on main with the next version and its
-# CHANGELOG entry; merging it tags vX.Y.Z, and build-and-upload attaches the
-# built maps.
+# CHANGELOG entry; merging it tags vX.Y.Z and creates the release as a draft
+# (config/release-please.json: draft, force-tag-creation). build-and-upload
+# attaches the built maps and only then publishes the release and marks it
+# latest. A client fetching releases/latest/download/<asset> therefore never
+# sees a release whose assets aren't there yet: until the new one is
+# published, "latest" is still the previous release. If a build fails, the
+# draft stays unpublished; re-running the job finishes it.
 #
 # The token comes from the org's GitHub App, as in lich-5 and ProfanityFE.
 # It needs the App installed on this repo and its private key in the
@@ -20,7 +25,7 @@ name: release-please
 env:
   # Keep in step with validate.yml.
   # The commit a release tag points to; bump it to take a new release.
-  CARTOGRAPHER_REF: ae3d3bf6b86b14e6dbbf2a59a1d9f08fa283b1f3 # v1.0.0
+  CARTOGRAPHER_REF: 565c729608118bc00fa73f134e0ce9a834ef17f2 # v1.0.1
   # One directory per game: gs/rooms and dr/rooms.
   GAMES: gs dr
 
@@ -59,7 +64,6 @@ jobs:
   #   mapdb-<game>.json             Lich's native format (StringProcs inline); what Lich loads
   #   mapdb-<game>-userland.json    "userland" format with Cartographer.evaluate_script references,
   #   stringprocs-<game>.tar.gz     plus their code, for clients that resolve them (VellumFE)
-  #   mapdb.json, stringprocs.tar.gz  the GS userland pair under the names earlier releases used
   build-and-upload:
     if: needs.release-please.outputs.release_created == 'true'
     needs: release-please
@@ -105,10 +109,8 @@ jobs:
             cp "userland-$game/mapdb.json" "mapdb-$game-userland.json"
             tar -czf "stringprocs-$game.tar.gz" -C "userland-$game" stringprocs
           done
-          # The names the GS pair had before DR was added.
-          cp mapdb-gs-userland.json mapdb.json
-          cp stringprocs-gs.tar.gz stringprocs.tar.gz
 
+      # gh finds the draft by its tag (the release isn't published yet).
       - name: Upload release assets
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -117,5 +119,9 @@ jobs:
           gh release upload "$TAG" --clobber \
             mapdb-gs.json mapdb-dr.json \
             mapdb-gs-userland.json stringprocs-gs.tar.gz \
-            mapdb-dr-userland.json stringprocs-dr.tar.gz \
-            mapdb.json stringprocs.tar.gz
+            mapdb-dr-userland.json stringprocs-dr.tar.gz
+      - name: Publish the release and mark it latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ needs.release-please.outputs.tag_name }}
+        run: gh release edit "$TAG" --draft=false --latest
