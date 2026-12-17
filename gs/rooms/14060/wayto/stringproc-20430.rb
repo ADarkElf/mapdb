@@ -1,4 +1,5 @@
-fput "open door"
+
+	fput "open door"
 	while line = get
 		if line =~ /That is already open\./
 			break
@@ -16,3 +17,4 @@ fput "open door"
 		end
 	end
 	fput "go door"
+

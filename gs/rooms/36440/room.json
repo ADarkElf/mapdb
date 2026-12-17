@@ -1,0 +1,31 @@
+{
+  "id": 36440,
+  "title": [
+    "[Dungeon, Stream Shore]"
+  ],
+  "description": [
+    "Though this room is manmade, a channel of water runs straight through the center, entering from a tunnel to the south and emptying into another to the north.  The stream does not appear deep, but it is swift.  On the other side, the corridor continues eastward.  You also see a large iron lever positioned in a slot on the wall."
+  ],
+  "paths": [
+    "Obvious exits: east"
+  ],
+  "location": "the Upper Trollfang",
+  "wayto": {
+    "36419": "/rooms/36440/wayto/stringproc-36419.rb",
+    "36441": "east"
+  },
+  "timeto": {
+    "36419": 0.2,
+    "36441": 0.2
+  },
+  "image": "quest-black_swan_castle.png",
+  "image_coords": [
+    2000,
+    680,
+    2040,
+    720
+  ],
+  "uid": [
+    58051
+  ]
+}

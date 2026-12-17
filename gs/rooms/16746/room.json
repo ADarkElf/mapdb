@@ -4,16 +4,18 @@
     "[Aradhul Road, Rocky Trail]"
   ],
   "description": [
+    "The high, rocky walls of the ravine loom above the trail.  Numerous bits of rock and rubble have fallen onto the trail, creating a dangerous situation for anyone moving too quickly.  To the north, a passage cuts clean through a massive boulder, now split into two fractions of its original size.",
     "The high, rocky walls of the ravine loom above the trail.  Numerous bits of rock and rubble have fallen onto the trail, creating a dangerous situation for anyone moving too quickly.  A gigantic rock has dislodged itself from high above and blocks the entire trail to the north."
   ],
   "paths": [
+    "Obvious paths: north, southwest",
     "Obvious paths: southwest"
   ],
   "location": "Aradhul Road",
   "climate": "temperate",
   "terrain": "mountainous",
   "wayto": {
-    "16745": "/rooms/16746/wayto/stringproc-16745.rb",
+    "16745": "north",
     "16747": "southwest"
   },
   "timeto": {
@@ -31,24 +33,31 @@
     "agave heart",
     "angelica root",
     "bolmara lichen",
+    "cherry peppers",
     "crimson dragonstalk",
+    "fresh catnip",
     "hop flowers",
     "ironfern root",
     "juicy plum",
     "leek",
     "meta:forage-sensed",
+    "meta:forage-sensed:day:2026-08",
     "meta:forage-sensed:night:2024-05",
     "mountain dryad",
+    "peppermint leaves",
     "pepperthorn root",
     "red thanot berry",
     "shallot",
     "small apple",
+    "small watermelon",
     "sprig of columbine",
     "sprig of holly",
     "sprig of ivy",
     "sprig of larkspur",
+    "spring onion",
     "stalk of bluebells",
     "stalk of monkeyflower",
+    "sunburst blossom",
     "thanot thorn",
     "viburnum twig",
     "wild pink geranium",

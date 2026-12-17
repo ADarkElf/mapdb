@@ -1,125 +1,141 @@
-force_go2 = proc { |room_num| go2_count = Script.running.find_all { |s| s.name == 'go2' }.length
-force_start_script 'go2', [ room_num.to_s ]
-wait_while { Script.running.find_all { |s| s.name == 'go2' }.length > go2_count } }
-script = Script.self
-rrcitizen = nil
-if Char.citizenship == "River's Rest"
-	rrcitizen = true
-end
-amulet = nil
-driftwood = nil
-close_containers = []
-if UserVars.lootsack.nil? or UserVars.lootsack.empty?
-	lootsack = GameObj.inv.find { |obj| obj.noun =~ /cloak|longcoat|backpack|pack/ }
-else
-	lootsack = GameObj.inv.find { |obj| obj.name =~ /#{Regexp.escape(UserVars.lootsack.strip)}/i } || GameObj.inv.find { |obj| obj.name =~ /#{Regexp.escape(UserVars.lootsack).sub(' ', ' .*')}/i }
-end
-find_all_containers_var = nil
-find_all_containers = proc {
-	if find_all_containers_var.nil?
-		hp = proc { |ss| if ss =~ /^You are wearing/; DownstreamHook.remove('find_all_container_ids'); nil; else; ss; end }
-		DownstreamHook.add('find_all_container_ids', hp)
-		restore_silent = script.silent
-		restore_want_downstream = script.want_downstream
-		restore_want_downstream_xml = script.want_downstream_xml
-		script.silent = true
-		script.want_downstream = false
-		script.want_downstream_xml = true
-		clear
-		put 'inventory containers'
-		script.silent = restore_silent
-		timeout = Time.now + 30
-		container_ids = []
-		while (Time.now < timeout) and (line = get)
-			if line =~ /^You are wearing/
-				container_ids = line.scan(/<a exist="([^"]+)"/).flatten
-				break
-			end
-		end
-		script.want_downstream = restore_want_downstream
-		script.want_downstream_xml = restore_want_downstream_xml
-		clear
-		find_all_containers_var = container_ids.collect { |id| GameObj[id] }
-	end
-	find_all_containers_var
+container_action_timeout = 3
+open_success_regex = /^You open|^Oh no|(?:is )?already open|^There doesn't seem to be any way to do that|^What were you referring to|^I could not find what you were referring to/
+look_in_success_regex = /^In the|^Peering|^You (?:look|absentmindedly)|^There is nothing|^That is closed|^What were you referring to|^I could not find what you were referring to|is stuffed with a variety of/
+drag_success_regex = /^You (?:carefully )?(?:remove|grab|reach|slip|tuck)|^Get what/
+
+run_go2_and_wait = proc { |waypoint|
+  go2_count = Script.running.find_all { |s| s.name == 'go2' }.length
+  force_start_script('go2', [waypoint.to_s])
+  wait_while { Script.running.find_all { |s| s.name == 'go2' }.length > go2_count }
 }
+
+script = Script.self
+river_rest_citizen = (Char.citizenship == "River's Rest")
+
+crystal_amulet = nil
+sunwashed_driftwood = nil
+containers_opened_by_script = []
+
+if UserVars.lootsack.nil? or UserVars.lootsack.empty?
+  loot_container = GameObj.inv.find { |obj| obj.noun =~ /cloak|longcoat|backpack|pack/ }
+else
+  loot_container = GameObj.inv.find { |obj| obj.name =~ /#{Regexp.escape(UserVars.lootsack.strip)}/i } || GameObj.inv.find { |obj| obj.name =~ /#{Regexp.escape(UserVars.lootsack).sub(' ', ' .*')}/i }
+end
+
+worn_containers_cache = nil
+
+all_worn_containers = proc {
+  if worn_containers_cache.nil?
+    strip_hook_after_wearing_line = proc { |line|
+      if line =~ /^You are wearing/
+        DownstreamHook.remove('find_all_container_ids')
+        nil
+      else
+        line
+      end
+    }
+    DownstreamHook.add('find_all_container_ids', strip_hook_after_wearing_line)
+    saved_silent = script.silent
+    saved_want_downstream = script.want_downstream
+    saved_want_downstream_xml = script.want_downstream_xml
+    script.silent = true
+    script.want_downstream = false
+    script.want_downstream_xml = true
+    clear
+    put('inventory containers')
+    script.silent = saved_silent
+    scrape_deadline = Time.now + 30
+    worn_container_ids = []
+    while (Time.now < scrape_deadline) and (line = get)
+      if line =~ /^You are wearing/
+        worn_container_ids = line.scan(/<a exist="([^"]+)"/).flatten
+        break
+      end
+    end
+    script.want_downstream = saved_want_downstream
+    script.want_downstream_xml = saved_want_downstream_xml
+    clear
+    worn_containers_cache = worn_container_ids.collect { |id| GameObj[id] }
+  end
+  worn_containers_cache
+}
+
+open_and_reveal_contents = proc { |container|
+  next if container.contents.is_a?(Array)
+
+  open_result = dothistimeout "open ##{container.id}", container_action_timeout, open_success_regex
+  if container.contents.nil? and open_result =~ /^Oh no|already open/
+    dothistimeout "look in ##{container.id}", container_action_timeout, look_in_success_regex
+  elsif open_result =~ /^You open|^Oh no|already open|^You glance/
+    containers_opened_by_script.push(container)
+  end
+}
+
 empty_hands
-if lootsack
-	if lootsack.contents.nil?
-		result = dothistimeout "open ##{lootsack.id}", 2, /^You open|^Oh no|already open|^There doesn't seem to be any way to do that|^What were you referring to|^I could not find what you were referring to/
-echo result
-		if lootsack.contents.nil? and result =~ /^Oh no|already open/
-			dothistimeout "look in ##{lootsack.id}", 10, /^In the|^Peering|^You absentmindedly|^There is nothing|^That is closed|^What were you referring to|^I could not find what you were referring to|is stuffed with a variety of/
-		elsif result =~ /^You open|^Oh no|already open|^You glance/
-			close_containers.push(lootsack)
-		end
-	end
-	if rrcitizen
-		driftwood = lootsack.contents.find { |obj| obj.name == 'piece of sun-washed driftwood' }
-	end
-	amulet = lootsack.contents.find { |obj| obj.name == 'crystal amulet' }
+
+if loot_container
+  open_and_reveal_contents.call(loot_container)
+  sunwashed_driftwood = loot_container.contents.find { |obj| obj.name == 'piece of sun-washed driftwood' } if river_rest_citizen
+  crystal_amulet = loot_container.contents.find { |obj| obj.name == 'crystal amulet' }
 end
-if amulet.nil? && driftwood.nil?
-	for container in find_all_containers.call
-		next if container == lootsack
-		if container.contents.nil?
-			result = dothistimeout "open ##{container.id}", 10, /^You open|Oh no|is already open|^There doesn't seem to be any way to do that|^What were you referring to|^I could not find what you were referring to/
-			if container.contents.nil? and result =~ /already open/
-				dothistimeout "look in ##{container.id}", 10, /^In the|^There is nothing|^That is closed|^What were you referring to|^I could not find what you were referring to|is stuffed with a variety of/
-			elsif result =~ /^You open|^You glance/
-				close_containers.push(container)
-			end
-		end
-		if rrcitizen
-			if driftwood = container.contents.find { |obj| obj.name == 'piece of sun-washed driftwood' }
-				break
-			end
-		end
-		if amulet = container.contents.find { |obj| obj.name == 'crystal amulet' }
-			break
-		end
-	end
+
+if crystal_amulet.nil? && sunwashed_driftwood.nil?
+  all_worn_containers.call.each do |container|
+    next if container == loot_container
+
+    open_and_reveal_contents.call(container)
+
+    if river_rest_citizen
+      break if (sunwashed_driftwood = container.contents.find { |obj| obj.name == 'piece of sun-washed driftwood' })
+    end
+    break if (crystal_amulet = container.contents.find { |obj| obj.name == 'crystal amulet' })
+  end
 end
-if (rrcitizen && driftwood)
-	dothistimeout "_drag ##{driftwood.id} right", 10, /^You (?:carefully )?(?:remove|grab|reach|slip|tuck)|^Get what/
-elsif amulet
-	dothistimeout "_drag ##{amulet.id} right", 10, /^You (?:carefully )?(?:remove|grab|reach|slip|tuck)|^Get what/
+
+if river_rest_citizen && sunwashed_driftwood
+  dothistimeout "_drag ##{sunwashed_driftwood.id} right", container_action_timeout, drag_success_regex
+  containers_opened_by_script.each { |c| fput "close ##{c.id}" }
+elsif crystal_amulet
+  dothistimeout "_drag ##{crystal_amulet.id} right", container_action_timeout, drag_success_regex
+  containers_opened_by_script.each { |c| fput "close ##{c.id}" }
 else
-	if $go2_get_silvers
-		this_room = Room.current
-		force_go2.call('bank --disable-confirm')
-		fput 'unhide' if hidden? or invisible?
-		withdraw_result = dothistimeout "withdraw 2000 silvers", 10, /hands you|don't seem to have that much/
-		unless withdraw_result =~ /hands you/
-			echo "Too poor to go to River's Rest"
-			exit
-		end
-		force_go2.call('alchemist --disable-confirm')
-		fput 'unhide' if hidden? or invisible?
-		fput 'order 10'
-		buy_result = dothistimeout "buy", 10, /hands you a crystal amulet|Looks like you might buckle under this weight/
-		unless buy_result =~ /hands you a crystal amulet/
-			echo "Too encumbered to go to River's Rest"
-			exit
-		end
-		if righthand?('amulet')
-			amulet = GameObj.right_hand
-		end
-		force_go2.call('bank --disable-confirm')
-		fput 'unhide' if hidden? or invisible?
-		fput 'deposit all'
-		force_go2.call('6274 --disable-confirm')
-	else
-		echo 'You have no crystal amulet!  If you want this script to buy you one, issue the command: ;go2 --getsilvers=on'
-		close_containers.each { |c| fput "close ##{c.id}" }
-		fill_hands
-		exit
-	end
+  containers_opened_by_script.each { |c| fput "close ##{c.id}" }
+
+  if $go2_get_silvers
+    run_go2_and_wait.call('bank --disable-confirm')
+    fput 'unhide' if hidden? or invisible?
+    withdraw_result = dothistimeout "withdraw 2000 silvers", container_action_timeout, /hands you|don't seem to have that much/
+    unless withdraw_result =~ /hands you/
+      echo "Too poor to go to River's Rest"
+      exit
+    end
+    run_go2_and_wait.call('alchemist --disable-confirm')
+    fput 'unhide' if hidden? or invisible?
+    fput 'order 10'
+    buy_result = dothistimeout "buy", container_action_timeout, /hands you a crystal amulet|Looks like you might buckle under this weight/
+    unless buy_result =~ /hands you a crystal amulet/
+      echo "Too encumbered to go to River's Rest"
+      exit
+    end
+    crystal_amulet = GameObj.right_hand if righthand?('amulet')
+    run_go2_and_wait.call('bank --disable-confirm')
+    fput 'unhide' if hidden? or invisible?
+    fput 'deposit all'
+    run_go2_and_wait.call('6274 --disable-confirm')
+  else
+    echo 'You have no crystal amulet!  If you want this script to buy you one, issue the command:'
+    echo 'go2 --getsilvers=on'
+    fill_hands
+    exit
+  end
 end
-if (rrcitizen && driftwood)
-	fput 'put my driftwood in giant\'s boot'
+
+if river_rest_citizen && sunwashed_driftwood
+  fput 'put my driftwood in giant\'s boot'
 else
- 	fput 'put my crystal amulet in giant\'s boot'
+  fput 'put my crystal amulet in giant\'s boot'
 end
+
 move 'go giant\'s boot'
 fill_hands
+

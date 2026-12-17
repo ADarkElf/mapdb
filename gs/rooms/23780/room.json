@@ -4,6 +4,7 @@
     "[Duskruin Arena, Sands Approach]"
   ],
   "description": [
+    "Still visible beneath a thin layer of sand, dark stains mar the stone floor, the coloring that of dried blood creating a grisly pathway through the entrance to the arena itself, just visible ahead.  Bright torchlight illuminates the arena beyond, spilling through into the otherwise dark corridor.  A ramp leads slightly downward to another arena entrance.Still visible beneath a thin layer of sand, dark stains mar the stone floor, the coloring that of dried blood creating a grisly pathway through the entrance to the arena itself, just visible ahead.  Bright torchlight illuminates the arena beyond, spilling through into the otherwise dark corridor.  A ramp leads slightly downward to another arena entrance.",
     "Still visible beneath a thin layer of sand, dark stains mar the stone floor, the coloring that of dried blood creating a grisly pathway through the entrance to the arena itself, just visible ahead.  Bright torchlight illuminates the arena beyond, spilling through into the otherwise dark corridor.",
     "Still visible beneath a thin layer of sand, dark stains mar the stone floor, the coloring that of dried blood creating a grisly pathway through the entrance to the arena itself, just visible ahead.  Bright torchlight illuminates the arena beyond, spilling through into the otherwise dark corridor.  A ramp leads slightly downward to another arena entrance."
   ],
@@ -13,11 +14,13 @@
   "location": "Duskruin Arena",
   "wayto": {
     "23779": "south",
+    "24550": "go entrance",
     "26387": "down",
     "33578": "/rooms/23780/wayto/stringproc-33578.rb"
   },
   "timeto": {
     "23779": 0.2,
+    "24550": 0.2,
     "26387": 0.2,
     "33578": "/rooms/23780/timeto/stringproc-33578.rb"
   },

@@ -1,3 +1,4 @@
+
 status_tags
 put "get my heavy key"
 while line = get
@@ -19,3 +20,4 @@ else
 	echo "You will have to do the puzzle on the table!"
 	exit
 end
+

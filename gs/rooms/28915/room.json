@@ -4,6 +4,7 @@
     "[Kraken's Fall, North Arm Lane]"
   ],
   "description": [
+    "Thatch-roofed buildings cluster together along the edges of the cobblestone road, which follows the eastern edge of a high cliff towards the sea.  Squatting amid smaller structures, a large inn painted with decorative seaweed along its balcony supports and front porch stands open for business.  Somewhere nearby, a group of musicians plays a lively tune on various wind and percussion instruments.",
     "Thatch-roofed buildings cluster together along the edges of the cobblestone road, which follows the eastern edge of a high cliff towards the sea.  Squatting amid smaller structures, a large inn painted with decorative seaweed along its balcony supports and front porch stands open for business.  Somewhere nearby, someone plays a quiet tune on a shawm."
   ],
   "paths": [
@@ -16,13 +17,15 @@
     "28908": "southwest",
     "28914": "east",
     "28995": "go inn",
-    "30716": "/rooms/28915/wayto/stringproc-30716.rb"
+    "30716": "/rooms/28915/wayto/stringproc-30716.rb",
+    "36476": "go golden arch"
   },
   "timeto": {
     "28908": 0.2,
     "28914": 0.2,
     "28995": 0.2,
-    "30716": "/rooms/28915/timeto/stringproc-30716.rb"
+    "30716": "/rooms/28915/timeto/stringproc-30716.rb",
+    "36476": 0.2
   },
   "image": "kf-krakens_fall-1648278406.png",
   "image_coords": [
@@ -32,9 +35,13 @@
     256
   ],
   "tags": [
+    "bright pink protea",
+    "fire lily",
     "meta:forage-sensed",
-    "no forageables",
-    "urchin-access"
+    "meta:forage-sensed:night:2026-08",
+    "stalk of bluebells",
+    "urchin-access",
+    "wild sage"
   ],
   "uid": [
     7118203

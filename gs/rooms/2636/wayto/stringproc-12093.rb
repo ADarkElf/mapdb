@@ -5,4 +5,5 @@ loop do
   break unless XMLData.room_description.empty?
 end
 sleep(1) while XMLData.room_description.empty?
-fput 'stand' unless standing?
+fput 'stand' unless standing? 
+

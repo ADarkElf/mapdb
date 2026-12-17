@@ -1,0 +1,31 @@
+{
+  "id": 36413,
+  "title": [
+    "[Dungeon, Pit Bottom]"
+  ],
+  "description": [
+    "This small chamber has been crudely dug from the surrounding rock.  There are old, broken fingernails and light scratches in the stone around one section of the wall."
+  ],
+  "paths": [
+    "Obvious exits: north"
+  ],
+  "location": "the Upper Trollfang",
+  "wayto": {
+    "36412": "north",
+    "36422": "/rooms/36413/wayto/stringproc-36422.rb"
+  },
+  "timeto": {
+    "36412": 0.2,
+    "36422": 0.2
+  },
+  "image": "quest-black_swan_castle.png",
+  "image_coords": [
+    1720,
+    760,
+    1760,
+    800
+  ],
+  "uid": [
+    58024
+  ]
+}

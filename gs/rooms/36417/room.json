@@ -1,0 +1,31 @@
+{
+  "id": 36417,
+  "title": [
+    "[Dungeon, Statue Hall]"
+  ],
+  "description": [
+    "This corridor is fairly short and straight.  Near the north end it is separated, oddly enough, by a six foot wide pit of indeterminable depth.  An elegant marble statue of some type of humanoid figure occupies a large ornamental niche in the wall.  Aside from that, the corridor is bare and empty."
+  ],
+  "paths": [
+    "Obvious exits: south"
+  ],
+  "location": "the Upper Trollfang",
+  "wayto": {
+    "36348": "/rooms/36417/wayto/stringproc-36348.rb",
+    "36418": "south"
+  },
+  "timeto": {
+    "36348": 0.2,
+    "36418": 0.2
+  },
+  "image": "quest-black_swan_castle.png",
+  "image_coords": [
+    1800,
+    600,
+    1840,
+    640
+  ],
+  "uid": [
+    58028
+  ]
+}

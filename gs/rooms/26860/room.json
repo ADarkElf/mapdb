@@ -4,6 +4,7 @@
     "[Bloodriven Village, Bailey Park]"
   ],
   "description": [
+    "An abandoned two-story building stands nearly against the stone wall, leaving only a small dark space between.  The tracks of small creatures, likely rats, lead toward the gap, while next to the door, a pile of hard, dry droppings litters the front step.",
     "An abandoned two-story building stands nearly against the stone wall, the small space between the two occupied by a coal-eyed snowman.  The tracks of small creatures, likely rats, lead toward the gap, while next to the door, a pile of hard, dry droppings litters the front step, lightly dusted by snowfall."
   ],
   "paths": [
@@ -13,11 +14,13 @@
   "climate": "temperate",
   "terrain": "hard, flat",
   "wayto": {
+    "23718": "go gate",
     "26857": "west",
     "26897": "east",
     "26898": "go building"
   },
   "timeto": {
+    "23718": 0.2,
     "26857": 0.2,
     "26897": 0.2,
     "26898": 0.2

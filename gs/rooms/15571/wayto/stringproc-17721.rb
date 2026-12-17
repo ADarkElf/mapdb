@@ -1,3 +1,4 @@
+
 elements = {
 	'air' => {	'grey orb' => 505,
 			'blue orb' => 914,
@@ -38,3 +39,4 @@ elements[result].each{ |pillar, spellnum|
 	end
 	Spell[spellnum].cast(pillar)
 }
+

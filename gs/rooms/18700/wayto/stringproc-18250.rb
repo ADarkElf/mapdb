@@ -12,3 +12,4 @@ else
   move ('go door') if batter_result =~ /destroyed/;
   echo '  You need a different weapon to BATTER the DOOR' if batter_result =~ /ineffective|going to do much good/;
 end;
+

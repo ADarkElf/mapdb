@@ -87,3 +87,5 @@ if UserVars.mapdb_use_day_pass == true
 else
    nil
 end
+
+

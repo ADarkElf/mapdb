@@ -161,3 +161,4 @@ fill_hands
 Script.start('disarm') if killed_disarm
 undo_before_dying
 $go2_restart = true;
+

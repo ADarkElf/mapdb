@@ -1,0 +1,34 @@
+{
+  "id": 36407,
+  "title": [
+    "[Dungeon, Red Corridor]"
+  ],
+  "description": [
+    "The stone here is tinged red in hue and streaked with powdery veins of grey.  The walls are unadorned and the floor is bare, leaving the corridor hollow and empty.  You also see a large door."
+  ],
+  "paths": [
+    "Obvious exits: north, south",
+    "Obvious exits: south"
+  ],
+  "location": "the Upper Trollfang",
+  "wayto": {
+    "36406": "south",
+    "36408": "north",
+    "36409": "go door"
+  },
+  "timeto": {
+    "36406": 0.2,
+    "36408": 0.2,
+    "36409": 0.2
+  },
+  "image": "quest-black_swan_castle.png",
+  "image_coords": [
+    1360,
+    680,
+    1400,
+    720
+  ],
+  "uid": [
+    58013
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": 36351,
+  "title": [
+    "[Moat, Underwater]"
+  ],
+  "description": [
+    "Your eyes strain to find any light in the murky black water, but there is none.  The cold and pressure indicate that you are deep below the water's surface."
+  ],
+  "paths": [
+    "Obvious paths: up"
+  ],
+  "location": "the Upper Trollfang",
+  "wayto": {
+    "36350": "swim up",
+    "36352": "/rooms/36351/wayto/stringproc-36352.rb"
+  },
+  "timeto": {
+    "36350": 0.2,
+    "36352": 0.2
+  },
+  "image": "quest-black_swan_castle.png",
+  "image_coords": [
+    800,
+    600,
+    840,
+    640
+  ],
+  "uid": [
+    55018
+  ]
+}
