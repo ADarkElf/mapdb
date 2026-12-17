@@ -1,0 +1,36 @@
+{
+  "id": 2524,
+  "title": [
+    "[[Shard, Katamba's Crescent Road]]"
+  ],
+  "description": [
+    "The high walls of the city curve out of sight to the west, terminating at the city gates to the east.  Homes edge in on the trail, crowding up to the path before stopping their progression.  A small brass plaque is embedded into the walls, commemorating this place for some far away reason."
+  ],
+  "paths": [
+    "Obvious paths: east, west."
+  ],
+  "location": "Shard",
+  "wayto": {
+    "2523": "west",
+    "2525": "east",
+    "7189": "go door"
+  },
+  "timeto": {
+    "2523": 0.2,
+    "2525": 0.2,
+    "7189": "/rooms/2524/timeto/stringproc-7189.rb"
+  },
+  "image": "Ilithi, Shard.jpg",
+  "image_coords": [
+    529,
+    224,
+    553,
+    247
+  ],
+  "tags": [
+    "rock"
+  ],
+  "uid": [
+    2010600
+  ]
+}

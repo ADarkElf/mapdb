@@ -1,0 +1,36 @@
+{
+  "id": 6088,
+  "title": [
+    "[[Sewer]]"
+  ],
+  "description": [
+    "A large pile of dark sludge, rat carcasses and other refuse nearly clogs the passage.  The radiating stench prods you to move on."
+  ],
+  "paths": [
+    "Obvious exits: northeast, east, west."
+  ],
+  "location": "Zoluren",
+  "wayto": {
+    "6081": "/rooms/6088/wayto/stringproc-6081.rb",
+    "6087": "east",
+    "6090": "northeast"
+  },
+  "timeto": {
+    "6081": 0.2,
+    "6087": 0.2,
+    "6090": 0.2
+  },
+  "image": "Zoluren, 1g, Misc Xing Interiors.png",
+  "image_coords": [
+    459,
+    324,
+    475,
+    340
+  ],
+  "tags": [
+    "hardened_silverfish"
+  ],
+  "uid": [
+    22113
+  ]
+}

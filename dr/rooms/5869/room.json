@@ -1,0 +1,33 @@
+{
+  "id": 5869,
+  "title": [
+    "[[Resurrection Creche, Hallway]]"
+  ],
+  "description": [
+    "The long, slightly turning, white plaster walls are interrupted by a mahogany staircase leading upward.  The granite floor is slightly scuffed here, perhaps by the countless feet that have trodden upon it, or perhaps by some heavy object having been pushed along."
+  ],
+  "paths": [
+    "Obvious paths: clockwise, widdershins."
+  ],
+  "location": "Crossing Temple",
+  "wayto": {
+    "5775": "/rooms/5869/wayto/stringproc-5775.rb",
+    "5868": "go widder",
+    "5870": "go clock"
+  },
+  "timeto": {
+    "5775": 15,
+    "5868": 0.2,
+    "5870": 0.2
+  },
+  "image": "Zoluren, 2, Xing Temple.gif",
+  "image_coords": [
+    1091,
+    1130,
+    1107,
+    1146
+  ],
+  "uid": [
+    754036
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": 3851,
+  "title": [
+    "[[Inner Hibarnhvidar, Main Cavern]]"
+  ],
+  "description": [
+    "All things flow to this, the center of life in Hibarnhvidar.  Even the drafts carry scents peculiar to this underground city -- smoke and roasting meat, stone dust and heated steel, the sour sweat of Dwarven craftsmen, and the incense used to sweeten the trapped air.  A marble sculpture of Taratochs occupies the center of the hall."
+  ],
+  "paths": [
+    "Obvious exits: north, east, south, west."
+  ],
+  "location": "Hibarnhvidar",
+  "wayto": {
+    "3842": "south",
+    "3843": "west",
+    "3848": "east",
+    "3849": "north",
+    "8308": "/rooms/3851/wayto/stringproc-8308.rb"
+  },
+  "timeto": {
+    "3842": 0.2,
+    "3843": 0.2,
+    "3848": 0.2,
+    "3849": 0.2,
+    "8308": "/rooms/3851/timeto/stringproc-8308.rb"
+  },
+  "image": "Forfedhdar, K-68, Inner Hibarnhvidar.png",
+  "image_coords": [
+    615,
+    1012,
+    642,
+    1036
+  ],
+  "tags": [
+    "portal",
+    "town"
+  ],
+  "uid": [
+    4001015
+  ]
+}

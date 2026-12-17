@@ -1,0 +1,31 @@
+{
+  "id": 10295,
+  "title": [
+    "[[The Thorax, Corridor]]"
+  ],
+  "description": [
+    "The walls here have been dangerously eroded by putrid gases that rises into the air from valves near the floor.  A decrepit silver-trimmed slot machine sits within a naturally occurring niche along the interior wall."
+  ],
+  "paths": [
+    "Obvious exits: northeast, northwest."
+  ],
+  "wayto": {
+    "10291": "northeast",
+    "10300": "go narrow hallway",
+    "10306": "northwest",
+    "10480": "/rooms/10295/wayto/stringproc-10480.rb"
+  },
+  "timeto": {
+    "10291": 0.2,
+    "10300": 0.2,
+    "10306": 0.2,
+    "10480": 0.2
+  },
+  "image": "Holloweve2b.GIF",
+  "image_coords": [
+    141,
+    552,
+    154,
+    564
+  ]
+}

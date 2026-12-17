@@ -1,0 +1,24 @@
+{
+  "id": 14351,
+  "title": [
+    "[[Thieves' Highway]]"
+  ],
+  "description": [
+    "Flickering lights, cast from goat's horn sconces, reveal a circular tunnel with a cleared walkway.  Winding swiftly underneath the city overhead, the tunnel is punctuated at one end by a single, darkened doorway cast in shifting shadows."
+  ],
+  "paths": [
+    "Obvious exits: northwest."
+  ],
+  "location": "Zoluren",
+  "wayto": {
+    "12208": "go doorway",
+    "14352": "northwest"
+  },
+  "timeto": {
+    "12208": "/rooms/14351/timeto/stringproc-12208.rb",
+    "14352": 0.2
+  },
+  "uid": [
+    521013
+  ]
+}

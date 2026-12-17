@@ -1,0 +1,31 @@
+{
+  "id": 2949,
+  "title": [
+    "[[Shard, West Battlements]]"
+  ],
+  "description": [
+    "High above the West Gate, embrasures pierce the stone battlements between the merlons that give cover to the defenders of the walls.  The perch commands the main entrance to the city with a field of fire that covers the West Bridge."
+  ],
+  "paths": [
+    "Obvious paths: north."
+  ],
+  "location": "Shard",
+  "wayto": {
+    "2950": "north",
+    "6452": "climb embrasure"
+  },
+  "timeto": {
+    "2950": 0.2,
+    "6452": "/rooms/2949/timeto/stringproc-6452.rb"
+  },
+  "image": "Ilithi, Shard.jpg",
+  "image_coords": [
+    105,
+    1385,
+    128,
+    1408
+  ],
+  "uid": [
+    2021026
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": 5751,
+  "title": [
+    "[[Grand Stairway, Temple Entrance]]"
+  ],
+  "description": [
+    "The stairs descend to the south providing a spectacular view of the meandering Segoltha river.  The grand orb-like temple yawns open directly to the north, its massive double doors sure to ward off any foolish invaders who may besiege this religious fortress.  Two massive bronze sconces protrude above the entryway, each shaped like an outstretched feline's paw clutching an eternal flame -- surely a blessing from the goddess of civilization who aided in the reconstruction of this monument."
+  ],
+  "paths": [
+    "Obvious paths: down."
+  ],
+  "location": "Crossing Temple",
+  "wayto": {
+    "5750": "/rooms/5751/wayto/stringproc-5750.rb",
+    "5752": "go door"
+  },
+  "timeto": {
+    "5750": 15,
+    "5752": 0.2
+  },
+  "image": "Zoluren, 2, Xing Temple.gif",
+  "image_coords": [
+    411,
+    912,
+    427,
+    928
+  ],
+  "uid": [
+    755032
+  ]
+}

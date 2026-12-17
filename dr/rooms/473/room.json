@@ -1,0 +1,40 @@
+{
+  "id": 473,
+  "title": [
+    "[[Riverhaven, Stone Bridge]]"
+  ],
+  "description": [
+    "The lanes outside the eastern gate of Riverhaven are crowded with the bustle of street peddlers and merchant wagons coming and going in a great rush to sell their wares.  Beggars line the paved road, aware that the more influential and wealthy folks use this gate.  They hover, hands extended, hoping that a moment of kindness and charity might befall them.  A stone bridge that once provided passage across the river is now little more than a crumbling stone pier used by some local fishermen."
+  ],
+  "paths": [
+    "Obvious paths: northeast."
+  ],
+  "location": "Riverhaven Road and Northeast Wilds",
+  "wayto": {
+    "472": "go gate",
+    "474": "northeast",
+    "1375": "/rooms/473/wayto/stringproc-1375.rb",
+    "9339": "go path"
+  },
+  "timeto": {
+    "472": 0.2,
+    "474": 0.2,
+    "1375": 0.2,
+    "9339": 0.2
+  },
+  "image": "therengia-31-haven_east_gate-1377283022.png",
+  "image_coords": [
+    90,
+    633,
+    96,
+    642
+  ],
+  "tags": [
+    "meta:mapcategory:Therengia",
+    "meta:mapname:Therengia - Riverhaven East Gate",
+    "meta:mapshortname:Riverhaven East Gate"
+  ],
+  "uid": [
+    1012035
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 7064,
+  "title": [
+    "[[Second Floor, Hallway]]"
+  ],
+  "description": [
+    "Thin moonlight strays through a rough, cross-shaped arrow loop, betraying a flurry of dust stirred up by your movements.  A sturdy oak door leads out to the parapet, and a spiral staircase winds downward to the first floor."
+  ],
+  "paths": [
+    "Obvious exits: south."
+  ],
+  "location": "Theren Keep",
+  "wayto": {
+    "7059": "climb stair",
+    "7065": "south",
+    "7068": "/rooms/7064/wayto/stringproc-7068.rb"
+  },
+  "timeto": {
+    "7059": 0.2,
+    "7065": 0.2,
+    "7068": 0.2
+  },
+  "image": "Therengia, 42a Theren Keep.gif",
+  "image_coords": [
+    252,
+    784,
+    269,
+    802
+  ],
+  "uid": [
+    1023201
+  ]
+}

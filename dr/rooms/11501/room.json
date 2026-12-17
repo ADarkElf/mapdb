@@ -1,0 +1,38 @@
+{
+  "id": 11501,
+  "title": [
+    "[[Undershard, The Grey Market]]"
+  ],
+  "description": [
+    "Every sort of intelligent being and every walk of life can be seen in the aisles of the Grey Market, from urchins and cutpurses, to adventurers and lesser nobles, the crowds churning in an elaborate dance that only the locals seem to understand.  The best an outsider can do is try to move with them, and cut your own path without starting a brawl."
+  ],
+  "paths": [
+    "Obvious exits: north, east, southeast, southwest, west."
+  ],
+  "location": "Undershard",
+  "wayto": {
+    "11500": "east",
+    "11502": "west",
+    "13920": "/rooms/11501/wayto/stringproc-13920.rb",
+    "13984": "north",
+    "13985": "southwest"
+  },
+  "timeto": {
+    "11500": 0.2,
+    "11502": 0.2,
+    "13920": 0.2,
+    "13984": 0.2,
+    "13985": 0.2,
+    "13986": 0.2
+  },
+  "image": "Ilithi, Undershard.png",
+  "image_coords": [
+    1122,
+    905,
+    1145,
+    927
+  ],
+  "uid": [
+    2040035
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": 932,
+  "title": [
+    "[[The Strand, Sandy Path]]"
+  ],
+  "description": [
+    "Following the roadside along the Oxenwaithe's bank, you are struck by the quiet beauty of the place.  Taking pause to breathe in the crisp, clean air, you reflect on your surroundings.  Sand, sparkling as if mixed with diamond dust, pours into deep blue undulating waters.  A lush copse of trees spreads to the north, while to the southeast, a series of delightful small buildings is set back from the river's edge.",
+    "You can hear the Oxenwaithe lapping gently at its bank, creating a soothing sound not unlike a lullaby.  The light reflected from the moons provide shimmery paths along the sandy embankments at water's edge."
+  ],
+  "paths": [
+    "Obvious paths: southeast, northwest."
+  ],
+  "location": "Zoluren",
+  "wayto": {
+    "931": "northwest",
+    "933": "southeast",
+    "8308": "/rooms/932/wayto/stringproc-8308.rb",
+    "9144": "/rooms/932/wayto/stringproc-9144.rb",
+    "9346": "go domed shelter",
+    "12872": "/rooms/932/wayto/stringproc-12872.rb",
+    "15967": "go festive portal",
+    "16754": "go gate",
+    "16958": "ask timekeeper about treasure"
+  },
+  "timeto": {
+    "931": 0.2,
+    "933": 0.2,
+    "8308": "/rooms/932/timeto/stringproc-8308.rb",
+    "9144": 1,
+    "9346": 0.2,
+    "12872": 0.2,
+    "15967": 0.2,
+    "16754": 0.2,
+    "16958": 0.2
+  },
+  "image": "zoluren-1-crossing-1377284934.png",
+  "image_coords": [
+    389,
+    916,
+    403,
+    930
+  ],
+  "tags": [
+    "grass",
+    "limb",
+    "portal",
+    "rock",
+    "spider"
+  ],
+  "uid": [
+    10171
+  ]
+}

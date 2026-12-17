@@ -1,0 +1,35 @@
+{
+  "id": 6448,
+  "title": [
+    "[[Wyvern Trail, Journey's Rest]]"
+  ],
+  "description": [
+    "A small area has been cleared here for travelers to stop and rest before crossing the bridge to Shard's west gate, or stop and recheck their packs before leaving the city's comfortable embrace entirely.  Wyvern Mountain stands in the western distance, a great waterfall cascading down its face.  Haunting voices rise in a synchronous harmony that chills the bones, revealing the presence of a shrine to the World Dragon nearby."
+  ],
+  "paths": [
+    "Obvious paths: east, west."
+  ],
+  "location": "Shard West Gate",
+  "wayto": {
+    "6447": "west",
+    "6449": "east",
+    "6465": "go trail",
+    "12188": "/rooms/6448/wayto/stringproc-12188.rb"
+  },
+  "timeto": {
+    "6447": 0.2,
+    "6449": 0.2,
+    "6465": 0.2,
+    "12188": 2.2
+  },
+  "image": "Ilitha, 70, Shard West Gate.gif",
+  "image_coords": [
+    665,
+    447,
+    681,
+    463
+  ],
+  "uid": [
+    2021025
+  ]
+}

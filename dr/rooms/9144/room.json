@@ -1,0 +1,24 @@
+{
+  "id": 9144,
+  "title": [
+    "[[The Gilded Wave, Foredeck]]"
+  ],
+  "description": [
+    "Deobar railings decorated with gilded waves separate the polished ebonwood deck from the sea.  Rising from the central cabin is the ship's tall ironwood mast, standing with sails furled.  Access aft is provided by a pair of narrow walkways leading around the cabin, while a locked deobar gate blocks further forward progress."
+  ],
+  "paths": [
+    "Obvious paths: south."
+  ],
+  "wayto": {
+    "932": "/rooms/9144/wayto/stringproc-932.rb",
+    "9145": "south",
+    "9146": "go dock",
+    "9316": "climb staircase"
+  },
+  "timeto": {
+    "932": 4,
+    "9145": 0.2,
+    "9146": 0.2,
+    "9316": 0.2
+  }
+}

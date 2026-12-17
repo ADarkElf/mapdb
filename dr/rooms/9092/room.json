@@ -1,0 +1,36 @@
+{
+  "id": 9092,
+  "title": [
+    "[[Strand Communal Center, Narrow Hallway]]"
+  ],
+  "description": [
+    "Shifting patterns of deep red, sparkling sapphire, and clear yellow light dance about the white stucco walls of the hallway with each movement of a beaded glass curtain hanging over the archway leading to the common room.  The light, airy walls are a sharp contrast to the dark oak stairs which lead to the second floor of the building."
+  ],
+  "paths": [
+    "Obvious exits: none."
+  ],
+  "location": "Crossing, the Strand",
+  "wayto": {
+    "9091": "climb narrow steps",
+    "9093": "/rooms/9092/wayto/stringproc-9093.rb",
+    "12224": "climb oak stairs"
+  },
+  "timeto": {
+    "9091": 0.2,
+    "9093": 0.2,
+    "12224": 0.2
+  },
+  "image": "Zoluren, Crossing, The Strand.png",
+  "image_coords": [
+    494,
+    95,
+    510,
+    111
+  ],
+  "tags": [
+    "vbook"
+  ],
+  "uid": [
+    421002
+  ]
+}

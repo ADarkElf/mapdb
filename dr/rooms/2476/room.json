@@ -1,0 +1,43 @@
+{
+  "id": 2476,
+  "title": [
+    "[[The Great Tower, Entryway]]"
+  ],
+  "description": [
+    "Walls of gleaming white marble sweep like seagull's wings in a wide, massive circle.  A tile mosaic of dark material is embedded in the floor, the type of substance that releases a most satisfying *click* when walked across wearing metal-shod boots.  A short passage leads east, and there is a narrow corridor northwest.  Gleaming mahogany doors lead west, and a spiral stairway allows access to other levels."
+  ],
+  "paths": [
+    "Obvious exits: north, south."
+  ],
+  "location": "The Great Tower",
+  "wayto": {
+    "2468": "south",
+    "2473": "north",
+    "2477": "go short passage",
+    "2478": "go door",
+    "2479": "climb down",
+    "2480": "climb up",
+    "11601": "go corridor",
+    "12186": "go office entrance"
+  },
+  "timeto": {
+    "2468": 0.2,
+    "2473": 0.2,
+    "2477": 0.2,
+    "2478": 0.2,
+    "2479": 0.2,
+    "2480": 0.2,
+    "11601": 0.2,
+    "12186": 0.2
+  },
+  "image": "Ilithi, Shard Interiors2.jpg",
+  "image_coords": [
+    1035,
+    1560,
+    1061,
+    1583
+  ],
+  "uid": [
+    2011020
+  ]
+}

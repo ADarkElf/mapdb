@@ -1,0 +1,29 @@
+{
+  "id": 51190,
+  "title": [
+    "[[Aesry Surlaenis'a, Geshiger]]"
+  ],
+  "description": [
+    "Near the northern end of the cavern, the walls and floor converge to form an alcove.  A vertical crevice, barely wide enough to squeeze through, leads deeper into the rock.  Overhead, icicles hang like pointy teeth in a gaping maw, glistening hungrily and shedding a glowing blue-green light through the massive layers of ice."
+  ],
+  "paths": [
+    "Obvious exits: southeast, southwest."
+  ],
+  "location": "Aesry Cliffs",
+  "wayto": {
+    "51188": "/rooms/51190/wayto/stringproc-51188.rb",
+    "51189": "/rooms/51190/wayto/stringproc-51189.rb",
+    "51191": "go crevice"
+  },
+  "timeto": {
+    "51188": 6.0,
+    "51189": 6.0,
+    "51191": 0.2
+  },
+  "tags": [
+    "snow_goblins_1"
+  ],
+  "uid": [
+    3110107
+  ]
+}

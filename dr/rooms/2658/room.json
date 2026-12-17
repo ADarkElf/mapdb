@@ -1,0 +1,40 @@
+{
+  "id": 2658,
+  "title": [
+    "[[Old Ilithi Trade Route, Journey's Rest]]"
+  ],
+  "description": [
+    "Like a bulwark against chaos, the gatehouse wall of Shard rises to the north.  Its granite blocks enclose the New South Gate that guards the bridge leading to the city.  The Old Ilithi Trade Route wends southward, a road haunted by the nightmare memory of the Dark Hand."
+  ],
+  "paths": [
+    "Obvious paths: south."
+  ],
+  "location": "Outside Shard South Gate",
+  "wayto": {
+    "2640": "/rooms/2658/wayto/stringproc-2640.rb",
+    "2657": "climb gatehouse wall",
+    "2659": "south",
+    "9680": "climb steep path"
+  },
+  "timeto": {
+    "2640": "/rooms/2658/timeto/stringproc-2640.rb",
+    "2657": "/rooms/2658/timeto/stringproc-2657.rb",
+    "2659": 0.2,
+    "9680": 0.2
+  },
+  "image": "Ilitha, 68, Outside Shard South Gate.gif",
+  "image_coords": [
+    455,
+    226,
+    471,
+    242
+  ],
+  "tags": [
+    "meta:mapcategory:Ilithi",
+    "meta:mapname:Ilithi - Outside Shard South Gate",
+    "meta:mapshortname:Outside Shard South Gate"
+  ],
+  "uid": [
+    2021035
+  ]
+}

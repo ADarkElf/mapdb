@@ -1,0 +1,38 @@
+{
+  "id": 1529,
+  "title": [
+    "[[Woodland Waterfall]]"
+  ],
+  "description": [
+    "A tiered waterfall splashes melodiously over ledges of rock forming a swirling pool before rushing off in southern directions.  A charming little clearing sits beside the waterfall, completely sheltered by the encircling forest."
+  ],
+  "paths": [
+    "Obvious paths: southeast, southwest."
+  ],
+  "location": "Goblins & Hunting Preserve",
+  "wayto": {
+    "1527": "/rooms/1529/wayto/stringproc-1527.rb",
+    "1528": "/rooms/1529/wayto/stringproc-1528.rb",
+    "11128": "go clearing",
+    "11129": "go waterfall"
+  },
+  "timeto": {
+    "1527": 0.2,
+    "1528": 0.2,
+    "11128": 0.2,
+    "11129": 0.2
+  },
+  "image": "Zoluren, 4, Goblins & Hunting Preserve.gif",
+  "image_coords": [
+    233,
+    130,
+    249,
+    146
+  ],
+  "tags": [
+    "stem"
+  ],
+  "uid": [
+    227503
+  ]
+}

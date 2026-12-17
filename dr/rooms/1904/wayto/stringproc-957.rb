@@ -1,0 +1,1 @@
+if Script.exists?('bescort'); start_script('bescort', ['ferry', 'crossing']); wait_while{ running?('bescort') }; else; echo 'ESCORT REQUIRED DOWNLOAD IT FROM THE REPO'; start_script ('escort'); wait_while{ running?('escort') }; end

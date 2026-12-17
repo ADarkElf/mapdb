@@ -1,0 +1,31 @@
+{
+  "id": 5921,
+  "title": [
+    "[[Temple, Southeast Tower]]"
+  ],
+  "description": [
+    "Rows of silver lanterns set with blue glass fill this room with a wash of sapphire and send cyan beams down the expanse of the tower.  In their final upward sweep, the curving walls have been cloaked in a celestial mural.  Great wheeling spirals of silver-gilt stars whirl high overhead against a midnight-blue background, as though the vault of heaven itself made its abode here."
+  ],
+  "paths": [
+    "Obvious exits: down."
+  ],
+  "location": "Temple Watchtowers",
+  "wayto": {
+    "5920": "climb ladder",
+    "5922": "/rooms/5921/wayto/stringproc-5922.rb"
+  },
+  "timeto": {
+    "5920": 0.2,
+    "5922": 15
+  },
+  "image": "Zoluren, 2c, Temple Watchtowers.gif",
+  "image_coords": [
+    752,
+    347,
+    770,
+    365
+  ],
+  "uid": [
+    756056
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 7045,
+  "title": [
+    "[[Theren Keep, Basement]]"
+  ],
+  "description": [
+    "This end of the basement remains bare of supplies, excluding a dusty barrel tethered against the wall.  A trail of footprints marches back and forth between a storeroom door and a sturdy ladder, but seems loath to proceed north any further than necessary."
+  ],
+  "paths": [
+    "Obvious exits: north."
+  ],
+  "location": "Theren Keep",
+  "wayto": {
+    "7042": "north",
+    "7047": "go door",
+    "7048": "climb ladder"
+  },
+  "timeto": {
+    "7042": 0.2,
+    "7047": 0.2,
+    "7048": 0.2
+  },
+  "image": "Therengia, 42a Theren Keep.gif",
+  "image_coords": [
+    214,
+    616,
+    231,
+    631
+  ],
+  "uid": [
+    1023009
+  ]
+}

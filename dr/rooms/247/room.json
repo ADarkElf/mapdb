@@ -1,0 +1,42 @@
+{
+  "id": 247,
+  "title": [
+    "[[Outside Muspar'i]]"
+  ],
+  "description": [
+    "The dark, towering walls of Muspar'i look out over the desert sands beyond.  As the harsh Velakan winds swoosh sand through the air, threatening to obliterate all in their path, the walls serve as a barrier protecting the merchant city.  A bit to the south, along the walls, a ramp leads up to a metal platform, while a stone trail works its way through the sea of sand in a northeasterly direction."
+  ],
+  "paths": [
+    "Obvious paths: northeast, west."
+  ],
+  "location": "Velakan Trade Road",
+  "wayto": {
+    "83": "go gate",
+    "246": "northeast",
+    "248": "west",
+    "989": "/rooms/247/wayto/stringproc-989.rb",
+    "6872": "go ramp",
+    "15052": "/rooms/247/wayto/stringproc-15052.rb"
+  },
+  "timeto": {
+    "83": 0.2,
+    "246": 0.2,
+    "248": 0.2,
+    "989": 600.0,
+    "6872": 0.2,
+    "15052": 30.0
+  },
+  "image": "Therengia, 46, Velakan Trade Road.gif",
+  "image_coords": [
+    778,
+    441,
+    794,
+    460
+  ],
+  "tags": [
+    "airship"
+  ],
+  "uid": [
+    1040111
+  ]
+}

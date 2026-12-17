@@ -44,7 +44,7 @@ function buildBody ({ conclusion, changedCount, results, runUrl }) {
     const passed = results ? ` ${valid} changed room(s) passed, but a later step failed.` : ''
     lines.push(`**Validation incomplete** (run ${clean(conclusion || 'unknown')}).${passed} See the [workflow run](${runUrl}).`)
   } else if (changedCount === 0) {
-    lines.push('No files under `gs/rooms` changed.')
+    lines.push('No files under `gs/rooms` or `dr/rooms` changed.')
   } else if (!results) {
     lines.push(`Validation did not produce results (run ${clean(conclusion || 'unknown')}). See the [workflow run](${runUrl}).`)
   } else {
@@ -86,11 +86,11 @@ module.exports = async function postValidationComment ({ github, context, core, 
 
   const comments = await github.paginate(github.rest.issues.listComments, { owner, repo, issue_number: pr.number, per_page: 100 })
   const mine = comments.find(c => c.user?.type === 'Bot' && c.body?.startsWith(MARKER))
-  // A PR that never touched gs/rooms (docs, CI, release PRs) gets no comment.
+  // A PR that never touched a rooms tree (docs, CI, release PRs) gets no comment.
   // One that did keeps its comment up to date, so dropping the room changes
   // doesn't leave a stale result behind.
   if (!mine && changedCount === 0 && run.conclusion === 'success') {
-    core.info('No files under gs/rooms changed; not commenting.')
+    core.info('No room files changed; not commenting.')
     return
   }
   if (mine) {

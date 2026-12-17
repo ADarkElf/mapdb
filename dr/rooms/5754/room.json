@@ -1,0 +1,33 @@
+{
+  "id": 5754,
+  "title": [
+    "[[The Crossing Temple, Hallway]]"
+  ],
+  "description": [
+    "Polished wooden floors meet a sweeping staircase which rises along the outer wall.  Clerics in colorful robes pass through the corridor or on the stairs, their footsteps echoing with a natural rhythm.  In the center of the passage, a pedestal sits on a tiny dais.  Illuminated by strategically placed mirrors behind the candle sconces, the pedestal demands attention, reaching out to onlookers as if it had a story to tell."
+  ],
+  "paths": [
+    "Obvious paths: clockwise, widdershins."
+  ],
+  "location": "Crossing Temple",
+  "wayto": {
+    "5753": "go widdershin",
+    "5755": "go clockwise",
+    "5824": "/rooms/5754/wayto/stringproc-5824.rb"
+  },
+  "timeto": {
+    "5753": 0.2,
+    "5755": 0.2,
+    "5824": 12.0
+  },
+  "image": "Zoluren, 2, Xing Temple.gif",
+  "image_coords": [
+    250,
+    690,
+    266,
+    706
+  ],
+  "uid": [
+    754020
+  ]
+}

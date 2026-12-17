@@ -1,0 +1,44 @@
+{
+  "id": 2516,
+  "title": [
+    "[[Shard, West City Gates]]"
+  ],
+  "description": [
+    "The sound of chanting voices carries over the Lake of Tears and past the West Gate.  If the guards appear disturbed by the steady droning sound, they do not show it as they pace the wallwalks, eyes constantly scanning for any sign of danger in the night.",
+    "Glossy black and opaque, the diamondique West Gates of the city gleam alongside the brightly burnished armor of its guards.  The crystal walls are equally bright, all resulting in a whole that would be blinding were they any more perfect or the sun any more bright."
+  ],
+  "paths": [
+    "Obvious paths: north, east, south."
+  ],
+  "location": "Shard",
+  "wayto": {
+    "2515": "east",
+    "2517": "south",
+    "2518": "north",
+    "2950": "climb ladder",
+    "6452": "/rooms/2516/wayto/stringproc-6452.rb"
+  },
+  "timeto": {
+    "2515": 0.2,
+    "2517": 0.2,
+    "2518": 0.2,
+    "2950": 0.2,
+    "6452": "/rooms/2516/timeto/stringproc-6452.rb"
+  },
+  "image": "Ilithi, Shard.jpg",
+  "image_coords": [
+    155,
+    872,
+    180,
+    896
+  ],
+  "tags": [
+    "dirt",
+    "rock",
+    "stem",
+    "wood chip"
+  ],
+  "uid": [
+    2010300
+  ]
+}

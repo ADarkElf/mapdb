@@ -2,8 +2,8 @@
 
 [![Release](https://img.shields.io/github/v/release/elanthia-online/mapdb)](https://github.com/elanthia-online/mapdb/releases)
 
-Lich's map database for GemStone IV, kept as one directory per room so that map fixes are ordinary
-pull requests. Tooling: [cartographer](https://github.com/elanthia-online/cartographer).
+Lich's map database for GemStone IV and DragonRealms, kept as one directory per room so that map
+fixes are ordinary pull requests. Tooling: [cartographer](https://github.com/elanthia-online/cartographer).
 
 ## Layout
 
@@ -11,6 +11,7 @@ pull requests. Tooling: [cartographer](https://github.com/elanthia-online/cartog
 gs/rooms/<id>/room.json                     one room, in Lich's own format
 gs/rooms/<id>/wayto/stringproc-<to>.rb      the Ruby for a StringProc wayto
 gs/rooms/<id>/timeto/stringproc-<to>.rb     the Ruby for a StringProc timeto
+dr/rooms/...                                the same layout for DragonRealms
 ```
 
 `room.json` is exactly what Lich's `Room#to_json` writes, plus a final newline: keys in Lich's order,
@@ -50,31 +51,33 @@ Each [release](https://github.com/elanthia-online/mapdb/releases) has:
 
 | Asset | For |
 |---|---|
-| `mapdb-gs.json` | Lich. The whole map in Lich's native format, StringProcs inline; Lich loads it as `data/GSIV/map-<epoch>.json`. |
-| `mapdb.json` + `stringprocs.tar.gz` | Clients that resolve StringProcs themselves (VellumFE). StringProcs are `;e Cartographer.evaluate_script('wayto/room-<from>-to-<to>.rb')` references to files in the tarball. Lich can't load this format. |
+| `mapdb-gs.json`, `mapdb-dr.json` | Lich. The whole map in Lich's native format, StringProcs inline; Lich loads it as `data/<game>/map-<epoch>.json`. |
+| `mapdb-gs-userland.json` + `stringprocs-gs.tar.gz`, `mapdb-dr-userland.json` + `stringprocs-dr.tar.gz` | Clients that resolve StringProcs themselves (VellumFE). StringProcs are `;e Cartographer.evaluate_script('wayto/room-<from>-to-<to>.rb')` references to files in the tarball. Lich can't load this format. |
+| `mapdb.json` + `stringprocs.tar.gz` | The GS userland pair under the names earlier releases used. |
 
 ## Changing the map
 
-1. Fork, branch, and edit files under `gs/rooms/`.
+1. Fork, branch, and edit files under `gs/rooms/` or `dr/rooms/`.
 2. Keep the files canonical. Check with the cartographer release CI uses (the tag below matches
    `CARTOGRAPHER_REF` in `.github/workflows/validate.yml`):
 
    ```sh
    git clone --branch v1.0.0 --depth 1 https://github.com/elanthia-online/cartographer ../cartographer
    ruby ../cartographer/exe/cartographer check gs
+   ruby ../cartographer/exe/cartographer check --dr dr
    ```
 
    `check --fix gs` rewrites the rooms it reports in canonical form. **It also deletes any file
    in a room's directory that the room's `wayto` or `timeto` doesn't refer to**, including a new
    StringProc you haven't linked from `room.json` yet. Link new StringProcs first, or commit your
-   work so it can be recovered, before running it. Then run `check gs` again.
+   work so it can be recovered, before running it. Then run `check` again.
 
    Ruby 4.0 or newer; cartographer needs no gems.
 3. Open a pull request with a [Conventional Commits](https://www.conventionalcommits.org/) title,
    e.g. `fix(rooms): correct wayto for room 12345`.
 
 Every pull request is validated: the whole tree must be canonical and build into a valid map, and
-for pull requests that change files under `gs/rooms`, the bot posts the results as a comment. The
+for pull requests that change files under `gs/rooms` or `dr/rooms`, the bot posts the results as a comment. The
 rooms you add or edit must be canonical and must pass every check: field types, StringProcs that parse, `wayto` and
 `timeto` listing the same rooms, `wayto` leading to rooms that exist, no `uid` on two rooms.
 Deleting a room fails while another room still leads to it. Only problems your change introduces

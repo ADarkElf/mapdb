@@ -1,0 +1,33 @@
+{
+  "id": 4700,
+  "title": [
+    "[[Ratha, Dne Cut]]"
+  ],
+  "description": [
+    "Muffled sounds erupt into clamoring furor as the alley reaches the level of the bazaar's lower entrance.  The crowds that gather here are mostly visitors from other ports, and merchants who do business on this tier.  Among the throngs lurk the young pickpockets eagerly learning their craft."
+  ],
+  "paths": [
+    "Obvious paths: north, south."
+  ],
+  "location": "Ratha, Tiers One and Two",
+  "wayto": {
+    "4698": "south",
+    "4704": "/rooms/4700/wayto/stringproc-4704.rb",
+    "12646": "north"
+  },
+  "timeto": {
+    "4698": 0.2,
+    "4704": 0.5,
+    "12646": 0.2
+  },
+  "image": "Qi, 90, Ratha Tier 1 and 2.png",
+  "image_coords": [
+    451,
+    651,
+    471,
+    669
+  ],
+  "uid": [
+    3010076
+  ]
+}

@@ -1,0 +1,1 @@
+result = dothistimeout 'go stone wall', 2, /^I could not find what you were referring to.|Cragstone Vale, Tunnel/; unless result =~ /Cragstone Vale, Tunnel/; fput 'turn basin'; pause 1; move 'go stone wall'; end

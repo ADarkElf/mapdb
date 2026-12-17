@@ -1,0 +1,24 @@
+{
+  "id": 10221,
+  "title": [
+    "[[Krobble's Karavan, Entrance]]"
+  ],
+  "description": [
+    "A wide red carpet welcomes you to Krobble's Karavan.  Krobble himself stands behind a wide crystalline counter, haggling with shrewd traders of all races.  Embossed doorways lead in several directions, through which you can see various sales surfaces and upgrades."
+  ],
+  "paths": [
+    "Obvious exits: east, south, west."
+  ],
+  "wayto": {
+    "10156": "go ornate door",
+    "10222": "west",
+    "10223": "south",
+    "10224": "east"
+  },
+  "timeto": {
+    "10156": 0.2,
+    "10222": 0.2,
+    "10223": 0.2,
+    "10224": 0.2
+  }
+}

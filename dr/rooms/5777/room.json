@@ -1,0 +1,33 @@
+{
+  "id": 5777,
+  "title": [
+    "[[The Crossing Temple, Hallway]]"
+  ],
+  "description": [
+    "Curiously elusive, a faint musty smell intrudes upon an otherwise elegant hallway.  An antique crystal chandelier emits a warm golden glow that caresses everything from the central wooden pedestal to the narrow wooden staircase that ascends the outside wall."
+  ],
+  "paths": [
+    "Obvious paths: clockwise, widdershins."
+  ],
+  "location": "Crossing Temple",
+  "wayto": {
+    "5776": "go widdershin",
+    "5778": "go clockwise",
+    "5811": "/rooms/5777/wayto/stringproc-5811.rb"
+  },
+  "timeto": {
+    "5776": 0.2,
+    "5778": 0.2,
+    "5811": 12.0
+  },
+  "image": "Zoluren, 2, Xing Temple.gif",
+  "image_coords": [
+    572,
+    686,
+    590,
+    704
+  ],
+  "uid": [
+    754010
+  ]
+}

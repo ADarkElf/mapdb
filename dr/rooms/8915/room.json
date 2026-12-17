@@ -1,0 +1,35 @@
+{
+  "id": 8915,
+  "title": [
+    "[[Traders' Guild, Hall of Records]]"
+  ],
+  "description": [
+    "This is the nerve center of the Traders' Guild, a long narrow hall plunged into a state of utter chaos.  While harried clerks run to and fro collecting paperwork to assist the guild's members, others are busily calculating the ever-fluctuating exchange rates of nearby towns.  As your senses assimilate the free-flying information, you begin to notice a kind of method to this room's insatiable madness."
+  ],
+  "paths": [
+    "Obvious exits: east, west."
+  ],
+  "location": "Traders' Guild",
+  "wayto": {
+    "8914": "go stair",
+    "8916": "west",
+    "11990": "go door",
+    "11991": "east"
+  },
+  "timeto": {
+    "8914": 0.2,
+    "8916": 0.2,
+    "11990": 0.2,
+    "11991": 0.2
+  },
+  "image": "Zoluren, 1d, Crossing Guilds.gif",
+  "image_coords": [
+    242,
+    822,
+    256,
+    835
+  ],
+  "uid": [
+    13046
+  ]
+}

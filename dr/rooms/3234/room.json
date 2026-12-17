@@ -1,0 +1,53 @@
+{
+  "id": 3234,
+  "title": [
+    "[[North Road, Barony Pass]]"
+  ],
+  "description": [
+    "With one final sweep, the road straightens out from the hilly pastures in the south to stop at a walled village.  Looming above the stone boundary is the majestic Theren Keep, its battered towers still an imposing sight to behold."
+  ],
+  "paths": [
+    "Obvious paths: south."
+  ],
+  "location": "North Road",
+  "wayto": {
+    "3163": "go town gate",
+    "3235": "south",
+    "3305": "go dusty trail",
+    "3631": "go stone wall",
+    "8308": "/rooms/3234/wayto/stringproc-8308.rb"
+  },
+  "timeto": {
+    "3163": 0.2,
+    "3235": 0.2,
+    "3305": 0.2,
+    "3631": 0.2,
+    "8308": "/rooms/3234/timeto/stringproc-8308.rb"
+  },
+  "image": "Therengia, 41b, North Road.gif",
+  "image_coords": [
+    589,
+    125,
+    601,
+    140
+  ],
+  "tags": [
+    "blue flower",
+    "branch",
+    "dirt",
+    "grass",
+    "jadice flower",
+    "log",
+    "meta:mapcategory:Therengia",
+    "meta:mapname:Therengia - North Road",
+    "meta:mapshortname:North Road",
+    "portal",
+    "red flower",
+    "rock",
+    "rose",
+    "vine"
+  ],
+  "uid": [
+    1445057
+  ]
+}

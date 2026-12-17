@@ -1,0 +1,38 @@
+{
+  "id": 5978,
+  "title": [
+    "[[The Healerie, Entrance Hall]]"
+  ],
+  "description": [
+    "Moss and lichen thickly blanket the walls and floor of the damp underground hall.  At one end, long spiraling oaken stairs hug the side of the shaft that leads up to the main room of the distant Empath Guild.  Near the middle, a walnut ramp goes up towards the Hospital Triage while an arch leads into other areas.  Light reflected from aboveground through an intricate mirror system floods the area.",
+    "Moss and lichen thickly blanket the walls and floor of the damp underground hall.  At one end, long spiraling oaken stairs hug the side of the shaft that leads up to the main room of the distant Empath Guild.  At the other end, two swinging doors lead into the Healerie proper.  Near the middle, a walnut ramp goes up towards the Hospital Triage while an arch leads into other areas.  Shielded lanterns light the area."
+  ],
+  "paths": [
+    "Obvious exits: none."
+  ],
+  "location": "Zoluren",
+  "wayto": {
+    "5713": "go stair",
+    "5970": "/rooms/5978/wayto/stringproc-5970.rb",
+    "5979": "go arch",
+    "5980": "go doors",
+    "6870": "go ramp"
+  },
+  "timeto": {
+    "5713": 0.2,
+    "5970": 15,
+    "5979": 0.2,
+    "5980": 0.2,
+    "6870": 0.2
+  },
+  "image": "Zoluren, 1e, Xing Guilds 2.gif",
+  "image_coords": [
+    151,
+    119,
+    171,
+    139
+  ],
+  "uid": [
+    14301
+  ]
+}

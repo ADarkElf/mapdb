@@ -1,0 +1,26 @@
+{
+  "id": 10231,
+  "title": [
+    "[[Turialo's Haven]]"
+  ],
+  "description": [
+    "Off-white carpeting lines the floor of this colorful hallway, muffling steps and doing a decent job of hiding the metallic floor underneath.  Detailed scenes of all four seasons line the walls, each of them painted in exacting detail.  A large silver-framed mirror hangs on the end of this narrow corridor."
+  ],
+  "paths": [
+    "Obvious exits: south."
+  ],
+  "wayto": {
+    "10230": "south",
+    "10232": "go autumn-painted door",
+    "10235": "go winter-painted door",
+    "10238": "go spring-painted door",
+    "10241": "go summer-painted door"
+  },
+  "timeto": {
+    "10230": 0.2,
+    "10232": 0.2,
+    "10235": 0.2,
+    "10238": 0.2,
+    "10241": 0.2
+  }
+}

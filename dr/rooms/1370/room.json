@@ -1,0 +1,36 @@
+{
+  "id": 1370,
+  "title": [
+    "[[The Marsh, Stone Road]]"
+  ],
+  "description": [
+    "Tapping your foot on the ground, the hardness of stone confirms you are on the road.  You feel your way about, searching for the hillside to the west or the reeds to the east.  Once oriented, a sense of calm returns and you consider your options.",
+    "Gnats swarm annoyingly about your head, prompting you to bat at them with your hand in vain.  To the north, you can see where the road leaves the shadows and enters the safety of daylight about a half a mile away.  Curving to the southeast, the road leads you to the closest exit for this grove.  Moss clings to the stones of the road where it meets the water and reeds to the east."
+  ],
+  "paths": [
+    "Obvious paths: north, southeast."
+  ],
+  "location": "North Road and the Marsh",
+  "wayto": {
+    "1369": "southeast",
+    "1371": "north",
+    "1376": "/rooms/1370/wayto/stringproc-1376.rb",
+    "14743": "north"
+  },
+  "timeto": {
+    "1369": 0.2,
+    "1371": 0.2,
+    "1376": 0.2,
+    "14743": 0.2
+  },
+  "image": "Zoluren, 14, Crocs, Homes, etc.gif",
+  "image_coords": [
+    354,
+    229,
+    370,
+    245
+  ],
+  "uid": [
+    1200010
+  ]
+}

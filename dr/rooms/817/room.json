@@ -1,0 +1,42 @@
+{
+  "id": 817,
+  "title": [
+    "[[The Crossing, Firulf Vista]]"
+  ],
+  "description": [
+    "Utter bedlam confronts you as you step out into this street.  This is the point where anyone and everyone who passes through the Northeast Gate either leaving town or arriving must cross paths.  You quickly conclude this is no spot to stop and admire the scenery of the regions of the Eastern Tier beyond, nor to study the local architecture around you, since the momentum of the crowd carries you along, almost without your realizing it."
+  ],
+  "paths": [
+    "Obvious paths: east, south, west."
+  ],
+  "location": "The Crossing",
+  "wayto": {
+    "801": "west",
+    "816": "south",
+    "818": "east",
+    "833": "go stair"
+  },
+  "timeto": {
+    "801": 0.2,
+    "816": 0.2,
+    "818": "/rooms/817/timeto/stringproc-818.rb",
+    "833": 0.2
+  },
+  "image": "zoluren-1-crossing-1377284934.png",
+  "image_coords": [
+    743,
+    256,
+    759,
+    272
+  ],
+  "tags": [
+    "moss",
+    "rock",
+    "rusty nail",
+    "stem",
+    "wood chip"
+  ],
+  "uid": [
+    10096
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 13333,
+  "title": [
+    "[[Orphanage, East Wing]]"
+  ],
+  "description": [
+    "The muted sounds of children echo through the long corridor.  Scarecrows can be seen through the many large windows, watching over their crops.  At the end of the hall stands a stout oak door.  Light shines across a pine door, a guide to the fun which lies beyond it."
+  ],
+  "paths": [
+    "Obvious exits: west."
+  ],
+  "location": "Crossing Orphanage",
+  "wayto": {
+    "13314": "west",
+    "13334": "go oak door",
+    "13335": "go pine door"
+  },
+  "timeto": {
+    "13314": 0.2,
+    "13334": 0.2,
+    "13335": 0.2
+  },
+  "image": "zoluren-orphanage-1.png",
+  "image_coords": [
+    265,
+    104,
+    283,
+    120
+  ],
+  "uid": [
+    201318
+  ]
+}

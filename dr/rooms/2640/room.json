@@ -1,0 +1,42 @@
+{
+  "id": 2640,
+  "title": [
+    "[[Shard, The New South Bridge]]"
+  ],
+  "description": [
+    "To the south, torches light New Gate, the city's stout bulwark against the wilds across the water.  The main gate, with its heavy and well-oiled iron portcullis, is flanked by towers, the one to the west part of the granite front of the Theater of Shard."
+  ],
+  "paths": [
+    "Obvious paths: north, east, west."
+  ],
+  "location": "Shard South Bridge",
+  "wayto": {
+    "2639": "west",
+    "2641": "north",
+    "2644": "east",
+    "2655": "climb stairway",
+    "2658": "/rooms/2640/wayto/stringproc-2658.rb",
+    "14397": "go doors"
+  },
+  "timeto": {
+    "2639": 0.2,
+    "2641": 0.2,
+    "2644": 0.2,
+    "2655": 0.2,
+    "2658": "/rooms/2640/timeto/stringproc-2658.rb",
+    "14397": 0.2
+  },
+  "image": "Ilitha, 67e, Shard South Bridge.gif",
+  "image_coords": [
+    304,
+    264,
+    320,
+    280
+  ],
+  "tags": [
+    "rock"
+  ],
+  "uid": [
+    2016015
+  ]
+}

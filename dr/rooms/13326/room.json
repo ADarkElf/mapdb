@@ -1,0 +1,35 @@
+{
+  "id": 13326,
+  "title": [
+    "[[Main Hallway, West]]"
+  ],
+  "description": [
+    "A cream-colored door with a small rose-shaped plaque stands across the hallway from a plain birch door.  The faint sound of music drifts up from the ground floor, while the air is tinged with the slight scent of roses."
+  ],
+  "paths": [
+    "Obvious exits: northeast, southeast."
+  ],
+  "location": "Crossing Orphanage",
+  "wayto": {
+    "13317": "northeast",
+    "13325": "southeast",
+    "13329": "go cream door",
+    "13331": "go birch door"
+  },
+  "timeto": {
+    "13317": 0.2,
+    "13325": 0.2,
+    "13329": 0.2,
+    "13331": 0.2
+  },
+  "image": "zoluren-orphanage-1.png",
+  "image_coords": [
+    510,
+    106,
+    527,
+    123
+  ],
+  "uid": [
+    201312
+  ]
+}

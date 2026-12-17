@@ -1,0 +1,33 @@
+{
+  "id": 3698,
+  "title": [
+    "[[Arnshal Keep, First Floor]]"
+  ],
+  "description": [
+    "The main corridor, which stretches the length of the entire keep, is filled with bright silver candelabra and multihued tapestries.  A small gateway, just large enough for a caravan to fit through, leads to a steep and winding path down the mountain outside."
+  ],
+  "paths": [
+    "Obvious exits: east."
+  ],
+  "location": "Fornsted Village",
+  "wayto": {
+    "3697": "east",
+    "3701": "go arch",
+    "3706": "/rooms/3698/wayto/stringproc-3706.rb"
+  },
+  "timeto": {
+    "3697": 0.2,
+    "3701": 0.2,
+    "3706": "/rooms/3698/timeto/stringproc-3706.rb"
+  },
+  "image": "Therengia, 44, Fornsted Village.gif",
+  "image_coords": [
+    130,
+    210,
+    148,
+    228
+  ],
+  "uid": [
+    1447008
+  ]
+}

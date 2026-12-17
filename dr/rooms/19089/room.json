@@ -1,0 +1,35 @@
+{
+  "id": 19089,
+  "title": [
+    "[[Wicked Burrow Mine, Stream Bank]]"
+  ],
+  "description": [
+    "Water drips and pours from every inch of stone, all headed down the bank and into the fast-moving stream below.  A small bit of light shines in from the west, barely illuminating the barren walls."
+  ],
+  "paths": [
+    "Obvious exits: west."
+  ],
+  "location": "Wicked Burrow Mine",
+  "wayto": {
+    "12161": "go rubble-clogged passageway",
+    "15759": "/rooms/19089/wayto/stringproc-15759.rb",
+    "19088": "west",
+    "19198": "go stream bank"
+  },
+  "timeto": {
+    "12161": 0.2,
+    "15759": 0.2,
+    "19088": 0.2,
+    "19198": 0.2
+  },
+  "image": "Zoluren, Wicked Burrow Mine-1.png",
+  "image_coords": [
+    304,
+    392,
+    321,
+    411
+  ],
+  "uid": [
+    55010
+  ]
+}

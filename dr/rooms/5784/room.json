@@ -1,0 +1,35 @@
+{
+  "id": 5784,
+  "title": [
+    "[[The Iris Rim, Hallway]]"
+  ],
+  "description": [
+    "Just below this granite ledge, a steep staircase sweeps down toward the metallic High Altar.  The descending steps are lined on either side by countless mahogany benches, the clean scent of oiled wood drifting upward to fill this airy space.  A black marble arch breaks the smooth wall of plaster to the north, granting access to one of the six shrines located around the Iris Rim."
+  ],
+  "paths": [
+    "Obvious paths: clockwise, widdershins."
+  ],
+  "location": "Crossing Temple",
+  "wayto": {
+    "5782": "/rooms/5784/wayto/stringproc-5782.rb",
+    "5785": "go arch",
+    "5800": "go widdershin",
+    "5801": "go clockwise"
+  },
+  "timeto": {
+    "5782": 15,
+    "5785": 0.2,
+    "5800": 0.2,
+    "5801": 0.2
+  },
+  "image": "Zoluren, 2, Xing Temple.gif",
+  "image_coords": [
+    950,
+    364,
+    966,
+    380
+  ],
+  "uid": [
+    752002
+  ]
+}

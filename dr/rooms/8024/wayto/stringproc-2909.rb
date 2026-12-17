@@ -1,0 +1,1 @@
+fput('recite Neath the depths of darkness I go;To scape the prying eyes of light;Under Dragons Spine I crawl;To crawl out from under the Dragons shadow.');waitfor 'A Mountain Elf ranger steps from behind a tree and beckons for you to follow'

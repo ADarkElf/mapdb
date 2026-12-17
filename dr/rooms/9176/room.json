@@ -1,0 +1,30 @@
+{
+  "id": 9176,
+  "title": [
+    "[[Jalren'rae'Taisidon, Thicket]]"
+  ],
+  "description": [
+    "A forbidding fortress of winding tendrils wraps about tree trunks and locks them in a continuous mesh, defying all but the sharpest machetes.  Even now, the twisting vines have begun the work of reclosing the gap just created."
+  ],
+  "paths": [
+    "Obvious paths: north, west."
+  ],
+  "wayto": {
+    "9175": "north",
+    "9177": "/rooms/9176/wayto/stringproc-9177.rb",
+    "51750": "west"
+  },
+  "timeto": {
+    "9171": 0.2,
+    "9175": 0.2,
+    "9177": 0.2,
+    "51750": 0.2
+  },
+  "image": "Taisidon-LootIsland.png",
+  "image_coords": [
+    910,
+    595,
+    930,
+    614
+  ]
+}

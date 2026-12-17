@@ -1,0 +1,36 @@
+{
+  "id": 12221,
+  "title": [
+    "[[Strand Communal Center, Bank Teller]]"
+  ],
+  "description": [
+    "Clerks bustle about the tiny room, carrying bags of coins to and from the vault under the eye of a guard.  Visible through a small window, a teller stands behind a counter at one side of the room.  At the other end, the vault door stands open for those who must transact business via the moongates to other banks in the realms."
+  ],
+  "paths": [
+    "Obvious exits: out."
+  ],
+  "location": "Crossing, the Strand",
+  "wayto": {
+    "9091": "out",
+    "12222": "go vault door",
+    "12223": "go tiny alcove"
+  },
+  "timeto": {
+    "9091": 0.2,
+    "12222": 0.2,
+    "12223": 0.2
+  },
+  "image": "Zoluren, Crossing, The Strand.png",
+  "image_coords": [
+    491,
+    194,
+    510,
+    209
+  ],
+  "tags": [
+    "premiumbank"
+  ],
+  "uid": [
+    421041
+  ]
+}

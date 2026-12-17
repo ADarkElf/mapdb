@@ -1,0 +1,1 @@
+unless UserVars.riverhaven_password then echo('UserVars.riverhaven_password not set') && nil else fput('search'); pause 3; fput('knock grate'); pause 1; fput("whisper grate #{UserVars.riverhaven_password}") end

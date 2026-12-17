@@ -1,0 +1,37 @@
+{
+  "id": 1683,
+  "title": [
+    "[[Brambles]]"
+  ],
+  "description": [
+    "The bramble bushes aren't quite as dense in this spot, and there are a number of gaps big enough to slide through without doing too much damage to one's person.  This seems to be the intersection of a number of small trails, and judging by how churned and dug up the ground is, it sees a lot of use."
+  ],
+  "paths": [
+    "Obvious paths: northeast."
+  ],
+  "location": "Brambles Out North Gate",
+  "wayto": {
+    "1682": "northeast",
+    "1684": "southwest",
+    "1686": "/rooms/1683/wayto/stringproc-1686.rb",
+    "1687": "southeast",
+    "1688": "go wide gap"
+  },
+  "timeto": {
+    "1682": 0.2,
+    "1684": 0.2,
+    "1686": 0.2,
+    "1687": 0.2,
+    "1688": 0.2
+  },
+  "image": "Zoluren, 6a, Brambles out North Gate.png",
+  "image_coords": [
+    615,
+    468,
+    631,
+    484
+  ],
+  "uid": [
+    206013
+  ]
+}

@@ -21,6 +21,8 @@ env:
   # Keep in step with validate.yml.
   # The commit a release tag points to; bump it to take a new release.
   CARTOGRAPHER_REF: ae3d3bf6b86b14e6dbbf2a59a1d9f08fa283b1f3 # v1.0.0
+  # One directory per game: gs/rooms and dr/rooms.
+  GAMES: gs dr
 
 # One run at a time, in push order, so two merges in a row can't race on the
 # release PR or the tag.
@@ -53,10 +55,11 @@ jobs:
           token: ${{ steps.app-token.outputs.token }}
           config-file: config/release-please.json
 
-  # Release assets:
-  #   mapdb-gs.json        Lich's native format (StringProcs inline); what Lich loads
-  #   mapdb.json           "userland" format with Cartographer.evaluate_script references,
-  #   stringprocs.tar.gz   plus their code, for clients that resolve them (VellumFE)
+  # Release assets, one set per game:
+  #   mapdb-<game>.json             Lich's native format (StringProcs inline); what Lich loads
+  #   mapdb-<game>-userland.json    "userland" format with Cartographer.evaluate_script references,
+  #   stringprocs-<game>.tar.gz     plus their code, for clients that resolve them (VellumFE)
+  #   mapdb.json, stringprocs.tar.gz  the GS userland pair under the names earlier releases used
   build-and-upload:
     if: needs.release-please.outputs.release_created == 'true'
     needs: release-please
@@ -80,22 +83,39 @@ jobs:
 
       - name: Check every room is canonical
         run: |
-          test -d gs/rooms || { echo "::error::gs/rooms is missing"; exit 1; }
-          ruby .cartographer/exe/cartographer check gs
-      - name: Build Lich's map
+          set -euo pipefail
+          for game in $GAMES; do
+            test -d "$game/rooms" || { echo "::error::$game/rooms is missing"; exit 1; }
+            ruby .cartographer/exe/cartographer check --game "$game" "$game"
+          done
+      - name: Build Lich's maps
         run: |
-          ruby .cartographer/exe/cartographer build -i gs -o mapdb-gs.json
-          ruby .cartographer/exe/cartographer validate -i mapdb-gs.json
-          # cartographer builds an empty map from a missing tree; never publish one.
-          ruby -rjson -e 'abort "#{ARGV[0]} has no rooms; is gs/rooms missing?" if JSON.parse(File.read(ARGV[0])).empty?' mapdb-gs.json
+          set -euo pipefail
+          for game in $GAMES; do
+            ruby .cartographer/exe/cartographer build --game "$game" -i "$game" -o "mapdb-$game.json"
+            ruby .cartographer/exe/cartographer validate --game "$game" -i "mapdb-$game.json"
+            # cartographer builds an empty map from a missing tree; never publish one.
+            ruby -rjson -e 'abort "#{ARGV[0]} has no rooms; is #{ARGV[1]}/rooms missing?" if JSON.parse(File.read(ARGV[0])).empty?' "mapdb-$game.json" "$game"
+          done
       - name: Build the userland format
         run: |
-          ruby .cartographer/exe/cartographer build --userland -i gs -o userland
-          cp userland/mapdb.json mapdb.json
-          tar -czf stringprocs.tar.gz -C userland stringprocs
+          set -euo pipefail
+          for game in $GAMES; do
+            ruby .cartographer/exe/cartographer build --userland --game "$game" -i "$game" -o "userland-$game"
+            cp "userland-$game/mapdb.json" "mapdb-$game-userland.json"
+            tar -czf "stringprocs-$game.tar.gz" -C "userland-$game" stringprocs
+          done
+          # The names the GS pair had before DR was added.
+          cp mapdb-gs-userland.json mapdb.json
+          cp stringprocs-gs.tar.gz stringprocs.tar.gz
 
       - name: Upload release assets
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TAG: ${{ needs.release-please.outputs.tag_name }}
-        run: gh release upload "$TAG" mapdb-gs.json mapdb.json stringprocs.tar.gz --clobber
+        run: |
+          gh release upload "$TAG" --clobber \
+            mapdb-gs.json mapdb-dr.json \
+            mapdb-gs-userland.json stringprocs-gs.tar.gz \
+            mapdb-dr-userland.json stringprocs-dr.tar.gz \
+            mapdb.json stringprocs.tar.gz

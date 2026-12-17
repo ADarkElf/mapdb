@@ -1,0 +1,1 @@
+multifput('climb boulder','out')

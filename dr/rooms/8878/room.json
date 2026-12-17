@@ -1,0 +1,35 @@
+{
+  "id": 8878,
+  "title": [
+    "[[Hibarnhvidar Hospital, Entrance Room]]"
+  ],
+  "description": [
+    "This room, located just off the main cavern, serves as a junction for the different locations within the hospital.  In addition to serving as the workplace for the resident healer Shalvarn, whose office is located through a small door to the west, the infirmary allows other healers to stop by and help with the demand for healing."
+  ],
+  "paths": [
+    "Obvious exits: north, south."
+  ],
+  "location": "Hibarnhvidar",
+  "wayto": {
+    "3844": "go arch",
+    "8879": "south",
+    "8880": "north",
+    "8881": "go door"
+  },
+  "timeto": {
+    "3844": 0.2,
+    "8879": 0.2,
+    "8880": 0.2,
+    "8881": 0.2
+  },
+  "image": "Forfedhdar, K-68, Inner Hibarnhvidar.png",
+  "image_coords": [
+    286,
+    934,
+    308,
+    957
+  ],
+  "uid": [
+    4003171
+  ]
+}

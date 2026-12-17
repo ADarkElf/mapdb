@@ -1,0 +1,40 @@
+{
+  "id": 2525,
+  "title": [
+    "[[Shard, North City Gates]]"
+  ],
+  "description": [
+    "The massive gates of the city of Shard rise up to the north.  The twin doors of steel-braced ironwood give access to the North Bridge across the Lake of Tears.  Somber guards watch on the battlements above."
+  ],
+  "paths": [
+    "Obvious paths: east, south, west."
+  ],
+  "location": "Shard",
+  "wayto": {
+    "2524": "west",
+    "2526": "south",
+    "2539": "east",
+    "2807": "/rooms/2525/wayto/stringproc-2807.rb",
+    "9588": "climb ladder"
+  },
+  "timeto": {
+    "2524": 0.2,
+    "2526": 0.2,
+    "2539": 0.2,
+    "2807": "/rooms/2525/timeto/stringproc-2807.rb",
+    "9588": 0.2
+  },
+  "image": "Ilithi, Shard.jpg",
+  "image_coords": [
+    732,
+    221,
+    759,
+    243
+  ],
+  "tags": [
+    "rock"
+  ],
+  "uid": [
+    2010001
+  ]
+}

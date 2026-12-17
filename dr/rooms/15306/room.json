@@ -1,0 +1,27 @@
+{
+  "id": 15306,
+  "title": [
+    "[[The Enclave, North Wall]]"
+  ],
+  "description": [
+    "This wooden platform runs along the top of the wall, giving the city's guard a good view of the surrounding wilderness.  A metal railing on the interior edge guards against accidental falls from this height."
+  ],
+  "paths": [
+    "Obvious paths: east."
+  ],
+  "wayto": {
+    "15265": "climb ladder",
+    "15304": "/rooms/15306/wayto/stringproc-15304.rb"
+  },
+  "timeto": {
+    "15265": 0.2,
+    "15304": 1.0
+  },
+  "image": "harajalmap96.jpg",
+  "image_coords": [
+    283,
+    425,
+    303,
+    444
+  ]
+}

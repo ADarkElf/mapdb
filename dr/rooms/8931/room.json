@@ -1,0 +1,33 @@
+{
+  "id": 8931,
+  "title": [
+    "[[Monastery Grounds, Side Entrance]]"
+  ],
+  "description": [
+    "The cobblestone pathway passes between two buildings, turning the space briefly into an alleyway.  Each structure is several stories tall, although it's hard to judge exactly because of the flat roofing.  Though the southern building has a small window facing the alley, the interior is fully obscured by heavy grey curtains.  A small wooden door leads into the northern building, apparently a side entrance."
+  ],
+  "paths": [
+    "Obvious paths: east, west."
+  ],
+  "location": "Zoluren",
+  "wayto": {
+    "8930": "west",
+    "8932": "east",
+    "8933": "/rooms/8931/wayto/stringproc-8933.rb"
+  },
+  "timeto": {
+    "8930": 0.2,
+    "8932": 0.2,
+    "8933": 0.2
+  },
+  "image": "zoluren-cloister-1.png",
+  "image_coords": [
+    404,
+    321,
+    420,
+    336
+  ],
+  "uid": [
+    530015
+  ]
+}

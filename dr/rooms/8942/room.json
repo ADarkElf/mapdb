@@ -1,0 +1,33 @@
+{
+  "id": 8942,
+  "title": [
+    "[[Monastery, Narrow Passage]]"
+  ],
+  "description": [
+    "Both walls are very smooth and completely bare, contrasting sharply with the arching ceiling overhead and its elaborate design.  A deep red carpet runs down the center of the marble floor, muting footsteps and adding just a hint of warmth to the room.  Blazing torches frame both sides of an ornately carved wooden door set in the northern wall."
+  ],
+  "paths": [
+    "Obvious exits: northeast, southwest."
+  ],
+  "location": "Zoluren",
+  "wayto": {
+    "8941": "northeast",
+    "8943": "southwest",
+    "8944": "/rooms/8942/wayto/stringproc-8944.rb"
+  },
+  "timeto": {
+    "8941": 0.2,
+    "8943": 0.2,
+    "8944": 0.2
+  },
+  "image": "zoluren-cloister-1.png",
+  "image_coords": [
+    369,
+    77,
+    390,
+    96
+  ],
+  "uid": [
+    530115
+  ]
+}

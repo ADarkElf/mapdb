@@ -1,0 +1,33 @@
+{
+  "id": 5881,
+  "title": [
+    "[[High Priestess' Quarters, Hallway]]"
+  ],
+  "description": [
+    "Each step echoing from the cool marble floor of the hallway reverberates against the temple's plaster walls, intruding upon the monastic silence.  A faint breeze, redolent with the sweet fragrance of flowers and the spicy aroma of herbs, drifts down a narrow winding staircase, while the muffled sounds of distant chanting floats up from the temple below."
+  ],
+  "paths": [
+    "Obvious paths: widdershins."
+  ],
+  "location": "Zoluren",
+  "wayto": {
+    "5880": "go widder",
+    "5882": "go mah door",
+    "5885": "/rooms/5881/wayto/stringproc-5885.rb"
+  },
+  "timeto": {
+    "5880": 0.2,
+    "5882": 0.2,
+    "5885": 12.0
+  },
+  "image": "Zoluren, 2b, Temple Interiors.gif",
+  "image_coords": [
+    404,
+    498,
+    422,
+    516
+  ],
+  "uid": [
+    750026
+  ]
+}

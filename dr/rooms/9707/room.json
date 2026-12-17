@@ -1,0 +1,32 @@
+{
+  "id": 9707,
+  "title": [
+    "[[Ice Caves, Flooded Tunnel]]"
+  ],
+  "description": [
+    "Water rushes through the room as currents pull it this way and that through the dark confine.  Near the floor a pitch black hole is barely visible against the lesser grey of the surrounding water, and it is this opening that is causing the currents as it sucks the water down.",
+    "A slight current moves the water this way and that, but always toward a dark hole, barely visible near the floor.  The water is draining through the hole, creating the slow surge."
+  ],
+  "paths": [
+    "Obvious exits: north, northeast."
+  ],
+  "location": "Ice Caves",
+  "wayto": {
+    "9706": "/rooms/9707/wayto/stringproc-9706.rb",
+    "9708": "/rooms/9707/wayto/stringproc-9708.rb"
+  },
+  "timeto": {
+    "9706": 1.2,
+    "9708": 1.2
+  },
+  "image": "ilithi-69a-ice_caves-1541778062.png",
+  "image_coords": [
+    421,
+    668,
+    433,
+    681
+  ],
+  "uid": [
+    2217110
+  ]
+}

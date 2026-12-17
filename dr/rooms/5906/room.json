@@ -1,0 +1,33 @@
+{
+  "id": 5906,
+  "title": [
+    "[[Temple, Southwest Tower]]"
+  ],
+  "description": [
+    "Its dark iron railings gleaming with copper fretwork, the stairway bends to adjoin a heavy acanth door and a polished ebonwood arch.  Fluted brass poles that flank both openings bear ornately sculpted scorpions grasping blazing torches in their claws.  Tails arced gracefully over their backs to display their distinctive curved sting, the metalwork creatures steadfastly face the portals that lead away from this place."
+  ],
+  "paths": [
+    "Obvious exits: down."
+  ],
+  "location": "Temple Watchtowers",
+  "wayto": {
+    "5905": "/rooms/5906/wayto/stringproc-5905.rb",
+    "5907": "/rooms/5906/wayto/stringproc-5907.rb",
+    "5916": "go arch"
+  },
+  "timeto": {
+    "5905": 15,
+    "5907": 15,
+    "5916": 0.2
+  },
+  "image": "Zoluren, 2c, Temple Watchtowers.gif",
+  "image_coords": [
+    157,
+    403,
+    173,
+    419
+  ],
+  "uid": [
+    756064
+  ]
+}

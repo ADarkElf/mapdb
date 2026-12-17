@@ -1,0 +1,33 @@
+{
+  "id": 14226,
+  "title": [
+    "[[Hunting Preserve, Underground Chamber]]"
+  ],
+  "description": [
+    "The room is thick with danger.  You feel dozens of cold, unblinking eyes watching your every move.  Heavy strands of viscous slime trail from the roof and walls, making your footing uncertain and causing you to shy away from their clinging touch.  An enormous toadstool, thick and tall as a Dwarf, glimmers with an evil yellow glow casting strange shadows all about.  With an increasing sense of fear, you realize the shadows are moving towards you."
+  ],
+  "paths": [
+    "Obvious exits: north."
+  ],
+  "location": "Zoluren",
+  "wayto": {
+    "14225": "/rooms/14226/wayto/stringproc-14225.rb",
+    "14227": "go slime-choked passage",
+    "14228": "north"
+  },
+  "timeto": {
+    "14225": 0.2,
+    "14227": 0.2,
+    "14228": 0.2
+  },
+  "image": "Zoluren, 4, Goblins & Hunting Preserve.gif",
+  "image_coords": [
+    301,
+    979,
+    314,
+    992
+  ],
+  "uid": [
+    211109
+  ]
+}

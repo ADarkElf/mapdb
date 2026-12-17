@@ -1,0 +1,35 @@
+{
+  "id": 8011,
+  "title": [
+    "[[Wilderness, Overgrown Path]]"
+  ],
+  "description": [
+    "Tangled underbrush creates a thick lattice here, and moving through it is like wading against the current in a cold stream.  The barest motion sends thin branches biting into skin.  Tiny tufts of fur snagged on undergrowth show that two-legged creatures aren't the only ones caught by surprise."
+  ],
+  "paths": [
+    "Obvious paths: north."
+  ],
+  "location": "Zoluren",
+  "wayto": {
+    "8010": "north",
+    "8012": "/rooms/8011/wayto/stringproc-8012.rb"
+  },
+  "timeto": {
+    "8010": 0.2,
+    "8012": 3.2
+  },
+  "image": "Zoluren, 11, NTR, Vipers & Rock Guardians.png",
+  "image_coords": [
+    127,
+    665,
+    144,
+    682
+  ],
+  "tags": [
+    "grass",
+    "rock"
+  ],
+  "uid": [
+    220002
+  ]
+}

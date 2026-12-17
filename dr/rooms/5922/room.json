@@ -1,0 +1,35 @@
+{
+  "id": 5922,
+  "title": [
+    "[[Temple, Southeast Tower]]"
+  ],
+  "description": [
+    "A fall of azure-tinted light bathes this space, shafting downward from some loftier origin and causing patches of verdigris on the iron railing to shade from green to deep blue.  The stairway pauses and broadens toward a polished acanth door and a reinforced ebonwood arch, then climbs to meet the light, angling steadily upward between the encircling walls of the tower."
+  ],
+  "paths": [
+    "Obvious exits: down."
+  ],
+  "location": "Temple Watchtowers",
+  "wayto": {
+    "5915": "go door",
+    "5921": "/rooms/5922/wayto/stringproc-5921.rb",
+    "5923": "/rooms/5922/wayto/stringproc-5923.rb",
+    "5927": "go arch"
+  },
+  "timeto": {
+    "5915": 0.2,
+    "5921": 15,
+    "5923": 15,
+    "5927": 0.2
+  },
+  "image": "Zoluren, 2c, Temple Watchtowers.gif",
+  "image_coords": [
+    751,
+    402,
+    769,
+    420
+  ],
+  "uid": [
+    756054
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": 19418,
+  "title": [
+    "[[Zaulfung, Dense Swamp]]"
+  ],
+  "description": [
+    "An expanse of deep swamp and thick, tangled foliage stretches out to the east.  The shrubbery is much more dense here than to the west, and knobby trees twisted by the foul waters rise up like wicked claws draped with creeper vines, creating a canopy of shade to incubate the stagnating, muddy water."
+  ],
+  "paths": [
+    "Obvious paths: southeast, northwest."
+  ],
+  "location": "Zaulfung Swamp",
+  "wayto": {
+    "10863": "/rooms/19418/wayto/stringproc-10863.rb",
+    "19416": "climb tree",
+    "19419": "/rooms/19418/wayto/stringproc-19419.rb"
+  },
+  "timeto": {
+    "10863": 1.2,
+    "19416": 0.2,
+    "19419": 1.2
+  },
+  "image": "Therengia, 31a, Zaulfung Swamp.gif",
+  "image_coords": [
+    152,
+    298,
+    152,
+    298
+  ],
+  "tags": [
+    "greater_sluagh"
+  ],
+  "uid": [
+    1265001
+  ]
+}

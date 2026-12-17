@@ -1,0 +1,24 @@
+{
+  "id": 14613,
+  "title": [
+    "[[The Rift]]"
+  ],
+  "description": [
+    "A narrow passage ends at a tall crevice which runs north and south through the cavern.  A ledge, wide enough for safety, protrudes into the rift and overhangs the deep gash.  The sound of rushing water reverberates through the space."
+  ],
+  "paths": [
+    "Obvious exits: west."
+  ],
+  "location": "Qi'Reshalia",
+  "wayto": {
+    "14612": "/rooms/14613/wayto/stringproc-14612.rb",
+    "52018": "climb crevice"
+  },
+  "timeto": {
+    "14612": 6.0,
+    "52018": 0.2
+  },
+  "uid": [
+    3108530
+  ]
+}

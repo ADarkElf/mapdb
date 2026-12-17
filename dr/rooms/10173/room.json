@@ -1,0 +1,35 @@
+{
+  "id": 10173,
+  "title": [
+    "[[The Abdomen, Corridor]]"
+  ],
+  "description": [
+    "Thick chitinous walls bear what looks like bristly fur in some spots of this spacious hallway.  Against the wall, a series of vein-like tubes runs from floor to ceiling in a twisted jumble of flesh fused with dark metal.  A heavy bronze hatch provides passage into the thorax beyond."
+  ],
+  "paths": [
+    "Obvious exits: north, northeast, northwest."
+  ],
+  "wayto": {
+    "10175": "go black curtain",
+    "10176": "go makeshift curtain",
+    "10177": "northeast",
+    "10178": "northwest",
+    "10265": "go bronze hatch",
+    "10661": "north"
+  },
+  "timeto": {
+    "10175": 0.2,
+    "10176": 0.2,
+    "10177": 0.2,
+    "10178": 0.2,
+    "10265": 0.2,
+    "10661": 0.2
+  },
+  "image": "Holloweve2b.GIF",
+  "image_coords": [
+    141,
+    315,
+    156,
+    327
+  ]
+}

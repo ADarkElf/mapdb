@@ -1,0 +1,38 @@
+{
+  "id": 11645,
+  "title": [
+    "[[Ain Ghazal Chateau, Foyer]]"
+  ],
+  "description": [
+    "As visitors enter the chateau through this enormous circular foyer, their first view is of sweeping dual stairways that lead upward in elegant curves to a gold marble balcony.  Through a dreamstone-inlaid arch to the west, between and beyond the stairways, is a lofty Great Hall lined with fluted marble columns.  Reddish light from a score of oil lamps creates a glow that warms the sky blue marble floor."
+  ],
+  "paths": [
+    "Obvious exits: south."
+  ],
+  "location": "Ain Ghazal",
+  "wayto": {
+    "8308": "/rooms/11645/wayto/stringproc-8308.rb",
+    "11614": "go glaes doors",
+    "11646": "south",
+    "11647": "go sweeping stairway"
+  },
+  "timeto": {
+    "8308": "/rooms/11645/timeto/stringproc-8308.rb",
+    "11614": 0.2,
+    "11646": 0.2,
+    "11647": 0.2
+  },
+  "image": "Forfedhdar, 114, Ain Ghazal.gif",
+  "image_coords": [
+    416,
+    297,
+    429,
+    309
+  ],
+  "tags": [
+    "portal"
+  ],
+  "uid": [
+    4121002
+  ]
+}
