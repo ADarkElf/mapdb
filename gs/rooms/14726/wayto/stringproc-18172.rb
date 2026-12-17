@@ -1,3 +1,4 @@
+
 flip_tags = !Script.current.want_downstream_xml;
 status_tags if flip_tags;
 go_result = dothistimeout 'go bridge',3,/which is presently pulled open|<nav rm/;
@@ -32,3 +33,4 @@ if go_result =~ /which is presently pulled open/;
     end
   }
 end
+

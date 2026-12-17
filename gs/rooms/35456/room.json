@@ -7,16 +7,19 @@
     "Lamplight spills across polished stone as the foyer opens into a wide, high-ceilinged space.  Deep violet banners hang between tall windows, each bearing the sigil of crossed blades in pale thread.  Weapon stands flank the walls, holding blunted practice arms and paired dueling sabres.  A faint scent of oiled leather lingers in the air, mingling with the colder breath of wind that trails in from the door."
   ],
   "paths": [
+    "Obvious exits: east, west, out",
     "Obvious exits: east, out"
   ],
   "location": "Summit Academy",
   "wayto": {
-    "35455": "go door",
-    "35457": "east"
+    "35455": "out",
+    "35457": "east",
+    "36522": "west"
   },
   "timeto": {
     "35455": 0.2,
-    "35457": 0.2
+    "35457": 0.2,
+    "36522": 0.2
   },
   "uid": [
     8211362

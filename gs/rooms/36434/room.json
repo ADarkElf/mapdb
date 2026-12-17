@@ -1,0 +1,31 @@
+{
+  "id": 36434,
+  "title": [
+    "[Cavern, Ledge]"
+  ],
+  "description": [
+    "You stand upon a precipitous ledge overlooking a vast cavern which drops frighteningly into the darkness.  You see a set of three wooden disks, suspended from the ceiling by thick chains, spaced evenly between your ledge and a similar one on the eastern side of the cavern.  With some skill you could probably jump onto the first disk from here."
+  ],
+  "paths": [
+    "Obvious exits: south"
+  ],
+  "location": "the Upper Trollfang",
+  "wayto": {
+    "36433": "south",
+    "36435": "/rooms/36434/wayto/stringproc-36435.rb"
+  },
+  "timeto": {
+    "36433": 0.2,
+    "36435": 0.2
+  },
+  "image": "quest-black_swan_castle.png",
+  "image_coords": [
+    1760,
+    200,
+    1800,
+    240
+  ],
+  "uid": [
+    58045
+  ]
+}

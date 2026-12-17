@@ -1,4 +1,5 @@
-resolve=Spell['Sigil of Resolve']
+
+		resolve=Spell['Sigil of Resolve']
 		haste=Spell['Haste']
 		if UserVars.mapdb_ice_mode == 'wait' || Skills.survival < 50 || XMLData.encumbrance_value >= 50
 			echo 'trying not to slip...'; sleep 6
@@ -11,3 +12,4 @@ resolve=Spell['Sigil of Resolve']
 			fput 'stand'
 			$go2_restart = true
 		end
+	

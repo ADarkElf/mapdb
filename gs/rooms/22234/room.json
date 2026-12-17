@@ -1,23 +1,17 @@
 {
   "id": 22234,
   "title": [
-    "[Drafix's Weaponry]",
-    "[Drafix's Magic Shoppe]",
-    "[Drafix's General Store]",
-    "[Drafix's Outfitting]",
-    "[Drafix's Combat Gear]",
-    "[Drafix's Armory]",
-    "[Finwe's Fineries]"
+    "[Drafix's Outfitting]"
   ],
   "description": [
-    "Beneath a pink stucco ceiling, a pair of wooden snowshoes hangs on one of the honey gold oak walls.  A large brass-bound chest and a low wrought iron table sit in opposite corners while a bathing maiden statue rests on a honey gold oak floor."
+    "Enclosed by glossy onyx-inset walls, the shop features a worn rug in the center of its stone floor.  A tattered merchant permit hangs under the wooden ceiling.  Right near the front is a plain wooden table and a gold-veined black marble counter."
   ],
   "paths": [
-    "Obvious exits: north"
+    "Obvious exits: east"
   ],
   "location": "Icemule Trace",
   "wayto": {
-    "22232": "north"
+    "22232": "east"
   },
   "timeto": {
     "22232": 0.2
@@ -25,5 +19,8 @@
   "tags": [
     "drafix",
     "meta:playershop"
+  ],
+  "uid": [
+    642107
   ]
 }

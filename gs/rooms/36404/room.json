@@ -1,0 +1,33 @@
+{
+  "id": 36404,
+  "title": [
+    "[Dungeon, Mana Storm Room]"
+  ],
+  "description": [
+    "This large, square room seems to have been carefully crafted from fine black marble, down to the trapezoidal doors to the south and west.  Long veins of milky white swirl through the smooth, dark material, giving the entire room the appearance of being in the heart of a mana storm."
+  ],
+  "paths": [
+    "Obvious exits: east"
+  ],
+  "location": "the Upper Trollfang",
+  "wayto": {
+    "36400": "east",
+    "36405": "go south door",
+    "36406": "go west door"
+  },
+  "timeto": {
+    "36400": 0.2,
+    "36405": 0.2,
+    "36406": 0.2
+  },
+  "image": "quest-black_swan_castle.png",
+  "image_coords": [
+    1480,
+    760,
+    1520,
+    800
+  ],
+  "uid": [
+    58010
+  ]
+}

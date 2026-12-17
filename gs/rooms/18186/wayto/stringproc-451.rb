@@ -18,3 +18,4 @@ _respond "#{monsterbold_start}Waiting to exit the tunnels.#{monsterbold_end}";
 waitfor "Obvious paths: southwest";
 _respond "#{monsterbold_start}water tunnel time: #{Time.now.to_i - start_time} seconds.#{monsterbold_end}";
 fill_hands if refill_hands;
+

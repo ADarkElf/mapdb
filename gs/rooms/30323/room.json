@@ -4,6 +4,7 @@
     "[Locksmehr River, Encampment]"
   ],
   "description": [
+    "Lashed frames rest upon either side of the small pathway that leads in and out of the area, their interiors strung with elk or caribou hides in various stages of tanning.  Barrels filled with noxious substances flank the entrance to a tilted driftwood lean-to, while to the east of its entrance a chalky, white substance stains the leaves of low-rising bushes, likely the result of discarded alum.",
     "Lashed frames rest upon either side of the small pathway that leads in and out of the area, their interiors strung with elk or caribou hides dusted in snow..  Barrels filled with semi-frozen substances flank the entrance to a domed sinew and hide tent, while to the east of its entrance a chalky, white substance stains the muddy slush and half-dead bushes, likely the result of discarded alum."
   ],
   "paths": [
@@ -11,10 +12,12 @@
   ],
   "location": "Bloodriven Village",
   "wayto": {
+    "26879": "go lean-to",
     "30320": "northwest",
     "30326": "go sinew tent"
   },
   "timeto": {
+    "26879": 0.2,
     "30320": 0.2,
     "30326": 0.2
   },

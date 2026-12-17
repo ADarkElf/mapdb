@@ -65,3 +65,4 @@ if $mapdb_seeking_destination == 24715
 end
 
 dothistimeout("symbol of seeking confirm", 6, /^Your surroundings blur into a white fog/)
+

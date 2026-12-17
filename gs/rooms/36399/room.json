@@ -1,0 +1,33 @@
+{
+  "id": 36399,
+  "title": [
+    "[Dungeon, Corridor]"
+  ],
+  "description": [
+    "This corridor is massive in size, the ceilings reaching high overhead in a curving arc.  The floor is unblemished and smooth save for some scattered pitted holes and debris.  Occasionally small chunks of rock fall loose from uneven portions of the ceiling to smash down into the floor with loud sounds that echo all over the corridor."
+  ],
+  "paths": [
+    "Obvious exits: north, south"
+  ],
+  "location": "the Upper Trollfang",
+  "wayto": {
+    "36398": "north",
+    "36400": "south",
+    "36414": "/rooms/36399/wayto/stringproc-36414.rb"
+  },
+  "timeto": {
+    "36398": 0.2,
+    "36400": 0.2,
+    "36414": 0.2
+  },
+  "image": "quest-black_swan_castle.png",
+  "image_coords": [
+    1560,
+    680,
+    1600,
+    720
+  ],
+  "uid": [
+    58005
+  ]
+}

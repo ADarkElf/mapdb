@@ -1,3 +1,4 @@
+
 touch = ["gold leaf","red leaf","blighted leaf","outstretched hand"];
 fail_pattern = /^You shouldn't mess with that while (\w+) is working on it./;
 success_pattern = /^You touch the/;
@@ -20,3 +21,4 @@ touch.each {|t| fput "touch #{t}"};
 fput "recite Listen to the wind in the forest,;That which whispers the words of the lady of the tower.;She of old who is called Maaghara.";
 timeout = Time.now + 20;
 wait_while { Room.current.id == 9767 and Time.now < timeout}
+
