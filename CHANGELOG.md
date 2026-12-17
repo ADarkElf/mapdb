@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.0.0](https://github.com/elanthia-online/mapdb/compare/v0.3.0...v1.0.0) (2026-12-17)
+
+
+### ⚠ BREAKING CHANGES
+
+* publish releases only once complete, drop the old asset names, pin cartographer v1.0.1 ([#17](https://github.com/elanthia-online/mapdb/issues/17))
+
+### Features
+
+* **dr:** add the DragonRealms map and release both games ([#16](https://github.com/elanthia-online/mapdb/issues/16)) ([750c2c0](https://github.com/elanthia-online/mapdb/commit/750c2c00f1ae3990225abfe9fc51abc3fe57eb85))
+* **gs:** sync to the last map pulled from repo.lichproject.org (2026-12-08) ([#15](https://github.com/elanthia-online/mapdb/issues/15)) ([9146678](https://github.com/elanthia-online/mapdb/commit/9146678e4cc102f461da91d05990e1ebd7d21ac8))
+* publish releases only once complete, drop the old asset names, pin cartographer v1.0.1 ([#17](https://github.com/elanthia-online/mapdb/issues/17)) ([d3f08b0](https://github.com/elanthia-online/mapdb/commit/d3f08b00967152c4a854fd9c5fd43cbc74a7fd3e))
+
 ## [0.3.0](https://github.com/elanthia-online/mapdb/compare/v0.2.1...v0.3.0) (2026-02-04)
 
 
