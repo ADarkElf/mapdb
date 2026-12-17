@@ -2,3 +2,7 @@
 # never let a checkout turn their line endings into CRLF.
 gs/** text eol=lf
 dr/** text eol=lf
+# Map images are binary. These rules come after the ones above so that they
+# win: an image must never have its bytes touched as if it were text.
+gs/images/** binary
+dr/images/** binary
