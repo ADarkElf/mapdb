@@ -51,7 +51,7 @@ Each [release](https://github.com/elanthia-online/mapdb/releases) has:
 
 | Asset | For |
 |---|---|
-| `mapdb-gs.json`, `mapdb-dr.json` | Lich. The whole map in Lich's native format, StringProcs inline; Lich loads it as `data/<game>/map-<epoch>.json`. |
+| `mapdb-gs.json`, `mapdb-dr.json` | Lich. The whole map in Lich's native format, StringProcs inline; Lich loads the newest `map-<epoch>.json` in its data directory for the game instance you are logged in to: `data/GSIV/` for GemStone Prime and `data/DR/` for DragonRealms Prime, with a directory of their own for Platinum, Shattered, the test instances and the DR variants (`File.join(DATA_DIR, XMLData.game)`). |
 | `mapdb-gs-userland.json` + `stringprocs-gs.tar.gz`, `mapdb-dr-userland.json` + `stringprocs-dr.tar.gz` | Clients that resolve StringProcs themselves (VellumFE). StringProcs are `;e Cartographer.evaluate_script('wayto/room-<from>-to-<to>.rb')` references to files in the tarball. Lich can't load this format. |
 
 The newest release's assets are always at a fixed address:
