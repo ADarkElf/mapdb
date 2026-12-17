@@ -1,0 +1,34 @@
+{
+  "id": 6452,
+  "title": [
+    "[[Shard, West Bridge]]"
+  ],
+  "description": [
+    "Eerie chanting echoes over the bridge, filling the air with an ominous reminder that the World Dragon is still an influential power.  Wyvern Mountain rises up blotting out the western sky.",
+    "The walls of Shard gleam with an inner light rivaling the sun for magnificence, the carefully cut crystal reflecting and refracting light in amazing patterns.  Wyvern Mountain rises up in the west, a huge shadow against the daytime sky."
+  ],
+  "paths": [
+    "Obvious paths: west."
+  ],
+  "location": "Shard West Gate",
+  "wayto": {
+    "2516": "/rooms/6452/wayto/stringproc-2516.rb",
+    "2949": "climb city wall",
+    "6451": "west"
+  },
+  "timeto": {
+    "2516": "/rooms/6452/timeto/stringproc-2516.rb",
+    "2949": "/rooms/6452/timeto/stringproc-2949.rb",
+    "6451": 0.2
+  },
+  "image": "Ilitha, 70, Shard West Gate.gif",
+  "image_coords": [
+    773,
+    449,
+    787,
+    463
+  ],
+  "uid": [
+    2021021
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": 8075,
+  "title": [
+    "[[Darkmist Moor, Tamsine's Sorrow]]"
+  ],
+  "description": [
+    "The mists grow denser eastward, roiling together into a thick pall that obscures any pathway in the heavy darkness.  Spindly bushes barren of leaves randomly claw their way upwards."
+  ],
+  "paths": [
+    "Obvious paths: northeast, east, southeast, west."
+  ],
+  "location": "Darkmist Moor",
+  "wayto": {
+    "8052": "/rooms/8075/wayto/stringproc-8052.rb",
+    "8060": "climb tree",
+    "8095": "west"
+  },
+  "timeto": {
+    "8052": 0.1,
+    "8060": 0.2,
+    "8095": 0.2
+  },
+  "image": "Ilitha, 64c, Darkmist Moor.gif",
+  "image_coords": [
+    377,
+    682,
+    393,
+    701
+  ],
+  "tags": [
+    "rock"
+  ],
+  "uid": [
+    2270131
+  ]
+}

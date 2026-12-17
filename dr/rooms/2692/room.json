@@ -1,0 +1,36 @@
+{
+  "id": 2692,
+  "title": [
+    "[[Derelict Road, Darkling Wood]]"
+  ],
+  "description": [
+    "A gnarled ironwood tree has grown through the roadway, pushing the earth and stone away in deep waves.  The tree's thickness is witness to the mortal lifetimes that have passed since this route was a vital thoroughfare that brought glittering gems and ore from the mines of the Silver Bowl to build the city of Shard."
+  ],
+  "paths": [
+    "Obvious paths: northeast, southeast."
+  ],
+  "location": "Darkling Wood",
+  "wayto": {
+    "2691": "northeast",
+    "2693": "/rooms/2692/wayto/stringproc-2693.rb",
+    "2717": "climb tree"
+  },
+  "timeto": {
+    "2691": 0.2,
+    "2693": 3.2,
+    "2717": 30.0
+  },
+  "image": "Ilithi, 68a, Darkling Wood.gif",
+  "image_coords": [
+    280,
+    284,
+    294,
+    298
+  ],
+  "tags": [
+    "eidolon_steeds"
+  ],
+  "uid": [
+    2110011
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 1618,
+  "title": [
+    "[[Temple Grounds, Cobblestone Path]]"
+  ],
+  "description": [
+    "The astonishing sight of the grand temple lies to the north, atop a massive stairway.  Three towers flank the sides of the structure, a complex network of walkways stretching between them and the temple's top levels.  A smooth cobblestone path runs east and west here, curving around to the grounds areas on either side of the temple."
+  ],
+  "paths": [
+    "Obvious paths: east, south, west."
+  ],
+  "location": "Crossing Temple",
+  "wayto": {
+    "1614": "south",
+    "1643": "west",
+    "5711": "east",
+    "5749": "/rooms/1618/wayto/stringproc-5749.rb",
+    "5865": "go door"
+  },
+  "timeto": {
+    "1614": 0.2,
+    "1643": 0.2,
+    "5711": 0.2,
+    "5749": 15,
+    "5865": 0.2
+  },
+  "image": "Zoluren, 2, Xing Temple.gif",
+  "image_coords": [
+    411,
+    1096,
+    425,
+    1110
+  ],
+  "tags": [
+    "rock"
+  ],
+  "uid": [
+    755026
+  ]
+}

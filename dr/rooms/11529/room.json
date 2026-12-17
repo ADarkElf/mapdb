@@ -1,0 +1,31 @@
+{
+  "id": 11529,
+  "title": [
+    "[[Frozen River, Beneath the Ice]]"
+  ],
+  "description": [
+    "While the frigid water remains crystal clear, nearly impenetrable beds of bristly muskgrass and stonewart rise up from the river bottom.  Stealthily entwining their slender branches around arms and legs, they quickly become a nuisance making movement through the brisk currents even more perilous."
+  ],
+  "paths": [
+    "Obvious exits: north, south."
+  ],
+  "location": "Ilithi",
+  "wayto": {
+    "11528": "south",
+    "11530": "/rooms/11529/wayto/stringproc-11530.rb"
+  },
+  "timeto": {
+    "11528": 0.2,
+    "11530": 1.2
+  },
+  "image": "ilithi-65-under-the-gondola.gif",
+  "image_coords": [
+    46,
+    531,
+    59,
+    538
+  ],
+  "uid": [
+    2280008
+  ]
+}

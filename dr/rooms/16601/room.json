@@ -1,0 +1,22 @@
+{
+  "id": 16601,
+  "title": [
+    "[[Arachnomancy, Advent]]"
+  ],
+  "description": [
+    "Surprisingly roomy, this wagon is the most spacious of the three, providing ample room for dramatic demonstrations.  Spidersilk tapestries drape the wooden walls, concealing the patina of age.  Doorways to the east and west provide access to the adjacent wagons."
+  ],
+  "paths": [
+    "Obvious exits: east, west."
+  ],
+  "wayto": {
+    "16290": "go wagon door",
+    "16602": "east",
+    "16603": "west"
+  },
+  "timeto": {
+    "16290": 0.2,
+    "16602": 0.2,
+    "16603": 0.2
+  }
+}

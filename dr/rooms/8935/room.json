@@ -1,0 +1,33 @@
+{
+  "id": 8935,
+  "title": [
+    "[[Monastery, Winding Passage]]"
+  ],
+  "description": [
+    "The hallway here bends slightly, a single raised step in the center of the floor.  Though the walls are made of bare mortar stone, elaborate borderwork near the ceiling and floor give it just a touch of elegance.  Placed upon a white stone pedestal at the slight corner is a small sword of polished silver, resting atop a dark red pillow."
+  ],
+  "paths": [
+    "Obvious exits: northeast, south."
+  ],
+  "location": "Zoluren",
+  "wayto": {
+    "8934": "south",
+    "8936": "northeast",
+    "8938": "/rooms/8935/wayto/stringproc-8938.rb"
+  },
+  "timeto": {
+    "8934": 0.2,
+    "8936": 0.2,
+    "8938": 0.2
+  },
+  "image": "zoluren-cloister-1.png",
+  "image_coords": [
+    445,
+    188,
+    463,
+    203
+  ],
+  "uid": [
+    530108
+  ]
+}

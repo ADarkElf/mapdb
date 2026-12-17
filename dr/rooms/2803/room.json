@@ -1,0 +1,33 @@
+{
+  "id": 2803,
+  "title": [
+    "[[South Trade Route, Journey's Rest]]"
+  ],
+  "description": [
+    "The Southern Trade Route meets Shard's North Bridge here at the Journey's Rest.  Travelers often use this convenient stopping point to recheck their gear before moving on."
+  ],
+  "paths": [
+    "Obvious paths: north, south."
+  ],
+  "location": "Shard Ring Road",
+  "wayto": {
+    "2802": "north",
+    "2804": "south",
+    "7212": "go trail"
+  },
+  "timeto": {
+    "2802": 0.2,
+    "2804": 0.2,
+    "7212": "/rooms/2803/timeto/stringproc-7212.rb"
+  },
+  "image": "Ilithi, Shard Ring Road.png",
+  "image_coords": [
+    563,
+    251,
+    592,
+    281
+  ],
+  "uid": [
+    2021005
+  ]
+}

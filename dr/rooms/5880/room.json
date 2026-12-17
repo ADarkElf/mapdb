@@ -1,0 +1,33 @@
+{
+  "id": 5880,
+  "title": [
+    "[[High Priestess' Quarters, Hallway]]"
+  ],
+  "description": [
+    "Granite benches provide a place to sit for those waiting to hold audience with the High Priestess of the temple.  The door to her office is fashioned from mahogany, carved with the crest of the guild of clerics which is encircled by two palm leaves.  Tendrils of smoke carrying the scent of exotic incense float lazily through the archway, drifting up from the monks' quarters below."
+  ],
+  "paths": [
+    "Obvious paths: clockwise."
+  ],
+  "location": "Zoluren",
+  "wayto": {
+    "5877": "/rooms/5880/wayto/stringproc-5877.rb",
+    "5881": "go clock",
+    "5884": "go mah door"
+  },
+  "timeto": {
+    "5877": 15,
+    "5881": 0.2,
+    "5884": 0.2
+  },
+  "image": "Zoluren, 2b, Temple Interiors.gif",
+  "image_coords": [
+    536,
+    489,
+    552,
+    505
+  ],
+  "uid": [
+    750024
+  ]
+}

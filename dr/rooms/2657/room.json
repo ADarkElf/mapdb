@@ -1,0 +1,31 @@
+{
+  "id": 2657,
+  "title": [
+    "[[The New Bridge, East Tower]]"
+  ],
+  "description": [
+    "High above the South Gate, embrasures pierce the stone battlements between the merlons that give cover to the defenders of the walls.  The perch commands the main entrance to the city with a field of fire that covers the approaches to the New South Bridge."
+  ],
+  "paths": [
+    "Obvious paths: west."
+  ],
+  "location": "Shard South Bridge",
+  "wayto": {
+    "2655": "west",
+    "2658": "climb embrasure"
+  },
+  "timeto": {
+    "2655": 0.2,
+    "2658": "/rooms/2657/timeto/stringproc-2658.rb"
+  },
+  "image": "Ilitha, 67e, Shard South Bridge.gif",
+  "image_coords": [
+    411,
+    303,
+    427,
+    319
+  ],
+  "uid": [
+    2016016
+  ]
+}

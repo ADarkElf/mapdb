@@ -1,0 +1,35 @@
+{
+  "id": 2586,
+  "title": [
+    "[[Shard, Crystal Lane]]"
+  ],
+  "description": [
+    "The promise of thriving life that otherwise lingers in the rest of the city has died here.  Crumbling homes that can no longer support families, businesses that cannot stave off petty thieves or entice customers, and the shells of buildings have been left to rot along the street.  To the northwest, the grandiose beauty of the Great Tower seems to overshadow and demoralize what little dignity the residents here hope to cling to."
+  ],
+  "paths": [
+    "Obvious paths: southeast, southwest, northwest."
+  ],
+  "location": "Shard",
+  "wayto": {
+    "2585": "southeast",
+    "2587": "southwest",
+    "2589": "northwest",
+    "11497": "go carriage barn"
+  },
+  "timeto": {
+    "2585": 0.2,
+    "2587": 0.2,
+    "2589": 0.2,
+    "11497": "/rooms/2586/timeto/stringproc-11497.rb"
+  },
+  "image": "Ilithi, Shard.jpg",
+  "image_coords": [
+    1007,
+    1235,
+    1032,
+    1260
+  ],
+  "uid": [
+    2010352
+  ]
+}

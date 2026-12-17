@@ -1,0 +1,24 @@
+{
+  "id": 10451,
+  "title": [
+    "[[Kasine's Gauntlet, Entrance To The Pit]]"
+  ],
+  "description": [
+    "Lavish tapestries depicting battles between warriors and giant beasts adorn the smooth metal walls.  Brightly colored banners hang from the broad ceiling beams and flutter tauntingly with any whisper of a breeze.  Two curving stairways, displaying red and blue runners, trail up the eastern and western walls to lead toward the stands which overlook the arena floor.  A massive gate leads back outside."
+  ],
+  "paths": [
+    "Obvious exits: north."
+  ],
+  "wayto": {
+    "10450": "go gate",
+    "10452": "north",
+    "13259": "cli east stair",
+    "13262": "cli west stair"
+  },
+  "timeto": {
+    "10450": 0.2,
+    "10452": 0.2,
+    "13259": 0.2,
+    "13262": 0.2
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": 5761,
+  "title": [
+    "[[Ve Aevan Gaenan, Southwest Stairway]]"
+  ],
+  "description": [
+    "Tiles of grey, white, and black scatter around the altar platform to the northeast, every footstep resounding softly beneath the vigilant gaze of the Thirteen.  Rising with solemn pride, a line of granite stairs climbs the distance between this promenade and a ring of six arches far above, granting access to the upper levels of the temple, as well as the staggered seating areas."
+  ],
+  "paths": [
+    "Obvious exits: north, east."
+  ],
+  "location": "Crossing Temple",
+  "wayto": {
+    "5760": "north",
+    "5762": "east",
+    "5810": "/rooms/5761/wayto/stringproc-5810.rb",
+    "51163": "go granite platform"
+  },
+  "timeto": {
+    "5760": 0.2,
+    "5762": 0.2,
+    "5810": 15,
+    "51163": 0.2
+  },
+  "image": "Zoluren, 2, Xing Temple.gif",
+  "image_coords": [
+    382,
+    644,
+    398,
+    660
+  ],
+  "uid": [
+    753057
+  ]
+}

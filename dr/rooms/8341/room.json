@@ -1,0 +1,32 @@
+{
+  "id": 8341,
+  "title": [
+    "[[Fang's Rise, Eastern Embankment]]"
+  ],
+  "description": [
+    "Rocks, dirt and broken branches from the surrounding trees cover this side of the embankment.  A few large boulders, positioned near the edge of a pool, make perfect seats for a weary traveler.  One can rest while dipping their feet into the cool, clear water and taking in the scenery."
+  ],
+  "paths": [
+    "Obvious paths: southwest."
+  ],
+  "wayto": {
+    "8339": "southwest",
+    "8342": "go pool",
+    "8346": "climb tree"
+  },
+  "timeto": {
+    "8339": 0.2,
+    "8342": 0.2,
+    "8346": "/rooms/8341/timeto/stringproc-8346.rb"
+  },
+  "image": "Ilitha, Fang Cove.jpg",
+  "image_coords": [
+    1237,
+    1375,
+    1260,
+    1393
+  ],
+  "uid": [
+    9798039
+  ]
+}

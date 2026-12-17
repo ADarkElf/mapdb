@@ -1,0 +1,43 @@
+{
+  "id": 389,
+  "title": [
+    "[[Riverhaven, Town Square]]"
+  ],
+  "description": [
+    "This square sits in the space between the Town Hall and the municipal pier.  It is a large park with the graceful gardens of the Temple set within well-tended lawns.  Here and there, benches for the public's use are set out under shady trees, and you can often find an old retired merchant or river captain taking his ease and watching the passing tide of people."
+  ],
+  "paths": [
+    "Obvious paths: north, east, west."
+  ],
+  "location": "Riverhaven",
+  "wayto": {
+    "385": "north",
+    "386": "west",
+    "390": "east",
+    "418": "go temple",
+    "8308": "/rooms/389/wayto/stringproc-8308.rb",
+    "13402": "go hall"
+  },
+  "timeto": {
+    "385": 0.2,
+    "386": 0.2,
+    "390": 0.2,
+    "418": 0.2,
+    "8308": "/rooms/389/timeto/stringproc-8308.rb",
+    "13402": 0.2
+  },
+  "image": "therengia-30-riverhaven-1377284766.png",
+  "image_coords": [
+    444,
+    705,
+    464,
+    725
+  ],
+  "tags": [
+    "portal",
+    "rock"
+  ],
+  "uid": [
+    1010101
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": 7666,
+  "title": [
+    "[[Mistwood Forest, Narrow Trail]]"
+  ],
+  "description": [
+    "The road wends its way back and forth through the trees.  Little more than a dirt track bordered by curseweed and other thorny shrubs, its rutted surface is shadowed by overhanging branches.  The silence is broken from time to time by low growls or the chirping of unseen birds."
+  ],
+  "paths": [
+    "Obvious paths: southwest."
+  ],
+  "location": "Mistwood Forest",
+  "wayto": {
+    "7661": "southwest",
+    "8644": "/rooms/7666/wayto/stringproc-8644.rb",
+    "8694": "/rooms/7666/wayto/stringproc-8694.rb",
+    "19100": "go thicket"
+  },
+  "timeto": {
+    "7661": 0.2,
+    "8644": 1.0,
+    "8694": 0.2,
+    "19100": 0.2
+  },
+  "image": "Therengia, 34, Mistwood Forest.gif",
+  "image_coords": [
+    292,
+    439,
+    308,
+    457
+  ],
+  "tags": [
+    "georin grass",
+    "grass",
+    "hulnik grass",
+    "rock"
+  ],
+  "uid": [
+    1401009
+  ]
+}

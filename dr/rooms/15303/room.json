@@ -1,0 +1,31 @@
+{
+  "id": 15303,
+  "title": [
+    "[[The Enclave, East Wall]]"
+  ],
+  "description": [
+    "This wooden platform runs along the top of the wall, giving the city's guard a good view of the main gate that leads out to the island's interior.  A metal railing on the interior edge guards against accidental falls from this height."
+  ],
+  "paths": [
+    "Obvious paths: south."
+  ],
+  "location": "Qi'Reshalia",
+  "wayto": {
+    "15301": "/rooms/15303/wayto/stringproc-15301.rb",
+    "15304": "go bridge"
+  },
+  "timeto": {
+    "15301": 1.0,
+    "15304": 0.2
+  },
+  "image": "harajalmap96.jpg",
+  "image_coords": [
+    790,
+    548,
+    808,
+    565
+  ],
+  "uid": [
+    3155034
+  ]
+}

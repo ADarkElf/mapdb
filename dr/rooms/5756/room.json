@@ -1,0 +1,35 @@
+{
+  "id": 5756,
+  "title": [
+    "[[The Crossing Temple, Hallway]]"
+  ],
+  "description": [
+    "Four beautifully detailed figures grace this intersection in the circular hallway.  Two mahogany carvings join in a proud arch, establishing an exquisitely veneered frame for the awe-inspiring view of the High Altar.  Glowing softly in the sunlight, the Altar is joined to the rim by a long gracious grey marble causeway, its tiles meeting up at the threshold of the arch.  Opposing the walkway, two molded plaster columns stand guard above a set of stairs which descends along the curve of the sphere."
+  ],
+  "paths": [
+    "Obvious paths: clockwise, widdershins."
+  ],
+  "location": "Crossing Temple",
+  "wayto": {
+    "5755": "go widdershin",
+    "5757": "go arch",
+    "5772": "go clockwise",
+    "5872": "/rooms/5756/wayto/stringproc-5872.rb"
+  },
+  "timeto": {
+    "5755": 0.2,
+    "5757": 0.2,
+    "5772": 0.2,
+    "5872": 15
+  },
+  "image": "Zoluren, 2, Xing Temple.gif",
+  "image_coords": [
+    249,
+    527,
+    265,
+    543
+  ],
+  "uid": [
+    754024
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 5854,
+  "title": [
+    "[[Monks' Quarters, Hallway]]"
+  ],
+  "description": [
+    "The scent of fresh baked bread and a multitude of herbs wafts from a narrow arch as the cramped hallway continues its curved path leading from one section of the monks' quarters to the next.  A niche in one wall leads to a staircase that provides access to the lower sections of the temple."
+  ],
+  "paths": [
+    "Obvious exits: none."
+  ],
+  "location": "Monks' Quarters",
+  "wayto": {
+    "5820": "/rooms/5854/wayto/stringproc-5820.rb",
+    "5855": "go mah door",
+    "5876": "go arch"
+  },
+  "timeto": {
+    "5820": 12.0,
+    "5855": 0.2,
+    "5876": 0.2
+  },
+  "image": "Zoluren, 2b, Temple Interiors.gif",
+  "image_coords": [
+    364,
+    578,
+    378,
+    592
+  ],
+  "tags": [
+    "meta:mapcategory:Zoluren",
+    "meta:mapname:Zoluren - Crossing Temple Interiors",
+    "meta:mapshortname:Crossing Temple Interiors"
+  ],
+  "uid": [
+    750054
+  ]
+}

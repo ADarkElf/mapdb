@@ -1,0 +1,36 @@
+{
+  "id": 6078,
+  "title": [
+    "[[Sewer]]"
+  ],
+  "description": [
+    "A thick coating of dingy scum clings to a wrought-iron gate fixed into the wall, preventing further passage west.  The low hiss of moving water echoes in the distance."
+  ],
+  "paths": [
+    "Obvious exits: north, east."
+  ],
+  "location": "Crossing Sewers",
+  "wayto": {
+    "6077": "north",
+    "6079": "east",
+    "6091": "go wrought-iron gate"
+  },
+  "timeto": {
+    "6077": 0.2,
+    "6079": 0.2,
+    "6091": 0.2
+  },
+  "image": "Zoluren, 1g, Misc Xing Interiors.png",
+  "image_coords": [
+    259,
+    324,
+    275,
+    340
+  ],
+  "tags": [
+    "silverfish"
+  ],
+  "uid": [
+    22104
+  ]
+}

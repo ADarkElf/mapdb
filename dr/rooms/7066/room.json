@@ -1,0 +1,35 @@
+{
+  "id": 7066,
+  "title": [
+    "[[Theren Keep, Hall of Knights]]"
+  ],
+  "description": [
+    "Heads, horns and furs from beasts both mundane and monstrous decorate the freshly-painted walls of the Hall of Knights, where the Baron's warriors congregate when not feasting in the Great Hall or sparring in the courtyard.  The castellan's office looms beyond an acanth table strewn with local maps and games of strategy, and the keep's chapel lingers to the east like a dull afterthought."
+  ],
+  "paths": [
+    "Obvious exits: north, east."
+  ],
+  "location": "Theren Keep",
+  "wayto": {
+    "7065": "north",
+    "7067": "east",
+    "7087": "go office",
+    "7088": "/rooms/7066/wayto/stringproc-7088.rb"
+  },
+  "timeto": {
+    "7065": 0.2,
+    "7067": 0.2,
+    "7087": 0.2,
+    "7088": 0.2
+  },
+  "image": "Therengia, 42a Theren Keep.gif",
+  "image_coords": [
+    251,
+    847,
+    266,
+    861
+  ],
+  "uid": [
+    1023203
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": 4546,
+  "title": [
+    "[[The Black Spire, Entry Hall]]"
+  ],
+  "description": [
+    "Lit by lamps in stands placed in the corners, this somewhat square room is lined with trophies of past conquest.  Suits of Dwarven mail and old-styled armor from the other races have been set on stands.  Weapons and banners captured from various houses and cultures adorn the walls.  A large, serrated sword hangs over an arch of black obsidian.  A raised portcullis leads to the gatehouse."
+  ],
+  "paths": [
+    "Obvious exits: northeast, southwest."
+  ],
+  "location": "Black Spire",
+  "wayto": {
+    "4534": "go portc",
+    "4545": "northeast",
+    "4547": "southwest",
+    "4558": "go arch",
+    "6971": "go port"
+  },
+  "timeto": {
+    "4534": 0.2,
+    "4545": 0.2,
+    "4547": 0.2,
+    "4558": 0.2,
+    "6971": 0.2
+  },
+  "image": "Forfedhdar, 142, Black Spire.png",
+  "image_coords": [
+    314,
+    279,
+    332,
+    297
+  ],
+  "uid": [
+    4227005
+  ]
+}

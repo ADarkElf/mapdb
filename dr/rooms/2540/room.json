@@ -1,0 +1,34 @@
+{
+  "id": 2540,
+  "title": [
+    "[[Shard, Katamba's Crescent Road]]"
+  ],
+  "description": [
+    "Brickwell Tower, site for the Traders of Shard, rises to the southeast, a dark silhouette rendered grim by the painted shades of night.  The mumble of an in-city riverlet floats up from the same direction as the tower, the fresh scent of chilly water accompanying the sound on its journey.  Shadowed homes painted with indiscernable images hedge in the street to the south.",
+    "Brickwell Tower, site for the Traders of Shard, rises to the southeast, silhouetted against the sky in an impressive composition of grey and red brick.  The chatter of water rushing through the city floats up from the same direction.  The sides of cleanly whitewashed homes edge in the street, their walls painted with tiny tendrils of ivy and starflowers that at first glance lead the eye to believe them real."
+  ],
+  "paths": [
+    "Obvious paths: southeast, west."
+  ],
+  "location": "Shard",
+  "wayto": {
+    "2539": "west",
+    "2574": "southeast",
+    "14366": "go cellar doors"
+  },
+  "timeto": {
+    "2539": 0.2,
+    "2574": 0.2,
+    "14366": "/rooms/2540/timeto/stringproc-14366.rb"
+  },
+  "image": "Ilithi, Shard.jpg",
+  "image_coords": [
+    1036,
+    221,
+    1061,
+    243
+  ],
+  "uid": [
+    2010606
+  ]
+}

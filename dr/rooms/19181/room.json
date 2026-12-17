@@ -1,0 +1,38 @@
+{
+  "id": 19181,
+  "title": [
+    "[[Wyvern Mountain, Breeding Grounds]]"
+  ],
+  "description": [
+    "Far above the treeline, the steep mountain is formed from large slabs of dolomite, a narrow canyon wending its way through two of the smaller peaks and serving as the wyvern breeding grounds.  Numerous cracked boulders are scattered over the hollow gorge, splitting it into many sections that are mostly blocked off from each other.  Bones are scattered across the canyon floor, the victims of adult wyverns feeding their young."
+  ],
+  "paths": [
+    "Obvious paths: northeast, east."
+  ],
+  "location": "Wyvern Mountain",
+  "wayto": {
+    "9028": "east",
+    "9029": "northeast",
+    "15216": "/rooms/19181/wayto/stringproc-15216.rb",
+    "19180": "climb cliff"
+  },
+  "timeto": {
+    "9028": 0.2,
+    "9029": 0.2,
+    "15216": 0.3,
+    "19180": 0.2
+  },
+  "image": "Ilitha, 70b, Wyvern Mountain.gif",
+  "image_coords": [
+    381,
+    459,
+    393,
+    471
+  ],
+  "tags": [
+    "young_wyverns"
+  ],
+  "uid": [
+    2114151
+  ]
+}

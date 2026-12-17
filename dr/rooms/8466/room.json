@@ -1,0 +1,35 @@
+{
+  "id": 8466,
+  "title": [
+    "[[Baearholt's Farmhold, Farmyard]]"
+  ],
+  "description": [
+    "Ruddy-tailed chickens wander about the yard, snuffling in the dirt as you make your way along the path connecting Baearholt's Tavern to the north, and the brewery to the south.  Beside the brewery is a covered well, its rough grey stonework softened by climbing ivy which clings to its surface.  A wooden fence, bridged by a stile, separates the farmyard from the grain fields.  Off to the side, orchard trees stand in neatly pruned rows, their branches heavy with fruit."
+  ],
+  "paths": [
+    "Obvious paths: none."
+  ],
+  "location": "Northern Trade Road",
+  "wayto": {
+    "8454": "/rooms/8466/wayto/stringproc-8454.rb",
+    "8469": "/rooms/8466/wayto/stringproc-8469.rb",
+    "8478": "go tavern",
+    "8483": "go brick brewery"
+  },
+  "timeto": {
+    "8454": 0.2,
+    "8469": 0.2,
+    "8478": 0.2,
+    "8483": 0.2
+  },
+  "image": "Zoluren, 7a, Baeraholts Farmhold-1.png",
+  "image_coords": [
+    488,
+    158,
+    508,
+    177
+  ],
+  "uid": [
+    901202
+  ]
+}

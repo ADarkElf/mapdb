@@ -1,0 +1,36 @@
+{
+  "id": 7639,
+  "title": [
+    "[[Mistwood Forest]]"
+  ],
+  "description": [
+    "Clusters of river birch grow in pale grey stands along the edge of the clearing.  Beyond, the forest looms, tall and dark.  Mossy green vines dangle from overhanging limbs, modestly concealing the tree's trunk from view and masking the approach of anything that might be moving within the woods.  It's impossible to see which way to go to find the path in the forest."
+  ],
+  "paths": [
+    "Obvious paths: north, northeast, east, southeast, south, southwest, west, northwest."
+  ],
+  "location": "Therengia",
+  "wayto": {
+    "7640": "/rooms/7639/wayto/stringproc-7640.rb",
+    "7641": "south",
+    "7643": "/rooms/7639/wayto/stringproc-7643.rb"
+  },
+  "timeto": {
+    "7640": 0.2,
+    "7641": 0.2,
+    "7643": 1.0
+  },
+  "image": "Therengia, 33, Road to Theren.gif",
+  "image_coords": [
+    338,
+    355,
+    354,
+    372
+  ],
+  "tags": [
+    "no-auto-map"
+  ],
+  "uid": [
+    1400020
+  ]
+}

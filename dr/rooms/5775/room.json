@@ -1,0 +1,35 @@
+{
+  "id": 5775,
+  "title": [
+    "[[The Crossing Temple, Hallway]]"
+  ],
+  "description": [
+    "Twin plaster columns rise on either side of a descending stairway, supporting the spheriform walls.  Along the inner curve of the hallway, an arched mahogany entrance leads to a white marble walkway that spans the distance between the circular rim and the High Altar at the center of the Temple."
+  ],
+  "paths": [
+    "Obvious paths: clockwise, widdershins."
+  ],
+  "location": "Crossing Temple",
+  "wayto": {
+    "5771": "go arch",
+    "5774": "go widdershin",
+    "5776": "go clockwise",
+    "5869": "/rooms/5775/wayto/stringproc-5869.rb"
+  },
+  "timeto": {
+    "5771": 0.2,
+    "5774": 0.2,
+    "5776": 0.2,
+    "5869": 15
+  },
+  "image": "Zoluren, 2, Xing Temple.gif",
+  "image_coords": [
+    573,
+    527,
+    587,
+    541
+  ],
+  "uid": [
+    754006
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 12489,
+  "title": [
+    "[[Steam Vents]]"
+  ],
+  "description": [
+    "A large puddle of muddy water burbles slowly in the lower portion of the small chamber.  A couple of stalactites drip sadly into the puddle, looking as if they are about to melt away.  The floor has a treacherous, slimy feel to it and the walls and ceiling glisten damply.  In the wall behind the pool of muck is a small hole."
+  ],
+  "paths": [
+    "Obvious exits: north, southeast, northwest."
+  ],
+  "location": "Aesry Sea Caves",
+  "wayto": {
+    "12488": "/rooms/12489/wayto/stringproc-12488.rb",
+    "12936": "/rooms/12489/wayto/stringproc-12936.rb",
+    "12937": "/rooms/12489/wayto/stringproc-12937.rb",
+    "52105": "north",
+    "52106": "northwest"
+  },
+  "timeto": {
+    "12488": 6.0,
+    "12936": 6.0,
+    "12937": 6.0,
+    "52105": 0.2,
+    "52106": 0.2
+  },
+  "image": "Qi, 98a, Aesry Sea Caves.gif",
+  "image_coords": [
+    239,
+    132,
+    252,
+    143
+  ],
+  "tags": [
+    "nipoh_oshu"
+  ],
+  "uid": [
+    3108207
+  ]
+}

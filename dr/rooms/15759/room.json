@@ -1,0 +1,33 @@
+{
+  "id": 15759,
+  "title": [
+    "[[Wicked Burrow Mine, The Depths]]"
+  ],
+  "description": [
+    "A cacophonous rumbling echos all around from the rapid movement of water somewhere above.  The tunnel narrows deeper into the mine."
+  ],
+  "paths": [
+    "Obvious exits: east."
+  ],
+  "location": "Wicked Burrow Mine",
+  "wayto": {
+    "15758": "go bank",
+    "15760": "east",
+    "19089": "/rooms/15759/wayto/stringproc-19089.rb"
+  },
+  "timeto": {
+    "15758": 0.2,
+    "15760": 0.2,
+    "19089": 0.2
+  },
+  "image": "Zoluren, Wicked Burrow Mine-1.png",
+  "image_coords": [
+    509,
+    468,
+    526,
+    487
+  ],
+  "uid": [
+    55015
+  ]
+}

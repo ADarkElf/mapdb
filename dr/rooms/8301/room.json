@@ -1,0 +1,34 @@
+{
+  "id": 8301,
+  "title": [
+    "[[Fang Cove, Dock]]"
+  ],
+  "description": [
+    "Crudely assembled yet sturdy just the same, the dock consists of parts of a ship's hull lashed together with bits of woven rope.  A single lantern hangs from a pole at the end of the structure, swaying with the beat of the waves lapping against the ballast below."
+  ],
+  "paths": [
+    "Obvious paths: south."
+  ],
+  "wayto": {
+    "2239": "/rooms/8301/wayto/stringproc-2239.rb",
+    "8300": "south",
+    "8398": "climb ladder",
+    "11130": "/rooms/8301/wayto/stringproc-11130.rb"
+  },
+  "timeto": {
+    "2239": 600,
+    "8300": 0.2,
+    "8398": 0.2,
+    "11130": 600
+  },
+  "image": "Ilitha, Fang Cove.jpg",
+  "image_coords": [
+    731,
+    523,
+    749,
+    540
+  ],
+  "uid": [
+    9798001
+  ]
+}

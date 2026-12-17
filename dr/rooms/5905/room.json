@@ -1,0 +1,35 @@
+{
+  "id": 5905,
+  "title": [
+    "[[Temple, Southwest Tower]]"
+  ],
+  "description": [
+    "Warmer air rises here, suffused with streams of pale emerald light from above that bathes polished granite flagstones in verdant illumination.  Laid end-to-end, the stonework comprises a narrow landing that runs between an iron-banded acanth door and a carved ebonwood arch.  Clinging to the opposite wall, the staircase climbs onward, angling with the superstructure of the tower itself."
+  ],
+  "paths": [
+    "Obvious exits: down."
+  ],
+  "location": "Temple Watchtowers",
+  "wayto": {
+    "5904": "go door",
+    "5906": "/rooms/5905/wayto/stringproc-5906.rb",
+    "5910": "/rooms/5905/wayto/stringproc-5910.rb",
+    "5912": "go arch"
+  },
+  "timeto": {
+    "5904": 0.2,
+    "5906": 15,
+    "5910": 15,
+    "5912": 0.2
+  },
+  "image": "Zoluren, 2c, Temple Watchtowers.gif",
+  "image_coords": [
+    157,
+    295,
+    173,
+    311
+  ],
+  "uid": [
+    756066
+  ]
+}

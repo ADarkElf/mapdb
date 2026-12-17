@@ -1,0 +1,24 @@
+{
+  "id": 7613,
+  "title": [
+    "[[Hekipe's Locksmithery]]"
+  ],
+  "description": [
+    "Dried desert roses hang in garlands from the low ceiling to frame the small room, and a modest Musparan silk rug lies upon the floor.  No more than a squared hole, a glassless window carved from the sandstone wall is shaded by a pair of painted wooden shutters, offering some respite from the city noise and desert wind.  The young S'Kra Mur woman, Muspar'i's local locksmith, sits behind a clean sandstone counter, occasionally pointing out the shelf and hook of wares behind her to interested parties."
+  ],
+  "paths": [
+    "Obvious exits: out."
+  ],
+  "location": "Therengia",
+  "wayto": {
+    "15": "out",
+    "11186": "ask hekipe about keyblank"
+  },
+  "timeto": {
+    "15": 0.2,
+    "11186": "/rooms/7613/timeto/stringproc-11186.rb"
+  },
+  "uid": [
+    1041901
+  ]
+}

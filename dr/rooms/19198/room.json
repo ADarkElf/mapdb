@@ -1,0 +1,31 @@
+{
+  "id": 19198,
+  "title": [
+    "[[Wicked Burrow Mine, Slope]]"
+  ],
+  "description": [
+    "Tendrils of icy water rush forth from a large crack in the mine's walls.  A crescendo of noise echos from deeper into the mine as evidence of more turbulant water upstream."
+  ],
+  "paths": [
+    "Obvious exits: southeast."
+  ],
+  "location": "Wicked Burrow Mine",
+  "wayto": {
+    "15756": "southeast",
+    "19089": "go stream bank"
+  },
+  "timeto": {
+    "15756": "/rooms/19198/timeto/stringproc-15756.rb",
+    "19089": 0.2
+  },
+  "image": "Zoluren, Wicked Burrow Mine-1.png",
+  "image_coords": [
+    385,
+    394,
+    403,
+    409
+  ],
+  "uid": [
+    55011
+  ]
+}

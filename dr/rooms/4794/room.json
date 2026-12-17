@@ -1,0 +1,34 @@
+{
+  "id": 4794,
+  "title": [
+    "[[Ratha, Zeh'ra Boulevard]]"
+  ],
+  "description": [
+    "A small cluster of stones juts above the boulevard's surface, which would make maneuvering through this area difficult in heavy traffic.  A slamming door can be heard off in the distance, which only serves to reinforce the complete absence of noise or light in this area.  The scent of seaweed is oddly intense for a location this deep in the city.",
+    "A small cluster of stones juts above the boulevard's surface, making maneuvering through this area difficult.  Merchants carefully work their carts and wagons around the stones, mindful of the hazard and the potential for a broken wheel and forfeited profit.  The noise of the Bazaar carries faintly over the rooftops from the west."
+  ],
+  "paths": [
+    "Obvious paths: east, west."
+  ],
+  "location": "Ratha, Tiers One and Two",
+  "wayto": {
+    "4793": "east",
+    "4795": "west",
+    "5072": "climb steep tunnel"
+  },
+  "timeto": {
+    "4793": 0.2,
+    "4795": 0.2,
+    "5072": "/rooms/4794/timeto/stringproc-5072.rb"
+  },
+  "image": "Qi, 90, Ratha Tier 1 and 2.png",
+  "image_coords": [
+    531,
+    118,
+    555,
+    144
+  ],
+  "uid": [
+    3015057
+  ]
+}

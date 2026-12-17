@@ -1,0 +1,35 @@
+{
+  "id": 5797,
+  "title": [
+    "[[The Iris Rim, Hallway]]"
+  ],
+  "description": [
+    "The circular rim underfoot seems to flow toward the graceful cascade of a pale granite stairway, its procession of worked stone streaming down around a steel-like pillar below.  Opposite the stairway, a pale-green chalcedony arch beckons silently toward the shrine that waits within."
+  ],
+  "paths": [
+    "Obvious paths: clockwise, widdershins."
+  ],
+  "location": "Crossing Temple",
+  "wayto": {
+    "5796": "go widdershin",
+    "5798": "go clockwise",
+    "5806": "go arch",
+    "5807": "/rooms/5797/wayto/stringproc-5807.rb"
+  },
+  "timeto": {
+    "5796": 0.2,
+    "5798": 0.2,
+    "5806": 0.2,
+    "5807": 15
+  },
+  "image": "Zoluren, 2, Xing Temple.gif",
+  "image_coords": [
+    787,
+    688,
+    803,
+    704
+  ],
+  "uid": [
+    752026
+  ]
+}

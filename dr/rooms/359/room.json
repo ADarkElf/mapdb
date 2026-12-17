@@ -1,0 +1,40 @@
+{
+  "id": 359,
+  "title": [
+    "[[Riverhaven, Ring Road West]]"
+  ],
+  "description": [
+    "South of here, the road runs down to River Road and the river itself.  A few houses are scattered about, looking a bit shabby and mildly unkempt.  The damp river smell mingles with the odor of fish in a slightly noisome mix.  The one outstanding feature here is the store front of Ioun's pawnshop.  Resembling the aftermath of an explosion in a dry goods warehouse, you see everything from the newest in wares, to items only your grandfather would use."
+  ],
+  "paths": [
+    "Obvious paths: north, south."
+  ],
+  "location": "Riverhaven",
+  "wayto": {
+    "358": "north",
+    "360": "south",
+    "13115": "go noel's arms",
+    "14337": "go pawnshop",
+    "51514": "/rooms/359/wayto/stringproc-51514.rb"
+  },
+  "timeto": {
+    "358": 0.2,
+    "360": 0.2,
+    "13115": 0.2,
+    "14337": 0.2,
+    "51514": "/rooms/359/timeto/stringproc-51514.rb"
+  },
+  "image": "therengia-30-riverhaven-1377284766.png",
+  "image_coords": [
+    106,
+    608,
+    128,
+    630
+  ],
+  "tags": [
+    "rock"
+  ],
+  "uid": [
+    1010046
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 8644,
+  "title": [
+    "[[Mistwood Forest, Deer Trail]]"
+  ],
+  "description": [
+    "For the most part, the forest is painted in shades of grey on grey, from the dull charcoal bark of the mistwood trees to the pale, almost white lichens that cover fallen logs.  Occasional splashes of color break the monotone palate -- vivid scarlet leaves on a dark wyrdwood tree, or deep purple berries on a chokeweed bush.  The air is redolent with the smell of decaying leaves and rotting wood mingled with the faint sweet scent of blood."
+  ],
+  "paths": [
+    "Obvious paths: north, northeast, east, northwest."
+  ],
+  "location": "Mistwood Forest",
+  "wayto": {
+    "7666": "/rooms/8644/wayto/stringproc-7666.rb",
+    "8643": "northwest",
+    "8645": "north",
+    "8646": "east",
+    "8647": "northeast",
+    "19187": "go rose thicket"
+  },
+  "timeto": {
+    "7666": 1.0,
+    "8643": 0.2,
+    "8645": 0.2,
+    "8646": 0.2,
+    "8647": 0.2,
+    "19187": 0.2
+  },
+  "image": "Therengia, 34, Mistwood Forest.gif",
+  "image_coords": [
+    625,
+    487,
+    625,
+    487
+  ],
+  "tags": [
+    "orc_bandits"
+  ],
+  "uid": [
+    1401030
+  ]
+}

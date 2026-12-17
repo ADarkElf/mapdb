@@ -1,0 +1,31 @@
+{
+  "id": 8939,
+  "title": [
+    "[[Monastery, Stairwell]]"
+  ],
+  "description": [
+    "The cramped, curving hallway is difficult to see down, its southern end washed out by torchlight.  A narrow strip of red carpeting runs down the center of the stone floor, both kept very clean.  Twin torches burn on the walls, their red and orange light flickering and playing off the mortared stone."
+  ],
+  "paths": [
+    "Obvious exits: south."
+  ],
+  "location": "Zoluren",
+  "wayto": {
+    "8938": "south",
+    "8940": "/rooms/8939/wayto/stringproc-8940.rb"
+  },
+  "timeto": {
+    "8938": 0.2,
+    "8940": 0.2
+  },
+  "image": "zoluren-cloister-1.png",
+  "image_coords": [
+    445,
+    97,
+    460,
+    112
+  ],
+  "uid": [
+    530112
+  ]
+}

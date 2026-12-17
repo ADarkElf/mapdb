@@ -1,0 +1,33 @@
+{
+  "id": 8030,
+  "title": [
+    "[[Chyolvea Tayeu'a, Hall of Duty]]"
+  ],
+  "description": [
+    "The great hallway widens and rises slightly as it curves gracefully toward the center of the citadel.  The almhara walls are hung with the banners of lesser cities and minor nobility."
+  ],
+  "paths": [
+    "Obvious exits: southeast, northwest."
+  ],
+  "location": "Dragonspine Fortress",
+  "wayto": {
+    "8029": "southeast",
+    "8031": "northwest",
+    "8042": "/rooms/8030/wayto/stringproc-8042.rb"
+  },
+  "timeto": {
+    "8029": 0.2,
+    "8031": 0.2,
+    "8042": 0.4
+  },
+  "image": "Ilitha, 64a, Dragonspine Fortress.gif",
+  "image_coords": [
+    311,
+    514,
+    326,
+    529
+  ],
+  "uid": [
+    2201007
+  ]
+}

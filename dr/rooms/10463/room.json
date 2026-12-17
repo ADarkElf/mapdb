@@ -1,0 +1,30 @@
+{
+  "id": 10463,
+  "title": [
+    "[[The Baby Metal Arachnid, Cephalothorax]]"
+  ],
+  "description": [
+    "Thin steel plates are bolted together to form the floor and ceiling, arcing in a tangle of wires and gears high overhead.  Steaming pipes run along the walls, fitted with cogs and whirring clockwork parts that drive the machinery.  A metal grate blocks off a huge engine that chugs away with a steady rhythm, set up with levers that run to the left legs of the spider."
+  ],
+  "paths": [
+    "Obvious exits: east, west."
+  ],
+  "wayto": {
+    "10473": "east",
+    "10683": "west"
+  },
+  "timeto": {
+    "10473": 0.2,
+    "10683": 0.2
+  },
+  "image": "HolloweveBabySpider.gif",
+  "image_coords": [
+    253,
+    93,
+    268,
+    107
+  ],
+  "tags": [
+    "peer east =~ /Several electrical burn marks mar a set of steel plates, warped slightly by whatever accident caused them./"
+  ]
+}

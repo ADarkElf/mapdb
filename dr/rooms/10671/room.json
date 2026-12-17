@@ -1,0 +1,29 @@
+{
+  "id": 10671,
+  "title": [
+    "[[Lowest Depths, Corridor]]"
+  ],
+  "description": [
+    "Masses of membranous bulges and conduits run in a seemingly endless array across the walls and ceiling, pulsating and constricting in uneven intervals.  Each section of corridor looks like the last, the different doors your only confirmation of progress."
+  ],
+  "paths": [
+    "Obvious exits: southwest."
+  ],
+  "wayto": {
+    "10572": "southwest",
+    "10577": "go velvet arch",
+    "10578": "go iron door",
+    "10580": "go wide arch",
+    "10689": "go metal door"
+  },
+  "timeto": {
+    "10572": 0.2,
+    "10577": 0.2,
+    "10578": 0.2,
+    "10580": 0.2,
+    "10689": 0.2
+  },
+  "tags": [
+    "peer sw =~ /Obvious exits: northeast, southeast, west/"
+  ]
+}

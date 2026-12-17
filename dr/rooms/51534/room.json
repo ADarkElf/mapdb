@@ -1,0 +1,26 @@
+{
+  "id": 51534,
+  "title": [
+    "[[Blind Alley, Corner Slip]]"
+  ],
+  "description": [
+    "If this narrow passageway and its equally slender opening onto the alley were originally intended to provide an escape route in the event of fire, Damaris help those caught off guard in the servants' quarters and wayfarers' shanties which form the cluttered and cramped area nicknamed the Rookery.  Only rats can run through here more than two abreast."
+  ],
+  "paths": [
+    "Obvious exits: southeast."
+  ],
+  "location": "Therengia",
+  "wayto": {
+    "51533": "southeast",
+    "51535": "go opening",
+    "51538": "/rooms/51534/wayto/stringproc-51538.rb"
+  },
+  "timeto": {
+    "51533": 0.2,
+    "51535": 0.2,
+    "51538": "/rooms/51534/timeto/stringproc-51538.rb"
+  },
+  "uid": [
+    1301029
+  ]
+}

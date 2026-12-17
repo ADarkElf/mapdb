@@ -1,0 +1,27 @@
+{
+  "id": 10481,
+  "title": [
+    "[[The Massive Arachnid, A Strange Passage]]"
+  ],
+  "description": [
+    "This narrow tunnel is formed by the gaps between a complex jumble of almost vein-like tubes and what appears to be organ sacks.  A dark, oily gas pours into the area from some unknown source, the noxious fumes more than enough encouragement to keep moving."
+  ],
+  "paths": [
+    "Obvious exits: northeast."
+  ],
+  "wayto": {
+    "10480": "northeast",
+    "10482": "/rooms/10481/wayto/stringproc-10482.rb"
+  },
+  "timeto": {
+    "10480": 0.2,
+    "10482": 0.2
+  },
+  "image": "Holloweve2b.GIF",
+  "image_coords": [
+    112,
+    600,
+    127,
+    617
+  ]
+}

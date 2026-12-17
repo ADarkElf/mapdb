@@ -1,0 +1,38 @@
+{
+  "id": 5359,
+  "title": [
+    "[[Aesry Surlaenis'a, Staho Lanahh'Mus]]"
+  ],
+  "description": [
+    "Music chimes through the air as the light glints off of the prayer gate dedicated to Faenella.  Part of the crushed shell pathway branches out to run beneath the gate, the pink and white shells blending into the shadows beneath the arch.  Many of the homes nearby the gate have musical instruments painted on their paper screen walls."
+  ],
+  "paths": [
+    "Obvious paths: north, south."
+  ],
+  "location": "Aesry",
+  "wayto": {
+    "5356": "south",
+    "5360": "north",
+    "8308": "/rooms/5359/wayto/stringproc-8308.rb",
+    "12864": "go prayer gate"
+  },
+  "timeto": {
+    "5356": 0.2,
+    "5360": 0.2,
+    "8308": "/rooms/5359/timeto/stringproc-8308.rb",
+    "12864": 0.2
+  },
+  "image": "Qi, 99, Aesry.gif",
+  "image_coords": [
+    422,
+    425,
+    436,
+    439
+  ],
+  "tags": [
+    "portal"
+  ],
+  "uid": [
+    3101008
+  ]
+}

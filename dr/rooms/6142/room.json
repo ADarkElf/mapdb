@@ -1,0 +1,35 @@
+{
+  "id": 6142,
+  "title": [
+    "[[Misenseor Abbey, Hallway]]"
+  ],
+  "description": [
+    "A long narrow stone hallway, whose ceiling is hidden deep in shadow, connects the main altar chamber to areas deeper within the temple.  Cold and dark, blackened iron torch sconces line the walls providing no comfort to this cramped passage.  Only the eerie echo of your every step breaks the tomblike silence.  At the north end of the hall an opening allows dim light from the outside to filter in."
+  ],
+  "paths": [
+    "Obvious exits: north."
+  ],
+  "location": "Dense Copse & Temple",
+  "wayto": {
+    "6138": "go ironbound door",
+    "6143": "north",
+    "6146": "go oak door",
+    "11277": "/rooms/6142/wayto/stringproc-11277.rb"
+  },
+  "timeto": {
+    "6138": 10,
+    "6143": 0.2,
+    "6146": 0.2,
+    "11277": 0.2
+  },
+  "image": "Zoluren, 12a, Dense Copse & Temple.gif",
+  "image_coords": [
+    319,
+    387,
+    335,
+    403
+  ],
+  "uid": [
+    54006
+  ]
+}

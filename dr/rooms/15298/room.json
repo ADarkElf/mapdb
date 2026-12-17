@@ -1,0 +1,30 @@
+{
+  "id": 15298,
+  "title": [
+    "[[The Enclave, South Wall]]"
+  ],
+  "description": [
+    "This wooden platform runs along the top of the wall, giving the city's guard a good view of the ocean and any approaching ships.  A metal railing on the interior edge guards against accidental falls from this height."
+  ],
+  "paths": [
+    "Obvious paths: east."
+  ],
+  "wayto": {
+    "15261": "climb ladder",
+    "15300": "/rooms/15298/wayto/stringproc-15300.rb"
+  },
+  "timeto": {
+    "15261": 0.2,
+    "15300": 1.0
+  },
+  "image": "harajalmap96.jpg",
+  "image_coords": [
+    128,
+    1202,
+    151,
+    1222
+  ],
+  "tags": [
+    "Chiwasha"
+  ]
+}

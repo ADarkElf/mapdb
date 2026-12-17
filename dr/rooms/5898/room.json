@@ -1,0 +1,33 @@
+{
+  "id": 5898,
+  "title": [
+    "[[Temple, North Tower]]"
+  ],
+  "description": [
+    "The stairway's journey is interrupted by a narrow landing that grants access to a polished acanth door and a graceful ebonwood arch that stands adjacent to it.  Opposite the portals, the tower walls fall away, fading into velvety darkness below and rising into a haze of amber-tinted light above.  Latticed shadows flicker against granite and plaster, cast by the ornate iron railings edging the flight."
+  ],
+  "paths": [
+    "Obvious exits: down."
+  ],
+  "location": "Temple Watchtowers",
+  "wayto": {
+    "5897": "/rooms/5898/wayto/stringproc-5897.rb",
+    "5899": "/rooms/5898/wayto/stringproc-5899.rb",
+    "5930": "go door"
+  },
+  "timeto": {
+    "5897": 12.0,
+    "5899": 12.0,
+    "5930": 0.2
+  },
+  "image": "Zoluren, 2c, Temple Watchtowers.gif",
+  "image_coords": [
+    455,
+    192,
+    471,
+    208
+  ],
+  "uid": [
+    756040
+  ]
+}

@@ -1,0 +1,1 @@
+result = dothistimeout 'go stone wall', 2, /I could not find what you were referring to.|Seord Kerwaith, Squat Cavern/; unless result =~ /Seord Kerwaith, Squat Cavern/; fput 'turn torch'; pause 1; move 'go stone wall'; end

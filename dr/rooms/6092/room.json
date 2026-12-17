@@ -1,0 +1,39 @@
+{
+  "id": 6092,
+  "title": [
+    "[[Sewer]]"
+  ],
+  "description": [
+    "Moisture, seeping through the bedrock, has eroded the walls to the point of danger.  Once hard stone now crumbles at your touch making the footing slick and treacherous."
+  ],
+  "paths": [
+    "Obvious exits: north, northeast, southwest."
+  ],
+  "location": "Crossing Sewers",
+  "wayto": {
+    "6091": "southwest",
+    "6093": "go stone archway",
+    "6097": "northeast",
+    "6098": "north"
+  },
+  "timeto": {
+    "6091": 0.2,
+    "6093": 0.2,
+    "6097": 0.2,
+    "6098": 0.2
+  },
+  "image": "Zoluren, 1g, Misc Xing Interiors.png",
+  "image_coords": [
+    118,
+    383,
+    134,
+    399
+  ],
+  "tags": [
+    "rock",
+    "thugs"
+  ],
+  "uid": [
+    30002
+  ]
+}

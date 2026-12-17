@@ -1,0 +1,42 @@
+{
+  "id": 83,
+  "title": [
+    "[[Muspar'i, Great Gate Square]]"
+  ],
+  "description": [
+    "The draconic hulk known as the Great Gate of Muspar'i dominates the square named after it, towering over the mosaic path underfoot.  Serving as the near-singular point of travel between the merchant city and the Velaka Desert, the gate is at once both intimidating and awe-inspiring."
+  ],
+  "paths": [
+    "Obvious paths: southwest, northwest."
+  ],
+  "location": "Muspar'i",
+  "wayto": {
+    "65": "northwest",
+    "82": "southwest",
+    "247": "go gate",
+    "8308": "/rooms/83/wayto/stringproc-8308.rb",
+    "11143": "go footpath"
+  },
+  "timeto": {
+    "65": 0.2,
+    "82": 0.2,
+    "247": 0.2,
+    "271": 0.2,
+    "8308": "/rooms/83/timeto/stringproc-8308.rb",
+    "11143": "/rooms/83/timeto/stringproc-11143.rb"
+  },
+  "image": "Therengia, 47, Muspari.gif",
+  "image_coords": [
+    627,
+    537,
+    647,
+    557
+  ],
+  "tags": [
+    "portal",
+    "town"
+  ],
+  "uid": [
+    1040001
+  ]
+}

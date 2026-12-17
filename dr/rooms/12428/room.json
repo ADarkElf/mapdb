@@ -1,0 +1,29 @@
+{
+  "id": 12428,
+  "title": [
+    "[[Prison, East Entry]]"
+  ],
+  "description": [
+    "Dim light flickers in from an iron grate in the ceiling above, a grim reminder that guards can watch, and unleash a rain of bolts, from the rooftop above.  A reinforced door guards the way out to the east, while a portcullis to the west can be raised or lowered to hold new arrivals here until it is time for them to be escorted to their final destinations."
+  ],
+  "paths": [
+    "Obvious exits: west."
+  ],
+  "wayto": {
+    "12427": "west",
+    "12428": "east",
+    "12429": "go door"
+  },
+  "timeto": {
+    "12427": 0.2,
+    "12428": 0.2,
+    "12429": 0.2
+  },
+  "image": "Quest, Raven Prison, Quelling the Riot.gif",
+  "image_coords": [
+    334,
+    578,
+    349,
+    593
+  ]
+}

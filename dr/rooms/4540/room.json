@@ -1,0 +1,33 @@
+{
+  "id": 4540,
+  "title": [
+    "[[Cragstone Vale, Tunnel]]"
+  ],
+  "description": [
+    "Rising steeply from a rough-hewn opening, the passage is large enough for several mounted S'Kra Mur to ride abreast.  Gouges of chisels and other marks of excavation abound, but the natural crack splitting the tunnel's ceiling indicates that this was once little more than a natural fissure in the flank of the mountain.  The flickering glow of countless torches, affixed to the walls with thick metal brackets, bathe the passage in a pale yellow light."
+  ],
+  "paths": [
+    "Obvious exits: up."
+  ],
+  "location": "Forfedhdar",
+  "wayto": {
+    "4539": "go opening",
+    "4541": "up",
+    "4543": "/rooms/4540/wayto/stringproc-4543.rb"
+  },
+  "timeto": {
+    "4539": 0.2,
+    "4541": 0.2,
+    "4543": 1.0
+  },
+  "image": "Forfedhdar, 126, Seord Kerwaith.gif",
+  "image_coords": [
+    928,
+    1002,
+    944,
+    1018
+  ],
+  "uid": [
+    4227080
+  ]
+}

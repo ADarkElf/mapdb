@@ -1,0 +1,41 @@
+{
+  "id": 8650,
+  "title": [
+    "[[Mistwood Forest, North of a Ravine]]"
+  ],
+  "description": [
+    "A steep-sided ravine breaches the forest floor, leaving a wide gash spanned by a pair of ropes tied to trees on either side.  It's hard to dignify the arrangement by calling it a bridge, but it looks like the only way across.",
+    "A steep-sided ravine breaches the forest floor, leaving a wide gash spanned by a stone bridge.  The freshly cut stones of the construction show little sign of weathering or wear, some still displaying mason's marks or chisel scrapes.  A massive embankment leads the way across."
+  ],
+  "paths": [
+    "Obvious paths: west, northwest."
+  ],
+  "location": "Sky Giants",
+  "wayto": {
+    "8651": "northwest",
+    "8658": "west",
+    "10064": "/rooms/8650/wayto/stringproc-10064.rb",
+    "17019": "go embankment"
+  },
+  "timeto": {
+    "8651": 0.2,
+    "8658": 0.2,
+    "10064": 2.2,
+    "17019": 0.2
+  },
+  "image": "Therengia, 34c, Sky Giants.gif",
+  "image_coords": [
+    300,
+    383,
+    312,
+    392
+  ],
+  "tags": [
+    "meta:mapcategory:Therengia",
+    "meta:mapname:Therengia - Sky Giants",
+    "meta:mapshortname:Sky Giants"
+  ],
+  "uid": [
+    1401050
+  ]
+}

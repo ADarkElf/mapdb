@@ -1,0 +1,33 @@
+{
+  "id": 2807,
+  "title": [
+    "[[Shard, North Bridge]]"
+  ],
+  "description": [
+    "To the north of this opulent bridge, the Dragon Spine Mountains span the horizon and exhale a dense forest known simply as the Dragon's Breath.  The North city gates stand close by, guarded by sharp-eyed soldiers on the city wall."
+  ],
+  "paths": [
+    "Obvious paths: north."
+  ],
+  "location": "Shard Ring Road",
+  "wayto": {
+    "2525": "/rooms/2807/wayto/stringproc-2525.rb",
+    "2806": "north",
+    "9587": "climb city wall"
+  },
+  "timeto": {
+    "2525": "/rooms/2807/timeto/stringproc-2525.rb",
+    "2806": 0.2,
+    "9587": "/rooms/2807/timeto/stringproc-9587.rb"
+  },
+  "image": "Ilithi, Shard Ring Road.png",
+  "image_coords": [
+    559,
+    622,
+    589,
+    653
+  ],
+  "uid": [
+    2021001
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": 14445,
+  "title": [
+    "[[Observatory, Seers' Passage]]"
+  ],
+  "description": [
+    "This short hallway runs from west to east, opening into a larger area through a golden arch at the west end.  Curtains of various colors cover open doorways lining both sides of the hall, the closest a gold one on the north wall, and a silver to the south."
+  ],
+  "paths": [
+    "Obvious exits: east, west."
+  ],
+  "location": "Zoluren",
+  "wayto": {
+    "14444": "west",
+    "14446": "go gold curtain",
+    "14447": "go silver curtain",
+    "14448": "east"
+  },
+  "timeto": {
+    "14444": 0.2,
+    "14446": 0.2,
+    "14447": 0.2,
+    "14448": 0.2
+  },
+  "uid": [
+    80178
+  ]
+}

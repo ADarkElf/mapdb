@@ -1,0 +1,33 @@
+{
+  "id": 5877,
+  "title": [
+    "[[Monks' Quarters, Hallway]]"
+  ],
+  "description": [
+    "A door formed from bleached pine wood and another of frosted glass stand on either side of this short hallway.  Near the uppermost portion of the sphere, this passage is remarkably constricted, every amount of space having been preserved for the monks' living areas."
+  ],
+  "paths": [
+    "Obvious exits: none."
+  ],
+  "location": "Monks' Quarters",
+  "wayto": {
+    "5876": "go pine door",
+    "5878": "go glass door",
+    "5880": "/rooms/5877/wayto/stringproc-5880.rb"
+  },
+  "timeto": {
+    "5876": 0.2,
+    "5878": 0.2,
+    "5880": 15
+  },
+  "image": "Zoluren, 2b, Temple Interiors.gif",
+  "image_coords": [
+    540,
+    676,
+    554,
+    690
+  ],
+  "uid": [
+    750030
+  ]
+}

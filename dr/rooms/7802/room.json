@@ -1,0 +1,41 @@
+{
+  "id": 7802,
+  "title": [
+    "[[Riverhaven, Silvermoon Road]]"
+  ],
+  "description": [
+    "A curiously ordinary shop somehow catches your eye.  It tries so hard to look normal that your senses prick with curiosity.  You cannot quite decide just what is wrong with the place.  Perhaps it is the furtive look of the few people emerging from the shop, or the way the local guards seem to ignore the building pointedly."
+  ],
+  "paths": [
+    "Obvious paths: southeast, northwest."
+  ],
+  "location": "Riverhaven",
+  "wayto": {
+    "369": "southeast",
+    "371": "northwest",
+    "14332": "go shop",
+    "19096": "go ordinary shop",
+    "51511": "/rooms/7802/wayto/stringproc-51511.rb"
+  },
+  "timeto": {
+    "369": 0.2,
+    "371": 0.2,
+    "14332": 0.2,
+    "19096": 0.2,
+    "51511": "/rooms/7802/timeto/stringproc-51511.rb"
+  },
+  "image": "therengia-30-riverhaven-1377284766.png",
+  "image_coords": [
+    169,
+    470,
+    186,
+    487
+  ],
+  "tags": [
+    "rock",
+    "wood chip"
+  ],
+  "uid": [
+    1010055
+  ]
+}

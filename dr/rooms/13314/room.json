@@ -1,0 +1,39 @@
+{
+  "id": 13314,
+  "title": [
+    "[[Orphanage, Foyer]]"
+  ],
+  "description": [
+    "The warm glow of oil lamps lights the foyer of the orphanage, giving the dark-stained wood floor a soft luster.  Small, cushioned benches outside the oak door to the office provide a place for visitors to enjoy a brief rest while they wait to be seen.  On either end of the hall, carved archways open onto the two lower wings of the complex, and a large staircase leads to the upper level.  Directly across from the main entrance, a walnut door set with a large window overlooks a courtyard."
+  ],
+  "paths": [
+    "Obvious exits: east, west."
+  ],
+  "location": "Crossing Orphanage",
+  "wayto": {
+    "10433": "go double doors",
+    "13315": "go walnut door",
+    "13316": "go oak door",
+    "13317": "climb stairway",
+    "13333": "east",
+    "13336": "west"
+  },
+  "timeto": {
+    "10433": 0.2,
+    "13315": 0.2,
+    "13316": 0.2,
+    "13317": 0.2,
+    "13333": 0.2,
+    "13336": 0.2
+  },
+  "image": "zoluren-orphanage-1.png",
+  "image_coords": [
+    210,
+    104,
+    229,
+    120
+  ],
+  "uid": [
+    201316
+  ]
+}

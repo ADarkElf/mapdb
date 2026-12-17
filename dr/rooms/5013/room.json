@@ -1,0 +1,31 @@
+{
+  "id": 5013,
+  "title": [
+    "[[Narrow Alley, Alcove]]"
+  ],
+  "description": [
+    "An unmarked door is set within this dark alcove along the grey granite wall.  To the left of the door, a small dingy window hints of a brightly colored curtain on the inside.   A set of stone steps lead back up to the alley."
+  ],
+  "paths": [
+    "Obvious paths: none."
+  ],
+  "location": "Ratha, Tiers Three and Four",
+  "wayto": {
+    "5012": "go step",
+    "5087": "climb rope ladder"
+  },
+  "timeto": {
+    "5012": 0.2,
+    "5087": "/rooms/5013/timeto/stringproc-5087.rb"
+  },
+  "image": "Qi, 90, Ratha Tier 3 and 4.png",
+  "image_coords": [
+    1135,
+    635,
+    1158,
+    658
+  ],
+  "uid": [
+    3020117
+  ]
+}

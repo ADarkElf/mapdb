@@ -1,0 +1,35 @@
+{
+  "id": 5885,
+  "title": [
+    "[[High Priestess' Sanctuary, Gardens]]"
+  ],
+  "description": [
+    "Well-tended rows of herbs and flowers stretch in leafy array over the convex surface, reined in by a sturdy railing that guards against a perilous drop from the steepening curve of the dome.  A gravel path trails between the rows and rises gently toward a spire that juts from the center of the roof.  The fire from the top of the nearby watchtower flares faintly against the warm light of day."
+  ],
+  "paths": [
+    "Obvious paths: southeast, northwest."
+  ],
+  "location": "Zoluren",
+  "wayto": {
+    "5881": "/rooms/5885/wayto/stringproc-5881.rb",
+    "5886": "northwest",
+    "5887": "southeast",
+    "5893": "go path"
+  },
+  "timeto": {
+    "5881": 12.0,
+    "5886": 0.2,
+    "5887": 0.2,
+    "5893": 0.2
+  },
+  "image": "Zoluren, 2b, Temple Interiors.gif",
+  "image_coords": [
+    122,
+    403,
+    142,
+    423
+  ],
+  "uid": [
+    750008
+  ]
+}

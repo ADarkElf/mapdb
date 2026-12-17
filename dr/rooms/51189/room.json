@@ -1,0 +1,31 @@
+{
+  "id": 51189,
+  "title": [
+    "[[Aesry Surlaenis'a, Geshiger]]"
+  ],
+  "description": [
+    "The narrow passage to the south opens out into a large echoing cavern, with icy walls soaring into darkness.  The soft brushing sound is that of falling particles of frozen mist -- it whispers as it touches the floor, the chunks of fallen rock, or your face."
+  ],
+  "paths": [
+    "Obvious exits: northeast, east, south."
+  ],
+  "location": "Aesry Cliffs",
+  "wayto": {
+    "5672": "climb wall",
+    "51187": "south",
+    "51188": "/rooms/51189/wayto/stringproc-51188.rb",
+    "51190": "/rooms/51189/wayto/stringproc-51190.rb"
+  },
+  "timeto": {
+    "5672": 0.2,
+    "51187": 0.2,
+    "51188": 6.0,
+    "51190": 6.0
+  },
+  "tags": [
+    "snow_goblins_1"
+  ],
+  "uid": [
+    3110105
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 19373,
+  "title": [
+    "[[Fisherman's Trail, Near the Wreck]]"
+  ],
+  "description": [
+    "In the tiny cove, the bulk of a wrecked ship lies beached along the shore to the west.  Lying on its side, it is an easy scramble up a pile of debris to the main deck.  Near the shore, a small firepit, surrounded by stumps, is filled with half-burned wood and ashes.  Snapped fishing lines and rusted hooks litter the ground, testifying to the normal usage of the cove."
+  ],
+  "paths": [
+    "Obvious paths: north, northeast, east."
+  ],
+  "location": "Segoltha River",
+  "wayto": {
+    "922": "/rooms/19373/wayto/stringproc-922.rb",
+    "15888": "/rooms/19373/wayto/stringproc-15888.rb",
+    "19389": "east",
+    "19392": "north",
+    "19457": "/rooms/19373/wayto/stringproc-19457.rb",
+    "19754": "go shipwreck"
+  },
+  "timeto": {
+    "922": "/rooms/19373/timeto/stringproc-922.rb",
+    "15888": "/rooms/19373/timeto/stringproc-15888.rb",
+    "19389": 0.2,
+    "19392": 0.2,
+    "19457": "/rooms/19373/timeto/stringproc-19457.rb",
+    "19754": 0.2
+  },
+  "image": "Zoluren, 60b, Segoltha River.png",
+  "image_coords": [
+    159,
+    1246,
+    172,
+    1259
+  ],
+  "uid": [
+    241538
+  ]
+}

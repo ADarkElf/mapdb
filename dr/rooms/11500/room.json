@@ -1,0 +1,40 @@
+{
+  "id": 11500,
+  "title": [
+    "[[Undershard, The Grey Market]]"
+  ],
+  "description": [
+    "This corner of the market runs up along one of the cavern's walls, the black stone inscribed with old Imperial records but the glyphs long since obscured by crude graffitti and chiseled obscenities.  A large stall stands nearby, its billowing sheets woven of purple thread instead of grey like all the others, and the locals give it a wide berth."
+  ],
+  "paths": [
+    "Obvious exits: north, southwest, west."
+  ],
+  "location": "Undershard",
+  "wayto": {
+    "11499": "go fiss",
+    "11501": "west",
+    "13984": "southwest",
+    "13987": "north"
+  },
+  "timeto": {
+    "11499": "/rooms/11500/timeto/stringproc-11499.rb",
+    "11501": 0.2,
+    "13984": 0.2,
+    "13987": 0.2
+  },
+  "image": "Ilithi, Undershard.png",
+  "image_coords": [
+    1183,
+    907,
+    1203,
+    927
+  ],
+  "tags": [
+    "meta:mapcategory:Ilithi",
+    "meta:mapname:Ilithi - Undershard",
+    "meta:mapshortname:Undershard"
+  ],
+  "uid": [
+    2040038
+  ]
+}
