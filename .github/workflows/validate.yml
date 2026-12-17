@@ -68,6 +68,9 @@ jobs:
         if: steps.changes.outputs.count != '0'
         working-directory: head
         run: |
+          # GitHub runs this with `bash -e`, so a failing command would end the step
+          # here and skip the summary, the status output and the steps after it.
+          # Capture each exit status instead of letting it abort.
           set -uo pipefail
           status=0
           for game in $GAMES; do
@@ -81,9 +84,7 @@ jobs:
               continue
             fi
             ruby ../cartographer/exe/cartographer validate-files --game "$game" --json --base "../base/$game" \
-              --files-from "$RUNNER_TEMP/changed-$game.z" > "$RUNNER_TEMP/results-$game.json"
-            s=$?
-            [ "$s" -eq 0 ] || status=$s
+              --files-from "$RUNNER_TEMP/changed-$game.z" > "$RUNNER_TEMP/results-$game.json" || status=$?
           done
           # One results file for the PR comment, both games together.
           ruby -rjson -e '
