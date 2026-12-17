@@ -21,6 +21,8 @@ env:
   # PR's tree. Keep in step with release-please.yaml.
   # The commit a release tag points to; bump it to take a new release.
   CARTOGRAPHER_REF: ae3d3bf6b86b14e6dbbf2a59a1d9f08fa283b1f3 # v1.0.0
+  # One directory per game: gs/rooms and dr/rooms.
+  GAMES: gs dr
 
 jobs:
   validate:
@@ -48,12 +50,17 @@ jobs:
         working-directory: head
         run: |
           set -euo pipefail
-          # Every added, changed or deleted path under gs/rooms, StringProc files
-          # included. NUL-separated, so no file name is ever parsed by the shell.
-          git diff --name-only -z --no-renames HEAD^1 HEAD -- gs/rooms > "$RUNNER_TEMP/changed.z"
-          count=$(tr -cd '\0' < "$RUNNER_TEMP/changed.z" | wc -c)
-          echo "count=$count" >> "$GITHUB_OUTPUT"
-          echo "$count changed paths under gs/rooms"
+          # Every added, changed or deleted path under <game>/rooms, StringProc
+          # files included, one list per game. NUL-separated, so no file name is
+          # ever parsed by the shell.
+          total=0
+          for game in $GAMES; do
+            git diff --name-only -z --no-renames HEAD^1 HEAD -- "$game/rooms" > "$RUNNER_TEMP/changed-$game.z"
+            count=$(tr -cd '\0' < "$RUNNER_TEMP/changed-$game.z" | wc -c)
+            echo "$count changed paths under $game/rooms"
+            total=$((total + count))
+          done
+          echo "count=$total" >> "$GITHUB_OUTPUT"
           git worktree add --detach ../base HEAD^1 > /dev/null
 
       - name: Validate changed rooms
@@ -62,25 +69,56 @@ jobs:
         working-directory: head
         run: |
           set -uo pipefail
-          ruby ../cartographer/exe/cartographer validate-files --json --base ../base/gs \
-            --files-from "$RUNNER_TEMP/changed.z" > "$RUNNER_TEMP/results.json"
-          status=$?
+          status=0
+          for game in $GAMES; do
+            [ -s "$RUNNER_TEMP/changed-$game.z" ] || continue
+            # A game's first import has no base tree to compare with, and against an
+            # empty base every room counts as new, so every quality problem the
+            # data already carries would be an error. The whole-map check and
+            # build below still run; the warnings they print are that game's debt.
+            if [ ! -d "../base/$game/rooms" ]; then
+              echo "::notice::$game/rooms is new in this PR; skipping the per-room comparison with the base branch."
+              continue
+            fi
+            ruby ../cartographer/exe/cartographer validate-files --game "$game" --json --base "../base/$game" \
+              --files-from "$RUNNER_TEMP/changed-$game.z" > "$RUNNER_TEMP/results-$game.json"
+            s=$?
+            [ "$s" -eq 0 ] || status=$s
+          done
+          # One results file for the PR comment, both games together.
+          ruby -rjson -e '
+            merged = { "validFiles" => 0, "errors" => [], "files" => [] }
+            ARGV.select { |f| File.file?(f) }.each do |f|
+              r = JSON.parse(File.read(f))
+              merged["validFiles"] += r["validFiles"].to_i
+              merged["errors"].concat(Array(r["errors"]))
+              merged["files"].concat(Array(r["files"]))
+            end
+            File.write(ENV["OUT"], JSON.generate(merged))
+            puts "#{merged["validFiles"]} changed rooms valid, #{merged["errors"].size} errors"
+            merged["errors"].first(50).each { |e| puts "#{e["file"]}: #{e["error"]}" }
+          ' "$RUNNER_TEMP"/results-*.json
           echo "status=$status" >> "$GITHUB_OUTPUT"
-          ruby -rjson -e 'r = JSON.parse(File.read(ARGV[0])); puts "#{r["validFiles"]} changed rooms valid, #{r["errors"].size} errors"; r["errors"].first(50).each { |e| puts "#{e["file"]}: #{e["error"]}" }' "$RUNNER_TEMP/results.json"
           exit 0
+        env:
+          OUT: ${{ runner.temp }}/results.json
 
       # Every PR, not just room changes: a PR that bumps CARTOGRAPHER_REF must
       # prove the new cartographer accepts the tree before release-please tags
       # a release whose assets it can't build. The release job runs the same
-      # check, so main is always canonical. About 15 s.
+      # check, so main is always canonical. About 15 s a game.
       - name: Check and build the whole map
         working-directory: head
         run: |
-          ruby ../cartographer/exe/cartographer check gs
-          ruby ../cartographer/exe/cartographer build -i gs -o "$RUNNER_TEMP/mapdb-gs.json"
-          ruby ../cartographer/exe/cartographer validate -i "$RUNNER_TEMP/mapdb-gs.json"
-          # cartographer builds an empty map from a missing tree; never pass one.
-          ruby -rjson -e 'abort "#{ARGV[0]} has no rooms; is gs/rooms missing?" if JSON.parse(File.read(ARGV[0])).empty?' "$RUNNER_TEMP/mapdb-gs.json"
+          set -euo pipefail
+          for game in $GAMES; do
+            test -d "$game/rooms" || { echo "::error::$game/rooms is missing"; exit 1; }
+            ruby ../cartographer/exe/cartographer check --game "$game" "$game"
+            ruby ../cartographer/exe/cartographer build --game "$game" -i "$game" -o "$RUNNER_TEMP/mapdb-$game.json"
+            ruby ../cartographer/exe/cartographer validate --game "$game" -i "$RUNNER_TEMP/mapdb-$game.json"
+            # cartographer builds an empty map from a missing tree; never pass one.
+            ruby -rjson -e 'abort "#{ARGV[0]} has no rooms; is #{ARGV[1]}/rooms missing?" if JSON.parse(File.read(ARGV[0])).empty?' "$RUNNER_TEMP/mapdb-$game.json" "$game"
+          done
 
       - name: Save results for the PR comment
         if: always()
